@@ -6,8 +6,7 @@ existe, la versión vigente («original»). El autor elige entre las opciones di
   estado <lote>                         Qué falta en el lote: fichas, propuestas, publicación y votos.
   agregar <lote> <id> --a IMG --b IMG   Publica las dos propuestas de una carta en el selector.
   comprobar                             Valida todos los lotes (IDs únicos, archivos y hashes).
-  guiones <lote>                        Publica en el selector las propuestas en texto (A–D) de un tiraje,
-                                        antes de ilustrarlas, junto al arte actual.
+  guiones <lote>                        Archiva las propuestas en texto (A–D) bajo fabrica/tirajes/.
   registrar <seleccion.json>            Pasa el JSON que descarga el selector a fabrica/seleccion-visual.json,
                                         con los comentarios del autor («nota»).
 
@@ -48,7 +47,8 @@ def ruta_lote(lote):
     for e in cargar(INDICE, {"lotes": []})["lotes"]:
         if e["lote"] == lote:
             return R / e["ruta"]
-    return R / "web/revision" / lote / "lote.json"
+    visual = R / "web/revision" / lote / "lote.json"
+    return visual if visual.is_file() else R / "fabrica/tirajes" / lote / "lote-guiones.json"
 
 
 def limpio(archivo):
@@ -89,7 +89,18 @@ def agregar(p):
     # El control de calidad no tiene --forzar: sin referencias aprobadas por carta y sin revisión a 58 × 88 mm
     # contra su familia no se publica nada (lección de familias-03).
     from control import errores
-    mal = errores(p.lote, p.id, {"a": p.a, "b": p.b})
+    nuevas = {"a": p.a}
+    if p.b:
+        nuevas["b"] = p.b
+    referencia = None
+    if p.comparar:
+        anterior, opcion = p.comparar.split(":")
+        lote_base = cargar(ruta_lote(anterior), {})
+        base = next((c for c in lote_base.get("cartas", []) if c["id"] == p.id), {})
+        referencia = base.get(opcion)
+        if not referencia or not referencia.get("archivo"):
+            sys.exit(f"{p.id}: no existe la ilustración {p.comparar}")
+    mal = errores(p.lote, p.id, nuevas)
     if mal:
         sys.exit(f"{p.id}: control incompleto\n- " + "\n- ".join(mal))
     orig = miniatura(f["id_arte"]) if f["id_arte"] else None
@@ -104,7 +115,7 @@ def agregar(p):
         carta = {"id": p.id, "nombre": f["nombre"], "familia": familia(f["tipo"])[0], "reverso": f["reverso"]}
         datos["cartas"].append(carta)
     cambios = []
-    for op, origen in (("a", p.a), ("b", p.b)):
+    for op, origen in nuevas.items():
         contenido = a_webp(origen)
         destino = carpeta / f"{p.id}-{op}.webp"
         h = hashlib.sha256(contenido).hexdigest()
@@ -121,6 +132,15 @@ def agregar(p):
             nuevo["anteriores"] = anteriores
         carta[op] = nuevo
         cambios.append(op.upper())
+    if referencia and carta.get("b") != referencia:
+        carta["b"] = dict(referencia)
+        cambios.append("B de comparación")
+    if p.solo_a:
+        carta["una_propuesta"] = True
+        if carta.pop("b", None):
+            cambios.append("B retirada")
+    else:
+        carta.pop("una_propuesta", None)
     if orig:
         h = sha256(orig)
         if carta.get("original", {}).get("sha256") != h:
@@ -142,7 +162,7 @@ def huella_texto(texto):
 
 
 def guiones(p):
-    """Publica un tiraje en etapa de guion: cuatro escenas en texto y el arte actual."""
+    """Archiva un tiraje en etapa de guion junto a su documentación."""
     if not NOMBRE.match(p.lote):
         sys.exit(f"Nombre de lote no válido: {p.lote}")
     fab = Fabrica()
@@ -150,10 +170,7 @@ def guiones(p):
     editor = cargar(carpeta / "descripciones.json")
     if not editor:
         sys.exit(f"Falta fabrica/tirajes/{p.lote}/descripciones.json")
-    archivo = R / "web/revision" / p.lote / "lote.json"
-    previo = cargar(archivo, {})
-    if previo and previo.get("etapa") != "guion":
-        sys.exit(f"{p.lote} ya tiene ilustraciones publicadas; no se reemplazan por texto.")
+    archivo = carpeta / "lote-guiones.json"
     cartas = []
     for c in editor["cartas"]:
         if not c.get("en_selector", True):
@@ -172,13 +189,7 @@ def guiones(p):
              "guiones": f"https://github.com/Jonathan-Bello/Noched-de-animas-arte/blob/main/fabrica/tirajes/{p.lote}/README.md",
              "cartas": cartas}
     guardar(archivo, datos)
-    indexar(p.lote, archivo.relative_to(R).as_posix(), len(cartas))
-    idx = cargar(INDICE)
-    for e in idx["lotes"]:
-        if e["lote"] == p.lote:
-            e["titulo"] = f"{p.lote} · guiones · {len(cartas)} cartas"
-    guardar(INDICE, idx)
-    print(f"Publicado {p.lote} en etapa de guion: {len(cartas)} cartas → revision.html?lote={p.lote}")
+    print(f"Archivado {p.lote}: {len(cartas)} cartas → {archivo.relative_to(R)}")
 
 
 def clave_carta(carta):
@@ -213,7 +224,7 @@ def comprobar(_p=None):
             total += 1
             if c["id"] not in desc:
                 errores.append(f"{e['lote']}/{c['id']}: el ID no está en el catálogo")
-            ops = list(datos["guionistas"]) if datos.get("guionistas") else list("ab")
+            ops = list(datos["guionistas"]) if datos.get("guionistas") else list("a" if c.get("una_propuesta") else "ab")
             if desc.get(c["id"], {}).get("id_arte") or c.get("original"):
                 ops.append("original")
             for op in ops:
@@ -328,7 +339,11 @@ def main():
     s = a.add_subparsers(dest="orden", required=True)
     x = s.add_parser("estado"); x.add_argument("lote"); x.set_defaults(fn=estado)
     x = s.add_parser("agregar"); x.add_argument("lote"); x.add_argument("id"); x.add_argument("--a", required=True)
-    x.add_argument("--b", required=True); x.add_argument("--forzar", action="store_true"); x.set_defaults(fn=agregar)
+    b = x.add_mutually_exclusive_group(required=True)
+    b.add_argument("--b")
+    b.add_argument("--comparar", type=lambda ref: ref if re.fullmatch(r"[a-z0-9-]+:(?:[abcd]|original)", ref) else x.error("Usa --comparar LOTE:OPCIÓN"))
+    b.add_argument("--solo-a", action="store_true")
+    x.add_argument("--forzar", action="store_true"); x.set_defaults(fn=agregar)
     x = s.add_parser("comprobar"); x.set_defaults(fn=comprobar)
     x = s.add_parser("guiones"); x.add_argument("lote"); x.set_defaults(fn=guiones)
     x = s.add_parser("registrar"); x.add_argument("archivo")

@@ -3,6 +3,11 @@
  "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
  "lotes": [
   {
+   "lote": "ajustes-estilo-03",
+   "titulo": "ajustes-estilo-03 · 6 cartas",
+   "ruta": "web/revision/ajustes-estilo-03/lote.json"
+  },
+  {
    "lote": "estilo-03",
    "titulo": "estilo-03 · 41 cartas",
    "ruta": "web/revision/estilo-03/lote.json"
@@ -11,26 +16,6 @@
    "lote": "familias-03",
    "titulo": "familias-03 · 10 cartas",
    "ruta": "web/revision/familias-03/lote.json"
-  },
-  {
-   "lote": "estilo-02",
-   "titulo": "estilo-02 · guiones · 1 cartas",
-   "ruta": "web/revision/estilo-02/lote.json"
-  },
-  {
-   "lote": "estilo-01",
-   "titulo": "estilo-01 · guiones · 10 cartas",
-   "ruta": "web/revision/estilo-01/lote.json"
-  },
-  {
-   "lote": "familias-01",
-   "titulo": "familias-01 · guiones · 9 cartas",
-   "ruta": "web/revision/familias-01/lote.json"
-  },
-  {
-   "lote": "familias-02",
-   "titulo": "familias-02 · guiones · 8 cartas",
-   "ruta": "web/revision/familias-02/lote.json"
   },
   {
    "lote": "comparativa-01",

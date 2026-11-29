@@ -1,0 +1,83 @@
+{
+  "id": "radio",
+  "nombre": "Radio",
+  "familia": "Alba y objetos malditos",
+  "lectura_clave": "La comunicación entre dos personas separadas.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/o01@2x.webp",
+      "sha256": "8a366eec49ab1e55bd0861c55cd061ecffe92a38f9fc25856d4a236b3eb8b004",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/o04@2x.webp",
+      "sha256": "bedbd6475b4d077029c9a4d632eccb44a6399b9a81f8612e8d1b611551b51749",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/o07@2x.webp",
+      "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/o08@2x.webp",
+      "sha256": "49edfb884fe02424c5186b967d8e74ead4370d0a3d32f61c2cea57b40ff44461",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/ajustes-estilo-03/hojas/radio-58x88.webp",
+  "variantes": {
+    "a": {
+      "guion": "El radio portátil walkie-talkie antiguo sin pantalla con antena corta negra, zona de altavoz con cuatro ranuras anchas y pulsador lateral, es el centro grande de la carta. Mano y manga crema de Inés lo sostienen y pulgar presiona su botón de hablar, el perfil de Inés es borde en sombra fuera de foco. Unas dos ondas en relieve cerca del altavoz sugieren contestación de otra persona fuera de plano. No se ve segunda mano, ni transferencia, ni otros aparatos u objetos ofrecidos. Al fondo sencillo una ventana de puesto de campo, paleta petróleo y luz ámbar, sin letras. Cuarta imagen acabado de familia.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/o04@2x.webp"
+      ],
+      "imagen_sha256": "33761e6b222ad501aab43dd9f4545cede7d0d4314dda8c4322d85d63a81db07b",
+      "lectura_ciega": "El pulgar acciona el botón lateral de un walkie-talkie cerca del rostro de Inés y el altavoz emite ondas.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se lee como herramienta en uso y no hay entrega ni intercambio de objetos.",
+      "qa": true
+    }
+  }
+}
