@@ -1,0 +1,77 @@
+{
+ "lote": "continuidad-01",
+ "cartas": [
+  {
+   "id": "es_yohualtepuztli",
+   "nombre": "Hacha nocturna",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/continuidad-01/es_yohualtepuztli-a.webp?v=0185607ff0",
+    "sha256": "0185607ff0c888d2afc75ba38f88e41a63fe0b2729c29f7c69cbd9c5c2dd8097"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/es_yohualtepuztli-b.webp?v=3a2b3b21f0",
+    "sha256": "3a2b3b21f03984954cfe58d4f1551245f507d9f8a46cc419140c948591c1faba"
+   },
+   "original": {
+    "archivo": "web/miniaturas/s08@2x.webp",
+    "sha256": "017bfebde501fa721e741906c0fd125e7cc0847e35feca4baf5b594f7dd23b9f"
+   }
+  },
+  {
+   "id": "es_cihuateteo",
+   "nombre": "Encrucijada",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/continuidad-01/es_cihuateteo-a.webp?v=b11f7c02b5",
+    "sha256": "b11f7c02b5184a927f5e110708f4c1bf93383bf5b390594c3c13da8dcc845cb2"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/es_cihuateteo-b.webp?v=bdbbc87315",
+    "sha256": "bdbbc873153383acc2932c98a15a84660ad26e0b3c70a876b7281f58a413b66d"
+   },
+   "original": {
+    "archivo": "web/miniaturas/s09@2x.webp",
+    "sha256": "c94d369dd2799002b0d0abd3b135fbe8c2accd7c540c0b7b05f683ee62ea03a6"
+   }
+  },
+  {
+   "id": "es_tlahuelpuchi",
+   "nombre": "Vuelo de sangre",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/continuidad-01/es_tlahuelpuchi-a.webp?v=d9f4a9587b",
+    "sha256": "d9f4a9587b76603d17aac5d2f32df2736b64d9703d540245498b4f6bd1b15a2b"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/es_tlahuelpuchi-b.webp?v=1f5a202aca",
+    "sha256": "1f5a202acaaee330505674a86dacb3e049726ee5ca0c2ef1892c81b3b7e8ae48"
+   },
+   "original": {
+    "archivo": "web/miniaturas/s10@2x.webp",
+    "sha256": "bb99e7c0b6f1ccffb7565dfc86f20676eacddaa33d7afde43f9b378ba00a2399"
+   }
+  },
+  {
+   "id": "es_matlacihuatl",
+   "nombre": "La red",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/continuidad-01/es_matlacihuatl-a.webp?v=1a28841acd",
+    "sha256": "1a28841acd0f65009b4cfdbbf4a6bd9f59827369376144854afac96f50b2785c"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/es_matlacihuatl-b.webp?v=a9ae3976f5",
+    "sha256": "a9ae3976f5b378a2abdd695b70edbcf2da6837e6ba2d58ad1768349288e588a7"
+   },
+   "original": {
+    "archivo": "web/miniaturas/s11@2x.webp",
+    "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18"
+   }
+  }
+ ]
+}
