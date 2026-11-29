@@ -49,18 +49,18 @@
     }
   ],
   "hoja_58x88": "web/revision/fondos-01/hojas/ev2-58x88.webp",
-  "modo": "propuesta",
+  "modo": "retoque",
   "variantes": {
     "a": {
-      "guion": "Biblioteca B06 de la casona, planta baja. Primer plano de su mesa de lectura junto al muro norte. Sobre la mesa, una grabadora portátil de casete de época con rejilla claramente perforada y unas hojas desenfocadas por la penumbra. Entre una puerta de madera entreabierta que comunica con la despensa seca a la izquierda y la grabadora a la derecha, tres pulsos acústicos cortos, discontinuos, nítidos, anidados y espaciados, hechos de finos recortes crema, convergen hacia la rejilla. La fuente se sugiere en la oscuridad del umbral, sin figuras. Los pulsos son líneas esquemáticas discretas con separados extremos, nunca humo, espirales de viento, vapor, texto ni notas musicales. Fondo reconocible como biblioteca por el librero de consulta bajo en segundo plano y sus libros, el umbral rectangular de madera y las capas de moldura recta. Evita arquerías, columnas y guirnaldas de papel. Verde petróleo oscuro en paredes y sombras, nogal tibio para mesa y librero, luz ámbar de la lámpara de pared al lado de la mesa. Tres niveles, mesa y grabadora, librero y estantes, puerta y habitación oscura. Grano visible en la pared. Geometría coherente de la puerta, mesa y apoyos. Grado de prioridad visual grabadora primero, pulsos segundo, biblioteca tercero. Escena completa vertical 2:3 y sin tipografía ni marco. Resolución de la versión publicada: pulsos de color crema suaves pegados a la rejilla, una vela en soporte de pared y sin papeles desenfocados. La despensa se lee por canasto, cajas y vasijas detrás de la puerta.",
+      "guion": "Retoque de iluminación sobre el máster indicado por el autor. Mantener la biblioteca B06, la puerta a B01, la lámpara, la grabadora, los cuatro pulsos y el encuadre. Reducir el halo naranja por encima de la pantalla, dirigir la luz cálida hacia abajo y dejar que la pared conserve su verde petróleo. Suavizar la luz residual sobre los libros y la mesa. Transferencia de iluminación de baja frecuencia dentro de una máscara, sobre la textura del archivo elegido.",
       "adjuntadas": [
         "web/miniaturas/a03@2x.webp",
         "web/miniaturas/id01@2x.webp",
         "web/miniaturas/i06@2x.webp",
         "web/miniaturas/e01@2x.webp"
       ],
-      "imagen_sha256": "61b180be51320b9c536a8c6496245986047b36a9abc439b50b19c2896a735228",
-      "lectura_ciega": "Grabadora de casete que recoge un sonido tenue en una biblioteca. Tres trazos pequeños en la entrada de la grabadora sugieren el pulso acústico.",
+      "imagen_sha256": "657cee629e35bd12d47e989cdf0d3a9549370cf3298d2a37ac3d7b252704e217",
+      "lectura_ciega": "Cuatro pulsos muestran el sonido en dirección a la grabadora junto a una puerta entreabierta. Se reconocen la biblioteca y los canastos y estantes de la despensa.",
       "acabado": "encaja",
       "limites": {
         "capas_con_volumen": true,
@@ -71,22 +71,33 @@
         "adorno_calado": true,
         "luz": true
       },
-      "observaciones": "Los pulsos se ven en la prueba pequeña, con menor contraste que la grabadora. Validar con el autor si esa intensidad comunica susurro.",
+      "observaciones": "",
       "qa": true,
       "revision_arte": {
-        "lienzo_completo": "Pared y jambas continúan arriba y a los lados. El borde de mesa y sus patas siguen abajo.",
-        "textura_comparada": "El papel se lee en pared, veta estilizada de la mesa y canto de los libros. La sombra de contacto separa aparato, tablero y repisas.",
-        "construccion": "La grabadora apoya sobre la mesa y los trazos quedan junto a su rejilla. La puerta comparte piso con la despensa del fondo."
+        "lienzo_completo": "La edición local conserva la puerta, libros, lámpara, grabadora y los trazos del encuadre elegido.",
+        "textura_comparada": "Se conserva el detalle fino del máster. La inspección ampliada permite ver el papel continuo entre la zona editada y la protección exterior.",
+        "construccion": "La luz ámbar se concentra debajo de la pantalla, pierde fuerza hacia arriba y llega suavemente a los libros cercanos. El halo se integra en la pared verde petróleo."
       },
       "fondo": {
-        "tipo": "casona",
-        "espacio": "B06",
-        "evidencia": "Casona v16: biblioteca B06, puerta norte D01 que comunica con la despensa seca B01, librero de consulta y mesa de lectura.",
-        "encuadre": "Desde el lado de la mesa, mirando al muro norte y a la puerta hacia B01.",
-        "anclas": "Librero de consulta y mesa de lectura cerca de la puerta a la despensa seca.",
-        "paleta_y_luz": "Verde petróleo, nogal y acentos crema. Vela ámbar en soporte de pared, con luz local en pared, libros y mesa.",
-        "profundidad": "Mesa y grabadora en primer plano, librero y puerta en plano medio, estantes de la despensa a través del umbral.",
-        "revision": "A tamaño de carta se distinguen libros, mesa, hoja de la puerta y estantes en sombra. En ampliación la jamba continúa hasta el piso y la mesa sostiene el aparato."
+        "tipo": "base_elegida",
+        "espacio": "Biblioteca B06",
+        "evidencia": "Máster de Susurros indicado por el autor: biblioteca B06, con puerta D01 hacia la despensa seca B01.",
+        "encuadre": "Vista desde la mesa hacia la puerta y el librero.",
+        "anclas": "Librero bajo y puerta con vista a los canastos y repisas de la despensa.",
+        "paleta_y_luz": "Pared verde petróleo dominante y ámbar cálido localizado bajo la lámpara. La mesa mantiene la madera rojiza con una incidencia tenue.",
+        "profundidad": "Grabadora sobre mesa al frente, lámpara y librero al centro y estantes al otro lado de la puerta.",
+        "revision": "En la simulación se distinguen el sonido en primer plano, el lugar y el origen de luz. En ampliación se comprueban granulado y gradación junto a la máscara."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../upload/image(20261129-193037).png",
+          "sha256": "695ed484cd888aa6390a103f911389738fb467173438ad46c79177047435d217",
+          "archivo_entregado": "image(20261129-193037).png"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/fondos-01/control/mascaras/ev2-luz.png",
+          "sha256": "5fb70abbbeebb7d6c44d8c065f3eefa80b5810591588a962da398f8ad347bd1c"
+        }
       }
     }
   }

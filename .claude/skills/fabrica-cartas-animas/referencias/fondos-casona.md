@@ -20,6 +20,8 @@ Un lugar que solo se sugiere en una ilustración no se incorpora al plano. El am
 2. Al ampliar, seguir pared, suelo, vigas, jambas y ventanas. Comprobar apoyos y salidas de luz. Buscar molduras duplicadas, papel picado metido en los vanos, perspectiva quebrada, o cortes visibles entre el máster y una extensión.
 3. Registrar en `revision` qué se reconoció, qué líneas o sombras respaldan esa lectura y cuál es el resultado. Repetir el control tras cualquier cambio de fondo.
 
+Para una lámpara con pantalla, comprobar de qué abertura sale más luz y seguirla hasta las superficies que alcanza. El muro conserva su color dominante en las zonas alejadas. Los cantos orientados a la abertura reciben luz y los objetos interpuestos proyectan sombra. Atenuar un halo que ocupe más que el área que la fuente puede iluminar en el encuadre.
+
 El control comprueba que el ID figure en el plano y que estén descritas estas decisiones. La geometría, la iluminación y el acabado se comprueban mirando la ilustración.
 
 En **Susurros**, usar pulsos breves localizados cerca de la fuente o la grabadora. Mantener la ilustración sin letras ni onomatopeyas. En **Radio**, mostrar a Inés comunicándose con su interlocutor fuera del encuadre. Verificar en ampliación el recorrido de antebrazo a muñeca, el apoyo de la palma y la oposición del pulgar a los dedos que cierran el agarre. Situar el micrófono frente a su boca y conservar una señal visible del lugar.
