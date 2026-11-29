@@ -1,0 +1,114 @@
+{
+ "lote": "retoques-03",
+ "cartas": [
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-03/tablilla-a.webp?v=ae6ab6a145",
+    "sha256": "ae6ab6a145f7316670dc0525de748176caaa4cc3729a1e6d6791968f3abaad2a"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-02/tablilla-a.webp?v=f68f2c4f06",
+    "sha256": "f68f2c4f069eeb76c39bebdd4aa35c9e7ce91f6c127ae171b974f5b0aa4f8f13",
+    "etiqueta": "retoques-02 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o02@2x.webp",
+    "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6"
+   }
+  },
+  {
+   "id": "ev1",
+   "nombre": "Huellas de ceniza",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/retoques-03/ev1-a.webp?v=71315e1a09",
+    "sha256": "71315e1a091b9484c4e43944caa8b14da4cc73ee75e3c890ab975a4153754dee"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-02/ev1-base.webp?v=f89a22f284",
+    "sha256": "f89a22f284a9dd2d98517af473141ef72be94f6b04dbc1210708c0f4101525c4",
+    "etiqueta": "retoques-02 (B)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/e02@2x.webp",
+    "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99"
+   }
+  },
+  {
+   "id": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/retoques-03/ev2-a.webp?v=4d21e173b0",
+    "sha256": "4d21e173b0aa0deeac4ced756019ce19e4d00684baa7fcb6546ada235aa2ea34"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/e03@2x.webp",
+    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/retoques-03/h0-a.webp?v=b737a6c2b2",
+    "sha256": "b737a6c2b2fd64461affa53a9c4b59efdb935f554c814858113574c57a5dcba2"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-02/h0-a.webp?v=d2ebb671d3",
+    "sha256": "d2ebb671d3f8215c5a98c1cb560523d8f9b6624845905923a6c49ecf3853e53c",
+    "etiqueta": "retoques-02 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   }
+  },
+  {
+   "id": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-03/t1-a.webp?v=36be8cba5d",
+    "sha256": "36be8cba5de6a1e1d31ba275cc8cc6f7f517114aa00d42c5cd26a581ca5af43b"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-02/t1-a.webp?v=34e3121efd",
+    "sha256": "34e3121efdaa7973d18141d3c4cb92a5383b65bb4c9d56fa163f4f2181463e5f",
+    "etiqueta": "retoques-02 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i02@2x.webp",
+    "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
+   }
+  },
+  {
+   "id": "id_mulata",
+   "nombre": "La Mulata de Córdoba",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/retoques-03/id_mulata-a.webp?v=e416b29460",
+    "sha256": "e416b294604552e0e04019cf08338bd8da75f63e717ec644cd371e72067f323c"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-03/id_mulata-b.webp?v=9a66ca9200",
+    "sha256": "9a66ca9200e53345033819d198144c001573df9691376b53a0f63c7b4f93a0ac"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id20@2x.webp",
+    "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947"
+   }
+  }
+ ]
+}

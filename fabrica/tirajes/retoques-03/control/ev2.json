@@ -1,0 +1,93 @@
+{
+  "id": "ev2",
+  "nombre": "Susurros",
+  "familia": "Evidencias",
+  "lectura_clave": "La voz que dice un nombre.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_tomas.webp",
+      "sha256": "4928cbc31f596ae6efb3b4a7a6044fc038b658b4f87274ebce3e704c259c131e",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "identidad en una carta elegida",
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e03@2x.webp",
+      "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-03/hojas/ev2-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Noche de Ánimas, vertical 2:3 a sangre, sin texto, número, lámina ni marco. Papel recortado artesanal como Travesura, La Llorona y Espejo de mano: bordes por capas de papel mate, sombras cortas de contacto, tonos medios simples y grano fino visible en fondo y sujeto. Máximo contraste y detalle moderado para la acción, fondo secundario y continuo. Sin render, cuero o piedra fotográficos, volumen de producto, humo realista ni geometría vectorial lisa. Los adjuntos traen marcos sólo porque provienen del mazo, no los reproduzcas.\nNueva escena de Susurros, evidencia paranormal traducible. Mira casi frontal desde arriba la grabadora de casete analógica sobre la mesa de lectura de la biblioteca B06. La grabadora es grande y reconocible en el centro del lienzo. Una mano viva de Tomás pulsa el botón de reproducción, quedan visibles los dos carretes de casete. Exactamente de la rejilla del altavoz salen tres pulsos cortos de papel malva translúcido; presentan tramos dobles, escalonados e interrumpidos, como una modulación de voz débil sobrenatural en el silencio, y uno toma brevemente la forma insinuada de dos labios en perfil muy pequeños; sin bocas grandes, caras, texto ni humo. El pulsador, altavoz y pulsos se leen juntos de inmediato. Luz de lámpara localizada ámbar sobre la mesa, y biblioteca petróleo discreta al fondo, visible por un librero en penumbra. Sin puerta visible, sin brillos de catálogo. Color mate y 2 o 3 capas de papel por objeto.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "771654b97a85193481b21655c67d7eb23776f1c06f67a814e98428b3b41e54c1",
+      "lectura_ciega": "La cinta se reproduce al presionar un botón. El altavoz emite un pulso de voz espectral.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Una escena nueva con el aparato como centro y el suceso cerca de su rejilla.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Una escena nueva con el aparato como centro y el suceso cerca de su rejilla.",
+        "textura_comparada": "Papel mate de cantos suaves y grano fino.",
+        "construccion": "Pulsador, carretes y rejilla se ven en la misma pieza. El efecto nace de la rejilla."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B06",
+        "evidencia": "Biblioteca B06, mesa de lectura y librero del plano.",
+        "encuadre": "Una escena nueva con el aparato como centro y el suceso cerca de su rejilla.",
+        "anclas": "Mesa de lectura y librero.",
+        "paleta_y_luz": "Cálido en la grabadora, petróleo apagado en biblioteca y malva en el efecto.",
+        "profundidad": "Grabadora al frente, tablero de la mesa y librero en sombra.",
+        "revision": "Se reconoce la biblioteca discretamente a través del librero."
+      }
+    }
+  }
+}

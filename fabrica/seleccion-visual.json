@@ -37,12 +37,13 @@
   {
    "id": "t1",
    "nombre": "Lámpara UV",
-   "lote": "comparativa-01",
-   "voto": "b",
+   "lote": "retoques-02",
+   "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/comparativa-01/t1-b.webp",
-   "sha256": "0060edba7bf1049f5896d131fd54e8a5fc579439a4d8a3ad9a6107a65c70ca9c",
-   "registrado": "2026-11-25",
+   "archivo": "web/revision/retoques-02/t1-a.webp",
+   "sha256": "34e3121efdaa7973d18141d3c4cb92a5383b65bb4c9d56fa163f4f2181463e5f",
+   "registrado": "2026-11-29",
+   "nota": "Esta mejor, pero hay que mejorar el enfoque, vuelve a hacer la puresta conservandoe l uso de la uv, y deja que se vea la ceniza tirada no soloo en ese aparrtado, deja que se vean lineas de ceniza tuiradas, ",
    "historial": [
     {
      "id": "t1",
@@ -52,6 +53,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/i02@2x.webp",
      "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
+    },
+    {
+     "id": "t1",
+     "nombre": "Lámpara UV",
+     "lote": "comparativa-01",
+     "voto": "b",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/comparativa-01/t1-b.webp",
+     "sha256": "0060edba7bf1049f5896d131fd54e8a5fc579439a4d8a3ad9a6107a65c70ca9c",
+     "registrado": "2026-11-25"
     }
    ]
   },
@@ -79,12 +90,13 @@
   {
    "id": "t3",
    "nombre": "Cámara de movimiento",
-   "lote": "comparativa-01",
+   "lote": "retoques-02",
    "voto": "a",
-   "alcance": "preferencia_visual",
-   "archivo": "web/revision/comparativa-01/t3-a.webp",
-   "sha256": "f1a7fb716c2db2f3b58d14d0cccf04cfd58fe454ee9aa71b02b251bb55c46d25",
-   "registrado": "2026-11-25",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-02/t3-a.webp",
+   "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1",
+   "registrado": "2026-11-29",
+   "nota": "Apruebo esta",
    "historial": [
     {
      "id": "t3",
@@ -94,6 +106,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/i04@2x.webp",
      "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c"
+    },
+    {
+     "id": "t3",
+     "nombre": "Cámara de movimiento",
+     "lote": "comparativa-01",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/comparativa-01/t3-a.webp",
+     "sha256": "f1a7fb716c2db2f3b58d14d0cccf04cfd58fe454ee9aa71b02b251bb55c46d25",
+     "registrado": "2026-11-25"
     }
    ]
   },
@@ -301,14 +323,13 @@
   {
    "id": "tablilla",
    "nombre": "Tablilla espiritista",
-   "lote": "estilo-01",
-   "voto": "c",
+   "lote": "retoques-02",
+   "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": null,
-   "sha256": "976de06cc500624e87ed7fc173a2f5fb4981acf2b895c4e0a0cc93a7acf36dd8",
-   "registrado": "2026-11-28",
-   "etapa": "guion",
-   "guion": "La tablilla dentro de su caja de madera abierta, forrada de terciopelo guinda, en el baúl del desván. La pieza triangular brilla como recién despierta y el polvo alrededor de la caja forma un círculo limpio.",
+   "archivo": "web/revision/retoques-02/tablilla-a.webp",
+   "sha256": "f68f2c4f069eeb76c39bebdd4aa35c9e7ce91f6c127ae171b974f5b0aa4f8f13",
+   "registrado": "2026-11-29",
+   "nota": "haz que ma mesa abarque todo hasta abajo de la carta, no dejes que se vea la pata o soprte de la mesa, sino pon el mantel mas largo, salio bastente deforme.",
    "historial": [
     {
      "id": "tablilla",
@@ -328,6 +349,18 @@
      "archivo": "web/revision/comparativa-01/tablilla-a.webp",
      "sha256": "5475b6896a829743f41f2667a53f8056b20785721855bd7c4227ea091858c6cb",
      "registrado": "2026-11-25"
+    },
+    {
+     "id": "tablilla",
+     "nombre": "Tablilla espiritista",
+     "lote": "estilo-01",
+     "voto": "c",
+     "alcance": "preferencia_visual",
+     "archivo": null,
+     "sha256": "976de06cc500624e87ed7fc173a2f5fb4981acf2b895c4e0a0cc93a7acf36dd8",
+     "registrado": "2026-11-28",
+     "etapa": "guion",
+     "guion": "La tablilla dentro de su caja de madera abierta, forrada de terciopelo guinda, en el baúl del desván. La pieza triangular brilla como recién despierta y el polvo alrededor de la caja forma un círculo limpio."
     }
    ]
   },
@@ -536,12 +569,13 @@
   {
    "id": "h0",
    "nombre": "Helada",
-   "lote": "comparativa-01",
-   "voto": "original",
+   "lote": "retoques-02",
+   "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/h01@2x.webp",
-   "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
-   "registrado": "2026-11-25",
+   "archivo": "web/revision/retoques-02/h0-a.webp",
+   "sha256": "d2ebb671d3f8215c5a98c1cb560523d8f9b6624845905923a6c49ecf3853e53c",
+   "registrado": "2026-11-29",
+   "nota": "Me gusta, pero debes de hacer que el cuerpo vaya hasa abajo, no que se corta .\nY mejoraria la pierta, pondira de otro colo y que se note mejor lo que seria el detalle de la peirta congelada desde el pomo",
    "historial": [
     {
      "id": "h0",
@@ -551,6 +585,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/h01@2x.webp",
      "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+    },
+    {
+     "id": "h0",
+     "nombre": "Helada",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/h01@2x.webp",
+     "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
+     "registrado": "2026-11-25"
     }
    ]
   },
@@ -931,12 +975,13 @@
   {
    "id": "id_mulata",
    "nombre": "La Mulata de Córdoba",
-   "lote": "comparativa-01",
-   "voto": "original",
+   "lote": "retoques-02",
+   "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/id20@2x.webp",
-   "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947",
-   "registrado": "2026-11-25",
+   "archivo": "web/revision/retoques-02/id_mulata-a.webp",
+   "sha256": "54140b5adf170be79e422408592dba8fa057affadb91bdb0b4f7b8bf8c91f551",
+   "registrado": "2026-11-29",
+   "nota": "Bien me gusta mucho, ahora se ve mejor, aunque el aspecto de mulata se perdio, generame oprtpouestas para dar a entener justamente esa cuestion, y que se vea que el mar que duibuja jacer que el agua se mepuiece a salir por las paredes-",
    "historial": [
     {
      "id": "id_mulata",
@@ -946,6 +991,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/id20@2x.webp",
      "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947"
+    },
+    {
+     "id": "id_mulata",
+     "nombre": "La Mulata de Córdoba",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/id20@2x.webp",
+     "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947",
+     "registrado": "2026-11-25"
     }
    ]
   },
@@ -1278,12 +1333,13 @@
   {
    "id": "ev1",
    "nombre": "Huellas de ceniza",
-   "lote": "comparativa-01",
-   "voto": "original",
+   "lote": "retoques-02",
+   "voto": "b",
    "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/e02@2x.webp",
-   "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99",
-   "registrado": "2026-11-25",
+   "archivo": "web/revision/retoques-02/ev1-base.webp",
+   "sha256": "f89a22f284a9dd2d98517af473141ef72be94f6b04dbc1210708c0f4101525c4",
+   "registrado": "2026-11-29",
+   "nota": "Me gusta, solo se ve medio muy muyu detallado la cenaiza, enc uetion de la textura esta mejor esta.",
    "historial": [
     {
      "id": "ev1",
@@ -1293,18 +1349,29 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/e02@2x.webp",
      "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99"
+    },
+    {
+     "id": "ev1",
+     "nombre": "Huellas de ceniza",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/e02@2x.webp",
+     "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99",
+     "registrado": "2026-11-25"
     }
    ]
   },
   {
    "id": "ev2",
    "nombre": "Susurros",
-   "lote": "comparativa-01",
+   "lote": "retoques-02",
    "voto": "original",
    "alcance": "preferencia_visual",
    "archivo": "web/miniaturas/e03@2x.webp",
    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0",
-   "registrado": "2026-11-25",
+   "registrado": "2026-11-29",
+   "porque": "nincva me gusto, no se enteienn bien los susurros, necestiamos propuesta nueva",
    "historial": [
     {
      "id": "ev2",
@@ -1314,6 +1381,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/e03@2x.webp",
      "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+    },
+    {
+     "id": "ev2",
+     "nombre": "Susurros",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/e03@2x.webp",
+     "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0",
+     "registrado": "2026-11-25"
     }
    ]
   },

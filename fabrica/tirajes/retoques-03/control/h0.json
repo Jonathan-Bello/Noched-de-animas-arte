@@ -1,0 +1,116 @@
+{
+  "id": "h0",
+  "nombre": "Helada",
+  "familia": "Habilidades de evidencia",
+  "lectura_clave": "El hielo que alcanza a quien se escondía.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/revision/retoques-02/h0-a.webp",
+      "sha256": "d2ebb671d3f8215c5a98c1cb560523d8f9b6624845905923a6c49ecf3853e53c",
+      "funciones": [
+        "propuesta preferida (voto A)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h01@2x.webp",
+      "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
+      "funciones": [
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h04@2x.webp",
+      "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h06@2x.webp",
+      "sha256": "ded263cf3d023515bbafeaa179c6ca7d04c899352f494be6f3d2849238c2347e",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h07@2x.webp",
+      "sha256": "9a49a7ce1a4060e607ec7a1aca8fc55a4d1b5179b4648904493275cef00d0efb",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-03/hojas/h0-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Noche de Ánimas, vertical 2:3 a sangre, sin texto, número, lámina ni marco. Papel recortado artesanal como Travesura, La Llorona y Espejo de mano: bordes por capas de papel mate, sombras cortas de contacto, tonos medios simples y grano fino visible en fondo y sujeto. Máximo contraste y detalle moderado para la acción, fondo secundario y continuo. Sin render, cuero o piedra fotográficos, volumen de producto, humo realista ni geometría vectorial lisa. Los adjuntos traen marcos sólo porque provienen del mazo, no los reproduzcas.\nModificar solo dos cosas: inferior izquierdo y puerta derecha. Haz que el cuerpo de Tomás y su abrigo guinda con ribetes crema continúen anatómicamente por el borde inferior. Completa ese abrigo hasta salir físicamente de la imagen, sin borrón o fundido ni torso cortado en el aire. Mantén su rostro, pelo, mano y gesto absolutamente idénticos. Cambia la hoja de la puerta a guinda caoba mate, con los mismos cuarterones, dejando la jamba y el cuarto en los tonos azules previos. La escarcha blanca azulada nace del metal del pomo y se extiende ramificada sobre la HOJA de la puerta. Conecta gráficamente el hielo al herraje en pequeños recortes, con el resto de la puerta caoba simplemente reconocible. No cambies el fondo, iluminación general o encuadre.\nLa primera imagen es la base exacta de retoque. Las coordenadas del motivo quedan iguales.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/h04@2x.webp"
+      ],
+      "imagen_sha256": "f738d02b1a0a448f295773ca3f9b918753919b645717cc0c50fde01d3efef9fe",
+      "lectura_ciega": "Un investigador toma el pomo mientras se extiende hielo sobre la puerta.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se protegieron la cabeza, la mano y el pomo. El abrigo continúa al borde y la puerta tiene otro color.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se protegieron la cabeza, la mano y el pomo. El abrigo continúa al borde y la puerta tiene otro color.",
+        "textura_comparada": "Papel caoba mate separado de los tonos fríos del hielo.",
+        "construccion": "La escarcha se concentra en el herraje y avanza a la hoja de la puerta."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Huéspedes A15",
+        "evidencia": "Base A de Retoques 02.",
+        "encuadre": "Se protegieron la cabeza, la mano y el pomo. El abrigo continúa al borde y la puerta tiene otro color.",
+        "anclas": "Pomo, puerta y buró en el fondo.",
+        "paleta_y_luz": "Cuarto petróleo y hoja guinda, reflejos fríos en el pomo.",
+        "profundidad": "Investigador primero, puerta contigua y cuarto detrás.",
+        "revision": "Muro en sombra y marco de puerta coherente con la base."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../foco02/h0-master.png",
+          "sha256": "f2738a954d33fc0d56bae6fb92f1a4cb6594d9b0922517878190e69ac3b77b43"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-03/control/mascaras/h0.png",
+          "sha256": "cd22882ef97b1e2cb327cb584dee0d6a585b9452201d605e71c3bb61881c3978"
+        }
+      }
+    }
+  }
+}
