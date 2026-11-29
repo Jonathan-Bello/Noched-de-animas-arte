@@ -93,3 +93,13 @@ Un lote con `guionistas` ofrece A, B, C y D; cada opción conserva la descripci�
 Para un componente que tiene varios retratos, mantener su ID de juego y añadir `pieza` como clave única de revisión de cada retrato. La exportación y el registro conservan ambos campos. El voto por una imagen o el descarte del conjunto expresa la preferencia del autor para esa pieza.
 
 Para preparar o actualizar todas las imágenes de un lote de cuatro guiones, ejecutar `python3 herramientas/publicar_comparativa.py LOTE DIRECTORIO_WEBP`. El directorio contiene `<pieza>-a.webp` a `<pieza>-d.webp`; las descripciones y el alcance proceden del encargo editorial del lote.
+
+## Avance del mazo
+
+El panel cuenta frentes de cartas distintos, sin el componente de cordura ni las copias físicas repetidas. Los estados de aprobación provienen de `catalogo_juego.json`. La revisión de alternativas es una lectura independiente.
+
+- **Propuesta fuerte**. Hay una opción ilustrada preferida en la última ronda con voto verificable. Las devoluciones expresas de todas las opciones se registran como `sin_propuesta`.
+- **Sin propuesta fuerte**. Todavía falta una alternativa elegida, quedó un ajuste sin resolver, se conservó el original o se descartó la ronda.
+- **Por revisar**. Hay imágenes publicadas y no existe todavía una elección documentada.
+
+El historial cruza las elecciones con los hashes publicados. `fabrica/tirajes/revision-editorial.json` conserva ID, opción, huella y temas resumidos de los comentarios que el autor compartió; las notas completas del navegador permanecen en la exportación. Al publicar actualizaciones del resumen a partir de una selección, mantener ese formato. El selector puede copiar o descargar el mismo JSON con los votos y comentarios locales.

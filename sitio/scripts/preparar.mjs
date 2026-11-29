@@ -4,6 +4,8 @@ import { cpSync, rmSync, mkdirSync, existsSync, readFileSync, statSync, readdirS
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { generarAvanceRevision } from "./avance-revision.mjs";
+
 const SITIO = join(dirname(fileURLToPath(import.meta.url)), "..");
 const REPO = join(SITIO, "..");
 const PUBLIC = join(SITIO, "public");
@@ -37,6 +39,7 @@ for (const rel of COPIAR) {
     filter: (f) => { if (statSync(f).isFile() && esPunteroLFS(f)) { saltados++; return false; } return true; },
   });
 }
+generarAvanceRevision(REPO, join(PUBLIC, "web/revision/avance.json"));
 // .nojekyll: GitHub Pages no debe procesar el sitio.
 cpSync(join(SITIO, "scripts", "nojekyll"), join(PUBLIC, ".nojekyll"));
 const contar = (d) => readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? contar(join(d, e.name)) : 1), 0);
