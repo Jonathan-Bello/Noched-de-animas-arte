@@ -7,3 +7,9 @@
 5. Registrar la base y la máscara con SHA-256 en el control de la carta. Iniciar el control con `control.py plantilla LOTE ID --variantes a --retoque`. Usar como base el máster sin marco y la máscara local. Pasar el PNG editado a `control.py comprobar LOTE ID --img a=RETOQUE.png` o a `lote.py agregar`. La comparación de píxeles se hace antes de convertir la copia del selector a WebP.
 
 Si falta el máster o la herramienta no puede mantener intactos los píxeles fuera de la selección, conservar la versión de partida y registrar el retoque pendiente. Tratar cualquier reconstrucción o extensión del lienzo como una intervención distinta con su propio alcance.
+
+## Completar un borde
+
+1. Trazar sobre una copia las siluetas, costuras, vetas o líneas de perspectiva que cruzan la unión. Marcar dónde cruzan, hacia dónde siguen y qué ancho tienen. En ropa, seguir también la curva de la tela y el orden de los colores de cada pliegue. En una puerta, prolongar jambas, dintel y molduras desde los puntos que siguen visibles.
+2. Bloquear el resto del dibujo y dar a la selección una franja de solape que permita seguir esas líneas. Hacer una prueba de formas y uniones antes de restaurar el grano. El color y la textura se toman del lado intacto de la unión.
+3. Alternar máster y retoque al 100 % y seguir cada línea a través de la unión. Si un pliegue cambia de dirección sin motivo, un canto se duplica o la silueta se interrumpe, rehacer la zona. Comprobar al final la lectura a tamaño de carta y validar los píxeles protegidos. La máscara verifica el alcance de la edición, y la inspección visual comprueba la continuidad.
