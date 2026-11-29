@@ -96,6 +96,8 @@ Para preparar o actualizar todas las imágenes de un lote de cuatro guiones, eje
 
 ## Avance del mazo
 
+GitHub Pages también sirve el selector directamente desde `main`. Para actualizar el resumen de esa publicación después de registrar votos o agregar una ronda, ejecuta `npm --prefix sitio run avance` y sube el archivo `web/revision/avance.json` junto a los cambios de la ronda. La compilación de Astro vuelve a calcular el resumen con los mismos datos.
+
 El panel cuenta frentes de cartas distintos, sin el componente de cordura ni las copias físicas repetidas. Los estados de aprobación provienen de `catalogo_juego.json`. La revisión de alternativas es una lectura independiente.
 
 - **Propuesta fuerte**. Hay una opción ilustrada preferida en la última ronda con voto verificable. Las devoluciones expresas de todas las opciones se registran como `sin_propuesta`.
