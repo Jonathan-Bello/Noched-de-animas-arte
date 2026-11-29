@@ -1,0 +1,117 @@
+{
+ "lote": "retoques-02",
+ "cartas": [
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-02/tablilla-a.webp?v=f68f2c4f06",
+    "sha256": "f68f2c4f069eeb76c39bebdd4aa35c9e7ce91f6c127ae171b974f5b0aa4f8f13",
+    "etiqueta": "Solo la mesa"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/tablilla-a.webp?v=c0b5377737",
+    "sha256": "c0b53777370579290019ff91312abc84083cf6d1c4bf62b977ec66caa8abc345",
+    "etiqueta": "Base que elegiste"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o02@2x.webp",
+    "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6"
+   }
+  },
+  {
+   "id": "ev1",
+   "nombre": "Huellas de ceniza",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/retoques-02/ev1-a.webp?v=c5997feca7",
+    "sha256": "c5997feca7136cca7f8f09e1d59fdb8eab2bb234f2bbdae14457b6e63c5d3d8f",
+    "etiqueta": "Mismo rastro, fondo más simple"
+   },
+   "original": {
+    "archivo": "web/miniaturas/e02@2x.webp",
+    "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-02/ev1-base.webp?v=f89a22f284",
+    "sha256": "f89a22f284a9dd2d98517af473141ef72be94f6b04dbc1210708c0f4101525c4",
+    "etiqueta": "Huellas que elegiste"
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/retoques-02/h0-a.webp?v=d2ebb671d3",
+    "sha256": "d2ebb671d3f8215c5a98c1cb560523d8f9b6624845905923a6c49ecf3853e53c",
+    "etiqueta": "Pared del cuarto"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/h0-a.webp?v=750a361c3d",
+    "sha256": "750a361c3d85b338cf36348a3620f4566e080de4babf495ea4bf7315960029e6",
+    "etiqueta": "Base que elegiste"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   }
+  },
+  {
+   "id": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-02/t1-a.webp?v=34e3121efd",
+    "sha256": "34e3121efdaa7973d18141d3c4cb92a5383b65bb4c9d56fa163f4f2181463e5f",
+    "etiqueta": "Dos pisadas bajo el haz"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/t1-a.webp?v=0790bae3e3",
+    "sha256": "0790bae3e39cd9c1a8042618cd9fcf5576e3cb69ffe32f98f8df7dad9d74d9eb",
+    "etiqueta": "Base que elegiste"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i02@2x.webp",
+    "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
+   }
+  },
+  {
+   "id": "t3",
+   "nombre": "Cámara de movimiento",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-02/t3-a.webp?v=0416749a65",
+    "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1",
+    "etiqueta": "Reconstrucción desde el original"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i04@2x.webp",
+    "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c"
+   }
+  },
+  {
+   "id": "id_mulata",
+   "nombre": "La Mulata de Córdoba",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/retoques-02/id_mulata-a.webp?v=54140b5adf",
+    "sha256": "54140b5adf170be79e422408592dba8fa057affadb91bdb0b4f7b8bf8c91f551",
+    "etiqueta": "Nueva aparición en la celda"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/id20@2x.webp",
+    "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947"
+   }
+  }
+ ]
+}

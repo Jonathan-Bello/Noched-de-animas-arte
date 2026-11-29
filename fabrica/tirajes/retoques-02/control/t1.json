@@ -1,0 +1,111 @@
+{
+  "id": "t1",
+  "nombre": "Lámpara UV",
+  "familia": "Herramientas",
+  "lectura_clave": "El cono violeta y las pisadas que solo existen dentro de él.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_ines.webp",
+      "sha256": "3995b3814c3f688ad8a9c458e5854405b09cd7fb0d1ffcc0f0a7bfb894dd7d37",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+      "funciones": [
+        "identidad en una carta elegida",
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h06@2x.webp",
+      "sha256": "ded263cf3d023515bbafeaa179c6ca7d04c899352f494be6f3d2849238c2347e",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i02@2x.webp",
+      "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3",
+      "funciones": [
+        "modelo del aparato",
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/revision/comparativa-01/t1-b.webp",
+      "sha256": "0060edba7bf1049f5896d131fd54e8a5fc579439a4d8a3ad9a6107a65c70ca9c",
+      "funciones": [
+        "propuesta preferida (voto B)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-02/hojas/t1-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración de Noche de Ánimas, proporción vertical 2:3. Papeles recortados de bordes suavemente irregulares, planos de color mate con tonos medios, sombras cortas entre capas y grano fino de impresión. Igualar a Travesura, La Llorona y Espejo de mano; sin texturas fotográficas, 3D, brillos fuertes, realismo ni ilustración de catálogo. Ilustración de borde a borde. Motivo al centro y contraste secundario en fondo. Las referencias de estilo nunca aportan marco, texto, composición ni iconos.\nMantén el aparato, cuerpo, lente, correa, orientación y entorno original EXACTOS. Corrige solo dentro del haz: elimina el sendero de huellas y sustitúyelo por un pequeño parche de ceniza fina esparcida con dos huecos oscuros de pisada humana alternada muy próximos a la linterna. Reduce la luz en el extremo alejado sin mover su eje que sale del lente. El aparato continúa siendo el punto de máximo contraste. Papel recortado mate y detalle simple.\nLa primera imagen es el objetivo de edición. Las demás son referencias de estilo. Respeta sus coordenadas y la proporción del objetivo.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/i02@2x.webp"
+      ],
+      "imagen_sha256": "e151ee177d6f042bb0f3e0c0ba612cae6987edab001ebeee40ead49c46ef4be5",
+      "lectura_ciega": "Una linterna emite luz violeta y se distinguen un par de pisadas próximas en ceniza.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La selección se concentra en el haz. Carcasa, lente, correa y adornos quedan en la base.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La selección se concentra en el haz. Carcasa, lente, correa y adornos quedan en la base.",
+        "textura_comparada": "Las losetas y el papel de la base mantienen su grano.",
+        "construccion": "El haz mantiene el eje de la fuente. El rastro se concentra en la zona iluminada próxima."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "corredor",
+        "evidencia": "Corredor interior de planta baja en el anillo del plano v16. La selección se concentra en el haz. Carcasa, lente, correa y adornos quedan en la base.",
+        "encuadre": "Vista baja del corredor, lente en primer plano hacia el piso.",
+        "anclas": "Junta de losetas y zócalo continuo a baja altura.",
+        "paleta_y_luz": "Guinda y terracota en sombra, cono violeta acotado a la lente y las pisadas.",
+        "profundidad": "Linterna protagonista, ceniza unos pasos adelante y zócalo que da profundidad.",
+        "revision": "La linterna conserva jerarquía sobre el corredor."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "web/revision/continuidad-01/t1-a.webp",
+          "sha256": "0790bae3e39cd9c1a8042618cd9fcf5576e3cb69ffe32f98f8df7dad9d74d9eb"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-02/control/mascaras/t1.png",
+          "sha256": "57cc216e5f392c25209e68c975348c00a37cba0c4c4c4d6ec96c3d5ea0851252"
+        }
+      }
+    }
+  }
+}

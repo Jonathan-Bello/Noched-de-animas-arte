@@ -1,0 +1,95 @@
+{
+  "id": "ev1",
+  "nombre": "Huellas de ceniza",
+  "familia": "Evidencias",
+  "lectura_clave": "Las pisadas que empiezan en mitad del cuarto.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/e02@2x.webp",
+      "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-02/hojas/ev1-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración de Noche de Ánimas, proporción vertical 2:3. Papeles recortados de bordes suavemente irregulares, planos de color mate con tonos medios, sombras cortas entre capas y grano fino de impresión. Igualar a Travesura, La Llorona y Espejo de mano; sin texturas fotográficas, 3D, brillos fuertes, realismo ni ilustración de catálogo. Ilustración de borde a borde. Motivo al centro y contraste secundario en fondo. Las referencias de estilo nunca aportan marco, texto, composición ni iconos.\nConserva exactamente las tres huellas oscuras izquierda-derecha del original, sus bordes, posición, orden, ceniza que las rodea y el haz violeta. Solo simplifica el acabado en las losetas y pared: baja el microdetalle áspero, tintas mates homogéneas con grano fino y planos claros de papel recortado. Deja que el corredor quede en sombra neutra guinda, exactamente misma geometría. No añadas adornos.\nLa primera imagen es el objetivo de edición. Las demás son referencias de estilo. Respeta sus coordenadas y la proporción del objetivo.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "d8babf9776d0619eff5aa4c6ae2f6c9db639cbf49b9d75ee1aaaf3821c91abfa",
+      "lectura_ciega": "El rastro de pies alternados se ve despejado dentro de la ceniza violeta.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Cambios sólo en el fondo fuera del rastro y la ceniza que lo rodea. Se conserva el rastro que gustó al autor.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Cambios sólo en el fondo fuera del rastro y la ceniza que lo rodea. Se conserva el rastro que gustó al autor.",
+        "textura_comparada": "Se redujo el microdetalle de la pared, preservando el grano en las huellas.",
+        "construccion": "Los pisos y la distancia entre huellas mantienen su perspectiva."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "corredor",
+        "evidencia": "Mismo corredor interior de planta baja y nivel del suelo que la prueba de Lámpara UV. Cambios sólo en el fondo fuera del rastro y la ceniza que lo rodea. Se conserva el rastro que gustó al autor.",
+        "encuadre": "A ras de suelo, mirando en diagonal el rastro dentro de la luz.",
+        "anclas": "Losetas terracota y zócalo del corredor.",
+        "paleta_y_luz": "Guinda y terracota oscuro, luz UV violeta baja sobre ceniza azul-gris.",
+        "profundidad": "Pisadas grandes al centro, tramo oscuro y zócalo al fondo.",
+        "revision": "Ceniza y huellas protegidas en la base."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../generated_images/exec-6bdc6a75-8631-434b-91b2-58eef28f5eb9.png",
+          "sha256": "869e40fca2df5e14f4b452587221290ffb3c4d04ddd7e6b8da36d5770beaa6f7"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-02/control/mascaras/ev1.png",
+          "sha256": "5e97bd70be92837ae1e1635085c1b17c1910c30ef9420a0f5087b9beee3eb419"
+        }
+      }
+    }
+  }
+}
