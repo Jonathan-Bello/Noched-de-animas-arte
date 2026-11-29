@@ -11,6 +11,9 @@ referencia a otras, y nadie comparó el resultado a 58 × 88 mm con las cartas a
       Falla si el control está incompleto o si alguna regla no se cumple. Con --img verifica además
       que las imágenes revisadas son las que se van a publicar (mismo sha256).
 
+En los controles nuevos se registra también el arte completo y la construcción de la escena.
+Con --retoque se fija la base y la máscara y se comprueban los píxeles fuera de la región.
+
 Reglas que comprueba, por variante:
   1. Referencias adjuntadas: al menos una, todas de la ficha de la carta (aprobadas o elegidas por el
      autor) y con el mismo sha256. Nunca una propuesta: nada de fabrica/entrada, fabrica/tirajes ni
@@ -28,6 +31,8 @@ import sys
 from pathlib import Path
 
 from comun import R, Fabrica
+
+REVISION_ARTE = ("lienzo_completo", "textura_comparada", "construccion")
 
 PROHIBIDO = ("fabrica/entrada/", "fabrica/tirajes/", "web/revision/")
 LIMITES = ("capas_con_volumen", "textura", "detalle_objetos", "fondo", "cantidad", "adorno_calado", "luz")
@@ -69,9 +74,14 @@ def plantilla(p):
         "lectura_clave": f["lectura_clave"],
         "referencias_disponibles": [{"ruta": r["ruta"], "sha256": r["sha256"], "funciones": r["funciones"]} for r in refs.values()],
         "hoja_58x88": "",
+        "modo": "retoque" if p.retoque else "propuesta",
         "variantes": {op: {"guion": "", "adjuntadas": list(refs), "imagen_sha256": "", "lectura_ciega": "",
                            "acabado": "", "limites": {k: False for k in LIMITES}, "observaciones": "", "qa": False} for op in p.variantes},
     }
+    for v in datos["variantes"].values():
+        v["revision_arte"] = dict.fromkeys(REVISION_ARTE, "")
+        if p.retoque:
+            v["retoque"] = {k: {"ruta": "", "sha256": ""} for k in ("base", "mascara")}
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(json.dumps(datos, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Escrito {destino.relative_to(R)}. Adjunta al generador solo las rutas de «adjuntadas» y después:")
@@ -81,6 +91,24 @@ def plantilla(p):
 def punto_de_estilo():
     p = R / PUNTO
     return [x["ruta"] for x in json.loads(p.read_text(encoding="utf-8"))["referencias"]] if p.is_file() else None
+
+
+def comprobar_retoque(variante, resultado):
+    from validar_retoque import verificar_retoque
+
+    if not resultado:
+        raise ValueError("pasa el PNG final con --img para comprobar el retoque")
+    archivos = []
+    for nombre in ("base", "mascara"):
+        dato = (variante.get("retoque") or {}).get(nombre) or {}
+        ruta = dato.get("ruta")
+        if not ruta or not dato.get("sha256"):
+            raise ValueError(f"falta la ruta o el SHA-256 de {nombre}")
+        archivo = R / ruta
+        if hashlib.sha256(archivo.read_bytes()).hexdigest() != dato["sha256"]:
+            raise ValueError(f"el SHA-256 de {nombre} difiere del registrado")
+        archivos.append(archivo)
+    verificar_retoque(archivos[0], resultado, archivos[1])
 
 
 def errores(lote, cid, imgs=None):
@@ -102,7 +130,10 @@ def errores(lote, cid, imgs=None):
     hoja = c.get("hoja_58x88") or ""
     if not hoja or not (R / hoja).is_file():
         mal.append("falta la hoja de revisión a 58 × 88 mm (scripts/revisar.py --salida)")
-    for op, v in sorted(c.get("variantes", {}).items()):
+    variantes = c.get("variantes", {})
+    for op in sorted((imgs or {}).keys() - variantes.keys()):
+        mal.append(f"{op.upper()}: falta el control de la imagen a publicar")
+    for op, v in sorted(variantes.items()):
         pre = f"{op.upper()}:"
         adj = v.get("adjuntadas") or []
         if not set(ancla) <= set(adj):
@@ -128,6 +159,16 @@ def errores(lote, cid, imgs=None):
             mal.append(f"{pre} no cumple o no revisó los límites de estilo simple: {', '.join(faltan)} (dos direcciones: ni realista ni plano; referencias/estilo-simple.md)")
         if v.get("qa") is not True:
             mal.append(f"{pre} qa no está aprobado")
+        if c.get("modo"):
+            revision = v.get("revision_arte") or {}
+            for k in REVISION_ARTE:
+                if not isinstance(revision.get(k), str) or not revision[k].strip():
+                    mal.append(f"{pre} falta documentar {k}")
+        if c.get("modo") == "retoque":
+            try:
+                comprobar_retoque(v, (imgs or {}).get(op))
+            except (OSError, ValueError) as exc:
+                mal.append(f"{pre} {exc}")
         if imgs and op in imgs:
             h = hashlib.sha256(Path(imgs[op]).read_bytes()).hexdigest()
             if v.get("imagen_sha256") != h:
@@ -148,6 +189,7 @@ def main():
     s = a.add_subparsers(required=True)
     x = s.add_parser("plantilla"); x.add_argument("lote"); x.add_argument("id")
     x.add_argument("--variantes", nargs="+", default=["a", "b"], choices=list("abcd")); x.add_argument("--forzar", action="store_true")
+    x.add_argument("--retoque", action="store_true", help="Exige máster, máscara y preservación de píxeles fuera de la región")
     x.set_defaults(fn=plantilla)
     x = s.add_parser("comprobar"); x.add_argument("lote"); x.add_argument("id"); x.add_argument("--img", action="append", default=[], metavar="OP=RUTA")
     x.set_defaults(fn=comprobar)

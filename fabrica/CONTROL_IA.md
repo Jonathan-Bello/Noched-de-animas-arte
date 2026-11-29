@@ -6,11 +6,11 @@ Lo que suele fallar al generar con ChatGPT (u otra IA de imagen), cómo se nota 
 
 | Problema | Cómo se nota | Prevención | Si aparece |
 |---|---|---|---|
-| **Deriva de estilo** | Cada versión se ve un poco más lisa, brillante o «de IA» que la anterior | Las referencias de estilo son siempre cartas aprobadas, nunca la versión anterior. Máximo 2 ediciones seguidas sobre la misma imagen | Empezar de nuevo desde la ficha y las referencias |
+| **Deriva de estilo** | Cada versión se ve un poco más lisa, brillante o «de IA» que la anterior | Comparar con el arte aprobado y, para un retoque, con el máster elegido | Mantener la base y limitar el cambio al área seleccionada |
 | **Deriva de identidad** | El personaje ya no se parece a la persona real | Ficha con rasgos fijos (cara, pelo, lentes, ropa) y la ilustración de identidad aprobada como referencia | Pedir solo «recupera el rostro de la referencia», sin cambiar nada más |
 | **Texto deformado** | Letras inventadas, palabras mal escritas | La IA nunca escribe texto: el título y la leyenda los pone la plantilla | Pedir la misma imagen sin texto |
 | **Marco deformado** | Grecas, esquinas o franjas distintas a las del mazo | La IA no dibuja el marco: genera solo la ilustración | Recortar el marco o regenerar sin él |
-| **Zonas ocupadas** | La cabeza o el objeto principal queda bajo la franja del título o la leyenda | La ficha marca las zonas libres (arriba 12 %, abajo 12 %) | Pedir más aire arriba y abajo, con el sujeto centrado |
+| **Arte cortado** | El fondo termina en franjas lisas o una superficie acaba abruptamente | Continuar el escenario y la textura hasta los bordes y centrar la acción | Comprobar el máster entero y superponer el montaje en una copia |
 | **Manos y anatomía** | Dedos de más, manos fundidas con objetos | Revisar manos siempre; pedir manos en poses simples | Corregir solo la mano, con edición local |
 | **Fotorrealismo** | Piel con poros, metal cromado, reflejos blancos, profundidad de cámara | Bloque de estilo fijo y lista de «evitar» en cada pedido | Pedir «menos fotográfico, más ilustración del mazo» señalando la referencia |
 | **Aplanado** | Todo liso, sin tonos medios ni textura, como póster vectorial | El bloque de estilo pide volumen moderado y grano de impresión | Señalar la referencia y pedir el volumen de esa carta |
@@ -32,13 +32,15 @@ Para Kit de campo, i08 e i06 son las referencias de acabado en la prueba. La sil
 
 - [ ] Vertical, 2:3, al menos 1024 × 1536 px
 - [ ] Sin texto, letras ni marco dibujado por la IA
-- [ ] Sujeto principal fuera del 12 % superior y del 12 % inferior
-- [ ] Nada importante a menos de 5 % de los bordes laterales (sangrado y corte)
+- [ ] Lienzo completo con escenario continuo hasta los cuatro bordes
+- [ ] Título y leyenda superpuestos solo en la prueba de montaje, con la acción principal legible
 - [ ] Manos, caras y anatomía correctas
 - [ ] Rostro igual a la identidad aprobada (si es un personaje)
 - [ ] Paleta, textura y volumen como las referencias de su familia
 - [ ] Sin brillos, cromados, poros ni profundidad de cámara
 - [ ] Solo los elementos que pide la ficha
+- [ ] Origen, trayectoria y destino de cada efecto alineados; en UV, lente frontal, eje del cuerpo, haz y huellas
+- [ ] En un retoque, píxeles idénticos fuera de la máscara y parche con grano y color de la base
 - [ ] Prompt guardado junto a la imagen
 
 - [ ] En herramientas, equipo físico y fenómeno identificables al tapar el título

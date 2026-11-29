@@ -19,7 +19,7 @@ La fábrica existe para tres cosas:
 
 | Capa | Qué es | Quién la hace | Por qué separada |
 |---|---|---|---|
-| 1. Ilustración | La escena, sin marco ni letras | ChatGPT, con ficha y referencias | Es lo único que necesita IA |
+| 1. Ilustración | La escena completa de borde a borde, sin marco ni letras | ChatGPT, con ficha y referencias | Es lo único que necesita IA |
 | 2. Marco | Marco ornamental, franja de título con su emblema, panel de leyenda | Plantilla fija, compuesta por código | La IA deforma marcos y letras; una plantilla sale igual siempre |
 | 3. Textos e íconos | Título, leyenda, y en su caso íconos de reglas | Generados desde el catálogo del juego | Las reglas cambian; el arte no debe regenerarse por eso |
 | 4. Reverso | Uno por tipo de carta | Arte aprobado, fijo | Todas las cartas de un mazo deben ser idénticas por detrás |
@@ -75,7 +75,7 @@ El estado de cada carta está en `CARTAS_DEL_JUEGO.md`.
 - **El canon manda.** Nunca se usa una imagen por ser la más reciente.
 - **Las referencias de estilo son siempre cartas aprobadas**, nunca la propuesta anterior. Iterar sobre la última imagen hace que el estilo se desvíe poco a poco.
 - **La IA no escribe texto.** Títulos, leyendas y números los pone la plantilla.
-- **Un cambio por pedido.** Si una propuesta tiene tres problemas, se corrigen de uno en uno o se vuelve a la ficha.
+- **Delimitar los retoques.** Para corregir una versión elegida, partir de su máster y editar solo la zona indicada. Conservar encuadre, color y grano fuera de esa región. El procedimiento y su control de píxeles están en la [edición localizada](../.agents/skills/fabrica-cartas-animas/referencias/retoque-local.md).
 - **Las fotos de personas reales nunca se suben al repositorio.**
 - **Los ids, cantidades y reglas los define el juego**, no este repositorio.
 

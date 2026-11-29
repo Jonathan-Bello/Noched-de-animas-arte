@@ -14,7 +14,7 @@ En la calibración Jonathan marcó **Travesura (a03), La Llorona (id01) y Espejo
 - **Una familia de color dominante** que tiñe toda la escena: vino y magenta en Travesura y en el Espejo, petróleo y azul noche en la Llorona. Encima van acentos de crema, ámbar de vela y cempasúchil. No es un arcoíris de objetos de colores distintos.
 - **Papel con grano moteado** en todas las capas, como de impresión artesanal, con sombreado suave dentro de cada capa. No es pintura lisa ni vector.
 - **Calados de encaje y de flor** en ropa, velos, marcos y papel picado. Es el adorno que más se repite.
-- **Fondo de arcos en varias capas**, del mismo color dominante y más oscuro, que enmarca al sujeto.
+- **Escenario en varios planos**, en el lugar que pide la escena. El espacio continúa hasta cada borde y el contraste conduce al sujeto.
 - **Figuras simplificadas**: rasgos suaves, siluetas claras y expresión legible. No son realistas ni de caricatura plana.
 
 ## Qué tienen las cartas aprobadas
@@ -26,15 +26,20 @@ Cada límite se revisa en las dos direcciones. Si la imagen cae en cualquiera de
 | **Capas de papel con volumen** | Capas recortadas con contorno oscuro y sombra de capa; dentro de cada capa hay sombreado suave y luz cálida que modela el objeto. | Pintura digital: degradados fotográficos, brillos especulares y bordes difusos. | Formas de un solo color, sin modelado, como en un vector. |
 | **Textura** | Grano de papel visible en todo, con un toque de material solo donde ayuda a leer, como el lomo de un libro o el cuero de la maleta. | Poros, costuras punteadas, remaches, fieltro, piedra porosa. | Nada de textura: superficies lisas. |
 | **Detalle de los objetos** | Reconocibles y ricos: una brújula con su rosa de los vientos y un sello de lacre. Detalle de ilustración, no de catálogo. | Aparatos de producto real, con botones, rejillas y tornillos. | Rectángulos con una raya. |
-| **Fondo** | Arcos de la casona en dos o tres planos, con velas, cempasúchil y papel picado. Está lleno y es decorativo, y se oscurece hacia los bordes para que el sujeto resalte. | Un lugar real, con azulejos en perspectiva y suelo de losas. | Un muro casi vacío y un solo color plano de mesa. |
+| **Fondo** | Escenario continuo de dos o más planos según la escena, con apoyos claros y detalle secundario. La penumbra conserva formas y textura hasta el borde. | Un lugar real, con azulejos en perspectiva y suelo de losas. | Franjas lisas, cortes rectos debajo de objetos o pérdida de profundidad. |
 | **Cantidad de cosas** | El protagonista grande al centro y alrededor varios elementos pequeños de ambiente (velas, flores) que no compiten con él. | Utilería de cocina que compite con el protagonista: molcajete, chiles, calabazas, mazorcas. | Protagonista y un objeto suelto, con huecos vacíos. |
-| **Adorno calado** | Flores recortadas en telas, cerámica y papel picado, en varias partes de la imagen. | Adornos pintados. | Un solo papel picado. |
+| **Adorno calado** | Calados integrados y apoyados cuando el vestuario o el lugar los admiten. | Adornos con relieve fotográfico. | Calados esquemáticos o desconectados de su soporte. |
 | **Luz** | Una luz cálida de velas que tiñe las capas cercanas, con halos suaves. | Iluminación de render, con rebotes y oscurecimiento en los bordes. | Halos como círculos planos, sin efecto sobre lo demás. |
+
+## Referencias reproducibles del papel
+
+Adjuntar las mismas imágenes de `guias/punto-de-estilo.json` y señalar zonas en ellas. En **Travesura** comparar el guinda de la pared con los morrales. En **La Llorona** comparar el azul en sombra del agua con los pliegues del velo. En **Espejo de mano** mirar el magenta de los arcos y las sombras de la manga. Revisar al 100 % y nuevamente a tamaño de carta. Para un retoque, la zona vecina del máster manda sobre estas referencias.
+
+El acabado combina moteado fino de tinta, tonos medios dentro de cada capa y sombras cortas donde las capas se tocan. Conservar esos tres rasgos aun cuando se reduzca el número de objetos o se limpie el fondo. Un archivo de textura genérica superpuesto a todo el dibujo no reproduce las sombras del recorte ni las variaciones de tinta del mazo.
 
 ## Párrafo para el prompt (pegar tal cual en cada encargo)
 
 ```text
-Estilo: el mismo de las tres cartas adjuntas marcadas como «punto de estilo» (Travesura, La Llorona, Espejo de mano). Una familia de color dominante tiñe toda la escena, con acentos de crema, ámbar de vela y cempasúchil. Imítalas en nivel de detalle, textura, densidad del fondo y luz; no copies su composición.
-Es papel recortado en capas con volumen: cada capa tiene contorno oscuro, sombra de capa y un sombreado suave interior con luz cálida de velas. Grano de papel visible en todo. Los objetos son reconocibles y con detalle de ilustración, no de catálogo. El fondo son los arcos de la casona en dos o tres planos, con velas, cempasúchil y papel picado, lleno y decorativo y más oscuro hacia los bordes. Adornos de flor calados en telas y cerámica.
-Ni un extremo ni el otro: no hagas pintura digital realista (texturas de cuero o piedra, costuras, remaches, aparatos de producto real, perspectiva de azulejos) y tampoco vector plano (superficies de un solo color, fondo vacío, objetos reducidos a rectángulos).
+Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena.
+Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto.
 ```
