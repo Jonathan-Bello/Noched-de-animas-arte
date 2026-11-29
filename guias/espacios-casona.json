@@ -1,0 +1,1896 @@
+{
+  "fuente": {
+    "version": "casona-v16",
+    "revision": "17b3512bcca507dd69b11726bd00cb342e0fdd6d",
+    "ruta": "src/layout-v11.json",
+    "repositorio": "Jonathan-Bello/Noche-de-animas-3D"
+  },
+  "espacios": [
+    {
+      "id": "B01",
+      "nombre": "Despensa seca",
+      "planta": 0,
+      "planta_rect": [
+        1,
+        1,
+        13,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D01",
+          "rect": [
+            6,
+            9,
+            8,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "B06"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [
+        "am_B01",
+        "am_alacena_abierta"
+      ],
+      "elementos": [
+        "basket",
+        "bread",
+        "jar",
+        "maize",
+        "sack",
+        "tinaja"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B02",
+      "nombre": "Planchaduría",
+      "planta": 0,
+      "planta_rect": [
+        14,
+        1,
+        23,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D02",
+          "rect": [
+            18,
+            9,
+            20,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V12",
+          "wall": "sur",
+          "start": [
+            21,
+            9
+          ],
+          "end": [
+            22.5,
+            9
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "am_B02"
+      ],
+      "elementos": [
+        "laundry_basket",
+        "wall_hooks",
+        "wall_pattern"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B03",
+      "nombre": "Capilla",
+      "planta": 0,
+      "planta_rect": [
+        24,
+        1,
+        36,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D03",
+          "rect": [
+            29,
+            9,
+            31,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V19",
+          "wall": "alta hacia patio",
+          "start": [
+            33,
+            9
+          ],
+          "end": [
+            35,
+            9
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "altar_fijo",
+        "banca_oeste_1",
+        "banca_este_1",
+        "banca_oeste_2",
+        "banca_este_2"
+      ],
+      "elementos": [
+        "candle_group",
+        "cushion",
+        "flowers_table",
+        "wall_devotion"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B04",
+      "nombre": "Cocina",
+      "planta": 0,
+      "planta_rect": [
+        37,
+        1,
+        48,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D04",
+          "rect": [
+            39,
+            9,
+            41,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D32",
+          "rect": [
+            48,
+            4,
+            49,
+            6
+          ],
+          "kind": "puerta",
+          "conecta": "B05"
+        },
+        {
+          "id": "D34",
+          "rect": [
+            46,
+            9,
+            48,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "B08"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V13",
+          "wall": "sur",
+          "start": [
+            43,
+            9
+          ],
+          "end": [
+            44.5,
+            9
+          ],
+          "state": "abierta"
+        },
+        {
+          "id": "V20",
+          "wall": "este a traspatio",
+          "start": [
+            48,
+            6.5
+          ],
+          "end": [
+            48,
+            8
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "reserva_escalera_servicio",
+        "prop_grifo_cocina",
+        "am_B04",
+        "am_fogony",
+        "cocina_apoyo_fogon"
+      ],
+      "elementos": [
+        "comal",
+        "cup",
+        "jar",
+        "molinillo",
+        "pot"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B05",
+      "nombre": "Traspatio",
+      "planta": 0,
+      "planta_rect": [
+        49,
+        1,
+        59,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D32",
+          "rect": [
+            48,
+            4,
+            49,
+            6
+          ],
+          "kind": "puerta",
+          "conecta": "B04"
+        },
+        {
+          "id": "D33",
+          "rect": [
+            52,
+            9,
+            54,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "B08"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [
+        "prop_grifo_traspatio"
+      ],
+      "elementos": [
+        "laundry_basket",
+        "tinaja",
+        "wall_bathrack",
+        "wall_hooks",
+        "wall_map"
+      ],
+      "acentos_del_3d": []
+    },
+    {
+      "id": "B06",
+      "nombre": "Biblioteca",
+      "planta": 0,
+      "planta_rect": [
+        1,
+        10,
+        14,
+        20
+      ],
+      "puertas": [
+        {
+          "id": "D01",
+          "rect": [
+            6,
+            9,
+            8,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "B01"
+        },
+        {
+          "id": "D05",
+          "rect": [
+            14,
+            14,
+            15,
+            16
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D06",
+          "rect": [
+            7,
+            20,
+            9,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "B07"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V09",
+          "wall": "este",
+          "start": [
+            14,
+            17
+          ],
+          "end": [
+            14,
+            18.5
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "librero_isla",
+        "am_B06"
+      ],
+      "elementos": [
+        "paper_letters",
+        "photo_table",
+        "wall_certificate",
+        "wall_lamp",
+        "wall_map"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B07",
+      "nombre": "Escalera principal",
+      "planta": 0,
+      "planta_rect": [
+        1,
+        21,
+        14,
+        30
+      ],
+      "puertas": [
+        {
+          "id": "D06",
+          "rect": [
+            7,
+            20,
+            9,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "B06"
+        },
+        {
+          "id": "D07",
+          "rect": [
+            14,
+            24,
+            15,
+            26
+          ],
+          "kind": "arco abierto",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D08",
+          "rect": [
+            7,
+            30,
+            9,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "B10"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [
+        "reserva_escalera_principal"
+      ],
+      "elementos": [
+        "family_frame",
+        "wall_certificate",
+        "wall_map"
+      ],
+      "acentos_del_3d": []
+    },
+    {
+      "id": "B08",
+      "nombre": "Comedor",
+      "planta": 0,
+      "planta_rect": [
+        46,
+        10,
+        59,
+        20
+      ],
+      "puertas": [
+        {
+          "id": "D09",
+          "rect": [
+            45,
+            14,
+            46,
+            16
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D33",
+          "rect": [
+            52,
+            9,
+            54,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "B05"
+        },
+        {
+          "id": "D34",
+          "rect": [
+            46,
+            9,
+            48,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "B04"
+        },
+        {
+          "id": "D35",
+          "rect": [
+            51,
+            20,
+            53,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "B09"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V10",
+          "wall": "oeste",
+          "start": [
+            46,
+            18
+          ],
+          "end": [
+            46,
+            19.5
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "mesa_comedor",
+        "trinchero_comedor",
+        "am_silla_0",
+        "am_silla_1",
+        "am_silla_2",
+        "am_silla_3",
+        "am_silla_4",
+        "am_silla_5",
+        "am_silla_6",
+        "am_silla_7"
+      ],
+      "elementos": [
+        "basket",
+        "bread",
+        "cup",
+        "plate",
+        "runner"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B09",
+      "nombre": "Despensa de diario / repostería",
+      "planta": 0,
+      "planta_rect": [
+        46,
+        21,
+        59,
+        30
+      ],
+      "puertas": [
+        {
+          "id": "D35",
+          "rect": [
+            51,
+            20,
+            53,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "B08"
+        },
+        {
+          "id": "D36",
+          "rect": [
+            45,
+            24,
+            46,
+            26
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D37",
+          "rect": [
+            51,
+            30,
+            53,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "B14"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V11",
+          "wall": "oeste",
+          "start": [
+            46,
+            27
+          ],
+          "end": [
+            46,
+            28.5
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "am_B09"
+      ],
+      "elementos": [
+        "basket",
+        "bread",
+        "jar",
+        "maize"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B10",
+      "nombre": "Cuarto de aperos",
+      "planta": 0,
+      "planta_rect": [
+        1,
+        31,
+        14,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D08",
+          "rect": [
+            7,
+            30,
+            9,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "B07"
+        },
+        {
+          "id": "D11",
+          "rect": [
+            14,
+            34,
+            15,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B11"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V01",
+          "wall": "sur",
+          "start": [
+            6.5,
+            39
+          ],
+          "end": [
+            8.5,
+            39
+          ],
+          "state": "postigos cerrados"
+        }
+      ],
+      "mobiliario": [
+        "am_B10",
+        "estante_aperos"
+      ],
+      "elementos": [
+        "brush_jar",
+        "lantern",
+        "linen",
+        "paint_cans",
+        "rope_coil",
+        "storage_box",
+        "wall_certificate",
+        "wall_tools"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B11",
+      "nombre": "Despacho",
+      "planta": 0,
+      "planta_rect": [
+        15,
+        31,
+        26,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D11",
+          "rect": [
+            14,
+            34,
+            15,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B10"
+        },
+        {
+          "id": "D12",
+          "rect": [
+            26,
+            34,
+            27,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B12"
+        },
+        {
+          "id": "D13",
+          "rect": [
+            20,
+            30,
+            22,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V02",
+          "wall": "sur",
+          "start": [
+            19.5,
+            39
+          ],
+          "end": [
+            21.5,
+            39
+          ],
+          "state": "vidrio roto"
+        }
+      ],
+      "mobiliario": [
+        "prop_reloj",
+        "am_B11"
+      ],
+      "elementos": [
+        "ink_set",
+        "paper_letters",
+        "photo_table",
+        "wall_certificate",
+        "wall_map"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B12",
+      "nombre": "Zaguán",
+      "planta": 0,
+      "planta_rect": [
+        27,
+        31,
+        33,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D12",
+          "rect": [
+            26,
+            34,
+            27,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B11"
+        },
+        {
+          "id": "D14",
+          "rect": [
+            29,
+            30,
+            31,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D38",
+          "rect": [
+            33,
+            34,
+            34,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B13"
+        },
+        {
+          "id": "D41",
+          "rect": [
+            29,
+            39,
+            31,
+            40
+          ],
+          "kind": "portón",
+          "conecta": "base"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [],
+      "elementos": [
+        "family_frame",
+        "wall_keyrack",
+        "wall_map"
+      ],
+      "acentos_del_3d": []
+    },
+    {
+      "id": "B13",
+      "nombre": "Portería",
+      "planta": 0,
+      "planta_rect": [
+        34,
+        31,
+        41,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D38",
+          "rect": [
+            33,
+            34,
+            34,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B12"
+        },
+        {
+          "id": "D39",
+          "rect": [
+            41,
+            34,
+            42,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B14"
+        },
+        {
+          "id": "D40",
+          "rect": [
+            36,
+            30,
+            38,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V03",
+          "wall": "sur",
+          "start": [
+            36.5,
+            39
+          ],
+          "end": [
+            38.5,
+            39
+          ],
+          "state": "tablas con rendijas"
+        }
+      ],
+      "mobiliario": [
+        "am_B13"
+      ],
+      "elementos": [
+        "paper_letters",
+        "wall_certificate",
+        "wall_keyrack",
+        "wall_map"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "B14",
+      "nombre": "Botica",
+      "planta": 0,
+      "planta_rect": [
+        42,
+        31,
+        59,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D15",
+          "rect": [
+            42,
+            30,
+            44,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "corredor"
+        },
+        {
+          "id": "D37",
+          "rect": [
+            51,
+            30,
+            53,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "B09"
+        },
+        {
+          "id": "D39",
+          "rect": [
+            41,
+            34,
+            42,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "B13"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V04",
+          "wall": "sur",
+          "start": [
+            49.5,
+            39
+          ],
+          "end": [
+            51.5,
+            39
+          ],
+          "state": "tapiada"
+        }
+      ],
+      "mobiliario": [
+        "mostrador_botica",
+        "biombo_botica",
+        "am_herbolario"
+      ],
+      "elementos": [
+        "balance",
+        "basket",
+        "herb_bundle",
+        "jar",
+        "medicine_bottle",
+        "mortar",
+        "wall_certificate"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A01",
+      "nombre": "Desván",
+      "planta": 1,
+      "planta_rect": [
+        1,
+        1,
+        13,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D16",
+          "rect": [
+            6,
+            9,
+            8,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "A06"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [
+        "am_A01",
+        "estante_desvan"
+      ],
+      "elementos": [
+        "family_frame",
+        "linen",
+        "rope_coil",
+        "storage_box",
+        "suitcase",
+        "wall_certificate"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A02",
+      "nombre": "Costura",
+      "planta": 1,
+      "planta_rect": [
+        14,
+        1,
+        23,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D17",
+          "rect": [
+            18,
+            9,
+            20,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D44",
+          "rect": [
+            23,
+            7,
+            24,
+            9
+          ],
+          "kind": "puerta",
+          "conecta": "A03"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V17",
+          "wall": "sur",
+          "start": [
+            21,
+            9
+          ],
+          "end": [
+            22.5,
+            9
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "am_A02"
+      ],
+      "elementos": [
+        "fabric_rolls",
+        "laundry_basket",
+        "paper_letters",
+        "wall_lamp",
+        "wall_pattern",
+        "wall_sewing"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A03",
+      "nombre": "Coro",
+      "planta": 1,
+      "planta_rect": [
+        24,
+        6,
+        36,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D18",
+          "rect": [
+            29,
+            9,
+            31,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D44",
+          "rect": [
+            23,
+            7,
+            24,
+            9
+          ],
+          "kind": "puerta",
+          "conecta": "A02"
+        },
+        {
+          "id": "D45",
+          "rect": [
+            36,
+            7,
+            37,
+            9
+          ],
+          "kind": "puerta",
+          "conecta": "A04"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [],
+      "elementos": [
+        "music_score",
+        "wall_devotion"
+      ],
+      "acentos_del_3d": []
+    },
+    {
+      "id": "A04",
+      "nombre": "Cuarto de la nana",
+      "planta": 1,
+      "planta_rect": [
+        37,
+        1,
+        48,
+        9
+      ],
+      "puertas": [
+        {
+          "id": "D19",
+          "rect": [
+            39,
+            9,
+            41,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D45",
+          "rect": [
+            36,
+            7,
+            37,
+            9
+          ],
+          "kind": "puerta",
+          "conecta": "A03"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V18",
+          "wall": "sur",
+          "start": [
+            43,
+            9
+          ],
+          "end": [
+            44.5,
+            9
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "reserva_escalera_servicio",
+        "prop_cuna",
+        "am_A04",
+        "am_cama_nana"
+      ],
+      "elementos": [
+        "booties",
+        "care_basket",
+        "family_frame",
+        "linen",
+        "wall_hooks",
+        "wash_set"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A06",
+      "nombre": "Recámara de niños",
+      "planta": 1,
+      "planta_rect": [
+        1,
+        10,
+        14,
+        20
+      ],
+      "puertas": [
+        {
+          "id": "D16",
+          "rect": [
+            6,
+            9,
+            8,
+            10
+          ],
+          "kind": "puerta",
+          "conecta": "A01"
+        },
+        {
+          "id": "D20",
+          "rect": [
+            14,
+            14,
+            15,
+            16
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D21",
+          "rect": [
+            7,
+            20,
+            9,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "A07"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V14",
+          "wall": "este",
+          "start": [
+            14,
+            17
+          ],
+          "end": [
+            14,
+            18.5
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "prop_caballito",
+        "am_A06",
+        "am_cama_nino",
+        "buro_infantil"
+      ],
+      "elementos": [
+        "blocks",
+        "cushion",
+        "drawing",
+        "paper_letters",
+        "suitcase",
+        "top",
+        "wall_lamp"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A07",
+      "nombre": "Rellano principal",
+      "planta": 1,
+      "planta_rect": [
+        1,
+        21,
+        14,
+        30
+      ],
+      "puertas": [
+        {
+          "id": "D21",
+          "rect": [
+            7,
+            20,
+            9,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "A06"
+        },
+        {
+          "id": "D22",
+          "rect": [
+            14,
+            24,
+            15,
+            26
+          ],
+          "kind": "arco abierto",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D23",
+          "rect": [
+            7,
+            30,
+            9,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "A10"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [
+        "reserva_escalera_principal"
+      ],
+      "elementos": [
+        "family_frame",
+        "wall_certificate",
+        "wall_map"
+      ],
+      "acentos_del_3d": []
+    },
+    {
+      "id": "A08",
+      "nombre": "Sala de música",
+      "planta": 1,
+      "planta_rect": [
+        46,
+        10,
+        59,
+        20
+      ],
+      "puertas": [
+        {
+          "id": "D24",
+          "rect": [
+            45,
+            14,
+            46,
+            16
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D25",
+          "rect": [
+            48,
+            20,
+            50,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "A09"
+        },
+        {
+          "id": "D42",
+          "rect": [
+            55,
+            20,
+            57,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "A15"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V15",
+          "wall": "oeste",
+          "start": [
+            46,
+            18
+          ],
+          "end": [
+            46,
+            19.5
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "piano",
+        "biombo_musica",
+        "am_A08"
+      ],
+      "elementos": [
+        "family_frame",
+        "music_score",
+        "music_sheet",
+        "photo_table"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A09",
+      "nombre": "Baño",
+      "planta": 1,
+      "planta_rect": [
+        46,
+        21,
+        51,
+        30
+      ],
+      "puertas": [
+        {
+          "id": "D25",
+          "rect": [
+            48,
+            20,
+            50,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "A08"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V16",
+          "wall": "oeste",
+          "start": [
+            46,
+            27
+          ],
+          "end": [
+            46,
+            28.5
+          ],
+          "state": "abierta"
+        }
+      ],
+      "mobiliario": [
+        "banera",
+        "prop_grifo_banoalto",
+        "am_A09"
+      ],
+      "elementos": [
+        "bath_towel",
+        "soap",
+        "wall_bathrack",
+        "wall_hooks"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A15",
+      "nombre": "Huéspedes",
+      "planta": 1,
+      "planta_rect": [
+        52,
+        21,
+        59,
+        30
+      ],
+      "puertas": [
+        {
+          "id": "D42",
+          "rect": [
+            55,
+            20,
+            57,
+            21
+          ],
+          "kind": "puerta",
+          "conecta": "A08"
+        },
+        {
+          "id": "D43",
+          "rect": [
+            55,
+            30,
+            57,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "A14"
+        }
+      ],
+      "ventanas": [],
+      "mobiliario": [
+        "am_A15",
+        "am_cama_huesped",
+        "buro_huespedes"
+      ],
+      "elementos": [
+        "family_frame",
+        "linen",
+        "paper_letters",
+        "suitcase",
+        "wall_hooks",
+        "wash_set"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A10",
+      "nombre": "Recámara de la abuela",
+      "planta": 1,
+      "planta_rect": [
+        1,
+        31,
+        14,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D23",
+          "rect": [
+            7,
+            30,
+            9,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "A07"
+        },
+        {
+          "id": "D26",
+          "rect": [
+            14,
+            34,
+            15,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "A11"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V05",
+          "wall": "sur",
+          "start": [
+            6.5,
+            39
+          ],
+          "end": [
+            8.5,
+            39
+          ],
+          "state": "postigos cerrados"
+        }
+      ],
+      "mobiliario": [
+        "cama_A10",
+        "prop_mecedora",
+        "am_A10",
+        "buro_extra_A10"
+      ],
+      "elementos": [
+        "cushion",
+        "family_frame",
+        "linen",
+        "open_book",
+        "suitcase",
+        "wall_flowers"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A11",
+      "nombre": "Recámara principal",
+      "planta": 1,
+      "planta_rect": [
+        15,
+        31,
+        26,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D26",
+          "rect": [
+            14,
+            34,
+            15,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "A10"
+        },
+        {
+          "id": "D27",
+          "rect": [
+            26,
+            34,
+            27,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "A12"
+        },
+        {
+          "id": "D29",
+          "rect": [
+            20,
+            30,
+            22,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V06",
+          "wall": "sur",
+          "start": [
+            19.5,
+            39
+          ],
+          "end": [
+            21.5,
+            39
+          ],
+          "state": "vidrio roto"
+        }
+      ],
+      "mobiliario": [
+        "cama_A11",
+        "am_A11",
+        "buro_extra_A11"
+      ],
+      "elementos": [
+        "family_frame",
+        "jewelbox",
+        "linen",
+        "paper_letters",
+        "suitcase",
+        "wall_hooks"
+      ],
+      "acentos_del_3d": [
+        "#315c5b",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A12",
+      "nombre": "Salón de estrado",
+      "planta": 1,
+      "planta_rect": [
+        27,
+        31,
+        41,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D27",
+          "rect": [
+            26,
+            34,
+            27,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "A11"
+        },
+        {
+          "id": "D28",
+          "rect": [
+            41,
+            34,
+            42,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "A14"
+        },
+        {
+          "id": "D30",
+          "rect": [
+            29,
+            30,
+            31,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V07",
+          "wall": "sur",
+          "start": [
+            29,
+            39
+          ],
+          "end": [
+            31,
+            39
+          ],
+          "state": "tablas con rendijas"
+        }
+      ],
+      "mobiliario": [
+        "am_A12",
+        "am_banca_estrado"
+      ],
+      "elementos": [
+        "cushion",
+        "family_frame",
+        "photo_table",
+        "runner"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "A14",
+      "nombre": "Recámara de la hija",
+      "planta": 1,
+      "planta_rect": [
+        42,
+        31,
+        59,
+        39
+      ],
+      "puertas": [
+        {
+          "id": "D28",
+          "rect": [
+            41,
+            34,
+            42,
+            36
+          ],
+          "kind": "puerta",
+          "conecta": "A12"
+        },
+        {
+          "id": "D31",
+          "rect": [
+            42,
+            30,
+            44,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "galeria"
+        },
+        {
+          "id": "D43",
+          "rect": [
+            55,
+            30,
+            57,
+            31
+          ],
+          "kind": "puerta",
+          "conecta": "A15"
+        }
+      ],
+      "ventanas": [
+        {
+          "id": "V08",
+          "wall": "sur",
+          "start": [
+            49.5,
+            39
+          ],
+          "end": [
+            51.5,
+            39
+          ],
+          "state": "tapiada"
+        }
+      ],
+      "mobiliario": [
+        "cama_A14",
+        "am_A14",
+        "buro_extra_A14"
+      ],
+      "elementos": [
+        "comb",
+        "family_frame",
+        "jewelbox",
+        "linen",
+        "paper_letters",
+        "perfume",
+        "suitcase",
+        "wall_hooks",
+        "wall_mirror"
+      ],
+      "acentos_del_3d": [
+        "#6b2030",
+        "#bca480",
+        "#412a20"
+      ]
+    },
+    {
+      "id": "patio",
+      "nombre": "Patio central",
+      "planta": 0,
+      "conecta": [],
+      "planta_rect": [
+        18,
+        13,
+        42,
+        27
+      ]
+    },
+    {
+      "id": "corredor",
+      "nombre": "Corredor de planta baja",
+      "planta": 0,
+      "conecta": [
+        "B02",
+        "B03",
+        "B04",
+        "B06",
+        "B07",
+        "B08",
+        "B11",
+        "B12",
+        "B14",
+        "B09",
+        "B13"
+      ],
+      "anillo_exterior": [
+        15,
+        10,
+        45,
+        30
+      ]
+    },
+    {
+      "id": "galeria",
+      "nombre": "Galería alta",
+      "planta": 1,
+      "conecta": [
+        "A02",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A08",
+        "A11",
+        "A12",
+        "A14"
+      ],
+      "anillo_exterior": [
+        15,
+        10,
+        45,
+        30
+      ]
+    },
+    {
+      "id": "base",
+      "nombre": "Explanada exterior",
+      "planta": 0,
+      "conecta": [
+        "B12"
+      ]
+    }
+  ]
+}

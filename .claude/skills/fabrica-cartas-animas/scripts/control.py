@@ -33,6 +33,8 @@ from pathlib import Path
 from comun import R, Fabrica
 
 REVISION_ARTE = ("lienzo_completo", "textura_comparada", "construccion")
+FONDO = ("tipo", "espacio", "evidencia", "encuadre", "anclas", "paleta_y_luz", "profundidad", "revision")
+PLANO = "guias/espacios-casona.json"
 
 PROHIBIDO = ("fabrica/entrada/", "fabrica/tirajes/", "web/revision/")
 LIMITES = ("capas_con_volumen", "textura", "detalle_objetos", "fondo", "cantidad", "adorno_calado", "luz")
@@ -80,6 +82,7 @@ def plantilla(p):
     }
     for v in datos["variantes"].values():
         v["revision_arte"] = dict.fromkeys(REVISION_ARTE, "")
+        v["fondo"] = dict.fromkeys(FONDO, "")
         if p.retoque:
             v["retoque"] = {k: {"ruta": "", "sha256": ""} for k in ("base", "mascara")}
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -109,6 +112,24 @@ def comprobar_retoque(variante, resultado):
             raise ValueError(f"el SHA-256 de {nombre} difiere del registrado")
         archivos.append(archivo)
     verificar_retoque(archivos[0], resultado, archivos[1])
+
+
+def errores_fondo(fondo, modo):
+    if not isinstance(fondo, dict):
+        return ["el fondo debe describirse con los campos de la plantilla"]
+    faltan = [k for k in FONDO if not isinstance(fondo.get(k), str) or not fondo[k].strip()]
+    if faltan:
+        return ["falta describir el fondo: " + ", ".join(faltan)]
+    tipo = fondo["tipo"]
+    if tipo == "casona":
+        espacios = json.loads((R / PLANO).read_text(encoding="utf-8"))["espacios"]
+        if fondo["espacio"] not in {e["id"] for e in espacios}:
+            return [f"el lugar {fondo['espacio']} no figura en el plano de la casona"]
+    elif tipo == "base_elegida" and modo != "retoque":
+        return ["solo un retoque puede conservar el fondo exacto de la base elegida"]
+    elif tipo not in ("base_elegida", "exterior", "evocacion"):
+        return ["tipo de fondo inválido: usa casona, exterior, evocacion o base_elegida"]
+    return []
 
 
 def errores(lote, cid, imgs=None):
@@ -164,6 +185,8 @@ def errores(lote, cid, imgs=None):
             for k in REVISION_ARTE:
                 if not isinstance(revision.get(k), str) or not revision[k].strip():
                     mal.append(f"{pre} falta documentar {k}")
+        if "fondo" in v:
+            mal.extend(f"{pre} {e}" for e in errores_fondo(v["fondo"], c.get("modo")))
         if c.get("modo") == "retoque":
             try:
                 comprobar_retoque(v, (imgs or {}).get(op))

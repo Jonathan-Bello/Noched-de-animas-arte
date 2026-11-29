@@ -1,0 +1,20 @@
+{
+ "lote": "fondos-01",
+ "cartas": [
+  {
+   "id": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/fondos-01/ev2-a.webp?v=0095acf1be",
+    "sha256": "0095acf1beb99655da8cc2058b65562b21db42cd51bb7021c2715a17641b5189"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/e03@2x.webp",
+    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+   }
+  }
+ ]
+}
