@@ -42,6 +42,47 @@
    }
   },
   {
+   "id": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/retoques-02/ev2-a.webp?v=54047fd068",
+    "sha256": "54047fd068987d73b4e4a5e5dc06b2bcece59d67329e441b9e42745e3e1c04cc",
+    "etiqueta": "Susurro desde la grabadora"
+   },
+   "b": {
+    "archivo": "web/revision/fondos-01/ev2-a.webp?v=7e0e2a6dfa",
+    "sha256": "7e0e2a6dfa318b97f09547bf8a43899cb73141fb9107882a04548904ef5ee35e",
+    "anterior": "da08a542b03ebaf85e274f017f5917bbb4111e4d1e43c5b8416100617153964c",
+    "anteriores": [
+     "0095acf1beb99655da8cc2058b65562b21db42cd51bb7021c2715a17641b5189",
+     "da08a542b03ebaf85e274f017f5917bbb4111e4d1e43c5b8416100617153964c"
+    ],
+    "etiqueta": "Base anterior"
+   },
+   "original": {
+    "archivo": "web/miniaturas/e03@2x.webp",
+    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+   }
+  },
+  {
+   "id": "t3",
+   "nombre": "Cámara de movimiento",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-02/t3-a.webp?v=0416749a65",
+    "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1",
+    "etiqueta": "Reconstrucción desde el original"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i04@2x.webp",
+    "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c"
+   }
+  },
+  {
    "id": "h0",
    "nombre": "Helada",
    "familia": "Habilidades de evidencia",
@@ -79,22 +120,6 @@
    "original": {
     "archivo": "web/miniaturas/i02@2x.webp",
     "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
-   }
-  },
-  {
-   "id": "t3",
-   "nombre": "Cámara de movimiento",
-   "familia": "Herramientas",
-   "reverso": "back01",
-   "a": {
-    "archivo": "web/revision/retoques-02/t3-a.webp?v=0416749a65",
-    "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1",
-    "etiqueta": "Reconstrucción desde el original"
-   },
-   "una_propuesta": true,
-   "original": {
-    "archivo": "web/miniaturas/i04@2x.webp",
-    "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c"
    }
   },
   {
