@@ -95,6 +95,20 @@
       "estado": "aprobado",
       "alcance": "escena (ilustración sin marco) de Ruda: web/revision/comparativa-01/ruda-a.webp, sha256 458fa4cb9c114e94c0579a4d5e6a5429cdf9b85988ea0189adbb15a873886482. La carta terminada se arma después con disenar-carta-animas.",
       "evidencia": "Jonathan eligió «Aprobar la votada» para Ruda en el selector estilo-01 y envió la selección en el hilo del proyecto (fabrica/tirajes/estilo-01/seleccion-estilo-01.json, aprobar_votada)."
+    },
+    {
+      "id": "camara-movimiento-ilustracion-retoques-02",
+      "fecha": "2026-11-29",
+      "estado": "aprobado",
+      "alcance": "Escena de Cámara de movimiento (t3), ilustración sin marco. Opción A de Retoques 02.",
+      "objetos": [
+        {
+          "id": "t3",
+          "archivo": "web/revision/retoques-02/t3-a.webp",
+          "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1"
+        }
+      ],
+      "evidencia": "«Apruebo esta», selección de Retoques 02 enviada por el autor."
     }
   ]
 }
