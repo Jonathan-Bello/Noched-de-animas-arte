@@ -43,12 +43,16 @@ export function generarAvanceRevision(repo, destino) {
   const casos = new Map();
   const estados = {};
   const cartas = catalogo.filter((c) => c.tipo !== "componente");
+  const rondaActual = indice[0]?.lote;
+  const pendientes = new Set((lotes.get(rondaActual) ?? [])
+    .filter(c => "abcd".split("").some(op => c[op]?.archivo) && !votos.get(c.id)?.has(rondaActual))
+    .map(c => c.id));
   for (const carta of cartas) {
     if (carta.estado_arte === "aprobado") conteos.aprobadas++;
     if (carta.estado_arte === "aprobado_sin_marco") conteos.arte++;
     const historial = [...(votos.get(carta.id) ?? [])];
     const [ultimaRonda, ultima] = historial.at(-1) ?? [];
-    const propuestasSinAceptar = historial.filter(([, v]) => v.opcion === "original" || v.opcion === "ninguna").length;
+    const propuestasSinAceptar = historial.filter(([, v]) => v.opcion === "original" || v.opcion === "ninguna" || v.sin_propuesta).length;
     for (const problema of ultima?.problemas ?? []) {
       const nombres = casos.get(problema) ?? [];
       nombres.push(carta.nombre);
@@ -65,5 +69,6 @@ export function generarAvanceRevision(repo, destino) {
   }
   problematicas.sort((a,b) => b.conservaciones - a.conservaciones || b.rondas - a.rondas || a.nombre.localeCompare(b.nombre, "es"));
   const grupos = Object.fromEntries(["fuertes", "sin_propuesta", "por_revisar"].map(estado => [estado, cartas.filter(c => estados[c.id].estado === estado).map(c => c.nombre)]));
-  writeFileSync(destino, JSON.stringify({total:cartas.length,conteos,problematicas,estados,grupos,casos:[...casos].sort((a,b)=>b[1].length-a[1].length)}) + "\n");
+  const rondaPendiente = {lote: rondaActual, cartas: cartas.filter(c => pendientes.has(c.id)).map(c => c.nombre)};
+  writeFileSync(destino, JSON.stringify({total:cartas.length,conteos,problematicas,estados,grupos,rondaPendiente,casos:[...casos].sort((a,b)=>b[1].length-a[1].length)}) + "\n");
 }

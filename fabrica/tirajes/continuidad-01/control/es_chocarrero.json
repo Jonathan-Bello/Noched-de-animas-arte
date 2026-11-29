@@ -1,0 +1,126 @@
+{
+  "id": "es_chocarrero",
+  "nombre": "Tornado de objetos",
+  "familia": "Espantos",
+  "lectura_clave": "Las cartas girando con todo lo demás.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id19@2x.webp",
+      "sha256": "903ec94ad915d90978d22fb68e7083f5fa8b46c9700cdcd730eaca66d982ed6a",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s19@2x.webp",
+      "sha256": "6d62fcda248157bc1fa1327c6b2d9ffdeb6e78085927e8e9bdd54b22b2301fd9",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/es_chocarrero-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Vista cenital en diagonal. Espíritu femenino del Chocarrero, vestido de calados y sonrisa burlona; una silla, dos cerámicas y un candelero giran alrededor de una mesa vacía. Sin naipes.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s19@2x.webp",
+        "web/miniaturas/id19@2x.webp"
+      ],
+      "imagen_sha256": "3c74b4ea2737992c99045636cff070aef8b449d2332d621e053515a6162e3c90",
+      "lectura_ciega": "Un ánima ríe entre muebles y vajilla que dan vueltas alrededor de una mesa.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "El borde de la mesa y los arcos del remolino ordenan los planos. Los muebles se separan de los utensilios."
+      }
+    },
+    "b": {
+      "guion": "En una despensa, fantasma femenino de vestido de flores se asoma entre dos niveles de estantes mientras un abanico de platos separados describe un remolino en primer plano. Diversidad de siluetas, dos líneas de profundidad y nadie más.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s19@2x.webp",
+        "web/miniaturas/id19@2x.webp"
+      ],
+      "imagen_sha256": "82ddd0624c055a1c0e3dea602efd54f4b06ded12cd8b584b901ee019d821bfeb",
+      "lectura_ciega": "Un fantasma aparece detrás de una espiral de platos en una despensa.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "Los platos se superponen al remolino y los estantes quedan en profundidad."
+      }
+    }
+  }
+}

@@ -14,7 +14,7 @@ async function mostrarAvance() {
   if (!panel) return;
   const respuesta = await fetch("web/revision/avance.json", {cache: "no-cache"});
   if (!respuesta.ok) return;
-  const {total, conteos, problematicas, grupos, casos} = await respuesta.json();
+  const {total, conteos, problematicas, grupos, casos, rondaPendiente} = await respuesta.json();
   const nombre = {fuertes:"Propuestas fuertes", sin_propuesta:"Sin propuesta fuerte", por_revisar:"Propuestas por revisar"};
   el("avance-conteo").textContent = [
     total + " cartas distintas",
@@ -22,10 +22,14 @@ async function mostrarAvance() {
     conteos.arte + " con arte aprobado pendiente de montaje",
     ...Object.keys(nombre).map(estado => conteos[estado] + " " + nombre[estado].toLowerCase()),
   ].join(" · ");
-  for (const [estado, lista] of Object.entries(grupos)) {
+  const listas = Object.entries(grupos).map(([estado, lista]) => [nombre[estado], lista]);
+  if (rondaPendiente?.cartas.length) {
+    listas.unshift([rondaPendiente.cartas.length + " cartas por votar en " + rondaPendiente.lote, rondaPendiente.cartas]);
+  }
+  for (const [titulo, lista] of listas) {
     const grupo = document.createElement("details");
     const encabezado = document.createElement("summary");
-    encabezado.textContent = nombre[estado];
+    encabezado.textContent = titulo;
     const cartas = document.createElement("p");
     cartas.textContent = lista.join(" · ") || "Ninguna";
     grupo.append(encabezado, cartas);
