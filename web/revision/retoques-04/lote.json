@@ -1,0 +1,97 @@
+{
+ "lote": "retoques-04",
+ "cartas": [
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-04/tablilla-a.webp?v=be5700776a",
+    "sha256": "be5700776a3a30b120a982df17d3dbd220116dd886e9117b78c0734617674fe6",
+    "etiqueta": "Tablilla en el comedor"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/o02@2x.webp",
+    "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6"
+   }
+  },
+  {
+   "id": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/retoques-04/ev2-a.webp?v=8f3be3d1bc",
+    "sha256": "8f3be3d1bcf4ad46aa78effbc4dd60098332061347ef78a0061a96365b41ec0d",
+    "etiqueta": "Reproducción y voz"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-03/ev2-a.webp?v=4d21e173b0",
+    "sha256": "4d21e173b0aa0deeac4ced756019ce19e4d00684baa7fcb6546ada235aa2ea34",
+    "etiqueta": "A elegida en Retoques 03"
+   },
+   "original": {
+    "archivo": "web/miniaturas/e03@2x.webp",
+    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/retoques-04/h0-a.webp?v=41d66a9063",
+    "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+    "etiqueta": "Puerta recta y abrigo continuo"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-03/h0-a.webp?v=b737a6c2b2",
+    "sha256": "b737a6c2b2fd64461affa53a9c4b59efdb935f554c814858113574c57a5dcba2",
+    "etiqueta": "A elegida en Retoques 03"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   }
+  },
+  {
+   "id": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-04/t1-a.webp?v=c411252c6a",
+    "sha256": "c411252c6ae0a7853d11dbc934faf0b5517fa6d95469ec887423b27dd21ad8a7",
+    "etiqueta": "Ceniza en montículos"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i02@2x.webp",
+    "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
+   }
+  },
+  {
+   "id": "id_mulata",
+   "nombre": "La Mulata de Córdoba",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/retoques-04/id_mulata-a.webp?v=f5fa3b8069",
+    "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777",
+    "etiqueta": "Carbón y aparición"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-03/id_mulata-a.webp?v=e416b29460",
+    "sha256": "e416b294604552e0e04019cf08338bd8da75f63e717ec644cd371e72067f323c",
+    "etiqueta": "A elegida en Retoques 03"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id20@2x.webp",
+    "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947"
+   }
+  }
+ ]
+}

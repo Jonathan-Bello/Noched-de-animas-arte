@@ -109,6 +109,20 @@
         }
       ],
       "evidencia": "«Apruebo esta», selección de Retoques 02 enviada por el autor."
+    },
+    {
+      "id": "huellas-ceniza-ilustracion-retoques-03",
+      "fecha": "2026-11-29",
+      "estado": "aprobado",
+      "alcance": "Escena de Huellas de ceniza (ev1), ilustración sin marco. Opción A de Retoques 03.",
+      "objetos": [
+        {
+          "id": "ev1",
+          "archivo": "web/revision/retoques-03/ev1-a.webp",
+          "sha256": "71315e1a091b9484c4e43944caa8b14da4cc73ee75e3c890ab975a4153754dee"
+        }
+      ],
+      "evidencia": "«Te apruebo la A», selección dictada por el autor en el hilo del proyecto."
     }
   ]
 }

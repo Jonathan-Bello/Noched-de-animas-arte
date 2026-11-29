@@ -1,0 +1,110 @@
+{
+  "id": "ev2",
+  "nombre": "Susurros",
+  "familia": "Evidencias",
+  "lectura_clave": "La voz que dice un nombre.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_tomas.webp",
+      "sha256": "4928cbc31f596ae6efb3b4a7a6044fc038b658b4f87274ebce3e704c259c131e",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "identidad en una carta elegida",
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/revision/retoques-03/ev2-a.webp",
+      "sha256": "4d21e173b0aa0deeac4ced756019ce19e4d00684baa7fcb6546ada235aa2ea34",
+      "funciones": [
+        "propuesta preferida (voto A)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e03@2x.webp",
+      "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0",
+      "funciones": [
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-04/hojas/ev2-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración de Noche de Ánimas. Acabado de papel recortado artesanal como los adjuntos Travesura, La Llorona y Espejo de mano: cantos, sombra corta entre capas, tonos medios mate dentro de cada papel, grano fino de tinta. Fondo secundario, textura sin realismo ni veta fotográfica, máximo contraste en el foco. Ilustración 2:3 hasta los cuatro bordes, sin letras ni marco.\nEdición mínima de la primera imagen exacta. Solamente cambiar dos regiones: (1) botón central terracota que toca el dedo, ponlo físicamente sumido, como tecla de casete enclavada: su cara superior queda unos milímetros por debajo de las teclas vecinas y se ve sombra corta junto a sus cantos. Conserva el dedo del modelo, no lo muevas. (2) en el grupo de pulsos malva que sale de la misma rejilla, el pulso medio se lee como una pequeña boca fantasmal abierta con dos labios de papel traslúcido y un hueco malva oscuro, sin dientes, sin cabeza, y dos trocitos discretos de estática color lavanda enlazados al pulso. No pongas la boca en otro lugar: que adopte el recorrido de las ondas desde el altavoz. Mantén todos los contornos de casetera, mano, biblioteca, lámpara y luz salvo las dos zonas exactas.\nEl primer adjunto es el máster exacto para editar únicamente esas regiones.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "aacfe7899232b161338b7ef7211d7d384639983eb37cbcafbd23c96792bcd3fe",
+      "lectura_ciega": "Un dedo presiona reproducción y de la rejilla salen ondas y una pequeña boca espectral.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La A se conserva fuera del botón y del tramo central de los pulsos.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La A se conserva fuera del botón y del tramo central de los pulsos.",
+        "textura_comparada": "La boca y la irregularidad de los pulsos usan las mismas capas malva.",
+        "construccion": "La tecla central aparece más abajo que las vecinas. La boca comparte trayectoria con las ondas que nacen de la rejilla."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Biblioteca B06",
+        "evidencia": "A de Retoques 03.",
+        "encuadre": "La A se conserva fuera del botón y del tramo central de los pulsos.",
+        "anclas": "Mesa, lámpara y librero.",
+        "paleta_y_luz": "Petróleo del fondo, ámbar localizado y malva espectral.",
+        "profundidad": "Casetera y mano próximas, lámpara y librero detrás.",
+        "revision": "El librero explica el espacio detrás de la acción."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../generated_images/exec-56ca61fe-c2c0-4ebd-8d11-cba5bea508ca.png",
+          "sha256": "771654b97a85193481b21655c67d7eb23776f1c06f67a814e98428b3b41e54c1"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-04/control/mascaras/ev2.png",
+          "sha256": "7ed10d12104a79b76648a1d96f2853b7bdedb6c97a9e1f8a2ff5f1b83d573270"
+        }
+      }
+    }
+  }
+}
