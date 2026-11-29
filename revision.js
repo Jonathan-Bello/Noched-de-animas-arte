@@ -34,17 +34,9 @@ async function iniciar() {
   }));
   const response = await fetch(elegido.ruta, {cache: "no-cache"});
   if (!response.ok) throw Error("No se pudo abrir el lote.");
-  const {lote, cartas, guionistas, ilustrador, guiones, etapa} = await response.json();
+  const {lote, cartas, guionistas, ilustrador, etapa} = await response.json();
   const soloGuion = etapa === "guion";
   if (!cartas?.length) throw Error("Este lote todavía no tiene propuestas.");
-  if (guiones) {
-    const enlace = document.createElement("a");
-    enlace.href = guiones;
-    enlace.target = "_blank";
-    enlace.rel = "noopener";
-    enlace.textContent = "Ver todos los guiones del catálogo";
-    nav.after(enlace);
-  }
   const clave = "noche-de-animas/revision/" + lote;
   const porId = new Map(cartas.map(c => [claveCarta(c), c]));
   let votos = new Map();
@@ -123,7 +115,7 @@ async function iniciar() {
     galeria.classList.toggle("comparativa", Boolean(guionistas));
     for (const o of opciones) {
       const art = document.createElement("article");
-      const nombre = o === "original" ? "Original" : o.toUpperCase() + (guionistas?.[o] ? " · " + guionistas[o] : "");
+      const nombre = o === "original" ? "Original" : o.toUpperCase() + ((c[o].etiqueta || guionistas?.[o]) ? " · " + (c[o].etiqueta || guionistas[o]) : "");
       const rotulo = document.createElement("h3");
       rotulo.textContent = nombre;
       if (!c[o].archivo) {

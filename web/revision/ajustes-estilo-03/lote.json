@@ -1,0 +1,355 @@
+{
+ "lote": "ajustes-estilo-03",
+ "cartas": [
+  {
+   "id": "mano",
+   "nombre": "Mano del mono",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/mano-a.webp?v=19af9d74b1",
+    "sha256": "19af9d74b1e0e4e1eeb1f8f37a3e68ec70f3d48962580298f32b6dc2d6b41f05",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/mano-a.webp?v=15f082333e",
+    "sha256": "15f082333ec4894848d767c17489a249baf02426e6448db9219cd6513f586860",
+    "etiqueta": "estilo-03 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o03@2x.webp",
+    "sha256": "b7a751ada0abad82df1156dab84b614455887c84924c1ec5fea48739aeb7c521"
+   }
+  },
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/tablilla-a.webp?v=b03a64876b",
+    "sha256": "b03a64876b90e6f71e68002544dda89d84c89c7d1d82200315e1231b7d391c6d",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/tablilla-b.webp?v=149ce1de5d",
+    "sha256": "149ce1de5d2e861a1f207c1d914af64d45da1d1e0dfa0e55cdf70dfa29671200",
+    "etiqueta": "estilo-03 (B)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o02@2x.webp",
+    "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6"
+   }
+  },
+  {
+   "id": "id_guardian",
+   "nombre": "El Guardián del Entierro",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_guardian-a.webp?v=89881b19db",
+    "sha256": "89881b19dbd79248e125a9ae325169150299d8a014d3b7cb3d0e806fe295f6d9",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/id_guardian-a.webp?v=eba2eb9181",
+    "sha256": "eba2eb91812c6434a004a1c864a1239c65ac7107048f2e07db472f1cc5ab7056",
+    "etiqueta": "estilo-03 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id16@2x.webp",
+    "sha256": "df7963fb4692e94a85247d9a05581378aeec74696218d29c075d4716d25049c3"
+   }
+  },
+  {
+   "id": "id_malaire",
+   "nombre": "El Mal Aire",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_malaire-a.webp?v=522fd90ea8",
+    "sha256": "522fd90ea86b9a58fbc6dea766f0a2980645068a706b71331be94444fd26d000",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/id_malaire-b.webp?v=89369c937e",
+    "sha256": "89369c937e9cb53c5d052a9830a7d1f3a641442433b4e4a70a2b0c35a5f00704",
+    "etiqueta": "estilo-03 (B)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id15@2x.webp",
+    "sha256": "4bc10eba6937585e069393eb4077ce2863da6b43292c85d3dc199fbe8af0b900"
+   }
+  },
+  {
+   "id": "id_mulata",
+   "nombre": "La Mulata de Córdoba",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_mulata-a.webp?v=3c0eb45dd3",
+    "sha256": "3c0eb45dd3c49a115ad3cc818af3ba3def071711ebbf4a92fccd343bf2d8e62e",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/id_mulata-a.webp?v=9fbaa25a86",
+    "sha256": "9fbaa25a86d6b4123347bd58401206d38b355ff8241a88eec15f6471d3cb1c0a",
+    "etiqueta": "estilo-03 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id20@2x.webp",
+    "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947"
+   }
+  },
+  {
+   "id": "radio",
+   "nombre": "Radio",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/radio-a.webp?v=a93a572b82",
+    "sha256": "a93a572b82af9788bbb19ac869dfa5b5c64799bebfcc6d72fbf2d6d9d36f65e3"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/o01@2x.webp",
+    "sha256": "8a366eec49ab1e55bd0861c55cd061ecffe92a38f9fc25856d4a236b3eb8b004"
+   }
+  },
+  {
+   "id": "t0",
+   "nombre": "Termómetro",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/t0-a.webp?v=c983dab29e",
+    "sha256": "c983dab29e5194780513f9dc70c549bdafcd2b88a2ce750dd512d7891142ab0a"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i01@2x.webp",
+    "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a"
+   }
+  },
+  {
+   "id": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/t1-a.webp?v=9db3754583",
+    "sha256": "9db3754583cdc3bf0c9509747696e47d7ac465850022a767866c0b5f6d272568",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/t1-a.webp?v=5e974f3e63",
+    "sha256": "5e974f3e63776affc055ee1074b2a43c31e3970deb6d66f8dac2c9e71c1bd354",
+    "etiqueta": "estilo-03 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i02@2x.webp",
+    "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
+   }
+  },
+  {
+   "id": "t2",
+   "nombre": "Grabadora",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/t2-a.webp?v=895860b52d",
+    "sha256": "895860b52ddfa99392a705c56c289e9bd1db7178dd2798df3fbfa1d896856872"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i03@2x.webp",
+    "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317"
+   }
+  },
+  {
+   "id": "t3",
+   "nombre": "Cámara de movimiento",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/t3-a.webp?v=dd251b94a1",
+    "sha256": "dd251b94a147f1ea9535313ce7c6ee5147e4c1444c5dd4e357d122e4da447d09",
+    "etiqueta": "corrección"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/t3-a.webp?v=7acd2f9320",
+    "sha256": "7acd2f93207eeacde09053eb90dde6be1d2efe7791927bedd78bbe33db492aec",
+    "etiqueta": "estilo-03 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i04@2x.webp",
+    "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c"
+   }
+  },
+  {
+   "id": "t4",
+   "nombre": "Detector EMF",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/t4-a.webp?v=d7bdd892e7",
+    "sha256": "d7bdd892e70b54800264480e72c9fe54a089d5726e3dcd4c30298883146bd5f9"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i05@2x.webp",
+    "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5"
+   }
+  },
+  {
+   "id": "t6",
+   "nombre": "Sensor de gases",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/t6-a.webp?v=ad65882acc",
+    "sha256": "ad65882accbb6af04fbd47fed8dc307995c7ad3a2b8caea07fe33900f70995ce"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/i07@2x.webp",
+    "sha256": "cc2410d8f0362d80f2c6646092cb9c3ec677b6992c4d3e8130c9ffc2a8d8b781"
+   }
+  },
+  {
+   "id": "escalofrio",
+   "nombre": "Escalofrío",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/escalofrio-a.webp?v=778cf2d542",
+    "sha256": "778cf2d542ecf8c351af7c784726b64f1c7d9e32878ffccaa0f98e9cbeae93b2"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/a01@2x.webp",
+    "sha256": "6632969acc92390ea1c1358ec281ac86f1afb5a243677ed592823f4d0756fadb"
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/h0-a.webp?v=5ee355b11a",
+    "sha256": "5ee355b11a0a6f62622908c3fdbfc9742b8d907feffe28f1428cf01a0cd161ec"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   }
+  },
+  {
+   "id": "h2",
+   "nombre": "Lamento",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/h2-a.webp?v=61c2d72f6e",
+    "sha256": "61c2d72f6e457ff9bfe8941432ebc843254c51e91443c1cd588028a8427320f6"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/h03@2x.webp",
+    "sha256": "7d5fca3544b7c960efeb44e837620ad89251a8ce8968dc4ab8728d14e9ff192b"
+   }
+  },
+  {
+   "id": "id_bruja",
+   "nombre": "Bruja",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_bruja-a.webp?v=25b7f595fa",
+    "sha256": "25b7f595fa79a9662a8705a2910854d150bb7b5294a17fb83a342be47daeace9"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/id06@2x.webp",
+    "sha256": "279eb3c0a890865d9c0eead36815be4eb8ba169b6f31926c7d262ce8ffbf1985"
+   }
+  },
+  {
+   "id": "id_chaneque",
+   "nombre": "Chaneque",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_chaneque-a.webp?v=346c7b0cdb",
+    "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/id07@2x.webp",
+    "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275"
+   }
+  },
+  {
+   "id": "id_yohualtepuztli",
+   "nombre": "Yohualtepuztli",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_yohualtepuztli-a.webp?v=68facb0f8f",
+    "sha256": "68facb0f8f327df71e6c1019236b43ae92d66939bc8cdeb0793c24ac9aa0ac59"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/id08@2x.webp",
+    "sha256": "ea4ec79a54b91d72de0d14587c236d2fdce19ded6010483be168e8a12ae17ffd"
+   }
+  },
+  {
+   "id": "id_tlahuelpuchi",
+   "nombre": "Tlahuelpuchi",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_tlahuelpuchi-a.webp?v=7e2c22d2ca",
+    "sha256": "7e2c22d2caba1654cd4fb3cc965f107ecc191a68353913a26c6f5855d18aafbd"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/id10@2x.webp",
+    "sha256": "ef993fff52de170c9a96493d55d78fe91b31fbe592efe775cb2d7c588b9b449d"
+   }
+  },
+  {
+   "id": "id_xtabay",
+   "nombre": "Xtabay",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_xtabay-a.webp?v=d1942e6e8c",
+    "sha256": "d1942e6e8c3d3b48a5b3718890cb65b12a30c5b64c78c557881ea4fd8dfaf8d1"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/id14@2x.webp",
+    "sha256": "dcbc171b511a45b4989f9541ebe522a8e81b02eafddf275dd255cc706b762f5f"
+   }
+  },
+  {
+   "id": "h1",
+   "nombre": "Acecho",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/h1-a.webp?v=a797009df9",
+    "sha256": "a797009df98d48b860dd821dde807fd7f7231376e7adaa6e923421d735298623"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/h02@2x.webp",
+    "sha256": "9b49f828424f311da28aa06a5018ed707e0f5f093287b93e4fd56ccd2aec32e3"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "id_malaire",
+  "nombre": "El Mal Aire",
+  "familia": "Identidades de las ánimas",
+  "lectura_clave": "El viento que marchita.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id15@2x.webp",
+      "sha256": "4bc10eba6937585e069393eb4077ce2863da6b43292c85d3dc199fbe8af0b900",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id03@2x.webp",
+      "sha256": "1355970ac6ba4cfed806128b9d85bc4f74c5f544056e5e18d76bf4e9d5cf575e",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id04@2x.webp",
+      "sha256": "a2ea092e6f79adb9989af997a6872119dac6d70be3db02fb043aaafe05b45021",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/ajustes-estilo-03/hojas/id_malaire-58x88.webp",
+  "variantes": {
+    "a": {
+      "guion": "Cuarta imagen, El Mal Aire B, objetivo de edición. Mantén el espíritu verde hecho de bandas de viento atravesando la galería, y las cuatro veladoras en diagonal (dos apagadas humean, una doblada y otra encendida), y conserva el ramo marchito. Cambia SOLO la expresión del rostro formado por las cintas de aire: entrecejo y ojos más angulosos, boca de hueco corto y tenso sin curva alegre. Ser inquietante y concentrado. Mantén el encuadre.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "ec41602dc528e738d44851be9a9f493d288f32853aa48513158a7b2833dba3d3",
+      "lectura_ciega": "Un vendaval verde de ceño tenso apaga las velas de un corredor.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Edición de El Mal Aire B. La boca ahora es corta y tensa y se retuvo el gradiente de velas encendidas y apagadas.",
+      "qa": true,
+      "objetivos_de_edicion": [
+        "web/revision/estilo-03/id_malaire-b.webp"
+      ]
+    }
+  }
+}

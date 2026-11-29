@@ -28,7 +28,7 @@ Para una tanda nueva, Claude escribe A y B y deja la carpeta del lote; Jonathan 
 
 Todo lo que el autor tiene que decidir se publica en el comparador (`revision.html?lote=<lote>`), en dos etapas:
 
-1. **Guion:** `lote.py guiones <lote>` muestra las escenas A–D en texto junto al arte actual.
+1. **Guion:** `lote.py guiones <lote>` archiva las escenas A–D bajo `fabrica/tirajes/<lote>/lote-guiones.json`.
 2. **Arte:** `herramientas/publicar_comparativa.py` (cuatro imágenes) o `lote.py agregar` (A y B) muestran las ilustraciones.
 
 En cada carta el autor elige y escribe en la casilla «¿Qué te gustó y qué no?». El JSON que descarga lleva esos comentarios, y `lote.py registrar` los guarda en `fabrica/seleccion-visual.json`.
