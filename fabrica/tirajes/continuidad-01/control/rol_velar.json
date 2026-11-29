@@ -1,0 +1,96 @@
+{
+  "id": "rol_velar",
+  "nombre": "Velar",
+  "familia": "Cartas de espíritu",
+  "lectura_clave": "La mano traslúcida que protege.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/revision/lote-01/velar-original.webp",
+      "sha256": "6a187f6d381d9386a3cb0d39bbb05ee3ceec3be879a8e316a2d5f858f8eb09a7",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/rol_velar-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Espíritu aliado de Rafael pone una mano traslúcida sobre el hombro de Tomás, con abrigo, luz cálida y fondo visibles entre los dedos. Tomás recupera serenidad en el umbral, papel y color original sin look fotográfico.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/revision/lote-01/velar-original.webp"
+      ],
+      "imagen_sha256": "e024bda22eb37d2eb7db8a3bc564baf905b0e81b68e4ee3dcdaebc7eac3089ef",
+      "lectura_ciega": "Un espíritu posa una mano protectora en el hombro de un investigador.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "La mano descansa sobre el hombro y la transparencia deja leer el abrigo y las capas de atrás."
+      }
+    },
+    "b": {
+      "guion": "Espíritu Rafael translúcido de bigote, camisa crema remangada, chaleco y pañuelo, sostiene por debajo el farol de Inés antes de que se apague. Inés blusa calada y trenza con flor. La llama y sus dos apoyos se leen claramente.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/revision/lote-01/velar-original.webp"
+      ],
+      "imagen_sha256": "a1be813bc96b3d175e43017530b0fc1d0d8f54c196c7761e981a9d82dccfd932",
+      "lectura_ciega": "Un espíritu sostiene un farol desde abajo mientras una investigadora lo sujeta por arriba.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "El farol recibe apoyo visible de ambas figuras; la llama se centra dentro del cristal."
+      }
+    }
+  }
+}

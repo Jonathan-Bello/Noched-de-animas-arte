@@ -1,0 +1,99 @@
+{
+  "id": "h0",
+  "nombre": "Helada",
+  "familia": "Habilidades de evidencia",
+  "lectura_clave": "El hielo que alcanza a quien se escondía.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/h01@2x.webp",
+      "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h04@2x.webp",
+      "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h06@2x.webp",
+      "sha256": "ded263cf3d023515bbafeaa179c6ca7d04c899352f494be6f3d2849238c2347e",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/h07@2x.webp",
+      "sha256": "9a49a7ce1a4060e607ec7a1aca8fc55a4d1b5179b4648904493275cef00d0efb",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/h0-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Mantén picaporte congelado, rostro, mano, puerta y los arcos con sus contornos y sin restaurar el emblema quitado. Recupera el moteado de tinta y la textura moderada de las capas en la pared y la ropa, acercándote a la segunda referencia. Continúa la puerta, la pared y la tela a los bordes superior e inferior en sus respectivas direcciones, sin franjas vacías.",
+      "adjuntadas": [
+        "web/miniaturas/h01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "27a0273b816e32ba4ef536ccf5fd9fadb6b6828a55a3af5411caa838d9a1e178",
+      "lectura_ciega": "Una mano humana se acerca a un picaporte con escarcha y formas frías.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se compararon ambos lienzos completos. La intervención usa el mismo encuadre y las zonas protegidas conservan sus píxeles.",
+        "textura_comparada": "Se ampliaron las juntas para revisar grano de papel, sombra y continuidad de las capas.",
+        "construccion": "La escarcha permanece unida al picaporte y sus placas. Se conserva el contacto visual entre mano, herrajes y puerta."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../generated_images/exec-69bc72ba-d88c-46b8-ade1-84816615f702.png",
+          "sha256": "b0cceb38c4445ba961ff4c13d48b6819c5043ab66cd7c4a1c456301e076fc8da"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/continuidad-01/control/mascaras/h0.png",
+          "sha256": "010a50dd5ca6fae18c36e9417d394ba8903a1d2dc6f3ad20c3ca81a625cbf57b"
+        }
+      }
+    }
+  }
+}

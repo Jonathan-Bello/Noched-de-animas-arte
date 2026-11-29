@@ -1,0 +1,126 @@
+{
+  "id": "es_matlacihuatl",
+  "nombre": "La red",
+  "familia": "Espantos",
+  "lectura_clave": "El rosario atrapado en la red.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id11@2x.webp",
+      "sha256": "d50987b715675878ae43fc32f63ebbcacc90274ffa6192892f87d04a6a35b369",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s11@2x.webp",
+      "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/es_matlacihuatl-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "En la orilla de un lago la única ánima extiende su cabellera negra y trenzada como red. Un rombo de la red se cierra visiblemente sobre un rosario abandonado suspendido de una caña. No hay manos ajenas.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s11@2x.webp",
+        "web/miniaturas/id11@2x.webp"
+      ],
+      "imagen_sha256": "8f02312ee9a72e70eede555e672d7c1f63223566b7f8bb0aeb495b621e2d2b93",
+      "lectura_ciega": "Un rosario queda suspendido entre los rombos de una red de cabello a la orilla del lago.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "El rosario cuelga de la caña y la trenza rodea la zona de sus cuentas."
+      }
+    },
+    "b": {
+      "guion": "Matlacíhuatl desde su orilla, de pie y entera. La red que nace de su larga cabellera sale del agua, tensa y con pétalos flotantes atrapados, como si fuera a barrer el paso de un pequeño muelle vacío.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s11@2x.webp",
+        "web/miniaturas/id11@2x.webp"
+      ],
+      "imagen_sha256": "caedb4738e8d87187ec05117d7f64dc4946c899450887fdf2689dc317eb5077a",
+      "lectura_ciega": "Una mujer recoge una red de trenzas que ha atrapado pétalos junto al muelle.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "La red nace de la cabellera y se tensa hacia los postes del muelle."
+      }
+    }
+  }
+}

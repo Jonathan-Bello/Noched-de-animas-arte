@@ -1,0 +1,403 @@
+[
+ {
+  "lote": "estilo-03",
+  "elecciones": [
+   {
+    "id": "kit",
+    "opcion": "b",
+    "sha256": "260f289adbaf34c725a08b7b684ef22bae858c468bdda11019c3efe9209a4f67"
+   },
+   {
+    "id": "t0",
+    "opcion": "original",
+    "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a"
+   },
+   {
+    "id": "t1",
+    "opcion": "original",
+    "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3"
+   },
+   {
+    "id": "t2",
+    "opcion": "original",
+    "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317"
+   },
+   {
+    "id": "t3",
+    "opcion": "original",
+    "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c"
+   },
+   {
+    "id": "t4",
+    "opcion": "original",
+    "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5"
+   },
+   {
+    "id": "t6",
+    "opcion": "original",
+    "sha256": "cc2410d8f0362d80f2c6646092cb9c3ec677b6992c4d3e8130c9ffc2a8d8b781"
+   },
+   {
+    "id": "resp",
+    "opcion": "original",
+    "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa"
+   },
+   {
+    "id": "esc",
+    "opcion": "original",
+    "sha256": "368ad2b4a0452e5895929ef0332c6bba05fc21796f4310f61157c48cc03c2638"
+   },
+   {
+    "id": "alba",
+    "opcion": "original",
+    "sha256": "88238445aec43df1dcad03d9578d692fa150b62498d841dbed08c3e958c4adc9"
+   },
+   {
+    "id": "radio",
+    "opcion": "original",
+    "sha256": "8a366eec49ab1e55bd0861c55cd061ecffe92a38f9fc25856d4a236b3eb8b004"
+   },
+   {
+    "id": "tablilla",
+    "opcion": "b",
+    "sha256": "149ce1de5d2e861a1f207c1d914af64d45da1d1e0dfa0e55cdf70dfa29671200"
+   },
+   {
+    "id": "mano",
+    "opcion": "a",
+    "sha256": "15f082333ec4894848d767c17489a249baf02426e6448db9219cd6513f586860"
+   },
+   {
+    "id": "espejo_plata",
+    "opcion": "original",
+    "sha256": "bfc9e47d60ce278108097265af9e7098bda28c8cbdaf57429ff3a83cb6baef95"
+   },
+   {
+    "id": "tarot",
+    "opcion": "original",
+    "sha256": "b92349fac16d136f2d8f534105fbd4c6297558233e09633966f685a8ce47862f"
+   },
+   {
+    "id": "pentagrama",
+    "opcion": "a",
+    "sha256": "45683b7edfb2c206c8bfc18eda4e2892e5053fd95bd84f8de437e2c87c581f3c"
+   },
+   {
+    "id": "escalofrio",
+    "opcion": "original",
+    "sha256": "6632969acc92390ea1c1358ec281ac86f1afb5a243677ed592823f4d0756fadb"
+   },
+   {
+    "id": "portazo",
+    "opcion": "original",
+    "sha256": "b69de2b73940b490edc48a1728ddb922ca3cbb0f27e905159425258e8436f363"
+   },
+   {
+    "id": "interferencia",
+    "opcion": "original",
+    "sha256": "f18b6d0a6a49730fc0c14b27e5d1b8573830998e303950321a670a1eb78cce51"
+   },
+   {
+    "id": "presencia",
+    "opcion": "original",
+    "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d"
+   },
+   {
+    "id": "h0",
+    "opcion": "original",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   },
+   {
+    "id": "h1",
+    "opcion": "original",
+    "sha256": "9b49f828424f311da28aa06a5018ed707e0f5f093287b93e4fd56ccd2aec32e3"
+   },
+   {
+    "id": "h2",
+    "opcion": "original",
+    "sha256": "7d5fca3544b7c960efeb44e837620ad89251a8ce8968dc4ab8728d14e9ff192b"
+   },
+   {
+    "id": "h4",
+    "opcion": "original",
+    "sha256": "a6120cbba87a9c314ae9bf3b22f72a6910cc48fb2857bb6a9a4b18fa9301513a"
+   },
+   {
+    "id": "id_nahual",
+    "opcion": "original",
+    "sha256": "20d43f204c4bc226bbc1a252bf169b586f64b2903eae962272dda79d41fd75e0"
+   },
+   {
+    "id": "id_bruja",
+    "opcion": "original",
+    "sha256": "279eb3c0a890865d9c0eead36815be4eb8ba169b6f31926c7d262ce8ffbf1985"
+   },
+   {
+    "id": "id_chaneque",
+    "opcion": "original",
+    "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275"
+   },
+   {
+    "id": "id_yohualtepuztli",
+    "opcion": "original",
+    "sha256": "ea4ec79a54b91d72de0d14587c236d2fdce19ded6010483be168e8a12ae17ffd"
+   },
+   {
+    "id": "id_cihuateteo",
+    "opcion": "original",
+    "sha256": "1c7dba4c53272924949a9454bfba1c441d9d3a47255917ddff11d77dc6dad7d9"
+   },
+   {
+    "id": "id_tlahuelpuchi",
+    "opcion": "original",
+    "sha256": "ef993fff52de170c9a96493d55d78fe91b31fbe592efe775cb2d7c588b9b449d"
+   },
+   {
+    "id": "id_matlacihuatl",
+    "opcion": "original",
+    "sha256": "d50987b715675878ae43fc32f63ebbcacc90274ffa6192892f87d04a6a35b369"
+   },
+   {
+    "id": "id_planchada",
+    "opcion": "original",
+    "sha256": "c32b9a257333cdf907f804448298cb031b34c018d6b0e0e95602f70cf38212bb"
+   },
+   {
+    "id": "id_xtabay",
+    "opcion": "original",
+    "sha256": "dcbc171b511a45b4989f9541ebe522a8e81b02eafddf275dd255cc706b762f5f"
+   },
+   {
+    "id": "id_malaire",
+    "opcion": "b",
+    "sha256": "89369c937e9cb53c5d052a9830a7d1f3a641442433b4e4a70a2b0c35a5f00704"
+   },
+   {
+    "id": "id_guardian",
+    "opcion": "a",
+    "sha256": "eba2eb91812c6434a004a1c864a1239c65ac7107048f2e07db472f1cc5ab7056"
+   },
+   {
+    "id": "id_cadejo",
+    "opcion": "original",
+    "sha256": "0b477aa90372a1422d7d61938cd80f4318021b3a866b24f85dd7ef5e168abe84"
+   },
+   {
+    "id": "id_mulata",
+    "opcion": "a",
+    "sha256": "9fbaa25a86d6b4123347bd58401206d38b355ff8241a88eec15f6471d3cb1c0a"
+   },
+   {
+    "id": "id_uaychivo",
+    "opcion": "original",
+    "sha256": "48dd1d9f5aba3b8a6db5ccd65c9655d553400472acfa03ed6480bee31482291a"
+   },
+   {
+    "id": "es_demonio",
+    "opcion": "original",
+    "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5"
+   },
+   {
+    "id": "es_aparecido",
+    "opcion": "original",
+    "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152"
+   },
+   {
+    "id": "es_chaneque",
+    "opcion": "original",
+    "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a"
+   }
+  ]
+ },
+ {
+  "lote": "ajustes-estilo-03",
+  "elecciones": [
+   {
+    "id": "mano",
+    "opcion": "a",
+    "sha256": "19af9d74b1e0e4e1eeb1f8f37a3e68ec70f3d48962580298f32b6dc2d6b41f05",
+    "problemas": [
+     "Corte del dibujo"
+    ],
+    "ilustracion_aprobada": true
+   },
+   {
+    "id": "tablilla",
+    "opcion": "a",
+    "sha256": "b03a64876b90e6f71e68002544dda89d84c89c7d1d82200315e1231b7d391c6d",
+    "problemas": [
+     "Corte del dibujo",
+     "Composición"
+    ]
+   },
+   {
+    "id": "id_guardian",
+    "opcion": "b",
+    "sha256": "eba2eb91812c6434a004a1c864a1239c65ac7107048f2e07db472f1cc5ab7056",
+    "problemas": [
+     "Anatomía",
+     "Lectura del efecto"
+    ]
+   },
+   {
+    "id": "id_malaire",
+    "opcion": "b",
+    "sha256": "89369c937e9cb53c5d052a9830a7d1f3a641442433b4e4a70a2b0c35a5f00704",
+    "problemas": [
+     "Apoyo y contacto"
+    ]
+   },
+   {
+    "id": "id_mulata",
+    "opcion": "a",
+    "sha256": "3c0eb45dd3c49a115ad3cc818af3ba3def071711ebbf4a92fccd343bf2d8e62e",
+    "problemas": [
+     "Fondo simplificado",
+     "Lectura del efecto"
+    ]
+   },
+   {
+    "id": "radio",
+    "opcion": "a",
+    "sha256": "a93a572b82af9788bbb19ac869dfa5b5c64799bebfcc6d72fbf2d6d9d36f65e3",
+    "problemas": [
+     "Fondo simplificado",
+     "Identidad y anatomía"
+    ]
+   },
+   {
+    "id": "t0",
+    "opcion": "original",
+    "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a",
+    "problemas": [
+     "Fondo simplificado",
+     "Corte del dibujo"
+    ]
+   },
+   {
+    "id": "t1",
+    "opcion": "b",
+    "sha256": "5e974f3e63776affc055ee1074b2a43c31e3970deb6d66f8dac2c9e71c1bd354",
+    "problemas": [
+     "Dirección del haz",
+     "Fondo simplificado"
+    ],
+    "sin_propuesta": true
+   },
+   {
+    "id": "t2",
+    "opcion": "original",
+    "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317",
+    "problemas": [
+     "Fondo simplificado"
+    ]
+   },
+   {
+    "id": "t3",
+    "opcion": "a",
+    "sha256": "dd251b94a147f1ea9535313ce7c6ee5147e4c1444c5dd4e357d122e4da447d09",
+    "problemas": [
+     "Fondo simplificado",
+     "Corte del dibujo"
+    ]
+   },
+   {
+    "id": "t4",
+    "opcion": "original",
+    "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5",
+    "problemas": [
+     "Fondo simplificado"
+    ]
+   },
+   {
+    "id": "t6",
+    "opcion": "original",
+    "sha256": "cc2410d8f0362d80f2c6646092cb9c3ec677b6992c4d3e8130c9ffc2a8d8b781",
+    "problemas": [
+     "Fondo simplificado"
+    ]
+   },
+   {
+    "id": "escalofrio",
+    "opcion": "a",
+    "sha256": "778cf2d542ecf8c351af7c784726b64f1c7d9e32878ffccaa0f98e9cbeae93b2",
+    "problemas": [
+     "Corte del dibujo",
+     "Apoyo y contacto"
+    ]
+   },
+   {
+    "id": "h0",
+    "opcion": "a",
+    "sha256": "5ee355b11a0a6f62622908c3fdbfc9742b8d907feffe28f1428cf01a0cd161ec",
+    "problemas": [
+     "Pérdida de textura",
+     "Corte del dibujo"
+    ]
+   },
+   {
+    "id": "h2",
+    "opcion": "a",
+    "sha256": "61c2d72f6e457ff9bfe8941432ebc843254c51e91443c1cd588028a8427320f6",
+    "problemas": [
+     "Pérdida de textura",
+     "Corte del dibujo"
+    ]
+   },
+   {
+    "id": "id_bruja",
+    "opcion": "a",
+    "sha256": "25b7f595fa79a9662a8705a2910854d150bb7b5294a17fb83a342be47daeace9",
+    "problemas": [
+     "Apoyo y contacto",
+     "Anatomía"
+    ]
+   },
+   {
+    "id": "id_chaneque",
+    "opcion": "a",
+    "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
+    "problemas": [
+     "Pérdida de textura"
+    ]
+   },
+   {
+    "id": "id_yohualtepuztli",
+    "opcion": "a",
+    "sha256": "68facb0f8f327df71e6c1019236b43ae92d66939bc8cdeb0793c24ac9aa0ac59",
+    "problemas": [
+     "Corte del dibujo"
+    ]
+   },
+   {
+    "id": "id_tlahuelpuchi",
+    "opcion": "a",
+    "sha256": "7e2c22d2caba1654cd4fb3cc965f107ecc191a68353913a26c6f5855d18aafbd",
+    "problemas": [
+     "Pérdida de textura"
+    ]
+   },
+   {
+    "id": "id_xtabay",
+    "opcion": "a",
+    "sha256": "d1942e6e8c3d3b48a5b3718890cb65b12a30c5b64c78c557881ea4fd8dfaf8d1",
+    "problemas": [
+     "Identidad y anatomía",
+     "Pérdida de textura",
+     "Corte del dibujo"
+    ]
+   },
+   {
+    "id": "h1",
+    "opcion": "a",
+    "sha256": "a797009df98d48b860dd821dde807fd7f7231376e7adaa6e923421d735298623",
+    "problemas": [
+     "Pérdida de textura",
+     "Corte del dibujo",
+     "Escala y perspectiva",
+     "Color"
+    ]
+   }
+  ]
+ }
+]

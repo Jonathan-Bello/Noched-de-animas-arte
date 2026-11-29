@@ -263,7 +263,7 @@ def registrar(p):
     for e in sel["elecciones"]:
         clave = clave_carta(e)
         c = por_id.get(clave)
-        if (not c or c["id"] != e["id"] or (e["opcion"] == "ninguna" and not datos.get("guionistas"))
+        if (not c or c["id"] != e["id"] or (e["opcion"] == "ninguna" and not any(c.get(op) for op in "abcd"))
                 or not e.get("sha256") or huella_voto(c, e["opcion"]) != e["sha256"]):
             print(f"! {e['id']}: el voto corresponde a una imagen que ya cambió; se omite (vuelve a votar)")
             continue

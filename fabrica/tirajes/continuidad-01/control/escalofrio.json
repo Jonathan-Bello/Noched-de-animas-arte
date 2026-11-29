@@ -1,0 +1,92 @@
+{
+  "id": "escalofrio",
+  "nombre": "Escalofrío",
+  "familia": "Acciones del ánima",
+  "lectura_clave": "La mano helada a punto de tocar la nuca.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/a01@2x.webp",
+      "sha256": "6632969acc92390ea1c1358ec281ac86f1afb5a243677ed592823f4d0756fadb",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a04@2x.webp",
+      "sha256": "4b7852b85221ae2fc4dd8db6ffb0209a9849af7107921b99ae501122e4722ce9",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a05@2x.webp",
+      "sha256": "fdd786aeb58a8b07b4554210416c062eb66a74d0b91fe10b17faef1315ef681a",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/escalofrio-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Retira las pequeñas ondulaciones anaranjadas, parecidas a papel picado, del espacio entre la parte alta del pelo y el pilar central. Conserva cara, peinado, mano fantasmal y pliegues corregidos. Continúa los arcos y la tela al borde superior e inferior como escenario continuo, conservando el color guinda y el grano del papel.",
+      "adjuntadas": [
+        "web/miniaturas/a01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "df73233936b098dc88b9c6c155c6ad49ba07d29a125e70174989eedaa84c81d7",
+      "lectura_ciega": "Una mano translúcida se acerca al cuello de una mujer que no la ve.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se compararon ambos lienzos completos. La intervención usa el mismo encuadre y las zonas protegidas conservan sus píxeles.",
+        "textura_comparada": "Se ampliaron las juntas para revisar grano de papel, sombra y continuidad de las capas.",
+        "construccion": "La mano y el rostro mantienen sus contornos. La arquería y los pliegues continúan el lienzo fuera de la zona principal."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../generated_images/exec-20dfb1ce-276c-4fd6-9031-8b3bebf38701.png",
+          "sha256": "067a8dded41bd0ae0579b228e5341dfb868dd63968ba05d188a30162c8b579c8"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/continuidad-01/control/mascaras/escalofrio.png",
+          "sha256": "1ee71b8960ac3fcfd284658d96781a7ff7cc921d7d593bff03fdabed0ae17851"
+        }
+      }
+    }
+  }
+}

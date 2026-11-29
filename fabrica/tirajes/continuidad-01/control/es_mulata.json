@@ -1,0 +1,126 @@
+{
+  "id": "es_mulata",
+  "nombre": "El barco en la pared",
+  "familia": "Espantos",
+  "lectura_clave": "El barco que despega y las cartas que cambian de mano.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id20@2x.webp",
+      "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s20@2x.webp",
+      "sha256": "3b32a415c8f03881c3eb69c6468c2e237a5d7f12241ff2ff9d3bbcfc06422354",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/es_mulata-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Solo la Mulata, mujer con pañuelo rojo y aros en una celda detrás de un barco de carbón cuya proa sale del muro, con hueco del dibujo y agua en chorro hacia la izquierda. Toda la acción es un solo momento sobrenatural.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s20@2x.webp",
+        "web/miniaturas/id20@2x.webp"
+      ],
+      "imagen_sha256": "d2e25fdfc17223245ba935bbc661969d1ea53710604bf772c0b57700103c86fb",
+      "lectura_ciega": "Un barco sale de un muro y derrama agua frente a una mujer que está junto a él.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "El agua nace en la proa y llega al suelo debajo de la celda. Las dos capas se distinguen."
+      }
+    },
+    "b": {
+      "guion": "La Mulata con pañuelo y carbón en la mano, cuerpo de fantasma visible a través del agua. Un potente chorro surge del mural de un velero y barre un banquito y un cuenco hacia la izquierda. Pared de celda y ventana con barrotes; sin naipes.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s20@2x.webp",
+        "web/miniaturas/id20@2x.webp"
+      ],
+      "imagen_sha256": "6a99f5f4c5075ec311ab13297ab4efc9be2122e553bad348ffc3fba69dc78209",
+      "lectura_ciega": "Una mujer sostiene carbón al lado de un barco dibujado que expulsa agua; un banco y un cuenco son arrastrados.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "El chorro desemboca en la zona del banco y se prolonga detrás de la silueta traslúcida."
+      }
+    }
+  }
+}

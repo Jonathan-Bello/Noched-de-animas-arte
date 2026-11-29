@@ -1,0 +1,103 @@
+{
+  "id": "ev1",
+  "nombre": "Huellas de ceniza",
+  "familia": "Evidencias",
+  "lectura_clave": "Las pisadas que empiezan en mitad del cuarto.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/e02@2x.webp",
+      "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/ev1-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Tres huellas humanas en ceniza, proporcionales y con dirección consistente, avanzan por una franja de piso recién barrido. La última termina en el umbral. Composición centrada en el rastro, una vela lateral.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e02@2x.webp"
+      ],
+      "imagen_sha256": "8d6f72117116f6aaa53c2e00c9ae577da4b968553ea0fb075ed10a3071998325",
+      "lectura_ciega": "Un rastro humano en ceniza conecta el piso del pasillo con un umbral abierto.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "Las huellas reducen su tamaño hacia la salida y se apoyan sobre el mismo piso."
+      }
+    },
+    "b": {
+      "guion": "Una huella humana de ceniza definida se conserva en un semicírculo de polvo que dejó una escoba recargada a la pared. Huella y franja barrida como foco, espacio doméstico reconocible y sin personas.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e02@2x.webp"
+      ],
+      "imagen_sha256": "e87f050c9fa39315df9ed78172dd18f916cc050ffcf39472bb7cb841ec54ac25",
+      "lectura_ciega": "La ceniza barrida en semicírculo conserva una huella; la escoba sigue junto al rastro.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "La marca está en la ceniza y el arco de cerdas termina en el límite barrido."
+      }
+    }
+  }
+}

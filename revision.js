@@ -9,6 +9,45 @@ function huella(carta, opcion) {
   return carta[opcion]?.sha256;
 }
 
+async function mostrarAvance() {
+  const panel = el("avance-mazo");
+  if (!panel) return;
+  const respuesta = await fetch("web/revision/avance.json", {cache: "no-cache"});
+  if (!respuesta.ok) return;
+  const {total, conteos, problematicas, grupos, casos, rondaPendiente} = await respuesta.json();
+  const nombre = {fuertes:"Propuestas fuertes", sin_propuesta:"Sin propuesta fuerte", por_revisar:"Propuestas por revisar"};
+  el("avance-conteo").textContent = [
+    total + " cartas distintas",
+    conteos.aprobadas + " aprobadas",
+    conteos.arte + " con arte aprobado pendiente de montaje",
+    ...Object.keys(nombre).map(estado => conteos[estado] + " " + nombre[estado].toLowerCase()),
+  ].join(" · ");
+  const listas = Object.entries(grupos).map(([estado, lista]) => [nombre[estado], lista]);
+  if (rondaPendiente?.cartas.length) {
+    listas.unshift([rondaPendiente.cartas.length + " cartas por votar en " + rondaPendiente.lote, rondaPendiente.cartas]);
+  }
+  for (const [titulo, lista] of listas) {
+    const grupo = document.createElement("details");
+    const encabezado = document.createElement("summary");
+    encabezado.textContent = titulo;
+    const cartas = document.createElement("p");
+    cartas.textContent = lista.join(" · ") || "Ninguna";
+    grupo.append(encabezado, cartas);
+    el("avance-grupos").append(grupo);
+  }
+  for (const carta of problematicas.slice(0, 12)) {
+    const fila = document.createElement("li");
+    fila.textContent = carta.nombre + " — " + carta.conservaciones + " de " + carta.rondas + " rondas conservaron el original o descartaron las opciones";
+    el("avance-problemas").append(fila);
+  }
+  for (const [problema, cartas] of casos) {
+    const fila = document.createElement("li");
+    fila.textContent = problema + " (" + cartas.length + ") — " + cartas.join(", ");
+    el("avance-causas").append(fila);
+  }
+  panel.hidden = false;
+}
+
 async function iniciar() {
   let indice;
   try {
@@ -69,13 +108,19 @@ async function iniciar() {
       const c = porId.get(id);
       const {opcion, sha256} = voto;
       if (!c || c.id !== voto.id || nuevos.has(id) ||
-          !(disponibles(c).includes(opcion) || (guionistas && opcion === "ninguna"))) {
+          !(disponibles(c).includes(opcion) || opcion === "ninguna")) {
         throw Error("Una elección no corresponde a este lote.");
       }
       if (huella(c, opcion) !== sha256) continue;
       nuevos.set(id, opcion);
     }
     return nuevos;
+  }
+  function actualizarExportacion() {
+    const vacia = !votos.size && !notas.size;
+    el("descargar").disabled = vacia;
+    if (el("copiar-json")) el("copiar-json").disabled = vacia;
+    if (el("copia-manual")) el("copia-manual").hidden = true;
   }
   function guardar() {
     try {localStorage.setItem(clave, JSON.stringify(resultados()));}
@@ -189,10 +234,10 @@ async function iniciar() {
       const v = nota.value.trim();
       if (v) notas.set(claveCarta(c), nota.value); else notas.delete(claveCarta(c));
       guardar();
-      el("descargar").disabled = !votos.size && !notas.size;
+      actualizarExportacion();
     };
     const descartar = el("descartar");
-    descartar.hidden = !guionistas;
+    descartar.hidden = !opciones.some(op => op !== "original");
     descartar.disabled = true;
     descartar.setAttribute("aria-pressed", String(votos.get(claveCarta(c)) === "ninguna"));
     descartar.onclick = () => votar(c, "ninguna");
@@ -206,7 +251,7 @@ async function iniciar() {
     el("anterior").disabled = !posicion;
     el("siguiente").disabled = posicion === cartas.length - 1;
     el("pendiente").disabled = votos.size === cartas.length;
-    el("descargar").disabled = !votos.size && !notas.size;
+    actualizarExportacion();
   }
   el("aviso").textContent = pedido && elegido.lote !== pedido ? "Se abrió " + elegido.lote + " porque el lote solicitado no existe." : "";
   try {const prev = localStorage.getItem(clave); if (prev) votos = leer(JSON.parse(prev));}
@@ -225,6 +270,21 @@ async function iniciar() {
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 3000);
   };
+  if (el("copiar-json")) el("copiar-json").onclick = async () => {
+    const json = JSON.stringify(resultados(), null, 2);
+    try {
+      await navigator.clipboard.writeText(json);
+      el("copia-manual").hidden = true;
+      el("aviso").textContent = "JSON copiado. Pégalo en el chat.";
+    } catch {
+      const campo = el("json-para-copiar");
+      el("copia-manual").hidden = false;
+      campo.value = json;
+      campo.focus();
+      campo.setSelectionRange(0, json.length);
+      el("aviso").textContent = "Selecciona el texto para copiarlo manualmente.";
+    }
+  };
   el("importar").onchange = async e => {
     const file = e.target.files[0];
     if (!file) return;
@@ -240,3 +300,5 @@ async function iniciar() {
   mostrar();
 }
 iniciar().catch(e => {el("aviso").textContent = e.message;});
+
+mostrarAvance().catch(console.warn);

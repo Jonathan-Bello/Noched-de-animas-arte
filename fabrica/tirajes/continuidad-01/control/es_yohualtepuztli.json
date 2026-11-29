@@ -1,0 +1,126 @@
+{
+  "id": "es_yohualtepuztli",
+  "nombre": "Hacha nocturna",
+  "familia": "Espantos",
+  "lectura_clave": "El hachazo y el pecho abierto.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id08@2x.webp",
+      "sha256": "ea4ec79a54b91d72de0d14587c236d2fdce19ded6010483be168e8a12ae17ffd",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s08@2x.webp",
+      "sha256": "017bfebde501fa721e741906c0fd125e7cc0847e35feca4baf5b594f7dd23b9f",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/es_yohualtepuztli-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Un hombre descabezado de capa con grecas abre de un hachazo fantástico una tranca. La brecha diagonal deja ver su pecho hecho de luz roja. Sin sangre ni otra figura. El eje de la hoja y la rotura coinciden.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s08@2x.webp",
+        "web/miniaturas/id08@2x.webp"
+      ],
+      "imagen_sha256": "b115e5a5b5c33f31b09b5e5c5b937f095302a97fabbacea3fd63904b271e373e",
+      "lectura_ciega": "Un ánima sin cabeza golpea una puerta; una brasa en el pecho se ve sobre la tranca rota.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "Las manos sostienen el mango y el filo llega al centro de la rotura."
+      }
+    },
+    "b": {
+      "guion": "El descabezado de capa abre su pecho como puerta de brasa sobrenatural desde un camino de agaves. Su hacha sin tocar a nadie descansa sobre el hombro. El resplandor revela una onda de hojas que se aleja. Sin sangre ni personas.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s08@2x.webp",
+        "web/miniaturas/id08@2x.webp"
+      ],
+      "imagen_sha256": "dddf1c706064c591bff9e8a0a0bf0229a89d4cf652daa80a277e988832e0a2b5",
+      "lectura_ciega": "El hombre descabezado avanza entre agaves con un hacha al hombro. Del pecho sale un remolino de luz y hojas.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "Un solo foco sobrenatural nace del pecho. El hacha acompaña la postura sin confundirse con la silueta."
+      }
+    }
+  }
+}

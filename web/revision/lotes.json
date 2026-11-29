@@ -3,6 +3,11 @@
  "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
  "lotes": [
   {
+   "lote": "continuidad-01",
+   "titulo": "continuidad-01 · 33 cartas",
+   "ruta": "web/revision/continuidad-01/lote.json"
+  },
+  {
    "lote": "ajustes-estilo-03",
    "titulo": "ajustes-estilo-03 · 21 cartas",
    "ruta": "web/revision/ajustes-estilo-03/lote.json"
