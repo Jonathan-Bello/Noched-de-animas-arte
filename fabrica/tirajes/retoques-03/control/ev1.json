@@ -1,0 +1,102 @@
+{
+  "id": "ev1",
+  "nombre": "Huellas de ceniza",
+  "familia": "Evidencias",
+  "lectura_clave": "Las pisadas que empiezan en mitad del cuarto.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/revision/retoques-02/ev1-base.webp",
+      "sha256": "f89a22f284a9dd2d98517af473141ef72be94f6b04dbc1210708c0f4101525c4",
+      "funciones": [
+        "propuesta preferida (voto B)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e02@2x.webp",
+      "sha256": "789045ec5c51247ef427133f6ae91400e0bf116aa9e650df9723582b51ffdf99",
+      "funciones": [
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-03/hojas/ev1-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Noche de Ánimas, vertical 2:3 a sangre, sin texto, número, lámina ni marco. Papel recortado artesanal como Travesura, La Llorona y Espejo de mano: bordes por capas de papel mate, sombras cortas de contacto, tonos medios simples y grano fino visible en fondo y sujeto. Máximo contraste y detalle moderado para la acción, fondo secundario y continuo. Sin render, cuero o piedra fotográficos, volumen de producto, humo realista ni geometría vectorial lisa. Los adjuntos traen marcos sólo porque provienen del mazo, no los reproduzcas.\nEdición localizada solo en la ceniza dispersa del rastro. Mantén EXACTA la forma y posición de las tres pisadas oscuras alternadas, la luz UV violeta, las losetas, la arquitectura en sombra y el encuadre. Quita las acumulaciones ásperas y el detalle mineral fotográfico de la ceniza. Simplifícala como formas grandes de papel gris malva, con contorno irregular discreto y unas motitas de grano de papel, no cristalitos ni piedritas, y como ceniza delgada esparcida. Las huellas son zonas oscuras en negativo con ausencia de ceniza; ninguna huella desplazada.\nLa primera imagen es la base exacta de retoque. Las coordenadas del motivo quedan iguales.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "527edd688d8b2afd7428c9f6efc2b2145b81f88c50c0935b8100a6fc43f021cc",
+      "lectura_ciega": "Unas pisadas alternadas se ven limpias en negativo sobre ceniza violeta.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se suavizó la ceniza dispersa. Se juzgó en pequeño y ampliado.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se suavizó la ceniza dispersa. Se juzgó en pequeño y ampliado.",
+        "textura_comparada": "Se redujo el grano grueso de la ceniza conservando textura fina.",
+        "construccion": "Las pisadas repiten la forma y el recorrido de la versión escogida."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Corredor de planta baja",
+        "evidencia": "Base B de Retoques 02. Luz exterior al encuadre.",
+        "encuadre": "Se suavizó la ceniza dispersa. Se juzgó en pequeño y ampliado.",
+        "anclas": "Loseta y zócalo.",
+        "paleta_y_luz": "Piso guinda con derrame violeta.",
+        "profundidad": "El rastro empieza al frente y pierde contraste al fondo.",
+        "revision": "El corredor ocupa un plano secundario frente al indicio."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../generated_images/exec-6bdc6a75-8631-434b-91b2-58eef28f5eb9.png",
+          "sha256": "869e40fca2df5e14f4b452587221290ffb3c4d04ddd7e6b8da36d5770beaa6f7"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-03/control/mascaras/ev1.png",
+          "sha256": "246cb58a3a9d046be7389f4f85bb4aeb8287376f488b2f9643a8ddd3af2c8fd7"
+        }
+      }
+    }
+  }
+}
