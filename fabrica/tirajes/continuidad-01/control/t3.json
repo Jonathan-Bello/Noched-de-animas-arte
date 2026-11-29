@@ -1,0 +1,86 @@
+{
+  "id": "t3",
+  "nombre": "Cámara de movimiento",
+  "familia": "Herramientas",
+  "lectura_clave": "La cámara física, en el plano, apuntando al mueble que se mueve.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/i04@2x.webp",
+      "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c",
+      "funciones": [
+        "modelo del aparato",
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/revision/comparativa-01/t3-a.webp",
+      "sha256": "f1a7fb716c2db2f3b58d14d0cccf04cfd58fe454ee9aa71b02b251bb55c46d25",
+      "funciones": [
+        "propuesta preferida (voto A)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/t3-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Conserva EXACTAMENTE la cámara oscura en su trípode a la derecha, vista posterior y de costado, orientada hacia el asiento a izquierda. Conserva la silla inclinada y los cuadros. Dale profundidad a un cuarto de casona: extiende la bóveda de madera hasta el borde superior, un armario oscuro en segundo plano y piso de barro que continúe hasta el borde inferior. Moteado fino de papel en los nuevos planos. Mantén aparato y silla intactos.",
+      "adjuntadas": [
+        "web/miniaturas/i04@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "8f16dd4671e0acb306f1292f8429c627d7183b7ca604b64ba00510fcb9065f08",
+      "lectura_ciega": "Una cámara con trípode se orienta a una silla desplazada en una habitación.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se compararon ambos lienzos completos. La intervención usa el mismo encuadre y las zonas protegidas conservan sus píxeles.",
+        "textura_comparada": "Se ampliaron las juntas para revisar grano de papel, sombra y continuidad de las capas.",
+        "construccion": "Los tres apoyos del trípode llegan al piso. El cuerpo de la cámara y la silla conservan su silueta; vigas, gabinete y suelo aclaran la profundidad."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../generated_images/exec-c5e73774-8469-4081-8842-ad731d0d5734.png",
+          "sha256": "6693be4179065fb533af85108fffb8412d5837e78c448daf276858f59dd1506e"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/continuidad-01/control/mascaras/t3.png",
+          "sha256": "35ca91adb80e347e91953dc1779073946513565cc2e1831c99987971a3494927"
+        }
+      }
+    }
+  }
+}

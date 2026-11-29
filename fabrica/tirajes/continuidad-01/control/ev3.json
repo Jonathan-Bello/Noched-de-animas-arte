@@ -1,0 +1,96 @@
+{
+  "id": "ev3",
+  "nombre": "Objetos movidos",
+  "familia": "Evidencias",
+  "lectura_clave": "La distancia entre el objeto y donde estaba.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/continuidad-01/hojas/ev3-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Una sencilla silla de comedor de madera está ladeada y desplazada a la derecha de las cuatro pequeñas hendiduras cuadradas que dejaron sus patas en el polvo del tapete. Las cuatro hendiduras de silueta de tacos de madera rectangulares, una sola forma cuadrada sin dedos ni otras formas por cada marca, se alinean como las esquinas de un rectángulo a la izquierda de la silla, agrupadas aparte y bien separadas del mueble. Ninguna huella animal o humana, ni formas de patas de animales. Añade un arco, un candelero y mantillo decorativo de papel recortado. Sin personas, letras o marcos; lienzo 2:3 completo.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "7daf6c947ae35b835fe1fa2378ec89e2ae915e79b1d6e91527bb6cebd0856857",
+      "lectura_ciega": "Una silla se desplazó y dejó cuatro marcas angulares de sus patas en el tapete.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "Las cuatro marcas del mismo tipo quedan agrupadas a la izquierda. Las cuatro patas sostienen el mueble a la derecha."
+      }
+    },
+    "b": {
+      "guion": "Una mesa puesta para cenar con bordado recortado. Un plato grande invertido y su cuchara al otro extremo interrumpen claramente una disposición simétrica. Los demás platos siguen alineados. Nada flotando.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "8884c9c67e5473ddcff4c7e75daae89e505ac8937d1e27e500352de7019f7775",
+      "lectura_ciega": "En una mesa puesta, un plato aparece invertido y su cuchara se separa del resto.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena continúa en los cuatro bordes, con formas del entorno y sin franjas de montaje.",
+        "textura_comparada": "Se ve moteado de papel y sombra de contacto al ampliar y se conserva la lectura en pequeño.",
+        "construccion": "La vajilla de ambas hileras queda alineada y el plato invertido rompe ese patrón en primer plano."
+      }
+    }
+  }
+}
