@@ -19,7 +19,7 @@ from datetime import date
 
 from comun import R, Fabrica
 
-ZONA = "Vertical 2:3 a sangre completa. Sujeto principal fuera del 12 % superior (título) y del 12 % inferior (leyenda); nada importante a menos del 5 % de los bordes laterales."
+ZONA = "Ilustración vertical 2:3 completa, de borde a borde. Centrar la acción y continuar naturalmente el escenario hasta los cuatro bordes, con menor contraste en el área que cubrirá el montaje independiente del título y la leyenda."
 def commit():
     try:
         return subprocess.check_output(["git", "-C", str(R), "rev-parse", "--short", "HEAD"], text=True, stderr=subprocess.DEVNULL).strip()

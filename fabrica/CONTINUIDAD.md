@@ -17,7 +17,7 @@ Distinguir la antigüedad de la casona, las pertenencias de sus habitantes y el 
 | Modelo | Qué trasladar a la ficha |
 |---|---|
 | [Termómetro](../web/miniaturas/i01@2x.webp) | Cuerpo de campo con empuñadura ancha, pantalla y botones físicos. Lectura bajo cero. Reservar el visor para componer allí la cifra exacta cuando se requiera. |
-| [Lámpara UV](../web/miniaturas/i02@2x.webp) | Linterna de mano cilíndrica, lente frontal y botón. Puede estar tirada; orientar el haz desde el lente hasta la evidencia. |
+| [Lámpara UV](../web/miniaturas/i02@2x.webp) | Linterna de mano cilíndrica, lente frontal y botón. Puede estar tirada. Trazar en una copia el eje del cuerpo hasta el centro del lente frontal y prolongarlo por el centro del haz hacia las pisadas. El haz sale de la abertura, en la misma dirección del eje. Las pisadas continúan hacia el espacio oscuro de la escena. |
 | [Grabadora](../web/miniaturas/i03@2x.webp) | Casete visible y teclas físicas como referencia tecnológica del equipo. |
 | [Cámara](../web/miniaturas/i04@2x.webp) | Mostrar cuerpo físico sobre soporte, orientado hacia el mueble que se mueve. Deben leerse equipo y suceso aun tapando el título. |
 | [EMF](../web/miniaturas/i05@2x.webp) | Carcasa con canto, hilera de cinco luces de verde a rojo, escala y rejilla. Representar su reacción y la de las lámparas de los cuartos vecinos. |
