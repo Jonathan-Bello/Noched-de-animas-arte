@@ -1,0 +1,92 @@
+{
+  "id": "id_mulata",
+  "nombre": "La Mulata de Córdoba",
+  "familia": "Identidades de las ánimas",
+  "lectura_clave": "La mano que dibuja el barco.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id20@2x.webp",
+      "sha256": "f0ffd04700008e2b0725ca2b212f8bbd1588d289bd576aaeb2214fd4d3199947",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id03@2x.webp",
+      "sha256": "1355970ac6ba4cfed806128b9d85bc4f74c5f544056e5e18d76bf4e9d5cf575e",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id04@2x.webp",
+      "sha256": "a2ea092e6f79adb9989af997a6872119dac6d70be3db02fb043aaafe05b45021",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-02/hojas/id_mulata-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración de Noche de Ánimas, proporción vertical 2:3. Papeles recortados de bordes suavemente irregulares, planos de color mate con tonos medios, sombras cortas entre capas y grano fino de impresión. Igualar a Travesura, La Llorona y Espejo de mano; sin texturas fotográficas, 3D, brillos fuertes, realismo ni ilustración de catálogo. Ilustración de borde a borde. Motivo al centro y contraste secundario en fondo. Las referencias de estilo nunca aportan marco, texto, composición ni iconos.\nNueva ilustración de la identidad La Mulata de Córdoba: solo su ánima, pañuelo y aro, en el centro de la carta. Desde un perfil de tres cuartos y con un gesto tranquilo, su mano traslúcida dibuja con carbón una sencilla proa sobre la pared de su celda. En el vestido se distinguen SÓLO tres capas grandes de papel recortado malva semitransparente que se curvan como oleaje plano. La cara se construye en pocos planos mate, con dos tonos medios, sin realismo, ni tela compleja, ni piedra realista. Barrotes discretos y pared plana en penumbra azul petróleo y morado, con grano fino. Luz localizada a la mano y al rostro, dibujo del barco pequeño. La aparición se lee primero. Sin marco ni letras.\n",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/id03@2x.webp"
+      ],
+      "imagen_sha256": "73235206286de99bf02a89059db66d6c473d21259ed18cb1f067f962fe6e42b5",
+      "lectura_ciega": "Una aparición en una celda dibuja un velero sobre el muro.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Propuesta de identidad según la leyenda. La aparición y el gesto ocupan el centro.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Propuesta de identidad según la leyenda. La aparición y el gesto ocupan el centro.",
+        "textura_comparada": "Piedra mate de formas amplias y varias capas de tela traslúcida.",
+        "construccion": "El carbón toca el muro. Los pliegues inferiores sugieren olas y revelan la pared."
+      },
+      "fondo": {
+        "tipo": "evocacion",
+        "espacio": "Prisión evocada por la leyenda",
+        "evidencia": "Leyenda de la Mulata de Córdoba y su barco dibujado para salir de prisión, recogida en el proyecto. Propuesta de identidad según la leyenda. La aparición y el gesto ocupan el centro.",
+        "encuadre": "Plano medio corto, personaje de tres cuartos junto al muro.",
+        "anclas": "Piedra de celda y sombra de barrotes en un lateral.",
+        "paleta_y_luz": "Petróleo y violeta en piedra, malva y crema espectral en la figura, acento coral discreto.",
+        "profundidad": "Figura protagonista al frente, mano y dibujo sobre la pared en plano medio y celda en penumbra.",
+        "revision": "Los barrotes y el muro sitúan la celda en penumbra."
+      }
+    }
+  }
+}

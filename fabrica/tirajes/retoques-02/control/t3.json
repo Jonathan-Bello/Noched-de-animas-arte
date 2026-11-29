@@ -1,0 +1,85 @@
+{
+  "id": "t3",
+  "nombre": "Cámara de movimiento",
+  "familia": "Herramientas",
+  "lectura_clave": "La cámara física, en el plano, apuntando al mueble que se mueve.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/i04@2x.webp",
+      "sha256": "aeb9980b57c01405c351e40341d6cc4743dd04e56420a2e53e6d59b87a9bb71c",
+      "funciones": [
+        "modelo del aparato",
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/revision/comparativa-01/t3-a.webp",
+      "sha256": "f1a7fb716c2db2f3b58d14d0cccf04cfd58fe454ee9aa71b02b251bb55c46d25",
+      "funciones": [
+        "propuesta preferida (voto A)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-02/hojas/t3-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración de Noche de Ánimas, proporción vertical 2:3. Papeles recortados de bordes suavemente irregulares, planos de color mate con tonos medios, sombras cortas entre capas y grano fino de impresión. Igualar a Travesura, La Llorona y Espejo de mano; sin texturas fotográficas, 3D, brillos fuertes, realismo ni ilustración de catálogo. Ilustración de borde a borde. Motivo al centro y contraste secundario en fondo. Las referencias de estilo nunca aportan marco, texto, composición ni iconos.\nUsa la primera referencia de composición como original a retocar. Conserva exactamente la colocación de la cámara verde con luz roja a la izquierda, la mecedora inclinada a la derecha, la ventana derecha y el patrón de luz sobre las losetas. Cambia solamente los arcos del fondo por un muro recto de habitación, en guinda oscuro con dos pequeños retratos inclinados; sin juguetes ni adorno nuevo. Acabado fiel de papel recortado mate de las otras cartas, ilustración vertical de borde a borde, sin copiar marco, título ni leyenda.\nLa primera imagen es el objetivo de edición. Las demás son referencias de estilo. Respeta sus coordenadas y la proporción del objetivo.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "fd09834a6836e3149c717a5cf37b7a58a785c81655d959e2200dffa4a3003e26",
+      "lectura_ciega": "Una cámara en trípode apunta a una mecedora que se mueve en un cuarto.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Propuesta comparativa basada en la composición de la carta montada. Se conserva la distribución general, con lienzo completo.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Propuesta comparativa basada en la composición de la carta montada. Se conserva la distribución general, con lienzo completo.",
+        "textura_comparada": "Bloques de papel mate de contraste controlado.",
+        "construccion": "El lente queda hacia el interior de la habitación, el trípode en primer plano y la silla hacia la ventana."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "A06",
+        "evidencia": "Recámara de niños A06, ventana al este y puerta a la galería alta. Propuesta comparativa basada en la composición de la carta montada. Se conserva la distribución general, con lienzo completo.",
+        "encuadre": "A ras del trípode, cámara en el medio apuntando hacia la derecha.",
+        "anclas": "Ventana este y pared doméstica con cuadros inclinados.",
+        "paleta_y_luz": "Guinda apagado y nogal oscuro, luz ámbar lateral coherente con ventana; cuerpo petróleo.",
+        "profundidad": "Equipo con su apoyo al frente, mecedora en plano medio derecho y muro al fondo.",
+        "revision": "Se reconoce el cuarto por la ventana, la pared y los retratos inclinados."
+      }
+    }
+  }
+}
