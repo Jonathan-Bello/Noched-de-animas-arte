@@ -4,6 +4,7 @@
   "type": "module",
   "description": "Sitio público del archivo de arte de Noche de Ánimas (Astro + Tailwind).",
   "scripts": {
+    "avance": "node scripts/avance-revision.mjs",
     "preparar": "node scripts/preparar.mjs",
     "dev": "npm run preparar && astro dev",
     "build": "npm run preparar && astro build",

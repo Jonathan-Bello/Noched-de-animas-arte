@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 
 export function generarAvanceRevision(repo, destino) {
   const leer = (ruta) => JSON.parse(readFileSync(join(repo, ruta), "utf8"));
@@ -71,4 +72,10 @@ export function generarAvanceRevision(repo, destino) {
   const grupos = Object.fromEntries(["fuertes", "sin_propuesta", "por_revisar"].map(estado => [estado, cartas.filter(c => estados[c.id].estado === estado).map(c => c.nombre)]));
   const rondaPendiente = {lote: rondaActual, cartas: cartas.filter(c => pendientes.has(c.id)).map(c => c.nombre)};
   writeFileSync(destino, JSON.stringify({total:cartas.length,conteos,problematicas,estados,grupos,rondaPendiente,casos:[...casos].sort((a,b)=>b[1].length-a[1].length)}) + "\n");
+}
+
+const script = fileURLToPath(import.meta.url);
+if (process.argv[1] && resolve(process.argv[1]) === script) {
+  const repo = resolve(dirname(script), "../..");
+  generarAvanceRevision(repo, join(repo, "web/revision/avance.json"));
 }
