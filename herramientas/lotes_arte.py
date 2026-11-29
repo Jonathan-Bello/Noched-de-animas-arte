@@ -100,6 +100,7 @@ def agregar(p):
         referencia = base.get(opcion)
         if not referencia or not referencia.get("archivo"):
             sys.exit(f"{p.id}: no existe la ilustración {p.comparar}")
+        referencia = {**referencia, "etiqueta": f"{anterior} ({opcion.upper()})"}
     mal = errores(p.lote, p.id, nuevas)
     if mal:
         sys.exit(f"{p.id}: control incompleto\n- " + "\n- ".join(mal))

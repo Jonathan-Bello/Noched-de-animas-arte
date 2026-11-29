@@ -1,0 +1,76 @@
+{
+  "id": "escalofrio",
+  "nombre": "Escalofrío",
+  "familia": "Acciones del ánima",
+  "lectura_clave": "La mano helada a punto de tocar la nuca.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/a01@2x.webp",
+      "sha256": "6632969acc92390ea1c1358ec281ac86f1afb5a243677ed592823f4d0756fadb",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a04@2x.webp",
+      "sha256": "4b7852b85221ae2fc4dd8db6ffb0209a9849af7107921b99ae501122e4722ce9",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a05@2x.webp",
+      "sha256": "fdd786aeb58a8b07b4554210416c062eb66a74d0b91fe10b17faef1315ef681a",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/ajustes-estilo-03/hojas/escalofrio-58x88.webp",
+  "variantes": {
+    "a": {
+      "guion": "La cuarta imagen es la carta original. Edita su ilustración interior quitando el marco, título y leyenda, preservando encuadre desde atrás de la mujer, trenza y flor, tela guinda, arcos oscuros y mano fría a punto de tocarla. Ajuste local: el primer pliegue alto de la espalda debajo del cuello debe continuar como una franja de tela guinda limpia y coherente, sin fragmentos de adorno atravesados. Conserva el ribete calado del cuello y la luz del original. Quinta imagen acabado de familia.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/a01@2x.webp"
+      ],
+      "imagen_sha256": "067a8dded41bd0ae0579b228e5341dfb868dd63968ba05d188a30162c8b579c8",
+      "lectura_ciega": "Una mano fría se acerca a la nuca de la investigadora. El cuello calado queda separado de los pliegues.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se recompuso la tela del primer pliegue, conservando flor y adorno del cuello.",
+      "qa": true
+    }
+  }
+}
