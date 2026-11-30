@@ -152,6 +152,74 @@
       ],
       "evidencia": "«Queda aprobada», voto explícito del autor en Retoques 05.",
       "sustituye": "lampara-uv-ilustracion-retoques-04"
+    },
+    {
+      "id": "susurros-ilustracion-cierre-01",
+      "fecha": "2026-11-29",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "objetos": [
+        {
+          "id": "ev2",
+          "archivo": "web/revision/cierre-01/ev2-a.webp",
+          "sha256": "b036a1b7fd1633e85a12fbbd7777d09489a190f27586f767eb895e3ee9f0f24a"
+        }
+      ],
+      "evidencia": "«Mil veces mejor se queda», opción A de Cierre 01."
+    },
+    {
+      "id": "testigos-frentes-montaje-01",
+      "fecha": "2026-11-29",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "objetos": [
+        {
+          "id": "rol_vigia",
+          "archivo": "web/revision/montaje-01/rol_vigia-a.webp",
+          "sha256": "63645dde67ec1c6b7f0b99817be08f1ef8165ef6d9cbe5f050b5d85258f4afc8"
+        },
+        {
+          "id": "rol_improvisador",
+          "archivo": "web/revision/montaje-01/rol_improvisador-a.webp",
+          "sha256": "4eb3ae45e348188054bc26fdad963f6c9a1a5bb5b6107fefef2817f36146f188"
+        },
+        {
+          "id": "rol_tecnico",
+          "archivo": "web/revision/montaje-01/rol_tecnico-a.webp",
+          "sha256": "b8a89469b1a4fefa169f830f0093348c28d0bc065476055eb659fbfa48d90cbc"
+        },
+        {
+          "id": "rol_detective",
+          "archivo": "web/revision/montaje-01/rol_detective-a.webp",
+          "sha256": "87adf031d2d1e0678739704baa6c9be97f2152a7ea4d3fe2943cc66f00161c0d"
+        },
+        {
+          "id": "rol_curandero",
+          "archivo": "web/revision/montaje-01/rol_curandero-a.webp",
+          "sha256": "5a1f389bb86a3f665699b620065eb7fe694b39b6b69e88f51571f31ec298a1e8"
+        },
+        {
+          "id": "rol_devota",
+          "archivo": "web/revision/montaje-01/rol_devota-a.webp",
+          "sha256": "bfefbe59ab6408939e1a84cd2a5a03c0313bf04bca23d0081fb753785ddb1924"
+        },
+        {
+          "id": "rol_sensitivo",
+          "archivo": "web/revision/montaje-01/rol_sensitivo-a.webp",
+          "sha256": "7aeca65c7d7c6d1c95b75ff9270bb63b8f8ba9eb5c460f7ce549c38e11fddf31"
+        },
+        {
+          "id": "rol_manifestar",
+          "archivo": "web/mesa/cartas/rol_manifestar.webp",
+          "sha256": "e1986f19717568512766998e84333988cf0309ec479a7776fcf68aa940042b27"
+        },
+        {
+          "id": "rol_guardaespaldas",
+          "archivo": "web/revision/montaje-01/rol_guardaespaldas-a.webp",
+          "sha256": "330fef976b197036196315b9f8db11630ddabac9b4b0492d3fe06f1f3f5c093b"
+        }
+      ],
+      "evidencia": "«Todas las cartas de roles están aprobadas». Manifestar conserva el original elegido. Guardaespaldas A se registra por el comentario «Aprobado» sin selección marcada, aplicado al único montaje nuevo."
     }
   ]
 }

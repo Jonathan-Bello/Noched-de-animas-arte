@@ -5,6 +5,9 @@ import { fileURLToPath } from "node:url";
 export function generarAvanceRevision(repo, destino) {
   const leer = (ruta) => JSON.parse(readFileSync(join(repo, ruta), "utf8"));
   const catalogo = leer("fabrica/catalogo_juego.json").cartas;
+  const frentesAprobados = new Set(leer("catalogo/aprobaciones.json").registros
+    .filter(registro => registro.estado === "aprobado" && registro.alcance === "carta terminada")
+    .flatMap(registro => (registro.objetos ?? []).map(objeto => objeto.id)));
   const indice = leer("web/revision/lotes.json").lotes;
   const registrados = leer("fabrica/seleccion-visual.json").cartas;
   const entregas = leer("fabrica/tirajes/revision-editorial.json");
@@ -49,8 +52,8 @@ export function generarAvanceRevision(repo, destino) {
     .filter(c => "abcd".split("").some(op => c[op]?.archivo) && !votos.get(c.id)?.has(rondaActual))
     .map(c => c.id));
   for (const carta of cartas) {
-    if (carta.estado_arte === "aprobado") conteos.aprobadas++;
-    if (carta.estado_arte === "aprobado_sin_marco") conteos.arte++;
+    if (carta.estado_arte === "aprobado" || frentesAprobados.has(carta.id)) conteos.aprobadas++;
+    else if (carta.estado_arte === "aprobado_sin_marco") conteos.arte++;
     const historial = [...(votos.get(carta.id) ?? [])];
     const [ultimaRonda, ultima] = historial.at(-1) ?? [];
     const propuestasSinAceptar = historial.filter(([, v]) => v.opcion === "original" || v.opcion === "ninguna" || v.sin_propuesta).length;
