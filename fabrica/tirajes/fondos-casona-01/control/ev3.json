@@ -1,0 +1,116 @@
+{
+  "id": "ev3",
+  "nombre": "Objetos movidos",
+  "familia": "Evidencias",
+  "lectura_clave": "La distancia entre el objeto y donde estaba.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/ev3-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Sin personas ni fantasmas visibles. Evidencia Objetos movidos: una silla colonial de madera volcada o caída de lado con cuatro patas rectas, enteras, paralelas en su construcción y bien unidas al asiento: una caída de mueble rígido, no madera doblada. Mostrar cámara compacta de investigación sobre trípode pequeño, discreta pero legible y apuntada hacia la silla. Comedor B08 de la casona: mesa larga y trinchero al fondo, una puerta real de madera entreabierta con hoja, goznes y jamba hacia corredor por vano D09, no otro arco ni pasillo. Vigas completas, paralelas y alineadas a un solo sistema de perspectiva, asientan sobre el muro. Mancha cálida tenue que cae desde la puerta, coherente con sombras y juntas del piso. El picado prohibido incluso en vigas y debajo de la silla. A: punto de vista a la altura del piso, enfocando la silla caída en primer término y su sombra, la cámara visible en lateral izquierdo, se ve la parte baja de la mesa y la puerta abierta atrás a la derecha. El original adjunto Objetos movidos define silla, Bajo cero define lectura de Evidencias y los otros adjuntos son anclas de papel. Ni mantel calado ni ornamentos de papel. Cuatro patas rectas claramente conectadas al mismo asiento; un solo picaporte por hoja de puerta. Reducir mucho estímulos de fondo.",
+      "adjuntadas": [
+        "web/miniaturas/e01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "a3767d1a56631692e93bb00af7ed76e129a1becf774421c1ef51ea368f38e971",
+      "lectura_ciega": "La silla caída ocupa el primer plano con la cámara a un lado. Vigas y sombra respetan la perspectiva.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Trinchero, mesa y puerta de madera D09. La silla caída ocupa el primer plano con la cámara a un lado. Vigas y sombra respetan la perspectiva.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "La silla caída ocupa el primer plano con la cámara a un lado. Vigas y sombra respetan la perspectiva."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B08",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Comedor · desde el piso",
+        "anclas": "Trinchero, mesa y puerta de madera D09.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "La silla caída ocupa el primer plano con la cámara a un lado. Vigas y sombra respetan la perspectiva.",
+        "revision": "Trinchero, mesa y puerta de madera D09."
+      }
+    },
+    "b": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Sin personas ni fantasmas visibles. Evidencia Objetos movidos: una silla colonial de madera volcada o caída de lado con cuatro patas rectas, enteras, paralelas en su construcción y bien unidas al asiento: una caída de mueble rígido, no madera doblada. Mostrar cámara compacta de investigación sobre trípode pequeño, discreta pero legible y apuntada hacia la silla. Comedor B08 de la casona: mesa larga y trinchero al fondo, una puerta real de madera entreabierta con hoja, goznes y jamba hacia corredor por vano D09, no otro arco ni pasillo. Vigas completas, paralelas y alineadas a un solo sistema de perspectiva, asientan sobre el muro. Mancha cálida tenue que cae desde la puerta, coherente con sombras y juntas del piso. El picado prohibido incluso en vigas y debajo de la silla. B: vista oblicua elevada desde el lado de la mesa. Cuatro marcas de polvo rectas indican la posición anterior de la silla, ahora ladeada con patas rígidas y un pie de contacto visible. Cámara en trípode a un costado, trinchero y umbral en segundo plano. Una sola penumbra cálida sin neón. El original adjunto Objetos movidos define silla, Bajo cero define lectura de Evidencias y los otros adjuntos son anclas de papel. Ni mantel calado ni ornamentos de papel. Cuatro patas rectas claramente conectadas al mismo asiento; un solo picaporte por hoja de puerta. Reducir mucho estímulos de fondo.",
+      "adjuntadas": [
+        "web/miniaturas/e01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "cccc600c8d19a8797f4c3e32be1f220a7c43b6092837ecb33a398ad2d1d170ad",
+      "lectura_ciega": "Se distinguen la silla desplazada, las marcas en el suelo y la cámara orientada hacia la silla.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Trinchero, mesa y puerta de madera D09. Se distinguen la silla desplazada, las marcas en el suelo y la cámara orientada hacia la silla.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "Se distinguen la silla desplazada, las marcas en el suelo y la cámara orientada hacia la silla."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B08",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Comedor · desde la mesa",
+        "anclas": "Trinchero, mesa y puerta de madera D09.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "Se distinguen la silla desplazada, las marcas en el suelo y la cámara orientada hacia la silla.",
+        "revision": "Trinchero, mesa y puerta de madera D09."
+      }
+    }
+  }
+}

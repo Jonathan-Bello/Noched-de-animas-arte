@@ -1,0 +1,91 @@
+{
+  "id": "id_malaire",
+  "nombre": "El Mal Aire",
+  "familia": "Identidades de las ánimas",
+  "lectura_clave": "El viento que marchita.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id15@2x.webp",
+      "sha256": "4bc10eba6937585e069393eb4077ce2863da6b43292c85d3dc199fbe8af0b900",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id03@2x.webp",
+      "sha256": "1355970ac6ba4cfed806128b9d85bc4f74c5f544056e5e18d76bf4e9d5cf575e",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id04@2x.webp",
+      "sha256": "a2ea092e6f79adb9989af997a6872119dac6d70be3db02fb043aaafe05b45021",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/id_malaire-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Solo la entidad sin acompañantes. El Mal Aire adopta la forma de una sola corriente verde de rostro apenas insinuado, estilizado, viento sobrenatural de la leyenda. La escena ocurre en una cripta de la leyenda, sin ventanas exteriores, luna, patio ni jardín. Interior bajo de piedra oscura, dos nichos funerarios rectangulares empotrados y una losa de tumba usada como segunda señal del lugar. Entre el viento y el observador hay una MESA de madera rústica real, independiente, con dos patas claramente visibles. Encima tres velas sobre platos de barro y una flor marchita. La primera vela se queda encendida tenue, la segunda inclinada por el viento y la tercera apagada. Las paredes son simples y el rostro de viento, la mesa y el sentido de la corriente se leen en pequeño. Grano papel mate, verdes apagados, piedra verdinegra, un punto ámbar sin neón. Continuidad vertical por los cuatro bordes.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "f011a735c28a26b84ce67d3f281bfe965cc521f90ad1b95936e426d0fb70bd94",
+      "lectura_ciega": "Una corriente verde reacciona con las velas. La losa y los nichos se distinguen al fondo.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Nichos funerarios y losa de piedra; mesa de madera independiente.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel continuo en los cuatro bordes.",
+        "textura_comparada": "Grano mate y cantos superpuestos cotejados con la familia.",
+        "construccion": "Una corriente verde reacciona con las velas. La losa y los nichos se distinguen al fondo."
+      },
+      "fondo": {
+        "tipo": "evocacion",
+        "espacio": "Cripta de la leyenda de El Mal Aire",
+        "evidencia": "Lugar narrativo del personaje según las notas del corredor.",
+        "encuadre": "Cripta · mesa y nichos",
+        "anclas": "Nichos funerarios y losa de piedra; mesa de madera independiente.",
+        "paleta_y_luz": "Paleta de identidad, con foco contenido sobre el motivo principal.",
+        "profundidad": "Una corriente verde reacciona con las velas. La losa y los nichos se distinguen al fondo.",
+        "revision": "Nichos funerarios y losa de piedra; mesa de madera independiente."
+      }
+    }
+  }
+}

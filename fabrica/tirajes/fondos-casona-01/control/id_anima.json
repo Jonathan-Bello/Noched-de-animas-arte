@@ -1,0 +1,121 @@
+{
+  "id": "id_anima",
+  "nombre": "Ánima en pena",
+  "familia": "Identidades de las ánimas",
+  "lectura_clave": "La vela apagada entre las manos.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id04@2x.webp",
+      "sha256": "a2ea092e6f79adb9989af997a6872119dac6d70be3db02fb043aaafe05b45021",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id05@2x.webp",
+      "sha256": "c0250ada38aba59b4d83d4be0b52897e7c6706607f5c90ffca89dec354c569a4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/id_anima-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración original vertical 2:3 a sangre de Noche de Ánimas. Toma el acabado de las cartas adjuntas Travesura, La Llorona y Espejo de mano: papel de color recortado en capas, cantos, grano fino mate, sombras cortas, formas estilizadas no realistas, detalle medio, áreas quietas, lectura clara a 58 mm de ancho. Ilustración continua hasta los cuatro bordes sin marco, título, franjas, letras ni papel picado. Solo se ve el ánima, sin personas de fondo. Mantén al personaje de la primera referencia: mujer de rebozo magenta oscuro con bordado integrado, piel pálida y triste, sosteniendo entre ambas manos una vela visiblemente apagada con un hilo de humo frío. La silueta debe tener cintura, cadera y continuación corporal a escala humana; no parecer un torso suelto sobre el piso. Opción A: cuerpo entero flotando muy bajo sobre el suelo de la capilla B03. Se ve la falda que se prolonga y desvanece cerca del piso, ocultando los pies de forma gradual, con perspectiva coherente. Capilla de planta baja reconocible por el retablo fijo sobrio y canto de dos bancas a un lado. Vista diagonal lateral sencilla de la única ánima con espacio alrededor de cabeza y brazos. Luz nocturna fría de una ventana alta al fondo, reflejos magenta en la ropa y sombra guinda, con vela apagada en primer plano. El retablo en sombra secundaria, ningún pilar al azar. Identidad crítica: la mujer es una adulta joven de cabello NEGRO o violeta muy oscuro completamente liso en grandes masas onduladas bajo el rebozo, como la primera carta. Cara juvenil de piel marfil, sin arrugas, tres lágrimas oscuras. Sin cabello blanco, sin aretes grandes, sin parecer anciana ni bruja. Dibuja techo de capilla liso y oscuro sin arcos o pilares repetidos, con una sola ventana alta y el perfil del retablo. Formas full bleed compactas, escena completa vertical continua.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "03a7d7b0e7c2cd6e18b91c12be6d1e6b3f8a7296aa1f45f96615229954a014a1",
+      "lectura_ciega": "La figura continúa hasta la falda espectral junto al piso. La vela está apagada.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Retablo y bancas; ventana alta lateral. La figura continúa hasta la falda espectral junto al piso. La vela está apagada.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "La figura continúa hasta la falda espectral junto al piso. La vela está apagada."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B03",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Capilla · figura completa",
+        "anclas": "Retablo y bancas; ventana alta lateral.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "La figura continúa hasta la falda espectral junto al piso. La vela está apagada.",
+        "revision": "Retablo y bancas; ventana alta lateral."
+      }
+    },
+    "b": {
+      "guion": "Ilustración original vertical 2:3 a sangre de Noche de Ánimas. Toma el acabado de las cartas adjuntas Travesura, La Llorona y Espejo de mano: papel de color recortado en capas, cantos, grano fino mate, sombras cortas, formas estilizadas no realistas, detalle medio, áreas quietas, lectura clara a 58 mm de ancho. Ilustración continua hasta los cuatro bordes sin marco, título, franjas, letras ni papel picado. Solo se ve el ánima, sin personas de fondo. Mantén al personaje de la primera referencia: mujer de rebozo magenta oscuro con bordado integrado, piel pálida y triste, sosteniendo entre ambas manos una vela visiblemente apagada con un hilo de humo frío. La silueta debe tener cintura, cadera y continuación corporal a escala humana; no parecer un torso suelto sobre el piso. Opción B: encuadre de medio cuerpo desde cerca, en el cuarto de costura A02, con mesa de costura junto a la pared y carretes muy discretos. Puerta rectangular al coro en segundo plano por pared lateral, visible como puerta de madera y jamba, sin arcos. La figura domina los dos tercios inferiores. El rebozo y falda continúan a través del borde inferior del lienzo sin que se vea el suelo detrás o debajo del cuerpo. Capa de sombra guinda y luz de luna lateral difusa. Mirada baja a la mecha; resolución clara de hombros, codos y torso; el cuarto queda en segundo plano.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "b1b2056d9f8e6ba5293f81326150507dfb1c4a717b225e5cfdeb16c95c53796f",
+      "lectura_ciega": "El rebozo y la falda atraviesan el borde inferior. La mecha sin llama y el humo se distinguen.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Mesa con máquina de coser y puerta de madera. El rebozo y la falda atraviesan el borde inferior. La mecha sin llama y el humo se distinguen.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "El rebozo y la falda atraviesan el borde inferior. La mecha sin llama y el humo se distinguen."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "A02",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Costura · vista cercana",
+        "anclas": "Mesa con máquina de coser y puerta de madera.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "El rebozo y la falda atraviesan el borde inferior. La mecha sin llama y el humo se distinguen.",
+        "revision": "Mesa con máquina de coser y puerta de madera."
+      }
+    }
+  }
+}

@@ -2,6 +2,24 @@
 
 Ronda «Publicar 57 cartas». Las composiciones de fondo se revisan como A y B junto a la versión original. Los cambios puntuales se aplican sobre la versión que comentó el autor y las recuperaciones apuntan al archivo histórico correspondiente. Los votos y el canon se registran por separado.
 
+## Comparativas
+
+| Carta | A | B | Original |
+| --- | --- | --- | --- |
+| Termómetro | <img src="../../../web/revision/fondos-casona-01/t0-a.webp" alt="Termómetro, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/t0-b.webp" alt="Termómetro, opción B" width="135"> | <img src="../../../web/miniaturas/i01@2x.webp" alt="Termómetro, original" width="135"> |
+| Grabadora | <img src="../../../web/revision/fondos-casona-01/t2-a.webp" alt="Grabadora, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/t2-b.webp" alt="Grabadora, opción B" width="135"> | <img src="../../../web/miniaturas/i03@2x.webp" alt="Grabadora, original" width="135"> |
+| Detector EMF | <img src="../../../web/revision/fondos-casona-01/t4-a.webp" alt="Detector EMF, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/t4-b.webp" alt="Detector EMF, opción B" width="135"> | <img src="../../../web/miniaturas/i05@2x.webp" alt="Detector EMF, original" width="135"> |
+| Respirar hondo | <img src="../../../web/revision/fondos-casona-01/resp-a.webp" alt="Respirar hondo, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/resp-b.webp" alt="Respirar hondo, opción B" width="135"> | <img src="../../../web/miniaturas/i10@2x.webp" alt="Respirar hondo, original" width="135"> |
+| Ánima en pena | <img src="../../../web/revision/fondos-casona-01/id_anima-a.webp" alt="Ánima en pena, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_anima-b.webp" alt="Ánima en pena, opción B" width="135"> | <img src="../../../web/miniaturas/id03@2x.webp" alt="Ánima en pena, original" width="135"> |
+| Bruja | <img src="../../../web/revision/fondos-casona-01/id_bruja-a.webp" alt="Bruja, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_bruja-b.webp" alt="Bruja, opción B" width="135"> | <img src="../../../web/miniaturas/id06@2x.webp" alt="Bruja, original" width="135"> |
+| Chaneque | <img src="../../../web/revision/fondos-casona-01/id_chaneque-a.webp" alt="Chaneque, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_chaneque-b.webp" alt="Chaneque, opción B" width="135"> | <img src="../../../web/miniaturas/id07@2x.webp" alt="Chaneque, original" width="135"> |
+| La red | <img src="../../../web/revision/continuidad-01/es_matlacihuatl-a.webp" alt="La red, opción A" width="135"> | <img src="../../../web/revision/continuidad-01/es_matlacihuatl-b.webp" alt="La red, opción B" width="135"> | <img src="../../../web/miniaturas/s11@2x.webp" alt="La red, original" width="135"> |
+| Xtabay | <img src="../../../web/revision/fondos-casona-01/id_xtabay-a.webp" alt="Xtabay, opción A" width="135"> | <img src="../../../web/revision/continuidad-01/id_xtabay-a.webp" alt="Xtabay, opción B" width="135"> | <img src="../../../web/miniaturas/id14@2x.webp" alt="Xtabay, original" width="135"> |
+| El Mal Aire | <img src="../../../web/revision/fondos-casona-01/id_malaire-a.webp" alt="El Mal Aire, opción A" width="135"> | <img src="../../../web/revision/continuidad-01/id_malaire-a.webp" alt="El Mal Aire, opción B" width="135"> | <img src="../../../web/miniaturas/id15@2x.webp" alt="El Mal Aire, original" width="135"> |
+| El Guardián del Entierro | <img src="../../../web/revision/ajustes-estilo-03/id_guardian-a.webp" alt="El Guardián del Entierro, opción A" width="135"> | <img src="../../../web/revision/estilo-03/id_guardian-a.webp" alt="El Guardián del Entierro, opción B" width="135"> | <img src="../../../web/miniaturas/id16@2x.webp" alt="El Guardián del Entierro, original" width="135"> |
+| Bajo cero | <img src="../../../web/revision/fondos-casona-01/ev0-a.webp" alt="Bajo cero, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/ev0-b.webp" alt="Bajo cero, opción B" width="135"> | <img src="../../../web/miniaturas/e01@2x.webp" alt="Bajo cero, original" width="135"> |
+| Objetos movidos | <img src="../../../web/revision/fondos-casona-01/ev3-a.webp" alt="Objetos movidos, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/ev3-b.webp" alt="Objetos movidos, opción B" width="135"> | <img src="../../../web/miniaturas/e04@2x.webp" alt="Objetos movidos, original" width="135"> |
+
 ## Herramientas, apoyos, objetos y habilidades
 
 | Carta | Indicación recuperada | Referencia de trabajo |

@@ -1,0 +1,130 @@
+{
+  "id": "id_bruja",
+  "nombre": "Bruja",
+  "familia": "Identidades de las ánimas",
+  "lectura_clave": "El caldero y el ojo de venado.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id06@2x.webp",
+      "sha256": "279eb3c0a890865d9c0eead36815be4eb8ba169b6f31926c7d262ce8ffbf1985",
+      "funciones": [
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id03@2x.webp",
+      "sha256": "1355970ac6ba4cfed806128b9d85bc4f74c5f544056e5e18d76bf4e9d5cf575e",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id04@2x.webp",
+      "sha256": "a2ea092e6f79adb9989af997a6872119dac6d70be3db02fb043aaafe05b45021",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/id_bruja-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Solo la entidad sin acompañantes. La Bruja conserva en ambas versiones su identidad de anciana mexicana con pelo blanco, rebozo guinda y amuleto ojo de venado ovalado en su cordón. No repitas el torso que se corta arriba del piso. Plano entero lateral de pie trabajando en la cocina B04 de la casona. Perfil curvo de anciana a altura humana, cadera, rodillas y tobillos en posición plausible, falda larga que deja ver sus zapatos sobre las mismas baldosas. Fogón de mampostería contra el muro y fregadero sencillo lejanos como dos anclas. Ella abre una olla con vapor discreto y el colgante del pecho se inclina. Luz pequeña de la brasa, papel guinda y carbón con ámbar suave.",
+      "adjuntadas": [
+        "web/miniaturas/id06@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "324a4ce8a3cfe4123b8b7d457d349c2c72e80c890e8bcea54a487f1d4b04c483",
+      "lectura_ciega": "La Bruja alza la tapa junto al fogón. Se ven ambos zapatos sobre el piso.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Fogón y fregadero. La Bruja alza la tapa junto al fogón. Se ven ambos zapatos sobre el piso.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "La Bruja alza la tapa junto al fogón. Se ven ambos zapatos sobre el piso."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B04",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Cocina · de pie",
+        "anclas": "Fogón y fregadero.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "La Bruja alza la tapa junto al fogón. Se ven ambos zapatos sobre el piso.",
+        "revision": "Fogón y fregadero."
+      }
+    },
+    "b": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Solo la entidad sin acompañantes. La Bruja conserva en ambas versiones su identidad de anciana mexicana con pelo blanco, rebozo guinda y amuleto ojo de venado ovalado en su cordón. No repitas el torso que se corta arriba del piso. Escena claramente distinta: en el cuarto de costura A02, sentada de tres cuartos con el cuerpo completo y una pierna adelantada, frente a un espejo rectangular simple cubierto parcialmente por una tela. Sujeta el cordón ante el espejo y el ojo de venado queda a contraluz. Se ven asiento, doblez de falda sobre sus rodillas y dos zapatos firmes sobre el piso. Mesa de costura que sostiene el espejo, y vano lateral rectangular al coro sin arcadas. Contraste de vela ámbar sobria sobre guinda y ciruela.",
+      "adjuntadas": [
+        "web/miniaturas/id06@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "de4b650a5aff040b39a7c99e8f76c9e91f4c921e032390d593acd57c687b9fd1",
+      "lectura_ciega": "La falda deja leer las rodillas, el banco sostiene el cuerpo y los zapatos descansan sobre el suelo.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Mesa con costurero y puerta hacia el coro. La falda deja leer las rodillas, el banco sostiene el cuerpo y los zapatos descansan sobre el suelo.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "La falda deja leer las rodillas, el banco sostiene el cuerpo y los zapatos descansan sobre el suelo."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "A02",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Costura · sentada",
+        "anclas": "Mesa con costurero y puerta hacia el coro.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "La falda deja leer las rodillas, el banco sostiene el cuerpo y los zapatos descansan sobre el suelo.",
+        "revision": "Mesa con costurero y puerta hacia el coro."
+      }
+    }
+  }
+}
