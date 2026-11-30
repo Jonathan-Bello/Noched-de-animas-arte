@@ -1,0 +1,62 @@
+{
+ "lote": "retoques-06",
+ "cartas": [
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/retoques-06/tablilla-a.webp?v=25ffb1ba01",
+    "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-05/tablilla-a.webp?v=0ed10f10fb",
+    "sha256": "0ed10f10fb3f4686f9d59e83c6cd53f7b1069f1eee8f9ed33acc07f3fdd51411",
+    "etiqueta": "retoques-05 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o02@2x.webp",
+    "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6"
+   }
+  },
+  {
+   "id": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/retoques-06/ev2-a.webp?v=84961488f9",
+    "sha256": "84961488f9bcc20e8f0a0ae275446b0396059016abc343eb13a338d7aa23cc6d"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-05/ev2-a.webp?v=16930c443f",
+    "sha256": "16930c443fe765748aade08601f370b403bdbb16c89ca6c77d9445571aa995ed",
+    "etiqueta": "retoques-05 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/e03@2x.webp",
+    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/retoques-06/h0-a.webp?v=7bf1595864",
+    "sha256": "7bf1595864686322ac9f2cd8ed0f866cc76dfce6cd62481af69690126e6996e5"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-04/h0-a.webp?v=41d66a9063",
+    "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+    "etiqueta": "retoques-04 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   }
+  }
+ ]
+}

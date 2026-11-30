@@ -137,6 +137,21 @@
         }
       ],
       "evidencia": "«Se queda», selección del autor. El encuadre más cercano se compara como variante independiente."
+    },
+    {
+      "id": "lampara-uv-ilustracion-retoques-05",
+      "fecha": "2026-11-29",
+      "estado": "aprobado",
+      "alcance": "Ilustración sin marco de Lámpara UV. Variante A con acercamiento de Retoques 05, preferida para el montaje.",
+      "objetos": [
+        {
+          "id": "t1",
+          "archivo": "web/revision/retoques-05/t1-a.webp",
+          "sha256": "4c97fa47c441a8b05cd642392aef7cca5c0614915418b7016c3bd98f35471990"
+        }
+      ],
+      "evidencia": "«Queda aprobada», voto explícito del autor en Retoques 05.",
+      "sustituye": "lampara-uv-ilustracion-retoques-04"
     }
   ]
 }
