@@ -45,12 +45,12 @@
         {
           "id": "t4",
           "nombre": "Detector EMF",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i05@2x.webp",
-          "miniatura": "web/miniaturas/i05.webp",
-          "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5",
-          "lote": "ajustes-estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/t4-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/t4-a.webp",
+          "sha256": "129e689a7cae19344f4e97836640aa23cf3f2d6e4eb6a15c84ce2049b09c6aca",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "t5",
@@ -431,10 +431,12 @@
         {
           "id": "id_anima",
           "nombre": "Ánima en pena",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/id03@2x.webp",
-          "miniatura": "web/miniaturas/id03.webp",
-          "sha256": "1355970ac6ba4cfed806128b9d85bc4f74c5f544056e5e18d76bf4e9d5cf575e"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/id_anima-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/id_anima-a.webp",
+          "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "id_demonio",
@@ -455,21 +457,21 @@
         {
           "id": "id_bruja",
           "nombre": "Bruja",
-          "estado": "Variante elegida",
-          "archivo": "web/revision/ajustes-estilo-03/id_bruja-a.webp",
-          "miniatura": "web/revision/ajustes-estilo-03/id_bruja-a.webp",
-          "sha256": "25b7f595fa79a9662a8705a2910854d150bb7b5294a17fb83a342be47daeace9",
-          "lote": "ajustes-estilo-03",
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/id_bruja-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/id_bruja-a.webp",
+          "sha256": "9d4f39bee70d0228a2816b122fab38230b0810b6d349cd0b477074bc1e8a4d95",
+          "lote": "fondos-casona-01",
           "opcion": "a"
         },
         {
           "id": "id_chaneque",
           "nombre": "Chaneque",
-          "estado": "Variante elegida",
-          "archivo": "web/revision/ajustes-estilo-03/id_chaneque-a.webp",
-          "miniatura": "web/revision/ajustes-estilo-03/id_chaneque-a.webp",
-          "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
-          "lote": "ajustes-estilo-03",
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/id_chaneque-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/id_chaneque-a.webp",
+          "sha256": "6e65ddfee9e41c9300c55ad9ec54fc09a68925104edb82febf5131d334f2519a",
+          "lote": "fondos-casona-01",
           "opcion": "a"
         },
         {
@@ -533,32 +535,32 @@
         {
           "id": "id_xtabay",
           "nombre": "Xtabay",
-          "estado": "Variante elegida",
-          "archivo": "web/revision/ajustes-estilo-03/id_xtabay-a.webp",
-          "miniatura": "web/revision/ajustes-estilo-03/id_xtabay-a.webp",
-          "sha256": "d1942e6e8c3d3b48a5b3718890cb65b12a30c5b64c78c557881ea4fd8dfaf8d1",
-          "lote": "ajustes-estilo-03",
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/id_xtabay-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/id_xtabay-a.webp",
+          "sha256": "4ee57e8b31ccca009283c7858ac962c40932bb38e80885392d5853b4f1046380",
+          "lote": "fondos-casona-01",
           "opcion": "a"
         },
         {
           "id": "id_malaire",
           "nombre": "El Mal Aire",
-          "estado": "Variante elegida",
-          "archivo": "web/revision/estilo-03/id_malaire-b.webp",
-          "miniatura": "web/revision/estilo-03/id_malaire-b.webp",
-          "sha256": "89369c937e9cb53c5d052a9830a7d1f3a641442433b4e4a70a2b0c35a5f00704",
-          "lote": "ajustes-estilo-03",
-          "opcion": "b"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/id_malaire-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/id_malaire-a.webp",
+          "sha256": "5d57bea3e5131218255f397589311f1c1b6cb3140ab6beb423d9e6116085773f",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "id_guardian",
           "nombre": "El Guardián del Entierro",
-          "estado": "Variante elegida",
-          "archivo": "web/revision/estilo-03/id_guardian-a.webp",
-          "miniatura": "web/revision/estilo-03/id_guardian-a.webp",
-          "sha256": "eba2eb91812c6434a004a1c864a1239c65ac7107048f2e07db472f1cc5ab7056",
-          "lote": "ajustes-estilo-03",
-          "opcion": "b"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/ajustes-estilo-03/id_guardian-a.webp",
+          "miniatura": "web/revision/ajustes-estilo-03/id_guardian-a.webp",
+          "sha256": "89881b19dbd79248e125a9ae325169150299d8a014d3b7cb3d0e806fe295f6d9",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "id_cucuy",
@@ -661,10 +663,12 @@
         {
           "id": "es_bruja",
           "nombre": "Aquelarre",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/s06@2x.webp",
-          "miniatura": "web/miniaturas/s06.webp",
-          "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/es_bruja-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/es_bruja-a.webp",
+          "sha256": "ffbe5e2928f46b9f41155f56f89f58815def3970d4829a047375bf69e967b1f2",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "es_chaneque",
@@ -709,12 +713,12 @@
         {
           "id": "es_matlacihuatl",
           "nombre": "La red",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/s11@2x.webp",
-          "miniatura": "web/miniaturas/s11.webp",
-          "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
-          "lote": "comparativa-01",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/continuidad-01/es_matlacihuatl-a.webp",
+          "miniatura": "web/revision/continuidad-01/es_matlacihuatl-a.webp",
+          "sha256": "1a28841acd0f65009b4cfdbbf4a6bd9f59827369376144854afac96f50b2785c",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "es_charro",
@@ -817,10 +821,12 @@
         {
           "id": "ev0",
           "nombre": "Bajo cero",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/e01@2x.webp",
-          "miniatura": "web/miniaturas/e01.webp",
-          "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/ev0-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/ev0-a.webp",
+          "sha256": "fcf381a105e5f82b96b546f165a2b1602e3bd950524a96d9ea8e5cd68cc052b0",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "ev1",
@@ -841,12 +847,12 @@
         {
           "id": "ev3",
           "nombre": "Objetos movidos",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/e04@2x.webp",
-          "miniatura": "web/miniaturas/e04.webp",
-          "sha256": "82238f267aa6af5d496936cb56b585e0574027a706b59269dfc4c1e1709dae79",
-          "lote": "familias-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/ev3-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/ev3-a.webp",
+          "sha256": "bf27adc08783810bce2a870468862f242d8c3f18020199bb9bc422f75095fee4",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "ev4",

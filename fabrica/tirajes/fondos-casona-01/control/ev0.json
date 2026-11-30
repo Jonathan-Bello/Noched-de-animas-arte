@@ -1,0 +1,114 @@
+{
+  "id": "ev0",
+  "nombre": "Bajo cero",
+  "familia": "Evidencias",
+  "lectura_clave": "El aliento visible y la escarcha.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a08@2x.webp",
+      "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/ev0-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Bajo cero, evidencia de frío paranormal interior. Paleta cian apagado y verde petróleo. El primer foco es el aliento helado y la escarcha en superficies con un punto cálido distante. Personaje secundario: investigador mexicano del original con perfil oscuro, sombrero, bigote corto, bufanda y libreta muda, cara y manos resueltas de forma simple. Sin fantasmas. Techo y pared sobrios continuos sin arcadas ni calados fuera de su sitio. Variante A: por dentro de la biblioteca B06, el aliento se condensa frente a la ventana oriental rectangular V09, escarcha corta naciendo en los bordes de los cristales. Un canto del librero isla y su mesa de lectura identifican el espacio detrás. Ventana recta con carpintería funcional y nada de pilares; perfil lateral, sombras azules suaves.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "0eb0d92549cb54671fdb7f3b74c074d66015f2ee4ca932fa0adf4cc59e9a47a1",
+      "lectura_ciega": "Se distinguen el vaho que sale de la boca y la escarcha de los cristales.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Librero y mesa de lectura junto a la ventana V09. Se distinguen el vaho que sale de la boca y la escarcha de los cristales.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "Se distinguen el vaho que sale de la boca y la escarcha de los cristales."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B06",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Biblioteca · cristal helado",
+        "anclas": "Librero y mesa de lectura junto a la ventana V09.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "Se distinguen el vaho que sale de la boca y la escarcha de los cristales.",
+        "revision": "Librero y mesa de lectura junto a la ventana V09."
+      }
+    },
+    "b": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos. Bajo cero, evidencia de frío paranormal interior. Paleta cian apagado y verde petróleo. El primer foco es el aliento helado y la escarcha en superficies con un punto cálido distante. Personaje secundario: investigador mexicano del original con perfil oscuro, sombrero, bigote corto, bufanda y libreta muda, cara y manos resueltas de forma simple. Sin fantasmas. Techo y pared sobrios continuos sin arcadas ni calados fuera de su sitio. Variante B: desde el comedor B08 mirando hacia la puerta de madera D09 que abre al corredor. La escarcha dibuja una franja en la jamba y entra por las juntas del piso, al fondo se distinguen el trinchero y el extremo de la mesa. Una mano apenas visible acerca el canto de la libreta, aliento frío cruza el centro en dos capas de papel translúcido. Vista cercana oblicua con la evidencia por delante del investigador.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "7ab58267535f897b0f0f05dd945309bad3f2e2e1923b8c40a237a99f573e4525",
+      "lectura_ciega": "El aliento cruza la puerta y la helada se pega a jamba y piso.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Trinchero y mesa junto a la puerta D09. El aliento cruza la puerta y la helada se pega a jamba y piso.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Papel y escena continuos en las cuatro orillas.",
+        "textura_comparada": "Cantos y grano mate comparados a escala de carta.",
+        "construccion": "El aliento cruza la puerta y la helada se pega a jamba y piso."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B08",
+        "evidencia": "Plano casona-v16 y revisión del corredor en el chat Publicar 57 cartas.",
+        "encuadre": "Comedor · umbral helado",
+        "anclas": "Trinchero y mesa junto a la puerta D09.",
+        "paleta_y_luz": "Grano mate, luz localizada y fondo de contraste subordinado.",
+        "profundidad": "El aliento cruza la puerta y la helada se pega a jamba y piso.",
+        "revision": "Trinchero y mesa junto a la puerta D09."
+      }
+    }
+  }
+}

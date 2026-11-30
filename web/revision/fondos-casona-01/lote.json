@@ -46,6 +46,28 @@
    }
   },
   {
+   "id": "t4",
+   "nombre": "Detector EMF",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/t4-a.webp?v=129e689a7c",
+    "sha256": "129e689a7cae19344f4e97836640aa23cf3f2d6e4eb6a15c84ce2049b09c6aca",
+    "etiqueta": "Despacho · hacia el zaguán",
+    "descripcion": "El detector se apoya sobre el escritorio. El reloj y el tintero sitúan el despacho, y se ve el portallaves del zaguán por la puerta."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/t4-b.webp?v=38890d01d7",
+    "sha256": "38890d01d73bc8c1ca6bb7e2cb13a1938844d161e669b2b5cb0ee08759bb9a78",
+    "etiqueta": "Zaguán · hacia el despacho",
+    "descripcion": "El detector descansa sobre un banco junto al portallaves. Por el vano se distinguen el reloj y el escritorio iluminado del despacho."
+   },
+   "original": {
+    "archivo": "web/miniaturas/i05@2x.webp",
+    "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5"
+   }
+  },
+  {
    "id": "resp",
    "nombre": "Respirar hondo",
    "familia": "Apoyos y reacciones",
@@ -65,6 +87,221 @@
    "original": {
     "archivo": "web/miniaturas/i10@2x.webp",
     "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa"
+   }
+  },
+  {
+   "id": "id_anima",
+   "nombre": "Ánima en pena",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/id_anima-a.webp?v=ba27eaf483",
+    "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
+    "etiqueta": "Capilla · figura completa",
+    "descripcion": "La figura continúa hasta la falda espectral junto al piso. La vela está apagada."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/id_anima-b.webp?v=62bf5b64b0",
+    "sha256": "62bf5b64b01cd4ccdf341e3deb5e3880305fd1149929dd970c1079f1be1724ec",
+    "etiqueta": "Costura · vista cercana",
+    "descripcion": "El rebozo y la falda atraviesan el borde inferior. La mecha sin llama y el humo se distinguen."
+   },
+   "original": {
+    "archivo": "web/miniaturas/id03@2x.webp",
+    "sha256": "1355970ac6ba4cfed806128b9d85bc4f74c5f544056e5e18d76bf4e9d5cf575e"
+   }
+  },
+  {
+   "id": "id_bruja",
+   "nombre": "Bruja",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/id_bruja-a.webp?v=9d4f39bee7",
+    "sha256": "9d4f39bee70d0228a2816b122fab38230b0810b6d349cd0b477074bc1e8a4d95",
+    "etiqueta": "Cocina · de pie",
+    "descripcion": "La Bruja alza la tapa junto al fogón. Se ven ambos zapatos sobre el piso."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/id_bruja-b.webp?v=0a81fb2a09",
+    "sha256": "0a81fb2a093a81f74a5ae969d76443b796423f940b0480409c129644d6395df3",
+    "etiqueta": "Costura · sentada",
+    "descripcion": "La falda deja leer las rodillas, el banco sostiene el cuerpo y los zapatos descansan sobre el suelo."
+   },
+   "original": {
+    "archivo": "web/miniaturas/id06@2x.webp",
+    "sha256": "279eb3c0a890865d9c0eead36815be4eb8ba169b6f31926c7d262ce8ffbf1985"
+   }
+  },
+  {
+   "id": "es_bruja",
+   "nombre": "Aquelarre",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/es_bruja-a.webp?v=ffbe5e2928",
+    "sha256": "ffbe5e2928f46b9f41155f56f89f58815def3970d4829a047375bf69e967b1f2",
+    "etiqueta": "Claro serrano · fogata baja",
+    "descripcion": "Se leen las figuras altas alrededor de una fogata baja; pinos y cerro sitúan el ritual afuera."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/es_bruja-b.webp?v=a5d080d555",
+    "sha256": "a5d080d5558de94a288aff44bdc8b1d5b7fba1ba53b12aff290ead88d3aa89e3",
+    "etiqueta": "Traspatio · círculo de sombras",
+    "descripcion": "La Bruja y las sombras se ven de pie, y la pequeña fogata queda en una esquina."
+   },
+   "original": {
+    "archivo": "web/miniaturas/s06@2x.webp",
+    "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa"
+   }
+  },
+  {
+   "id": "id_chaneque",
+   "nombre": "Chaneque",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/id_chaneque-a.webp?v=6e65ddfee9",
+    "sha256": "6e65ddfee9e41c9300c55ad9ec54fc09a68925104edb82febf5131d334f2519a",
+    "etiqueta": "Traspatio · junto a la maceta",
+    "descripcion": "El Chaneque se agacha junto a la maceta. La cerámica y las hojas tienen textura diferenciada."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/id_chaneque-b.webp?v=0e87143b1e",
+    "sha256": "0e87143b1ee645044b6d627bd88cab69060ff26c790a0cc20b99ee12583d41f1",
+    "etiqueta": "Aperos · debajo del estante",
+    "descripcion": "El Chaneque sujeta una cuchara con los pies en el suelo. El acabado es más rugoso en esta variante."
+   },
+   "original": {
+    "archivo": "web/miniaturas/id07@2x.webp",
+    "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275"
+   }
+  },
+  {
+   "id": "es_matlacihuatl",
+   "nombre": "La red",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/continuidad-01/es_matlacihuatl-a.webp?v=1a28841acd",
+    "sha256": "1a28841acd0f65009b4cfdbbf4a6bd9f59827369376144854afac96f50b2785c",
+    "etiqueta": "Recuperada · rosario atrapado"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/es_matlacihuatl-b.webp?v=a9ae3976f5",
+    "sha256": "a9ae3976f5b378a2abdd695b70edbcf2da6837e6ba2d58ad1768349288e588a7",
+    "etiqueta": "Recuperada · red junto al muelle"
+   },
+   "original": {
+    "archivo": "web/miniaturas/s11@2x.webp",
+    "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18"
+   }
+  },
+  {
+   "id": "id_xtabay",
+   "nombre": "Xtabay",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/id_xtabay-a.webp?v=4ee57e8b31",
+    "sha256": "4ee57e8b31ccca009283c7858ac962c40932bb38e80885392d5853b4f1046380",
+    "etiqueta": "Piel pálida bajo la ceiba dorada",
+    "descripcion": "Se lee la piel pálida, el vestido blanco y el pelo negro prolongado hasta el piso. La silueta se recorta contra el dorado."
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/id_xtabay-a.webp?v=2c6a81f308",
+    "sha256": "2c6a81f308a7d40426c6d9a584065ef9fbb9b387a92d183bb6744b5116b34833",
+    "etiqueta": "Continuidad 01 · versión anterior"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id14@2x.webp",
+    "sha256": "dcbc171b511a45b4989f9541ebe522a8e81b02eafddf275dd255cc706b762f5f"
+   }
+  },
+  {
+   "id": "id_malaire",
+   "nombre": "El Mal Aire",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/id_malaire-a.webp?v=5d57bea3e5",
+    "sha256": "5d57bea3e5131218255f397589311f1c1b6cb3140ab6beb423d9e6116085773f",
+    "etiqueta": "Cripta · mesa y nichos",
+    "descripcion": "Una corriente verde reacciona con las velas. La losa y los nichos se distinguen al fondo."
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/id_malaire-a.webp?v=28b44b67aa",
+    "sha256": "28b44b67aa220fbe31b82b7c1bda6ac1cea4d38fbc2eabef210b856d9569b075",
+    "etiqueta": "Continuidad 01 · versión anterior"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id15@2x.webp",
+    "sha256": "4bc10eba6937585e069393eb4077ce2863da6b43292c85d3dc199fbe8af0b900"
+   }
+  },
+  {
+   "id": "id_guardian",
+   "nombre": "El Guardián del Entierro",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/ajustes-estilo-03/id_guardian-a.webp?v=89881b19db",
+    "sha256": "89881b19dbd79248e125a9ae325169150299d8a014d3b7cb3d0e806fe295f6d9",
+    "etiqueta": "Recuperada · vasija con varias monedas",
+    "descripcion": "La vasija está llena de monedas y hay dos en el suelo."
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/id_guardian-a.webp?v=eba2eb9181",
+    "sha256": "eba2eb91812c6434a004a1c864a1239c65ac7107048f2e07db472f1cc5ab7056",
+    "etiqueta": "Versión del corredor"
+   },
+   "original": {
+    "archivo": "web/miniaturas/id16@2x.webp",
+    "sha256": "df7963fb4692e94a85247d9a05581378aeec74696218d29c075d4716d25049c3"
+   }
+  },
+  {
+   "id": "ev0",
+   "nombre": "Bajo cero",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/ev0-a.webp?v=fcf381a105",
+    "sha256": "fcf381a105e5f82b96b546f165a2b1602e3bd950524a96d9ea8e5cd68cc052b0",
+    "etiqueta": "Biblioteca · cristal helado",
+    "descripcion": "Se distinguen el vaho que sale de la boca y la escarcha de los cristales."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/ev0-b.webp?v=4cb6695e89",
+    "sha256": "4cb6695e896e5b7804b57a80d05ea33d4ac74f54987fe71c5aae4a4a4830d247",
+    "etiqueta": "Comedor · umbral helado",
+    "descripcion": "El aliento cruza la puerta y la helada se pega a jamba y piso."
+   },
+   "original": {
+    "archivo": "web/miniaturas/e01@2x.webp",
+    "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b"
+   }
+  },
+  {
+   "id": "ev3",
+   "nombre": "Objetos movidos",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/ev3-a.webp?v=bf27adc087",
+    "sha256": "bf27adc08783810bce2a870468862f242d8c3f18020199bb9bc422f75095fee4",
+    "etiqueta": "Comedor · desde el piso",
+    "descripcion": "La silla caída ocupa el primer plano con la cámara a un lado. Vigas y sombra respetan la perspectiva."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/ev3-b.webp?v=256944e25b",
+    "sha256": "256944e25b6cd1235b3189b9f074e4ff74a9e03b5f460c7badb79d2c618a2e5b",
+    "etiqueta": "Comedor · desde la mesa",
+    "descripcion": "Se distinguen la silla desplazada, las marcas en el suelo y la cámara orientada hacia la silla."
+   },
+   "original": {
+    "archivo": "web/miniaturas/e04@2x.webp",
+    "sha256": "82238f267aa6af5d496936cb56b585e0574027a706b59269dfc4c1e1709dae79"
    }
   }
  ]
