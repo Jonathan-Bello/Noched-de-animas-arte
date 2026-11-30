@@ -9,12 +9,12 @@
         {
           "id": "t0",
           "nombre": "Termómetro",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i01@2x.webp",
-          "miniatura": "web/miniaturas/i01.webp",
-          "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a",
-          "lote": "ajustes-estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/t0-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/t0-a.webp",
+          "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "t1",
@@ -27,12 +27,12 @@
         {
           "id": "t2",
           "nombre": "Grabadora",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i03@2x.webp",
-          "miniatura": "web/miniaturas/i03.webp",
-          "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317",
-          "lote": "ajustes-estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/t2-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/t2-a.webp",
+          "sha256": "56d337f49be7d1b00d8090d82579020108acda0cb46d47234ff497c462e61a2b",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "t3",
@@ -99,12 +99,12 @@
         {
           "id": "resp",
           "nombre": "Respirar hondo",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i10@2x.webp",
-          "miniatura": "web/miniaturas/i10.webp",
-          "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa",
-          "lote": "estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/resp-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/resp-a.webp",
+          "sha256": "e91a9250966459b07c3c6facf260474435e936421b43fea780508b6c4f523814",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "ruda",
@@ -241,11 +241,11 @@
         {
           "id": "pentagrama",
           "nombre": "Pentagrama",
-          "estado": "Retoque por revisar",
-          "archivo": "web/revision/cierre-03/pentagrama-a.webp",
-          "miniatura": "web/revision/cierre-03/pentagrama-a.webp",
-          "sha256": "32b8e75d7d01cd6d7ee8b1579beba2be839b3f6fac9f9c4f06e229b136e92550",
-          "lote": "cierre-03",
+          "estado": "Variante elegida",
+          "archivo": "web/revision/cierre-02/pentagrama-a.webp",
+          "miniatura": "web/revision/cierre-02/pentagrama-a.webp",
+          "sha256": "4326d3b962e8502f6f736998bda96f1164cef4cafd07b265e63b2331facc1dbf",
+          "lote": "cierre-02",
           "opcion": "a"
         }
       ]

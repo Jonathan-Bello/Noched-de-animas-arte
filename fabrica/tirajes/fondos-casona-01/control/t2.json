@@ -1,0 +1,138 @@
+{
+  "id": "t2",
+  "nombre": "Grabadora",
+  "familia": "Herramientas",
+  "lectura_clave": "La grabadora de casete con la cinta girando y el botón rojo hundido.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_mateo.webp",
+      "sha256": "93ab54aa98114bfe08a31ea955ef298f3e690d23b885e336a03d36befaaddba2",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i11@2x.webp",
+      "sha256": "c5c4fe6fde008f2cdd6c566df64e1e78ab5bb0a0aa293d73b5d1f985ca54ccb7",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i03@2x.webp",
+      "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317",
+      "funciones": [
+        "modelo del aparato",
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/revision/comparativa-01/t2-c.webp",
+      "sha256": "2108ae41468cf6b8fd2e13ea32da56def8d5d6a60fd57aa1e1a5a26cf8ff9e6f",
+      "funciones": [
+        "propuesta preferida (voto C)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/t2-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Edita el primer adjunto, arte de Noche de Ánimas. Los demás son anclas de acabado. Mantén bloque completo de casetera y mesas de ofrenda con cempasúchil y velas y las ondas de la grabadora a su derecha. La grabadora sigue siendo el único motivo principal, sin aparición de fantasmas. Intervén el fondo según biblioteca B06: mesa de trabajo delante del librero isla, visto en tres cuartos; pared sobria y perfil de lámpara de pared. Construye una continuidad espacial con dos señales distintas del recinto sin darle protagonismo. Evita papel picado flotante o cortado, pilares pegados a objetos, arcos de adorno, anatomía nueva y exceso de detalle. Mantén la paleta de la base. Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de cada capa. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto. Vertical 2:3.",
+      "adjuntadas": [
+        "web/miniaturas/i03@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "771df4dc70b5d4b9b862b4c879ad306763a3a0d4c2371b5baa483c0e7b3e6fac",
+      "lectura_ciega": "Una casetera con ondas sobre una mesa. Un librero y una mesa de trabajo sitúan la biblioteca.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La casetera queda al frente y el librero se ve detrás de la ofrenda. La mesa de trabajo y la lámpara dan uso al cuarto.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Escena ilustrada continua a sangre en los cuatro bordes.",
+        "textura_comparada": "Recortes de canto visible, grano mate en planos y sombras de contacto.",
+        "construccion": "La casetera y la vela se apoyan en la mesa tallada, los muebles de lectura se separan por la profundidad del piso."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B06",
+        "evidencia": "Croquis casona-v16 y comentarios del autor sobre el fondo del corredor.",
+        "encuadre": "Biblioteca · mesa de lectura",
+        "anclas": "Librero isla y lámpara de pared.",
+        "paleta_y_luz": "Petróleo detrás y luz ámbar localizada.",
+        "profundidad": "La casetera y la vela se apoyan en la mesa tallada, los muebles de lectura se separan por la profundidad del piso.",
+        "revision": "Se lee librero isla y lámpara de pared."
+      }
+    },
+    "b": {
+      "guion": "Edita el primer adjunto, arte de Noche de Ánimas. Los demás son anclas de acabado. Mantén bloque completo de casetera y mesas de ofrenda con cempasúchil y velas y las ondas de la grabadora a su derecha. La grabadora sigue siendo el único motivo principal, sin aparición de fantasmas. Intervén el fondo según biblioteca B06: mirada baja desde el otro lado de la misma biblioteca hacia librero isla lateral y una puerta sencilla de madera rectangular de la biblioteca, sin arcos repetidos. Construye una continuidad espacial con dos señales distintas del recinto sin darle protagonismo. Evita papel picado flotante o cortado, pilares pegados a objetos, arcos de adorno, anatomía nueva y exceso de detalle. Mantén la paleta de la base. Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de cada capa. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto. Vertical 2:3.",
+      "adjuntadas": [
+        "web/miniaturas/i03@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "b60d43629dbe78fd7bb83cde3eeeb87c90390d135fa748b373d159ba204ea4e7",
+      "lectura_ciega": "Una grabadora sobre la mesa con ondas, libros y el acceso a un cuarto de lectura.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "El librero bajo y la puerta rectangular organizan el fondo. La casetera y las ondas dominan el frente.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Escena ilustrada continua a sangre en los cuatro bordes.",
+        "textura_comparada": "Recortes de canto visible, grano mate en planos y sombras de contacto.",
+        "construccion": "Los objetos asientan en la mesa del frente. El piso une la librería con la puerta."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B06",
+        "evidencia": "Croquis casona-v16 y comentarios del autor sobre el fondo del corredor.",
+        "encuadre": "Biblioteca · librero junto al acceso",
+        "anclas": "Librero y vano rectangular con sobremarco.",
+        "paleta_y_luz": "Petróleo y ámbar concentrado en el aplique.",
+        "profundidad": "Los objetos asientan en la mesa del frente. El piso une la librería con la puerta.",
+        "revision": "Se lee librero y vano rectangular con sobremarco."
+      }
+    }
+  }
+}
