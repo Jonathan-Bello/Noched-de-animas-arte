@@ -46,7 +46,8 @@ export function generarCorredor(repo, destino, avance, pendientes) {
         ? {...rondaPendiente.a, lote: lotePendiente, opcion: "a", estado: "Retoque por revisar"} : null)
       ?? (elegida?.archivo
         ? {...elegida, lote: voto.ronda, opcion: voto.opcion,
-          estado: voto.opcion === "original" ? (vigente ? estadoVigente : "Original elegido") : "Variante elegida"}
+          estado: voto.opcion === "original" && !elegida.base_elegida
+            ? (vigente ? estadoVigente : "Original elegido") : "Variante elegida"}
         : {archivo: vigente, estado: estadoVigente});
     if (!version.archivo) throw new Error(`El corredor no tiene una vista para ${id}.`);
     const archivo = version.archivo.split("?")[0];

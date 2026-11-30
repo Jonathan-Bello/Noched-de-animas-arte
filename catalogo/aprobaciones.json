@@ -220,6 +220,30 @@
         }
       ],
       "evidencia": "«Todas las cartas de roles están aprobadas». Manifestar conserva el original elegido. Guardaespaldas A se registra por el comentario «Aprobado» sin selección marcada, aplicado al único montaje nuevo."
+    },
+    {
+      "id": "fondos-casona-01-ilustraciones-autorizadas",
+      "fecha": "2026-11-30",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "objetos": [
+        {
+          "id": "t0",
+          "archivo": "web/revision/fondos-casona-01/t0-a.webp",
+          "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92"
+        },
+        {
+          "id": "t2",
+          "archivo": "web/revision/fondos-casona-01/t2-b.webp",
+          "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c"
+        },
+        {
+          "id": "id_guardian",
+          "archivo": "web/revision/continuidad-01/id_guardian-a.webp",
+          "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7"
+        }
+      ],
+      "evidencia": "Termómetro A y Grabadora B autorizadas en el voto de Fondos Casona 01. El autor ratificó el arte del Guardián A de Continuidad 01 y señaló su archivo exacto con la mano corregida."
     }
   ]
 }

@@ -2,6 +2,8 @@
 
 Ronda «Publicar 57 cartas». Las composiciones de fondo se revisan como A y B junto a la versión original. Los cambios puntuales se aplican sobre la versión que comentó el autor y las recuperaciones apuntan al archivo histórico correspondiente. Los votos y el canon se registran por separado.
 
+El dictado completo de Termómetro a Furia está en la [tabla por carta y lugar del croquis](ubicaciones-y-retoques.md). Las 14 comparativas corresponden a una ronda parcial. El [registro de votos](votos-del-autor.json) conserva las opciones tal como se mostraron antes de corregir las referencias.
+
 ## Comparativas
 
 | Carta | A | B | Original |
@@ -13,11 +15,11 @@ Ronda «Publicar 57 cartas». Las composiciones de fondo se revisan como A y B j
 | Ánima en pena | <img src="../../../web/revision/fondos-casona-01/id_anima-a.webp" alt="Ánima en pena, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_anima-b.webp" alt="Ánima en pena, opción B" width="135"> | <img src="../../../web/miniaturas/id03@2x.webp" alt="Ánima en pena, original" width="135"> |
 | Bruja | <img src="../../../web/revision/fondos-casona-01/id_bruja-a.webp" alt="Bruja, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_bruja-b.webp" alt="Bruja, opción B" width="135"> | <img src="../../../web/miniaturas/id06@2x.webp" alt="Bruja, original" width="135"> |
 | Aquelarre | <img src="../../../web/revision/fondos-casona-01/es_bruja-a.webp" alt="Aquelarre, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/es_bruja-b.webp" alt="Aquelarre, opción B" width="135"> | <img src="../../../web/miniaturas/s06@2x.webp" alt="Aquelarre, original" width="135"> |
-| Chaneque | <img src="../../../web/revision/fondos-casona-01/id_chaneque-a.webp" alt="Chaneque, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_chaneque-b.webp" alt="Chaneque, opción B" width="135"> | <img src="../../../web/miniaturas/id07@2x.webp" alt="Chaneque, original" width="135"> |
+| Chaneque | <img src="../../../web/revision/fondos-casona-01/id_chaneque-a.webp" alt="Chaneque, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/id_chaneque-b.webp" alt="Chaneque, opción B" width="135"> | <img src="../../../web/revision/ajustes-estilo-03/id_chaneque-a.webp" alt="Chaneque, original" width="135"> |
 | La red | <img src="../../../web/revision/continuidad-01/es_matlacihuatl-a.webp" alt="La red, opción A" width="135"> | <img src="../../../web/revision/continuidad-01/es_matlacihuatl-b.webp" alt="La red, opción B" width="135"> | <img src="../../../web/miniaturas/s11@2x.webp" alt="La red, original" width="135"> |
 | Xtabay | <img src="../../../web/revision/fondos-casona-01/id_xtabay-a.webp" alt="Xtabay, opción A" width="135"> | <img src="../../../web/revision/continuidad-01/id_xtabay-a.webp" alt="Xtabay, opción B" width="135"> | <img src="../../../web/miniaturas/id14@2x.webp" alt="Xtabay, original" width="135"> |
 | El Mal Aire | <img src="../../../web/revision/fondos-casona-01/id_malaire-a.webp" alt="El Mal Aire, opción A" width="135"> | <img src="../../../web/revision/continuidad-01/id_malaire-a.webp" alt="El Mal Aire, opción B" width="135"> | <img src="../../../web/miniaturas/id15@2x.webp" alt="El Mal Aire, original" width="135"> |
-| El Guardián del Entierro | <img src="../../../web/revision/ajustes-estilo-03/id_guardian-a.webp" alt="El Guardián del Entierro, opción A" width="135"> | <img src="../../../web/revision/estilo-03/id_guardian-a.webp" alt="El Guardián del Entierro, opción B" width="135"> | <img src="../../../web/miniaturas/id16@2x.webp" alt="El Guardián del Entierro, original" width="135"> |
+| El Guardián del Entierro | <img src="../../../web/revision/continuidad-01/id_guardian-a.webp" alt="El Guardián del Entierro, opción A" width="135"> | <img src="../../../web/revision/estilo-03/id_guardian-a.webp" alt="El Guardián del Entierro, opción B" width="135"> | <img src="../../../web/miniaturas/id16@2x.webp" alt="El Guardián del Entierro, original" width="135"> |
 | Bajo cero | <img src="../../../web/revision/fondos-casona-01/ev0-a.webp" alt="Bajo cero, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/ev0-b.webp" alt="Bajo cero, opción B" width="135"> | <img src="../../../web/miniaturas/e01@2x.webp" alt="Bajo cero, original" width="135"> |
 | Objetos movidos | <img src="../../../web/revision/fondos-casona-01/ev3-a.webp" alt="Objetos movidos, opción A" width="135"> | <img src="../../../web/revision/fondos-casona-01/ev3-b.webp" alt="Objetos movidos, opción B" width="135"> | <img src="../../../web/miniaturas/e04@2x.webp" alt="Objetos movidos, original" width="135"> |
 
@@ -57,7 +59,7 @@ De las selecciones anteriores también constan indicaciones para mantener el alt
 | La Planchada | Conservar la composición y sus arcos. |
 | Xtabay | Recuperar cabello muy largo, vestido blanco y piel espectral pálida sobre un ambiente dorado. Continuidad 01 A confirma la composición de cabello largo, pero tiene piel y vestido cálidos; falta confirmar el archivo exacto descrito. |
 | El Mal Aire | Recuperar la mesa y hacer reconocible la cripta mediante su material y mobiliario; plantearla como espacio de la leyenda. La mesa de madera con patas está en la A de Continuidad 01. Esa versión todavía muestra un fondo de arcos y jardín. |
-| El Guardián del Entierro | Recuperar el recipiente con varias monedas visibles. La A de Ajustes estilo 03 muestra la vasija llena y monedas sueltas, y debe quedar accesible junto a la versión actual. |
+| El Guardián del Entierro | Recuperar el recipiente con varias monedas visibles. El autor ratificó Continuidad 01 A con la mano corregida. Volver a mostrar ese archivo exacto. |
 | El Cucuy y El Cadejo Negro | Mantener las composiciones. Recuperar el grano y las capas de papel en las superficies que lucen planas. |
 | El Espíritu Chocarrero | Mantener el espíritu. Aclarar el fondo detrás de él con elementos reconocibles de cocina B04 y ventanas o puertas construidas según el plano. |
 | La Mulata de Córdoba | Aumentar la transparencia de la figura para que se lea como ánima. |
@@ -86,7 +88,7 @@ De las selecciones anteriores también constan indicaciones para mantener el alt
 | Bajo cero | Quitar la repetición de arcos y los recortes sobrantes del fondo. Mantener la lectura del frío. |
 | Huellas de ceniza | Suavizar el exceso de detalle alrededor del rastro. Conservar su lectura. |
 | Susurros | Conservar la nueva versión. |
-| Objetos movidos | Alinear vigas, mostrar una puerta real, retirar recortes de vigas y suelo. Mantener una iluminación coherente y patas rectas en la silla caída. La cámara debe seguir identificable. |
+| Objetos movidos | Alinear vigas, mostrar una puerta real, retirar recortes de vigas y suelo. Mantener una iluminación coherente y patas rectas en la silla caída. La indicación posterior retira la cámara y añade cuadros chuecos o platos caídos y rotos. |
 | Luces parpadeantes | Conservar la composición y moderar el amarillo intenso o efecto neón de la iluminación. |
 | Marcas en el espejo | Aclarar el fondo con el criterio de continuidad de la casona. |
 | Olor a azufre | Corregir la puerta ya señalada y aclarar el fondo. |

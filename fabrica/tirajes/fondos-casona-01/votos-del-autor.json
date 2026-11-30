@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "lote": "fondos-casona-01",
+  "total": 14,
+  "completo": true,
+  "uso": "Registro resumido de los votos sobre las imágenes que estaban publicadas antes de restaurar las referencias. Completo se refiere al formulario de 14 cartas.",
+  "elecciones": [
+    {
+      "id": "t0",
+      "opcion": "a",
+      "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92",
+      "archivo": "web/revision/fondos-casona-01/t0-a.webp?v=4712b4dfac",
+      "nota": "Autorizo la opción A."
+    },
+    {
+      "id": "t2",
+      "opcion": "b",
+      "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c",
+      "archivo": "web/revision/fondos-casona-01/t2-b.webp?v=a59b538a3a",
+      "nota": "La opción B es mejor, autorizo."
+    },
+    {
+      "id": "t4",
+      "opcion": "a",
+      "sha256": "129e689a7cae19344f4e97836640aa23cf3f2d6e4eb6a15c84ce2049b09c6aca",
+      "archivo": "web/revision/fondos-casona-01/t4-a.webp?v=129e689a7c",
+      "nota": "La A es mejor; aunque la composición no termina de convencer, se queda."
+    },
+    {
+      "id": "resp",
+      "opcion": "b",
+      "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
+      "archivo": "web/revision/fondos-casona-01/resp-b.webp?v=42250730cb",
+      "nota": "Me gusta mucho más la versión B."
+    },
+    {
+      "id": "id_anima",
+      "opcion": "a",
+      "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
+      "archivo": "web/revision/fondos-casona-01/id_anima-a.webp?v=ba27eaf483",
+      "nota": "Me gusta más el fondo."
+    },
+    {
+      "id": "id_bruja",
+      "opcion": "b",
+      "sha256": "0a81fb2a093a81f74a5ae969d76443b796423f940b0480409c129644d6395df3",
+      "archivo": "web/revision/fondos-casona-01/id_bruja-b.webp?v=0a81fb2a09",
+      "nota": "Conservar la pose B y recuperar el caldero y el entorno de bruja. Las identidades pueden estar fuera de la casona."
+    },
+    {
+      "id": "es_bruja",
+      "opcion": "original",
+      "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa",
+      "archivo": "web/miniaturas/s06@2x.webp",
+      "nota": "Conservar la simplicidad del original. Corregir solo proporciones y fondo."
+    },
+    {
+      "id": "id_chaneque",
+      "opcion": "original",
+      "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275",
+      "archivo": "web/miniaturas/id07@2x.webp",
+      "nota": "La A funciona; descarto B. La imagen mostrada como original no es la variante que ya había elegido."
+    },
+    {
+      "id": "es_matlacihuatl",
+      "opcion": "original",
+      "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
+      "archivo": "web/miniaturas/s11@2x.webp",
+      "nota": "El original comunica mejor el peligro de atrapar toda la casona."
+    },
+    {
+      "id": "id_xtabay",
+      "opcion": "b",
+      "sha256": "2c6a81f308a7d40426c6d9a584065ef9fbb9b387a92d183bb6744b5116b34833",
+      "archivo": "web/revision/continuidad-01/id_xtabay-a.webp?v=2c6a81f308",
+      "nota": "Mantener la composición y las texturas planas de B. Cambiar únicamente la paleta para recuperar los blancos del original."
+    },
+    {
+      "id": "id_malaire",
+      "opcion": "b",
+      "sha256": "28b44b67aa220fbe31b82b7c1bda6ac1cea4d38fbc2eabef210b856d9569b075",
+      "archivo": "web/revision/continuidad-01/id_malaire-a.webp?v=28b44b67aa",
+      "nota": "Mantener B. Corregir el fondo para que se entienda que es la cripta o el sótano de la casona. A es demasiado realista."
+    },
+    {
+      "id": "id_guardian",
+      "opcion": "a",
+      "sha256": "89881b19dbd79248e125a9ae325169150299d8a014d3b7cb3d0e806fe295f6d9",
+      "archivo": "web/revision/ajustes-estilo-03/id_guardian-a.webp?v=89881b19db",
+      "nota": "La variante aprobada tiene la mano corregida: web/revision/continuidad-01/id_guardian-a.webp?v=af86c7422c. La A mostrada deforma la mano y no es la aprobada."
+    },
+    {
+      "id": "ev0",
+      "opcion": "a",
+      "sha256": "fcf381a105e5f82b96b546f165a2b1602e3bd950524a96d9ea8e5cd68cc052b0",
+      "archivo": "web/revision/fondos-casona-01/ev0-a.webp?v=fcf381a105",
+      "nota": "Probar A."
+    },
+    {
+      "id": "ev3",
+      "opcion": "a",
+      "sha256": "bf27adc08783810bce2a870468862f242d8c3f18020199bb9bc422f75095fee4",
+      "archivo": "web/revision/fondos-casona-01/ev3-a.webp?v=bf27adc087",
+      "nota": "Retirar la cámara. Mostrar la silla caída con las patas íntegras y derechas, junto a cuadros chuecos o platos caídos y rotos."
+    }
+  ],
+  "notas": []
+}

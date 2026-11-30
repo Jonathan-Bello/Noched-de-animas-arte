@@ -173,8 +173,11 @@
     "descripcion": "El Chaneque sujeta una cuchara con los pies en el suelo. El acabado es más rugoso en esta variante."
    },
    "original": {
-    "archivo": "web/miniaturas/id07@2x.webp",
-    "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275"
+    "archivo": "web/revision/ajustes-estilo-03/id_chaneque-a.webp?v=346c7b0cdb",
+    "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
+    "etiqueta": "Base elegida en Ajustes estilo 03",
+    "descripcion": "Referencia cotejada con la última selección documentada. La corrección de Continuidad 01 se conserva en su lote.",
+    "base_elegida": true
    }
   },
   {
@@ -245,10 +248,10 @@
    "familia": "Identidades de las ánimas",
    "reverso": "back03",
    "a": {
-    "archivo": "web/revision/ajustes-estilo-03/id_guardian-a.webp?v=89881b19db",
-    "sha256": "89881b19dbd79248e125a9ae325169150299d8a014d3b7cb3d0e806fe295f6d9",
-    "etiqueta": "Recuperada · vasija con varias monedas",
-    "descripcion": "La vasija está llena de monedas y hay dos en el suelo."
+    "archivo": "web/revision/continuidad-01/id_guardian-a.webp?v=af86c7422c",
+    "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7",
+    "etiqueta": "Aprobada · mano corregida",
+    "descripcion": "Ilustración aprobada en Continuidad 01 y confirmada por el autor."
    },
    "b": {
     "archivo": "web/revision/estilo-03/id_guardian-a.webp?v=eba2eb9181",
