@@ -1,0 +1,20 @@
+{
+ "lote": "cierre-02",
+ "cartas": [
+  {
+   "id": "pentagrama",
+   "nombre": "Pentagrama",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/cierre-02/pentagrama-a.webp?v=4326d3b962",
+    "sha256": "4326d3b962e8502f6f736998bda96f1164cef4cafd07b265e63b2331facc1dbf"
+   },
+   "b": {
+    "archivo": "web/revision/cierre-01/pentagrama-a.webp?v=5600802e41",
+    "sha256": "5600802e4127e762a6ec2a26e75bb6b63c68023d2925822b07eba9f25521b2b9",
+    "etiqueta": "cierre-01 (A)"
+   }
+  }
+ ]
+}

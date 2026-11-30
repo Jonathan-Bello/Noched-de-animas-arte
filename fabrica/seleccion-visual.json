@@ -517,12 +517,13 @@
   {
    "id": "pentagrama",
    "nombre": "Pentagrama",
-   "lote": "comparativa-01",
+   "lote": "cierre-01",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/comparativa-01/pentagrama-a.webp",
-   "sha256": "af2d524852105f5907af722c9352480b2b101ac3ed9d3f7395ebae284733b8ae",
-   "registrado": "2026-11-25",
+   "archivo": "web/revision/cierre-01/pentagrama-a.webp",
+   "sha256": "5600802e4127e762a6ec2a26e75bb6b63c68023d2925822b07eba9f25521b2b9",
+   "registrado": "2026-11-29",
+   "nota": "Me quedo con la A, pero te faltó una vela en el pico de la izquierda junto al copal que pusiste ",
    "historial": [
     {
      "id": "pentagrama",
@@ -532,6 +533,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/revision/lote-01/pentagrama-b.webp",
      "sha256": "77b32d2541b7dc9b9aa2b27d7c5eb7bd18e6ace143c05fad55fb5bafb6eb4e31"
+    },
+    {
+     "id": "pentagrama",
+     "nombre": "Pentagrama",
+     "lote": "comparativa-01",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/comparativa-01/pentagrama-a.webp",
+     "sha256": "af2d524852105f5907af722c9352480b2b101ac3ed9d3f7395ebae284733b8ae",
+     "registrado": "2026-11-25"
     }
    ]
   },
@@ -645,13 +656,14 @@
   {
    "id": "h0",
    "nombre": "Helada",
-   "lote": "retoques-06",
-   "voto": "b",
+   "lote": "cierre-01",
+   "voto": "original",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-04/h0-a.webp",
-   "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+   "archivo": "web/miniaturas/h01@2x.webp",
+   "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
    "registrado": "2026-11-29",
-   "nota": "Prefiero la B no y le quítate lo tonos blancos de la persona. ",
+   "porque": "Gracias a esto me iría más por la original ",
+   "nota": "No te pedí que cambiaras el color. En la opción A.",
    "historial": [
     {
      "id": "h0",
@@ -715,6 +727,17 @@
      "sha256": "a99c845a36f41fb60f444ce462e314352c6ca07f76091589203ce1ad21664e77",
      "registrado": "2026-11-29",
      "nota": "Solo falta hacer más proporcional la puerta y regresar a la puesta de escena anterior y le cámbiate la ropa poniéndole un chaleco eso no te lo pedí "
+    },
+    {
+     "id": "h0",
+     "nombre": "Helada",
+     "lote": "retoques-06",
+     "voto": "b",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-04/h0-a.webp",
+     "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+     "registrado": "2026-11-29",
+     "nota": "Prefiero la B no y le quítate lo tonos blancos de la persona. "
     }
    ]
   },
@@ -1518,13 +1541,13 @@
   {
    "id": "ev2",
    "nombre": "Susurros",
-   "lote": "retoques-06",
+   "lote": "cierre-01",
    "voto": "a",
-   "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-06/ev2-a.webp",
-   "sha256": "84961488f9bcc20e8f0a0ae275446b0396059016abc343eb13a338d7aa23cc6d",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/cierre-01/ev2-a.webp",
+   "sha256": "b036a1b7fd1633e85a12fbbd7777d09489a190f27586f767eb895e3ee9f0f24a",
    "registrado": "2026-11-29",
-   "nota": "Quita los labios y pon un fantasma grande gritando",
+   "nota": "Mil veces mejor se queda",
    "historial": [
     {
      "id": "ev2",
@@ -1588,6 +1611,17 @@
      "sha256": "16930c443fe765748aade08601f370b403bdbb16c89ca6c77d9445571aa995ed",
      "registrado": "2026-11-29",
      "nota": "Haz que salga un faltaba la y homatoñellas fantasmales de la grabadora "
+    },
+    {
+     "id": "ev2",
+     "nombre": "Susurros",
+     "lote": "retoques-06",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-06/ev2-a.webp",
+     "sha256": "84961488f9bcc20e8f0a0ae275446b0396059016abc343eb13a338d7aa23cc6d",
+     "registrado": "2026-11-29",
+     "nota": "Quita los labios y pon un fantasma grande gritando"
     }
    ]
   },
@@ -1701,12 +1735,13 @@
   {
    "id": "rol_velar",
    "nombre": "Velar",
-   "lote": "comparativa-01",
-   "voto": "original",
+   "lote": "cierre-01",
+   "voto": "b",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/lote-01/velar-original.webp",
-   "sha256": "6a187f6d381d9386a3cb0d39bbb05ee3ceec3be879a8e316a2d5f858f8eb09a7",
-   "registrado": "2026-11-25",
+   "archivo": "web/revision/continuidad-01/rol_velar-b.webp",
+   "sha256": "e94440743196eeaf77532e44234c413c0b9b99d2c1bbc7ce9f8a0baef3ba1cc3",
+   "registrado": "2026-11-29",
+   "nota": "Me gusta más la B se entiende más la ayuda: la A es muy literal usando un velo.",
    "historial": [
     {
      "id": "rol_velar",
@@ -1716,18 +1751,29 @@
      "alcance": "preferencia_visual",
      "archivo": "web/revision/lote-01/velar-original.webp",
      "sha256": "6a187f6d381d9386a3cb0d39bbb05ee3ceec3be879a8e316a2d5f858f8eb09a7"
+    },
+    {
+     "id": "rol_velar",
+     "nombre": "Velar",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/lote-01/velar-original.webp",
+     "sha256": "6a187f6d381d9386a3cb0d39bbb05ee3ceec3be879a8e316a2d5f858f8eb09a7",
+     "registrado": "2026-11-25"
     }
    ]
   },
   {
    "id": "rol_manifestar",
    "nombre": "Manifestar",
-   "lote": "comparativa-01",
+   "lote": "montaje-01",
    "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/personajes/manifestar_original.webp",
-   "sha256": "d6148de027ff45b826c33ade304be5d3fa74e20055b44ff76283cf063b52f85e",
-   "registrado": "2026-11-25",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/mesa/cartas/rol_manifestar.webp",
+   "sha256": "e1986f19717568512766998e84333988cf0309ec479a7776fcf68aa940042b27",
+   "registrado": "2026-11-29",
+   "porque": "Me gusta más esta",
    "historial": [
     {
      "id": "rol_manifestar",
@@ -1737,6 +1783,16 @@
      "alcance": "preferencia_visual",
      "archivo": "web/miniaturas/personajes/manifestar_original.webp",
      "sha256": "d6148de027ff45b826c33ade304be5d3fa74e20055b44ff76283cf063b52f85e"
+    },
+    {
+     "id": "rol_manifestar",
+     "nombre": "Manifestar",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/personajes/manifestar_original.webp",
+     "sha256": "d6148de027ff45b826c33ade304be5d3fa74e20055b44ff76283cf063b52f85e",
+     "registrado": "2026-11-25"
     }
    ]
   },
@@ -1886,6 +1942,94 @@
    "sha256": "7a3adb3ae30d0bf679d9907a003c51e5c09ec03d1d33d3c5eb918d706a878acf",
    "registrado": "2026-11-28",
    "nota": "Debes usar el estilo simplificado de los personajes como en la carta original"
+  },
+  {
+   "id": "rol_vigia",
+   "nombre": "El vigía",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_vigia-a.webp",
+   "sha256": "63645dde67ec1c6b7f0b99817be08f1ef8165ef6d9cbe5f050b5d85258f4afc8",
+   "registrado": "2026-11-29",
+   "nota": "Va más con el estilo gráfico del juego "
+  },
+  {
+   "id": "rol_improvisador",
+   "nombre": "El improvisador",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_improvisador-a.webp",
+   "sha256": "4eb3ae45e348188054bc26fdad963f6c9a1a5bb5b6107fefef2817f36146f188",
+   "registrado": "2026-11-29",
+   "nota": "Va con el estilo gráfico bien"
+  },
+  {
+   "id": "rol_tecnico",
+   "nombre": "El técnico",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_tecnico-a.webp",
+   "sha256": "b8a89469b1a4fefa169f830f0093348c28d0bc065476055eb659fbfa48d90cbc",
+   "registrado": "2026-11-29",
+   "nota": "Es mejor con forme al estilo "
+  },
+  {
+   "id": "rol_detective",
+   "nombre": "El detective",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_detective-a.webp",
+   "sha256": "87adf031d2d1e0678739704baa6c9be97f2152a7ea4d3fe2943cc66f00161c0d",
+   "registrado": "2026-11-29",
+   "nota": "Pega en el estilo"
+  },
+  {
+   "id": "rol_curandero",
+   "nombre": "El curandero",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_curandero-a.webp",
+   "sha256": "5a1f389bb86a3f665699b620065eb7fe694b39b6b69e88f51571f31ec298a1e8",
+   "registrado": "2026-11-29",
+   "nota": "Mejor esta opción "
+  },
+  {
+   "id": "rol_devota",
+   "nombre": "La devota",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_devota-a.webp",
+   "sha256": "bfefbe59ab6408939e1a84cd2a5a03c0313bf04bca23d0081fb753785ddb1924",
+   "registrado": "2026-11-29",
+   "nota": "Aprobado"
+  },
+  {
+   "id": "rol_sensitivo",
+   "nombre": "El sensitivo",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_sensitivo-a.webp",
+   "sha256": "7aeca65c7d7c6d1c95b75ff9270bb63b8f8ba9eb5c460f7ce549c38e11fddf31",
+   "registrado": "2026-11-29",
+   "nota": "Aprobado "
+  },
+  {
+   "id": "rol_guardaespaldas",
+   "nombre": "El guardaespaldas",
+   "lote": "montaje-01",
+   "voto": "a",
+   "alcance": "montaje_aprobado",
+   "archivo": "web/revision/montaje-01/rol_guardaespaldas-a.webp",
+   "sha256": "330fef976b197036196315b9f8db11630ddabac9b4b0492d3fe06f1f3f5c093b",
+   "registrado": "2026-11-29",
+   "nota": "Aprobado "
   }
  ]
 }
