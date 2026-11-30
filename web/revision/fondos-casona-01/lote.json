@@ -1,0 +1,27 @@
+{
+ "lote": "fondos-casona-01",
+ "cartas": [
+  {
+   "id": "t0",
+   "nombre": "Termómetro",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/t0-a.webp?v=4712b4dfac",
+    "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92",
+    "etiqueta": "Capilla · retablo al fondo",
+    "descripcion": "La cruz y el retablo, con las bancas a la derecha, sitúan la ofrenda en la capilla. La ventana arqueada queda al costado."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/t0-b.webp?v=ab1691db88",
+    "sha256": "ab1691db88e6f87cb146c998f95df449186386572d7d84d0f201062e3da77f7d",
+    "etiqueta": "Capilla · bancas y ventana alta",
+    "descripcion": "El lateral de bancas y la ventana alta sitúan la escena. Un nicho con velas queda en el extremo."
+   },
+   "original": {
+    "archivo": "web/miniaturas/i01@2x.webp",
+    "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a"
+   }
+  }
+ ]
+}

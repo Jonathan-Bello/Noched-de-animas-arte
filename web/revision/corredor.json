@@ -9,12 +9,12 @@
         {
           "id": "t0",
           "nombre": "Termómetro",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i01@2x.webp",
-          "miniatura": "web/miniaturas/i01.webp",
-          "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a",
-          "lote": "ajustes-estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/t0-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/t0-a.webp",
+          "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "t1",
@@ -241,11 +241,11 @@
         {
           "id": "pentagrama",
           "nombre": "Pentagrama",
-          "estado": "Retoque por revisar",
-          "archivo": "web/revision/cierre-03/pentagrama-a.webp",
-          "miniatura": "web/revision/cierre-03/pentagrama-a.webp",
-          "sha256": "32b8e75d7d01cd6d7ee8b1579beba2be839b3f6fac9f9c4f06e229b136e92550",
-          "lote": "cierre-03",
+          "estado": "Variante elegida",
+          "archivo": "web/revision/cierre-02/pentagrama-a.webp",
+          "miniatura": "web/revision/cierre-02/pentagrama-a.webp",
+          "sha256": "4326d3b962e8502f6f736998bda96f1164cef4cafd07b265e63b2331facc1dbf",
+          "lote": "cierre-02",
           "opcion": "a"
         }
       ]

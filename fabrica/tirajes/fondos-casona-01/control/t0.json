@@ -1,0 +1,131 @@
+{
+  "id": "t0",
+  "nombre": "Termómetro",
+  "familia": "Herramientas",
+  "lectura_clave": "El termómetro con su lectura bajo cero y la escarcha.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_tomas.webp",
+      "sha256": "4928cbc31f596ae6efb3b4a7a6044fc038b658b4f87274ebce3e704c259c131e",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i01@2x.webp",
+      "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a",
+      "funciones": [
+        "modelo del aparato",
+        "arte actual · el autor quiere modificarlo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/t0-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Edición del primer adjunto, Termómetro de Noche de Ánimas. Los tres demás son anclas de acabado, no de composición. Mantén exactos dispositivo turquesa, lectura −4 °C, inclinación, escala y contorno, sus dos botones y rejillas, posición de cada flor, retrato, vela, el mantel guinda y el encaje de todo el primer plano. Modifica exclusivamente la arquitectura detrás de esta ofrenda: quita la arquería decorativa genérica y el papel picado detrás. La escena se sitúa en la capilla pequeña de la casona (B03), una nave con altar fijo en el extremo y bancas de madera, muros de mampostería. Edición vertical 2:3 a sangre, cero marco, título o texto editorial; solo se conserva la lectura original del aparato. Repón el margen con continuidad natural del tejido y del muro. Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto.\nOpción A, desde el costado de la nave hacia el altar fijo. Detrás del bodegón dibuja en sombra el retablo de madera con cruz sobria y una porción de banca baja orientada hacia él. Muro petróleo oscuro y madera oscura con calor solo cerca de las velas. La cruz y banca son secundarias.",
+      "adjuntadas": [
+        "web/miniaturas/i01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "744b5b381a43198443a10d629767e435bb68838fd2c8ee41fef5aad16bc7a99a",
+      "lectura_ciega": "Un termómetro marca cuatro grados bajo cero sobre una ofrenda. Se distingue una capilla detrás.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La cruz y el retablo, con las bancas a la derecha, sitúan la ofrenda en la capilla. La ventana arqueada queda al costado.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Escena ilustrada continua a sangre en los cuatro bordes.",
+        "textura_comparada": "Grano mate en el mantel y las capas del aparato. Mampostería más definida que en Espejo de mano.",
+        "construccion": "La banca se sostiene sobre el suelo y la ventana encaja en el muro. Las velas se apoyan sobre el altar."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B03",
+        "evidencia": "Croquis casona-v16 y comentarios del autor sobre el fondo del corredor.",
+        "encuadre": "Capilla · retablo al fondo",
+        "anclas": "Retablo de madera con cruz y bancas laterales.",
+        "paleta_y_luz": "Petróleo en sombra y ámbar de vela.",
+        "profundidad": "Termómetro y ofrenda al frente, banca en medio y altar fijo al fondo.",
+        "revision": "La cruz y las bancas aportan pistas de capilla detrás del termómetro."
+      }
+    },
+    "b": {
+      "guion": "Edición del primer adjunto, Termómetro de Noche de Ánimas. Los tres demás son anclas de acabado, no de composición. Mantén exactos dispositivo turquesa, lectura −4 °C, inclinación, escala y contorno, sus dos botones y rejillas, posición de cada flor, retrato, vela, el mantel guinda y el encaje de todo el primer plano. Modifica exclusivamente la arquitectura detrás de esta ofrenda: quita la arquería decorativa genérica y el papel picado detrás. La escena se sitúa en la capilla pequeña de la casona (B03), una nave con altar fijo en el extremo y bancas de madera, muros de mampostería. Edición vertical 2:3 a sangre, cero marco, título o texto editorial; solo se conserva la lectura original del aparato. Repón el margen con continuidad natural del tejido y del muro. Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto.\nOpción B, desde el extremo del altar hacia un tramo lateral de las bancas. Detrás del bodegón se ve la ventana alta rectangular y estrecha del muro hacia el patio, junto a dos respaldos de banca que continúan en profundidad. Mantén petróleo oscuro con una luz fría muy discreta en la ventana. No incluyas cruz llamativa.",
+      "adjuntadas": [
+        "web/miniaturas/i01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "86ed5899d489673d5e1b27229fe90ddaa3a9c473f3a2557fd210262fdd5a31e7",
+      "lectura_ciega": "Un termómetro marca cuatro grados bajo cero. Detrás se ven bancos de capilla y su pequeña ofrenda.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "El lateral de bancas y la ventana alta sitúan la escena. Un nicho con velas queda en el extremo.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Escena ilustrada continua a sangre en los cuatro bordes.",
+        "textura_comparada": "Cantos visibles, sombras cortas y fibra en el mantel, la cerámica y la mampostería.",
+        "construccion": "Las bancas apoyan sobre el mismo suelo continuo y la ventana alta queda integrada al muro."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B03",
+        "evidencia": "Croquis casona-v16 y comentarios del autor sobre el fondo del corredor.",
+        "encuadre": "Capilla · bancas y ventana alta",
+        "anclas": "Ventana alta al patio y dos respaldos de banca orientados hacia el altar.",
+        "paleta_y_luz": "Petróleo y luz tenue de la ventana, con ámbar cerca de las velas.",
+        "profundidad": "Ofrenda al frente, bancas a media distancia y nicho contra el muro.",
+        "revision": "Se reconocen las bancas y un altar pequeño al fondo."
+      }
+    }
+  }
+}

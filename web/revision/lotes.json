@@ -3,6 +3,11 @@
  "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
  "lotes": [
   {
+   "lote": "fondos-casona-01",
+   "titulo": "fondos-casona-01 · 1 carta",
+   "ruta": "web/revision/fondos-casona-01/lote.json"
+  },
+  {
    "lote": "cierre-03",
    "titulo": "cierre-03 · 1 carta",
    "ruta": "web/revision/cierre-03/lote.json"
