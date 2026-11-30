@@ -22,6 +22,50 @@
     "archivo": "web/miniaturas/i01@2x.webp",
     "sha256": "aa9e45c8f229cd218fcfb88de89a04d77d4365dc896d6ffcca3aba4f9e7a677a"
    }
+  },
+  {
+   "id": "t2",
+   "nombre": "Grabadora",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/t2-a.webp?v=56d337f49b",
+    "sha256": "56d337f49be7d1b00d8090d82579020108acda0cb46d47234ff497c462e61a2b",
+    "etiqueta": "Biblioteca · mesa de lectura",
+    "descripcion": "La casetera queda al frente y el librero se ve detrás de la ofrenda. La mesa de trabajo y la lámpara dan uso al cuarto."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/t2-b.webp?v=a59b538a3a",
+    "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c",
+    "etiqueta": "Biblioteca · librero junto al acceso",
+    "descripcion": "El librero bajo y la puerta rectangular organizan el fondo. La casetera y las ondas dominan el frente."
+   },
+   "original": {
+    "archivo": "web/miniaturas/i03@2x.webp",
+    "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317"
+   }
+  },
+  {
+   "id": "resp",
+   "nombre": "Respirar hondo",
+   "familia": "Apoyos y reacciones",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/resp-a.webp?v=e91a925096",
+    "sha256": "e91a9250966459b07c3c6facf260474435e936421b43fea780508b6c4f523814",
+    "etiqueta": "Patio · pilar a contraluz",
+    "descripcion": "La luz de luna y el piso abierto hacen legible que se refugió junto al pilar. La pose y la mano en el pecho siguen como motivo."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/resp-b.webp?v=42250730cb",
+    "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
+    "etiqueta": "Patio · esquina de la galería",
+    "descripcion": "La esquina de la circulación perimetral y el segundo piso en sombra dan continuidad al patio."
+   },
+   "original": {
+    "archivo": "web/miniaturas/i10@2x.webp",
+    "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa"
+   }
   }
  ]
 }

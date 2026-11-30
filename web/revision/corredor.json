@@ -27,12 +27,12 @@
         {
           "id": "t2",
           "nombre": "Grabadora",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i03@2x.webp",
-          "miniatura": "web/miniaturas/i03.webp",
-          "sha256": "c59c5aaa4f4d98c7590850ac230bff681e6190bc92a2bc99556e058030022317",
-          "lote": "ajustes-estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/t2-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/t2-a.webp",
+          "sha256": "56d337f49be7d1b00d8090d82579020108acda0cb46d47234ff497c462e61a2b",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "t3",
@@ -99,12 +99,12 @@
         {
           "id": "resp",
           "nombre": "Respirar hondo",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i10@2x.webp",
-          "miniatura": "web/miniaturas/i10.webp",
-          "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa",
-          "lote": "estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/resp-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/resp-a.webp",
+          "sha256": "e91a9250966459b07c3c6facf260474435e936421b43fea780508b6c4f523814",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "ruda",

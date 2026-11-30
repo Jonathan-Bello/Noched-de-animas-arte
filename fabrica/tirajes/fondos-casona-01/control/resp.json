@@ -1,0 +1,146 @@
+{
+  "id": "resp",
+  "nombre": "Respirar hondo",
+  "familia": "Apoyos y reacciones",
+  "lectura_clave": "El gesto de la mano en el pecho y los hombros que bajan.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_rafael.webp",
+      "sha256": "0a5ded3dcd8392a05bb2249b8cfdffbcc4796fc939345c53b89578b25c0ca602",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i10@2x.webp",
+      "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i09@2x.webp",
+      "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i11@2x.webp",
+      "sha256": "c5c4fe6fde008f2cdd6c566df64e1e78ab5bb0a0aa293d73b5d1f985ca54ccb7",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i15@2x.webp",
+      "sha256": "7a3adb3ae30d0bf679d9907a003c51e5c09ec03d1d33d3c5eb918d706a878acf",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/resp-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Edita el primer adjunto, arte de Noche de Ánimas. Los demás son anclas de acabado. Mantén el hombre con ojos cerrados respirando, su mano en el pecho, prenda y pose exactas y su hombro apoyado contra la superficie vertical del primer plano. Intervén el fondo según patio central abierto de la casona, a ras de planta baja, pilar sobre el perímetro: al fondo se ve cruzar la luz de luna sobre el piso del patio central abierto y dos vanos apoyados del lado opuesto con plantas; protagonista apoyado en el pilar. Construye una continuidad espacial con dos señales distintas del recinto sin darle protagonismo. Evita papel picado flotante o cortado, pilares pegados a objetos, arcos de adorno, anatomía nueva y exceso de detalle. Mantén la paleta de la base. Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de cada capa. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto. Vertical 2:3.",
+      "adjuntadas": [
+        "web/miniaturas/i10@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/i09@2x.webp"
+      ],
+      "imagen_sha256": "4897da2ec93e737f01e6516a9f2d4c4e5a557986f757d2d5425518e7492ba540",
+      "lectura_ciega": "Un hombre descansa apoyado en un pilar y respira con la mano en el pecho. Al fondo hay un patio abierto.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La luz de luna y el piso abierto hacen legible que se refugió junto al pilar. La pose y la mano en el pecho siguen como motivo.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Escena ilustrada continua a sangre en los cuatro bordes.",
+        "textura_comparada": "Recortes de canto visible, grano mate en planos y sombras de contacto.",
+        "construccion": "El apoyo de hombro coincide con la cara vertical del pilar. Las filas de losetas conducen a las puertas del corredor."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "patio",
+        "evidencia": "Croquis casona-v16 y comentarios del autor sobre el fondo del corredor.",
+        "encuadre": "Patio · pilar a contraluz",
+        "anclas": "Borde de cubierta del corredor y espacio abierto con pavimento al centro.",
+        "paleta_y_luz": "Luz fría sobre el patio y ámbar en el pilar.",
+        "profundidad": "El apoyo de hombro coincide con la cara vertical del pilar. Las filas de losetas conducen a las puertas del corredor.",
+        "revision": "Se lee borde de cubierta del corredor y espacio abierto con pavimento al centro."
+      }
+    },
+    "b": {
+      "guion": "Edita el primer adjunto, arte de Noche de Ánimas. Los demás son anclas de acabado. Mantén el hombre con ojos cerrados respirando, su mano en el pecho, prenda y pose exactas y su hombro apoyado contra la superficie vertical del primer plano. Intervén el fondo según patio central abierto de la casona, a ras de planta baja, pilar sobre el perímetro: al fondo se ve el espacio abierto del patio en diagonal con la esquina donde se unen dos corredores perimetrales y un segundo piso discreto; suelo continuo fuera de la sombra del pilar y pared visible junto al hombro. Construye una continuidad espacial con dos señales distintas del recinto sin darle protagonismo. Evita papel picado flotante o cortado, pilares pegados a objetos, arcos de adorno, anatomía nueva y exceso de detalle. Mantén la paleta de la base. Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de cada capa. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto. Vertical 2:3.",
+      "adjuntadas": [
+        "web/miniaturas/i10@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/i09@2x.webp"
+      ],
+      "imagen_sha256": "9c3a010ea6567ac15b41938e5c732d333d6d207b09db9b06d55185547a924ea3",
+      "lectura_ciega": "Una persona respira al recargarse contra el apoyo de una galería que da a un patio.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La esquina de la circulación perimetral y el segundo piso en sombra dan continuidad al patio.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Escena ilustrada continua a sangre en los cuatro bordes.",
+        "textura_comparada": "Recortes de canto visible, grano mate en planos y sombras de contacto.",
+        "construccion": "El apoyo del hombro se lee delante del patio pavimentado. Los dos corredores se juntan en la esquina del fondo."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "patio",
+        "evidencia": "Croquis casona-v16 y comentarios del autor sobre el fondo del corredor.",
+        "encuadre": "Patio · esquina de la galería",
+        "anclas": "Columnas perimetrales con apoyos y galería alta al fondo.",
+        "paleta_y_luz": "Cielo petróleo y luz ámbar en primer plano.",
+        "profundidad": "El apoyo del hombro se lee delante del patio pavimentado. Los dos corredores se juntan en la esquina del fondo.",
+        "revision": "Se lee columnas perimetrales con apoyos y galería alta al fondo."
+      }
+    }
+  }
+}
