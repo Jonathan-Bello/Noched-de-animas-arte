@@ -1,0 +1,131 @@
+{
+  "id": "t4",
+  "nombre": "Detector EMF",
+  "familia": "Herramientas",
+  "lectura_clave": "La hilera de cinco luces del EMF encendida.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_rafael.webp",
+      "sha256": "0a5ded3dcd8392a05bb2249b8cfdffbcc4796fc939345c53b89578b25c0ca602",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i10@2x.webp",
+      "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i05@2x.webp",
+      "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5",
+      "funciones": [
+        "modelo del aparato",
+        "versi�n preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/t4-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Ilustración de juego de mesa Noche de Ánimas, vertical 2:3, una sola imagen full bleed a los cuatro bordes. La primera referencia define el aparato: carcasa gruesa verde petróleo, rejilla, cinco LEDs en una sola fila verde, verde lima, amarillo, naranja, rojo. Las tres después son anclas de acabado: Travesura, La Llorona y Espejo de mano. Papel recortado artesanal, cantos superpuestos, sombras cortas de contacto y tonos medios dentro de cada capa, grano fino y moteado de tinta visible incluso en sombras, muros y superficies lisas. Ilustración estilizada, no fotorrealismo, no render 3D, detalle medio, poca utilería, fondo en planos de profundidad con contraste menor. Nada de marcos, letras, números, franjas de texto, papel picado, arcos, pilares cortados ni fantasmas. Las cinco luces del aparato importan primero. Las luminarias encendidas de dos habitaciones contiguas responden en intensidades diferentes con pequeños dobleces de brillo pegados a cada fuente, sin rayos ni efectos flotantes. Mantener tonos petróleo, índigo, madera y ámbar; limitar rojo a la reacción en el detector. Opción A. Estás DENTRO del despacho B11 de la casona v16, cámara baja a la altura del escritorio mirando en diagonal a la esquina este-norte. El detector se yergue ligeramente inclinado sobre un soporte discreto de madera, claramente apoyado al frente del escritorio. Junto al extremo opuesto del escritorio un tintero sobrio; al fondo, un reloj de pared simplificado del despacho y una puerta rectangular este D12 abierta que deja ver un sector del zaguán B12 y su portallaves. Un aplique ámbar en el despacho tiembla y otro, más débil, se ve físicamente en la pared del zaguán a través de la puerta. Reloj y escritorio identifican el despacho. Sombras y piso atraviesan el umbral con perspectiva coherente. Sin manos. Encuadre distinto al original, el aparato en primer plano domina el centro, luego se lee la habitación. No dibujar la ventana del muro sur desde este ángulo.",
+      "adjuntadas": [
+        "web/miniaturas/i05@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "8f51288e49e15c9b70ce70bbaf8e6fe251353c6e11183424d55a6f96fe90a232",
+      "lectura_ciega": "Una hilera de cinco luces sobre la rejilla, en primer plano. El reloj y la puerta abierta ubican la escena.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Los fondos se distinguen por el mobiliario y el umbral. Se cuentan cinco indicadores en ambos encuadres.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Textura y formas continuas por los cuatro bordes.",
+        "textura_comparada": "Capas, cantos y grano mate comparados con las cartas de referencia.",
+        "construccion": "El medidor asienta sobre una base baja en el escritorio; el piso visible sigue detrás de la puerta."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B11",
+        "evidencia": "Plano casona-v16, paso D12 entre despacho B11 y zaguán B12; retroalimentación del autor sobre pilares y papel picado.",
+        "encuadre": "Despacho hacia el zaguán",
+        "anclas": "Reloj, escritorio con tintero y portallaves a través del vano.",
+        "paleta_y_luz": "Petróleo y madera oscura con dos luces ámbar y reflejos localizados.",
+        "profundidad": "El medidor asienta sobre una base baja en el escritorio; el piso visible sigue detrás de la puerta.",
+        "revision": "Reloj, escritorio con tintero y portallaves a través del vano."
+      }
+    },
+    "b": {
+      "guion": "Ilustración de juego de mesa Noche de Ánimas, vertical 2:3, una sola imagen full bleed a los cuatro bordes. La primera referencia define el aparato: carcasa gruesa verde petróleo, rejilla, cinco LEDs en una sola fila verde, verde lima, amarillo, naranja, rojo. Las tres después son anclas de acabado: Travesura, La Llorona y Espejo de mano. Papel recortado artesanal, cantos superpuestos, sombras cortas de contacto y tonos medios dentro de cada capa, grano fino y moteado de tinta visible incluso en sombras, muros y superficies lisas. Ilustración estilizada, no fotorrealismo, no render 3D, detalle medio, poca utilería, fondo en planos de profundidad con contraste menor. Nada de marcos, letras, números, franjas de texto, papel picado, arcos, pilares cortados ni fantasmas. Las cinco luces del aparato importan primero. Las luminarias encendidas de dos habitaciones contiguas responden en intensidades diferentes con pequeños dobleces de brillo pegados a cada fuente, sin rayos ni efectos flotantes. Mantener tonos petróleo, índigo, madera y ámbar; limitar rojo a la reacción en el detector. Opción B. Desde el zaguán B12 de la casona mexicana v16, mira hacia el oeste al despacho contiguo B11 a través de la puerta rectangular D12 de madera, izquierda en cuadro. Perspectiva ligeramente elevada y oblicua, no frontal. El medidor ocupa el centro de la composición, descansa de manera natural en diagonal directamente sobre un banco bajo de madera junto a la jamba, visto desde arriba lo suficiente para leer las cinco luces de verde a rojo; ningún soporte a medida. Cerca de la puerta y en plano medio, llaves colgadas de su clavijero pequeño, reconocible como zaguán. A través del vano se distingue el canto de un escritorio con un tintero y un reloj de pared, que sitúan el despacho. Dos apliques ámbar localizados: el del zaguán tenue y el que se ve dentro del despacho más brillante. Sugiere parpadeo con dos pequeñas líneas de vibración junto a una sola luminaria. Limita la decoración a estas señales. Casona más oscura que el medidor: sombras claras de contacto y menos detalle al fondo. Composición y textura cercanas al papel recortado del mazo, sin aspecto plástico. Sin texto ni títulos.",
+      "adjuntadas": [
+        "web/miniaturas/i05@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "f21a594dd829872b7f70ea453856189c77b7ab574401de2a9a315c3c412d2559",
+      "lectura_ciega": "Medidor con cinco luces junto a un vano. Detrás del vano se distinguen el escritorio y el reloj.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Los fondos se distinguen por el mobiliario y el umbral. Se cuentan cinco indicadores en ambos encuadres.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Textura y formas continuas por los cuatro bordes.",
+        "textura_comparada": "Capas, cantos y grano mate comparados con las cartas de referencia.",
+        "construccion": "El medidor se apoya sobre el banco; la jamba y el piso conectan el primer plano con el despacho."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B12",
+        "evidencia": "Plano casona-v16, paso D12 entre despacho B11 y zaguán B12; retroalimentación del autor sobre pilares y papel picado.",
+        "encuadre": "Zaguán hacia el despacho",
+        "anclas": "Portallaves en el zaguán; escritorio y reloj en el despacho.",
+        "paleta_y_luz": "Petróleo y madera oscura con dos luces ámbar y reflejos localizados.",
+        "profundidad": "El medidor se apoya sobre el banco; la jamba y el piso conectan el primer plano con el despacho.",
+        "revision": "Portallaves en el zaguán; escritorio y reloj en el despacho."
+      }
+    }
+  }
+}

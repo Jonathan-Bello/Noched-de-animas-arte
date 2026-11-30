@@ -66,6 +66,28 @@
     "archivo": "web/miniaturas/i10@2x.webp",
     "sha256": "ad4736000131ca0440e6c4681277d24c4cf51caaa62ad1e1a2c8bf2e43649daa"
    }
+  },
+  {
+   "id": "t4",
+   "nombre": "Detector EMF",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/t4-a.webp?v=129e689a7c",
+    "sha256": "129e689a7cae19344f4e97836640aa23cf3f2d6e4eb6a15c84ce2049b09c6aca",
+    "etiqueta": "Despacho · hacia el zaguán",
+    "descripcion": "El detector se apoya sobre el escritorio. El reloj y el tintero sitúan el despacho, y se ve el portallaves del zaguán por la puerta."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/t4-b.webp?v=38890d01d7",
+    "sha256": "38890d01d73bc8c1ca6bb7e2cb13a1938844d161e669b2b5cb0ee08759bb9a78",
+    "etiqueta": "Zaguán · hacia el despacho",
+    "descripcion": "El detector descansa sobre un banco junto al portallaves. Por el vano se distinguen el reloj y el escritorio iluminado del despacho."
+   },
+   "original": {
+    "archivo": "web/miniaturas/i05@2x.webp",
+    "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5"
+   }
   }
  ]
 }

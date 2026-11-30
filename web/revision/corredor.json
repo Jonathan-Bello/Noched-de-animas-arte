@@ -45,12 +45,12 @@
         {
           "id": "t4",
           "nombre": "Detector EMF",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/i05@2x.webp",
-          "miniatura": "web/miniaturas/i05.webp",
-          "sha256": "249cde19138cebc6aa43cf466d0c648d5fc02f0c0ffd3aa49c75f0337784d3a5",
-          "lote": "ajustes-estilo-03",
-          "opcion": "original"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/t4-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/t4-a.webp",
+          "sha256": "129e689a7cae19344f4e97836640aa23cf3f2d6e4eb6a15c84ce2049b09c6aca",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "t5",
