@@ -123,6 +123,20 @@
         }
       ],
       "evidencia": "«Te apruebo la A», selección dictada por el autor en el hilo del proyecto."
+    },
+    {
+      "id": "lampara-uv-ilustracion-retoques-04",
+      "fecha": "2026-11-29",
+      "estado": "aprobado",
+      "alcance": "Escena de Lámpara UV (t1), ilustración sin marco. A de Retoques 04.",
+      "objetos": [
+        {
+          "id": "t1",
+          "archivo": "web/revision/retoques-04/t1-a.webp",
+          "sha256": "c411252c6ae0a7853d11dbc934faf0b5517fa6d95469ec887423b27dd21ad8a7"
+        }
+      ],
+      "evidencia": "«Se queda», selección del autor. El encuadre más cercano se compara como variante independiente."
     }
   ]
 }
