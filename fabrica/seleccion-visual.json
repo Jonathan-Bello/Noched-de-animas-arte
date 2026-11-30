@@ -37,13 +37,13 @@
   {
    "id": "t1",
    "nombre": "Lámpara UV",
-   "lote": "retoques-03",
-   "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/i02@2x.webp",
-   "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3",
+   "lote": "retoques-04",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-04/t1-a.webp",
+   "sha256": "c411252c6ae0a7853d11dbc934faf0b5517fa6d95469ec887423b27dd21ad8a7",
    "registrado": "2026-11-29",
-   "porque": "Nueva propuesta a partir del original. Reducir tamaño de linterna y usar montículos de ceniza, no líneas; las huellas se ven en los montículos.",
+   "nota": "Excelente me gustó mucho.\nSe queda. Aunque a lo mejor una variante con más zoom hacia la lámpara no estaría mal y hacer que el haz de luz termine de cruzar la pantalla. Así no se ve como si estuviera cortada desde que terminan las huellas",
    "historial": [
     {
      "id": "t1",
@@ -74,6 +74,17 @@
      "sha256": "34e3121efdaa7973d18141d3c4cb92a5383b65bb4c9d56fa163f4f2181463e5f",
      "registrado": "2026-11-29",
      "nota": "Esta mejor, pero hay que mejorar el enfoque, vuelve a hacer la puresta conservandoe l uso de la uv, y deja que se vea la ceniza tirada no soloo en ese aparrtado, deja que se vean lineas de ceniza tuiradas, "
+    },
+    {
+     "id": "t1",
+     "nombre": "Lámpara UV",
+     "lote": "retoques-03",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/i02@2x.webp",
+     "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3",
+     "registrado": "2026-11-29",
+     "porque": "Nueva propuesta a partir del original. Reducir tamaño de linterna y usar montículos de ceniza, no líneas; las huellas se ven en los montículos."
     }
    ]
   },
@@ -334,13 +345,13 @@
   {
    "id": "tablilla",
    "nombre": "Tablilla espiritista",
-   "lote": "retoques-03",
-   "voto": "original",
+   "lote": "retoques-04",
+   "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/o02@2x.webp",
-   "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6",
+   "archivo": "web/revision/retoques-04/tablilla-a.webp",
+   "sha256": "be5700776a3a30b120a982df17d3dbd220116dd886e9117b78c0734617674fe6",
    "registrado": "2026-11-29",
-   "porque": "Vuelve al original. Preparar nueva escena en una mesa interior reconocible; evitar arcos de patio y artefactos en la mesa.",
+   "nota": "Excelente. Me gustó mucho solo hay que agregarle los iconos como de letras en la tabla.",
    "historial": [
     {
      "id": "tablilla",
@@ -383,6 +394,17 @@
      "sha256": "f68f2c4f069eeb76c39bebdd4aa35c9e7ce91f6c127ae171b974f5b0aa4f8f13",
      "registrado": "2026-11-29",
      "nota": "haz que ma mesa abarque todo hasta abajo de la carta, no dejes que se vea la pata o soprte de la mesa, sino pon el mantel mas largo, salio bastente deforme."
+    },
+    {
+     "id": "tablilla",
+     "nombre": "Tablilla espiritista",
+     "lote": "retoques-03",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/o02@2x.webp",
+     "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6",
+     "registrado": "2026-11-29",
+     "porque": "Vuelve al original. Preparar nueva escena en una mesa interior reconocible; evitar arcos de patio y artefactos en la mesa."
     }
    ]
   },
@@ -591,13 +613,13 @@
   {
    "id": "h0",
    "nombre": "Helada",
-   "lote": "retoques-03",
+   "lote": "retoques-04",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-03/h0-a.webp",
-   "sha256": "b737a6c2b2fd64461affa53a9c4b59efdb935f554c814858113574c57a5dcba2",
+   "archivo": "web/revision/retoques-04/h0-a.webp",
+   "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
    "registrado": "2026-11-29",
-   "nota": "Mantener la propuesta. Puerta cuadrada. Rehacer la continuación de cuerpo y abrigo para que sus líneas sean coherentes con la base.",
+   "nota": "La puerta no se ve proporcional, el investigador está como agachado caminando de clucclillaa intentando salir. Y otra cosa su vestimenta es una camisa blanca la forma en la que lo completaste parece una capa",
    "historial": [
     {
      "id": "h0",
@@ -628,6 +650,17 @@
      "sha256": "d2ebb671d3f8215c5a98c1cb560523d8f9b6624845905923a6c49ecf3853e53c",
      "registrado": "2026-11-29",
      "nota": "Me gusta, pero debes de hacer que el cuerpo vaya hasa abajo, no que se corta .\nY mejoraria la pierta, pondira de otro colo y que se note mejor lo que seria el detalle de la peirta congelada desde el pomo"
+    },
+    {
+     "id": "h0",
+     "nombre": "Helada",
+     "lote": "retoques-03",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-03/h0-a.webp",
+     "sha256": "b737a6c2b2fd64461affa53a9c4b59efdb935f554c814858113574c57a5dcba2",
+     "registrado": "2026-11-29",
+     "nota": "Mantener la propuesta. Puerta cuadrada. Rehacer la continuación de cuerpo y abrigo para que sus líneas sean coherentes con la base."
     }
    ]
   },
@@ -1008,13 +1041,13 @@
   {
    "id": "id_mulata",
    "nombre": "La Mulata de Córdoba",
-   "lote": "retoques-03",
+   "lote": "retoques-04",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-03/id_mulata-a.webp",
-   "sha256": "e416b294604552e0e04019cf08338bd8da75f63e717ec644cd371e72067f323c",
+   "archivo": "web/revision/retoques-04/id_mulata-a.webp",
+   "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777",
    "registrado": "2026-11-29",
-   "nota": "Menos detalle y textura de papel. Mantener la A, hacerla algo más traslúcida y apenada. Dibujo de carbón negro y agua que sale de la pared.",
+   "nota": "Me encantó la nueva propuesta",
    "historial": [
     {
      "id": "id_mulata",
@@ -1045,6 +1078,17 @@
      "sha256": "54140b5adf170be79e422408592dba8fa057affadb91bdb0b4f7b8bf8c91f551",
      "registrado": "2026-11-29",
      "nota": "Bien me gusta mucho, ahora se ve mejor, aunque el aspecto de mulata se perdio, generame oprtpouestas para dar a entener justamente esa cuestion, y que se vea que el mar que duibuja jacer que el agua se mepuiece a salir por las paredes-"
+    },
+    {
+     "id": "id_mulata",
+     "nombre": "La Mulata de Córdoba",
+     "lote": "retoques-03",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-03/id_mulata-a.webp",
+     "sha256": "e416b294604552e0e04019cf08338bd8da75f63e717ec644cd371e72067f323c",
+     "registrado": "2026-11-29",
+     "nota": "Menos detalle y textura de papel. Mantener la A, hacerla algo más traslúcida y apenada. Dibujo de carbón negro y agua que sale de la pared."
     }
    ]
   },
@@ -1420,13 +1464,13 @@
   {
    "id": "ev2",
    "nombre": "Susurros",
-   "lote": "retoques-03",
+   "lote": "retoques-04",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-03/ev2-a.webp",
-   "sha256": "4d21e173b0aa0deeac4ced756019ce19e4d00684baa7fcb6546ada235aa2ea34",
+   "archivo": "web/revision/retoques-04/ev2-a.webp",
+   "sha256": "8f3be3d1bcf4ad46aa78effbc4dd60098332061347ef78a0061a96365b41ec0d",
    "registrado": "2026-11-29",
-   "nota": "Buena toma, se entiende el uso. Hacer visible una pequeña boca fantasmal o estática durante la reproducción y hundir la tecla de reproducción.",
+   "nota": "Muy bien pero hay que hacer más notorio lo que es el apartado fantasmal del susurro",
    "historial": [
     {
      "id": "ev2",
@@ -1457,6 +1501,17 @@
      "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0",
      "registrado": "2026-11-29",
      "porque": "nincva me gusto, no se enteienn bien los susurros, necestiamos propuesta nueva"
+    },
+    {
+     "id": "ev2",
+     "nombre": "Susurros",
+     "lote": "retoques-03",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-03/ev2-a.webp",
+     "sha256": "4d21e173b0aa0deeac4ced756019ce19e4d00684baa7fcb6546ada235aa2ea34",
+     "registrado": "2026-11-29",
+     "nota": "Buena toma, se entiende el uso. Hacer visible una pequeña boca fantasmal o estática durante la reproducción y hundir la tecla de reproducción."
     }
    ]
   },

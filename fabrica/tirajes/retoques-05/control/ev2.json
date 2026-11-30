@@ -1,0 +1,110 @@
+{
+  "id": "ev2",
+  "nombre": "Susurros",
+  "familia": "Evidencias",
+  "lectura_clave": "La voz que dice un nombre.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/mesa/arte/inv_tomas.webp",
+      "sha256": "4928cbc31f596ae6efb3b4a7a6044fc038b658b4f87274ebce3e704c259c131e",
+      "funciones": [
+        "identidad del investigador"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e01@2x.webp",
+      "sha256": "0c991a1a79c1dd99647b073208f109f1a0e18da2836e9f36dd1cd56e19b9117b",
+      "funciones": [
+        "identidad en una carta elegida",
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+      "funciones": [
+        "identidad en una carta elegida"
+      ]
+    },
+    {
+      "ruta": "web/revision/retoques-04/ev2-a.webp",
+      "sha256": "8f3be3d1bcf4ad46aa78effbc4dd60098332061347ef78a0061a96365b41ec0d",
+      "funciones": [
+        "propuesta preferida (voto A)"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/e03@2x.webp",
+      "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0",
+      "funciones": [
+        "arte actual"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-05/hojas/ev2-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Edita la primera imagen, sin letras ni marco, vertical 2:3. Papel recortado mate con grano fino. Conserva con precisión la composición de base salvo lo pedido. Solo retoca el pulso malva que sale de la rejilla. Haz más visible su pequeña boca de fantasma con dos planos de papel translúcido, separación oscura entre labios y dos ecos. Aumenta contraste y tamaño moderadamente, centrado sobre la propia onda, sin cara adicional, sin humo y sin modificar rejilla, botón o mano.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/e01@2x.webp"
+      ],
+      "imagen_sha256": "92ff810799db527b681687ec2b26e90ed0614317343c6a3f23a8e5ce43dcfe0a",
+      "lectura_ciega": "Una boca espectral más visible se forma en los pulsos que salen de la rejilla.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Solo se modifica el tramo visible del pulso.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Solo se modifica el tramo visible del pulso.",
+        "textura_comparada": "Labios malva de papel traslúcido.",
+        "construccion": "El eco mantiene su unión con la rejilla y el control de reproducción queda protegido."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Biblioteca B06",
+        "evidencia": "A de Retoques 04.",
+        "encuadre": "Solo se modifica el tramo visible del pulso.",
+        "anclas": "Mesa, lámpara y librero.",
+        "paleta_y_luz": "Ámbar y contraste malva.",
+        "profundidad": "Aparato primero y librero atrás.",
+        "revision": "La biblioteca queda protegida."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "../ronda04/ev2-master.png",
+          "sha256": "aacfe7899232b161338b7ef7211d7d384639983eb37cbcafbd23c96792bcd3fe"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-05/control/mascaras/ev2.png",
+          "sha256": "1c30f0b1e5079d31c8a2abbd1bfccfee4f4ae466a7134a726fff281654170e8a"
+        }
+      }
+    }
+  }
+}
