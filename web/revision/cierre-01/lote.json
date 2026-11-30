@@ -1,0 +1,73 @@
+{
+ "lote": "cierre-01",
+ "cartas": [
+  {
+   "id": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "a": {
+    "archivo": "web/revision/cierre-01/ev2-a.webp?v=b036a1b7fd",
+    "sha256": "b036a1b7fd1633e85a12fbbd7777d09489a190f27586f767eb895e3ee9f0f24a"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-06/ev2-a.webp?v=84961488f9",
+    "sha256": "84961488f9bcc20e8f0a0ae275446b0396059016abc343eb13a338d7aa23cc6d",
+    "etiqueta": "retoques-06 (A)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/e03@2x.webp",
+    "sha256": "e5985325a01375c169fb95e5ce230795041715515280178109d0373d2eb8d9b0"
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades de evidencia",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/cierre-01/h0-a.webp?v=1713cc96fb",
+    "sha256": "1713cc96fb819cd0fa69f2490bac32fb265af4b1bcb4f4efed299b7e1996056d"
+   },
+   "b": {
+    "archivo": "web/revision/retoques-04/h0-a.webp?v=41d66a9063",
+    "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+    "etiqueta": "retoques-06 (B)"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b"
+   }
+  },
+  {
+   "id": "pentagrama",
+   "nombre": "Pentagrama",
+   "familia": "Alba y objetos malditos",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/cierre-01/pentagrama-a.webp?v=5600802e41",
+    "sha256": "5600802e4127e762a6ec2a26e75bb6b63c68023d2925822b07eba9f25521b2b9"
+   },
+   "b": {
+    "archivo": "web/revision/estilo-03/pentagrama-a.webp?v=45683b7edf",
+    "sha256": "45683b7edfb2c206c8bfc18eda4e2892e5053fd95bd84f8de437e2c87c581f3c",
+    "etiqueta": "estilo-03 (A)"
+   }
+  },
+  {
+   "id": "rol_velar",
+   "nombre": "Velar",
+   "familia": "Cartas de espíritu",
+   "reverso": "espiritu_reverso",
+   "a": {
+    "archivo": "web/revision/cierre-01/rol_velar-a.webp?v=f76cf8aa48",
+    "sha256": "f76cf8aa488604fdf2273f3e2dd41d73a2460f4a77dee7de21b7cf5d2b47197a"
+   },
+   "b": {
+    "archivo": "web/revision/continuidad-01/rol_velar-b.webp?v=e944407431",
+    "sha256": "e94440743196eeaf77532e44234c413c0b9b99d2c1bbc7ce9f8a0baef3ba1cc3",
+    "etiqueta": "continuidad-01 (B)"
+   }
+  }
+ ]
+}

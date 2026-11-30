@@ -17,6 +17,12 @@ Hasta entonces, las cartas Conservar y las ilustraciones de rol aprobadas siguen
 
 **Tipografías:** «Titulo Carta» para los títulos y «Leyenda Carta» en itálica para la leyenda, como en las plantillas de cordura.
 
+## Vistas de revisión de los Testigos
+
+`python3 herramientas/montar_carta.py` usa Inkscape para preparar la vista de ocho roles con su ilustración aprobada y el frente existente. Conserva el título, emblema, marco y leyenda de cada frente. Manifestar reutiliza su montaje con el arte original aprobado. Las nueve comparaciones se revisan en el lote `montaje-01` a un tamaño de corte de 58 × 88 mm.
+
+Estas vistas sirven para elegir el frente. La exportación para imprenta requiere la prueba con sangrado y la aprobación del montaje, como se indica abajo.
+
 ## Procedimiento
 
 1. Verifica el emblema y el color contra una carta aprobada de la misma familia antes de componer. Un adorno recortado del reverso no sustituye al emblema.
