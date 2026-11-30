@@ -1,4 +1,5 @@
 <h1>Comparar ilustraciones</h1>
+<p><a href="?vista=corredor">Ver corredor por familias</a></p>
 <nav class="controles" aria-label="Lotes de revisión"></nav>
 <p>Abre una ilustración para verla en grande. Elige la propuesta que conservarías o descarta la ronda, y escribe por qué. El avance se guarda en este navegador.</p>
 <details id="avance-mazo" class="avance-mazo" hidden>
