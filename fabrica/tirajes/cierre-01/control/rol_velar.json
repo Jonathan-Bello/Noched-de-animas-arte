@@ -1,0 +1,78 @@
+{
+  "id": "rol_velar",
+  "nombre": "Velar",
+  "familia": "Cartas de espíritu",
+  "lectura_clave": "La mano traslúcida que protege.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/revision/lote-01/velar-original.webp",
+      "sha256": "6a187f6d381d9386a3cb0d39bbb05ee3ceec3be879a8e316a2d5f858f8eb09a7",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/cierre-01/hojas/rol_velar-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Noche de Ánimas en papel recortado mate, vertical 2:3 a sangre. Sombras suaves entre capas, grano fino, sin marco ni texto. Velar, carta de espíritu. Escena de la casona: Rafael, espíritu traslúcido de bigote y camisa crema, mantiene con las dos manos una pantalla protectora en forma de velo casi circular de papel frío por encima del farol de Inés, investigadora viva de trenza negra, flor naranja y blusa crema con calados, quien sostiene el asa. El gesto es claramente de protección y consuelo. Luz cálida dentro del velo, ambiente nocturno petróleo de galería alta en penumbra. El gesto y el farol dominan al centro, manos anatómicas, sin letras. Mantén las reglas visuales y acabado de las referencias.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/revision/lote-01/velar-original.webp"
+      ],
+      "imagen_sha256": "6fb83d0d28ae186ffbd213c3452a1a0d4365858d322c77a88674f7c16214a069",
+      "lectura_ciega": "Rafael protege a Inés y su farol con un velo de luz.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La escena encuadra el acto protector en la galería alta, con farol y velo juntos.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena encuadra el acto protector en la galería alta, con farol y velo juntos.",
+        "textura_comparada": "Recortes semitransparentes de papel con grano y apoyos claros.",
+        "construccion": "Las manos de Rafael sostienen el velo por encima de Inés; el farol lo sujeta ella."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "galeria",
+        "evidencia": "Galería alta del plano de la casona y escena de Velar en su ficha.",
+        "encuadre": "La escena encuadra el acto protector en la galería alta, con farol y velo juntos.",
+        "anclas": "Barandal y ventanas más bajas.",
+        "paleta_y_luz": "Petróleo y crema, ámbar localizado dentro del velo.",
+        "profundidad": "Barandal, figuras con farol y galería nocturna.",
+        "revision": "La profundidad del patio acompaña el gesto."
+      }
+    }
+  }
+}
