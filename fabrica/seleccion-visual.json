@@ -37,13 +37,13 @@
   {
    "id": "t1",
    "nombre": "Lámpara UV",
-   "lote": "retoques-04",
+   "lote": "retoques-05",
    "voto": "a",
    "alcance": "ilustracion_aprobada",
-   "archivo": "web/revision/retoques-04/t1-a.webp",
-   "sha256": "c411252c6ae0a7853d11dbc934faf0b5517fa6d95469ec887423b27dd21ad8a7",
+   "archivo": "web/revision/retoques-05/t1-a.webp",
+   "sha256": "4c97fa47c441a8b05cd642392aef7cca5c0614915418b7016c3bd98f35471990",
    "registrado": "2026-11-29",
-   "nota": "Excelente me gustó mucho.\nSe queda. Aunque a lo mejor una variante con más zoom hacia la lámpara no estaría mal y hacer que el haz de luz termine de cruzar la pantalla. Así no se ve como si estuviera cortada desde que terminan las huellas",
+   "nota": "Queda aprobada",
    "historial": [
     {
      "id": "t1",
@@ -85,6 +85,17 @@
      "sha256": "e9a696c083a2ab69463c26c846090fb92b102319b3c6301a39a16816324bcbe3",
      "registrado": "2026-11-29",
      "porque": "Nueva propuesta a partir del original. Reducir tamaño de linterna y usar montículos de ceniza, no líneas; las huellas se ven en los montículos."
+    },
+    {
+     "id": "t1",
+     "nombre": "Lámpara UV",
+     "lote": "retoques-04",
+     "voto": "a",
+     "alcance": "ilustracion_aprobada",
+     "archivo": "web/revision/retoques-04/t1-a.webp",
+     "sha256": "c411252c6ae0a7853d11dbc934faf0b5517fa6d95469ec887423b27dd21ad8a7",
+     "registrado": "2026-11-29",
+     "nota": "Excelente me gustó mucho.\nSe queda. Aunque a lo mejor una variante con más zoom hacia la lámpara no estaría mal y hacer que el haz de luz termine de cruzar la pantalla. Así no se ve como si estuviera cortada desde que terminan las huellas"
     }
    ]
   },
@@ -345,13 +356,13 @@
   {
    "id": "tablilla",
    "nombre": "Tablilla espiritista",
-   "lote": "retoques-04",
+   "lote": "retoques-05",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-04/tablilla-a.webp",
-   "sha256": "be5700776a3a30b120a982df17d3dbd220116dd886e9117b78c0734617674fe6",
+   "archivo": "web/revision/retoques-05/tablilla-a.webp",
+   "sha256": "0ed10f10fb3f4686f9d59e83c6cd53f7b1069f1eee8f9ed33acc07f3fdd51411",
    "registrado": "2026-11-29",
-   "nota": "Excelente. Me gustó mucho solo hay que agregarle los iconos como de letras en la tabla.",
+   "nota": "Quita los adornos del centro de la tabla y pon varios símbolos.",
    "historial": [
     {
      "id": "tablilla",
@@ -405,6 +416,17 @@
      "sha256": "12fb8434583f55febfd9b24966f5a5c5c1c7ab64584106e5040f83319aec3dd6",
      "registrado": "2026-11-29",
      "porque": "Vuelve al original. Preparar nueva escena en una mesa interior reconocible; evitar arcos de patio y artefactos en la mesa."
+    },
+    {
+     "id": "tablilla",
+     "nombre": "Tablilla espiritista",
+     "lote": "retoques-04",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-04/tablilla-a.webp",
+     "sha256": "be5700776a3a30b120a982df17d3dbd220116dd886e9117b78c0734617674fe6",
+     "registrado": "2026-11-29",
+     "nota": "Excelente. Me gustó mucho solo hay que agregarle los iconos como de letras en la tabla."
     }
    ]
   },
@@ -613,13 +635,13 @@
   {
    "id": "h0",
    "nombre": "Helada",
-   "lote": "retoques-04",
+   "lote": "retoques-05",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-04/h0-a.webp",
-   "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+   "archivo": "web/revision/retoques-05/h0-a.webp",
+   "sha256": "a99c845a36f41fb60f444ce462e314352c6ca07f76091589203ce1ad21664e77",
    "registrado": "2026-11-29",
-   "nota": "La puerta no se ve proporcional, el investigador está como agachado caminando de clucclillaa intentando salir. Y otra cosa su vestimenta es una camisa blanca la forma en la que lo completaste parece una capa",
+   "nota": "Solo falta hacer más proporcional la puerta y regresar a la puesta de escena anterior y le cámbiate la ropa poniéndole un chaleco eso no te lo pedí ",
    "historial": [
     {
      "id": "h0",
@@ -661,6 +683,17 @@
      "sha256": "b737a6c2b2fd64461affa53a9c4b59efdb935f554c814858113574c57a5dcba2",
      "registrado": "2026-11-29",
      "nota": "Mantener la propuesta. Puerta cuadrada. Rehacer la continuación de cuerpo y abrigo para que sus líneas sean coherentes con la base."
+    },
+    {
+     "id": "h0",
+     "nombre": "Helada",
+     "lote": "retoques-04",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-04/h0-a.webp",
+     "sha256": "41d66a906313ef1c28f85bad1f12bc57fb531356571f7c053c3feb38ee9c2c56",
+     "registrado": "2026-11-29",
+     "nota": "La puerta no se ve proporcional, el investigador está como agachado caminando de clucclillaa intentando salir. Y otra cosa su vestimenta es una camisa blanca la forma en la que lo completaste parece una capa"
     }
    ]
   },
@@ -1464,13 +1497,13 @@
   {
    "id": "ev2",
    "nombre": "Susurros",
-   "lote": "retoques-04",
+   "lote": "retoques-05",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/retoques-04/ev2-a.webp",
-   "sha256": "8f3be3d1bcf4ad46aa78effbc4dd60098332061347ef78a0061a96365b41ec0d",
+   "archivo": "web/revision/retoques-05/ev2-a.webp",
+   "sha256": "16930c443fe765748aade08601f370b403bdbb16c89ca6c77d9445571aa995ed",
    "registrado": "2026-11-29",
-   "nota": "Muy bien pero hay que hacer más notorio lo que es el apartado fantasmal del susurro",
+   "nota": "Haz que salga un faltaba la y homatoñellas fantasmales de la grabadora ",
    "historial": [
     {
      "id": "ev2",
@@ -1512,6 +1545,17 @@
      "sha256": "4d21e173b0aa0deeac4ced756019ce19e4d00684baa7fcb6546ada235aa2ea34",
      "registrado": "2026-11-29",
      "nota": "Buena toma, se entiende el uso. Hacer visible una pequeña boca fantasmal o estática durante la reproducción y hundir la tecla de reproducción."
+    },
+    {
+     "id": "ev2",
+     "nombre": "Susurros",
+     "lote": "retoques-04",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/retoques-04/ev2-a.webp",
+     "sha256": "8f3be3d1bcf4ad46aa78effbc4dd60098332061347ef78a0061a96365b41ec0d",
+     "registrado": "2026-11-29",
+     "nota": "Muy bien pero hay que hacer más notorio lo que es el apartado fantasmal del susurro"
     }
    ]
   },
