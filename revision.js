@@ -160,7 +160,8 @@ async function iniciar() {
     galeria.classList.toggle("comparativa", Boolean(guionistas));
     for (const o of opciones) {
       const art = document.createElement("article");
-      const nombre = o === "original" ? "Original" : o.toUpperCase() + ((c[o].etiqueta || guionistas?.[o]) ? " · " + (c[o].etiqueta || guionistas[o]) : "");
+      const etiqueta = c[o].etiqueta || (o === "original" ? "" : guionistas?.[o]);
+      const nombre = (o === "original" ? "Original" : o.toUpperCase()) + (etiqueta ? " · " + etiqueta : "");
       const rotulo = document.createElement("h3");
       rotulo.textContent = nombre;
       if (!c[o].archivo) {
