@@ -517,13 +517,13 @@
   {
    "id": "pentagrama",
    "nombre": "Pentagrama",
-   "lote": "cierre-01",
+   "lote": "cierre-02",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/cierre-01/pentagrama-a.webp",
-   "sha256": "5600802e4127e762a6ec2a26e75bb6b63c68023d2925822b07eba9f25521b2b9",
+   "archivo": "web/revision/cierre-02/pentagrama-a.webp",
+   "sha256": "4326d3b962e8502f6f736998bda96f1164cef4cafd07b265e63b2331facc1dbf",
    "registrado": "2026-11-29",
-   "nota": "Me quedo con la A, pero te faltó una vela en el pico de la izquierda junto al copal que pusiste ",
+   "nota": "Quita el humo q sale de la vela de la izquierda ",
    "historial": [
     {
      "id": "pentagrama",
@@ -543,6 +543,17 @@
      "archivo": "web/revision/comparativa-01/pentagrama-a.webp",
      "sha256": "af2d524852105f5907af722c9352480b2b101ac3ed9d3f7395ebae284733b8ae",
      "registrado": "2026-11-25"
+    },
+    {
+     "id": "pentagrama",
+     "nombre": "Pentagrama",
+     "lote": "cierre-01",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/cierre-01/pentagrama-a.webp",
+     "sha256": "5600802e4127e762a6ec2a26e75bb6b63c68023d2925822b07eba9f25521b2b9",
+     "registrado": "2026-11-29",
+     "nota": "Me quedo con la A, pero te faltó una vela en el pico de la izquierda junto al copal que pusiste "
     }
    ]
   },

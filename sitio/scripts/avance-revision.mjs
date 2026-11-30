@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { generarCorredor } from "./corredor.mjs";
 
 export function generarAvanceRevision(repo, destino) {
   const leer = (ruta) => JSON.parse(readFileSync(join(repo, ruta), "utf8"));
@@ -55,7 +56,8 @@ export function generarAvanceRevision(repo, destino) {
     if (carta.estado_arte === "aprobado" || frentesAprobados.has(carta.id)) conteos.aprobadas++;
     else if (carta.estado_arte === "aprobado_sin_marco") conteos.arte++;
     const historial = [...(votos.get(carta.id) ?? [])];
-    const [ultimaRonda, ultima] = historial.at(-1) ?? [];
+    const ultimaRonda = indice.find(({lote}) => votos.get(carta.id)?.has(lote))?.lote;
+    const ultima = votos.get(carta.id)?.get(ultimaRonda);
     const propuestasSinAceptar = historial.filter(([, v]) => v.opcion === "original" || v.opcion === "ninguna" || v.sin_propuesta).length;
     for (const problema of ultima?.problemas ?? []) {
       const nombres = casos.get(problema) ?? [];
@@ -74,7 +76,9 @@ export function generarAvanceRevision(repo, destino) {
   problematicas.sort((a,b) => b.conservaciones - a.conservaciones || b.rondas - a.rondas || a.nombre.localeCompare(b.nombre, "es"));
   const grupos = Object.fromEntries(["fuertes", "sin_propuesta", "por_revisar"].map(estado => [estado, cartas.filter(c => estados[c.id].estado === estado).map(c => c.nombre)]));
   const rondaPendiente = {lote: rondaActual, cartas: cartas.filter(c => pendientes.has(c.id)).map(c => c.nombre)};
-  writeFileSync(destino, JSON.stringify({total:cartas.length,conteos,problematicas,estados,grupos,rondaPendiente,casos:[...casos].sort((a,b)=>b[1].length-a[1].length)}) + "\n");
+  const avance = {total:cartas.length,conteos,problematicas,estados,grupos,rondaPendiente,casos:[...casos].sort((a,b)=>b[1].length-a[1].length)};
+  writeFileSync(destino, JSON.stringify(avance) + "\n");
+  generarCorredor(repo, join(dirname(destino), "corredor.json"), avance, pendientes);
 }
 
 const script = fileURLToPath(import.meta.url);

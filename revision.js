@@ -299,6 +299,15 @@ async function iniciar() {
   el("visor").hidden = false;
   mostrar();
 }
-iniciar().catch(e => {el("aviso").textContent = e.message;});
-
-mostrarAvance().catch(console.warn);
+if (new URLSearchParams(location.search).get("vista") === "corredor") {
+  import("./corredor.js")
+    .then(({ mostrarCorredor }) => mostrarCorredor(document.querySelector(".revision")))
+    .catch(error => {
+      document.querySelector(".revision").replaceChildren(
+        Object.assign(document.createElement("p"), {textContent: "No se pudo abrir el corredor. " + error.message}),
+      );
+    });
+} else {
+  iniciar().catch(e => {el("aviso").textContent = e.message;});
+  mostrarAvance().catch(console.warn);
+}
