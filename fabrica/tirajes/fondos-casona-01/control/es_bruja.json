@@ -1,0 +1,139 @@
+{
+  "id": "es_bruja",
+  "nombre": "Aquelarre",
+  "familia": "Espantos",
+  "lectura_clave": "El círculo de brujas y las lechuzas.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id06@2x.webp",
+      "sha256": "279eb3c0a890865d9c0eead36815be4eb8ba169b6f31926c7d262ce8ffbf1985",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/fondos-casona-01/hojas/es_bruja-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos.  Aquelarre: escena del Espanto de la Bruja. En toda la imagen solo carmín, rojos, guinda, vino y negro cálido; crema y ámbar solo en la llama, sin azul ni verde. La Bruja de pelo blanco y rebozo guinda dirige el rito, brujas espectrales de estatura humana en sus rincones respetan escala y anatomía. Cámara a la altura de la cintura de una adulta. Torsos, caderas, faldas que alcanzan tobillos y posición de pie; pie y suelo se tocan. Fogata baja, por debajo de rodillas, en el tercio inferior, conjunto legible en pequeño. Dos lechuzas oscuras en un plano secundario, ninguna persona ajena al aquelarre. A. Claro en un pinar serrano de la leyenda, suelo de piedra y tierra con dos pinos detrás y línea baja de cerro. La Bruja al fondo en plano medio alza un brazo sobre la pequeña fogata. Dos brujas en lados del plano con cuerpos enteros y suelo de adoquines de granito irregular, encuadre bajo y sobrio. El acabado y la gama monocroma carmín se toman de La bestia y Llanto eterno en los adjuntos. La Bruja guía el ritual. Las dos brujas secundarias son sombras espectrales de escala coherente. La fogata es realmente baja: pocas llamas al nivel de los tobillos. Posición clara de pies sobre el suelo. Evita amarillo neón, exceso de ornamento y realismo.",
+      "adjuntadas": [
+        "web/miniaturas/s01@2x.webp",
+        "web/miniaturas/s02@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "96006231576aaf60eca2bd38452bbe303db5884f2d7e3691db6ba32584479ba8",
+      "lectura_ciega": "Se leen las figuras altas alrededor de una fogata baja; pinos y cerro sitúan el ritual afuera.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se leen las figuras altas alrededor de una fogata baja; pinos y cerro sitúan el ritual afuera.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Formas y textura continuas hasta el borde.",
+        "textura_comparada": "Papel mate recortado y paleta carmín de los espantos.",
+        "construccion": "Se leen las figuras altas alrededor de una fogata baja; pinos y cerro sitúan el ritual afuera."
+      },
+      "fondo": {
+        "tipo": "exterior",
+        "espacio": "Claro de pinar de la leyenda de la Bruja",
+        "evidencia": "Dictado de Espantos sobre Aquelarre y plano casona-v16 para el traspatio.",
+        "encuadre": "Claro serrano · fogata baja",
+        "anclas": "Pinos, cerro y suelo de piedra.",
+        "paleta_y_luz": "Carmín y guinda, con el foco cálido abajo.",
+        "profundidad": "Se leen las figuras altas alrededor de una fogata baja; pinos y cerro sitúan el ritual afuera.",
+        "revision": "Pinos, cerro y suelo de piedra."
+      }
+    },
+    "b": {
+      "guion": "Vertical 2:3, una sola ilustración full bleed para Noche de Ánimas. Papel mate recortado de las cartas de referencia: capas con cantos, grano estampado, silueta clara y proporciones humanas naturales estilizadas, luz localizada no neón. Elementos simples en segundo plano. Sin marco, texto, franjas, naipes, papeles picados ni pilares decorativos.  Aquelarre: escena del Espanto de la Bruja. En toda la imagen solo carmín, rojos, guinda, vino y negro cálido; crema y ámbar solo en la llama, sin azul ni verde. La Bruja de pelo blanco y rebozo guinda dirige el rito, brujas espectrales de estatura humana en sus rincones respetan escala y anatomía. Cámara a la altura de la cintura de una adulta. Torsos, caderas, faldas que alcanzan tobillos y posición de pie; pie y suelo se tocan. Fogata baja, por debajo de rodillas, en el tercio inferior, conjunto legible en pequeño. Dos lechuzas oscuras en un plano secundario, ninguna persona ajena al aquelarre. B. Traspatio B05 de la casona de noche, suelo y muro tranquilos, pilón de piedra con grifo y puerta de servicio D32 identificables atrás. Cámara de tres cuartos desde el lado de la Bruja, tres figuras altas en diagonal y fogata diminuta en el borde inferior derecho, comparable al tamaño de una cubeta. Luz de brasa en dobladillos y manos, fondo guinda oscuro. El acabado y la gama monocroma carmín se toman de La bestia y Llanto eterno en los adjuntos. La Bruja guía el ritual. Las dos brujas secundarias son sombras espectrales de escala coherente. La fogata es realmente baja: pocas llamas al nivel de los tobillos. Posición clara de pies sobre el suelo. Evita amarillo neón, exceso de ornamento y realismo.",
+      "adjuntadas": [
+        "web/miniaturas/s01@2x.webp",
+        "web/miniaturas/s02@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "ba7c90e8a984b80c69852bfed6ce0033ef25a6f15122e6ae688ed1fd5eac09a8",
+      "lectura_ciega": "La Bruja y las sombras se ven de pie, y la pequeña fogata queda en una esquina.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "La Bruja y las sombras se ven de pie, y la pequeña fogata queda en una esquina.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Formas y textura continuas hasta el borde.",
+        "textura_comparada": "Papel mate recortado y paleta carmín de los espantos.",
+        "construccion": "La Bruja y las sombras se ven de pie, y la pequeña fogata queda en una esquina."
+      },
+      "fondo": {
+        "tipo": "casona",
+        "espacio": "B05",
+        "evidencia": "Dictado de Espantos sobre Aquelarre y plano casona-v16 para el traspatio.",
+        "encuadre": "Traspatio · círculo de sombras",
+        "anclas": "Grifo con pilón y puerta de servicio.",
+        "paleta_y_luz": "Carmín y guinda, con el foco cálido abajo.",
+        "profundidad": "La Bruja y las sombras se ven de pie, y la pequeña fogata queda en una esquina.",
+        "revision": "Grifo con pilón y puerta de servicio."
+      }
+    }
+  }
+}

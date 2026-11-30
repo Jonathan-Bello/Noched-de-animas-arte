@@ -663,10 +663,12 @@
         {
           "id": "es_bruja",
           "nombre": "Aquelarre",
-          "estado": "Carta aprobada",
-          "archivo": "web/miniaturas/s06@2x.webp",
-          "miniatura": "web/miniaturas/s06.webp",
-          "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa"
+          "estado": "Retoque por revisar",
+          "archivo": "web/revision/fondos-casona-01/es_bruja-a.webp",
+          "miniatura": "web/revision/fondos-casona-01/es_bruja-a.webp",
+          "sha256": "ffbe5e2928f46b9f41155f56f89f58815def3970d4829a047375bf69e967b1f2",
+          "lote": "fondos-casona-01",
+          "opcion": "a"
         },
         {
           "id": "es_chaneque",

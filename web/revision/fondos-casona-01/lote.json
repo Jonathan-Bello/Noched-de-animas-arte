@@ -134,6 +134,28 @@
    }
   },
   {
+   "id": "es_bruja",
+   "nombre": "Aquelarre",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/fondos-casona-01/es_bruja-a.webp?v=ffbe5e2928",
+    "sha256": "ffbe5e2928f46b9f41155f56f89f58815def3970d4829a047375bf69e967b1f2",
+    "etiqueta": "Claro serrano · fogata baja",
+    "descripcion": "Se leen las figuras altas alrededor de una fogata baja; pinos y cerro sitúan el ritual afuera."
+   },
+   "b": {
+    "archivo": "web/revision/fondos-casona-01/es_bruja-b.webp?v=a5d080d555",
+    "sha256": "a5d080d5558de94a288aff44bdc8b1d5b7fba1ba53b12aff290ead88d3aa89e3",
+    "etiqueta": "Traspatio · círculo de sombras",
+    "descripcion": "La Bruja y las sombras se ven de pie, y la pequeña fogata queda en una esquina."
+   },
+   "original": {
+    "archivo": "web/miniaturas/s06@2x.webp",
+    "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa"
+   }
+  },
+  {
    "id": "id_chaneque",
    "nombre": "Chaneque",
    "familia": "Identidades de las ánimas",
