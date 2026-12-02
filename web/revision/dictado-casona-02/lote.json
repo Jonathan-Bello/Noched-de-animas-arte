@@ -1,0 +1,821 @@
+{
+ "lote": "dictado-casona-02",
+ "cartas": [
+  {
+   "id": "t0",
+   "nombre": "Termómetro",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/t0-a.webp?v=4712b4dfac",
+    "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B03 · Capilla (ronda votada). Opción A autorizada. Conservar el altar sobre mesa. A identifica la capilla con retablo, cruz y bancas."
+   }
+  },
+  {
+   "id": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/retoques-05/t1-a.webp?v=4c97fa47c4",
+    "sha256": "4c97fa47c441a8b05cd642392aef7cca5c0614915418b7016c3bd98f35471990",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Ya revisada. Mantener la variante aprobada en Retoques 05. El dictado no vuelve a fijar ubicación."
+   }
+  },
+  {
+   "id": "t2",
+   "nombre": "Grabadora",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/t2-b.webp?v=a59b538a3a",
+    "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B06 · Biblioteca (ronda votada). Opción B autorizada. Conservar la casetera. B identifica el fondo con el librero y la puerta rectangular."
+   }
+  },
+  {
+   "id": "t3",
+   "nombre": "Cámara de movimiento",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/retoques-02/t3-a.webp?v=0416749a65",
+    "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. La cámara de movimiento ya quedó correcta. El dictado no vuelve a fijar ubicación."
+   }
+  },
+  {
+   "id": "t4",
+   "nombre": "Detector EMF",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/t4-a.webp?v=e9b90f2bc1",
+    "sha256": "e9b90f2bc15dbe4b48c701f6c184fd31285b72ffc89326b1ae783cf13c158534"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/t4-b.webp?v=5b0539d813",
+    "sha256": "5b0539d8137d40c04c26d044398dc6a9efee211e201931f5ad0178ae54b7d4be"
+   },
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/t4-a.webp?v=129e689a7c",
+    "sha256": "129e689a7cae19344f4e97836640aa23cf3f2d6e4eb6a15c84ce2049b09c6aca",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B11 · Despacho (ronda votada). A se queda. El despacho mira al zaguán B12. La A se conserva pese a la reserva sobre composición; pilares truncados y papel picado suelto eran el problema del fondo anterior."
+   }
+  },
+  {
+   "id": "t5",
+   "nombre": "Espejo de mano",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/t5-a.webp?v=4201a23bf5",
+    "sha256": "4201a23bf56ed176a72cd074ee67144461b839504a09d2e9770517217a06b207"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/t5-b.webp?v=d58267808a",
+    "sha256": "d58267808ae95571bd3b79a23058cdbb72f5dcb3824ce9ecb0da8d43db09b9c8"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i06@2x.webp?v=8620c028ec",
+    "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A14 · Recámara de la hija (propuesto). Retoque de fondo. El espejo de mano conserva el motivo. Usar la recámara de la hija con su espejo de pared y elementos de tocador para situar el plano."
+   }
+  },
+  {
+   "id": "t6",
+   "nombre": "Sensor de gases",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/t6-a.webp?v=fd663ecdfa",
+    "sha256": "fd663ecdfa59f3dbf28cd1bd2ea76be112564979c1fb65b56dc33a776a6e8339"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/t6-b.webp?v=519893e644",
+    "sha256": "519893e644c5caea67ce0f817fb008894ac51a99cacb3be0c7eae6eea7851fd5"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i07@2x.webp?v=cc2410d8f0",
+    "sha256": "cc2410d8f0362d80f2c6646092cb9c3ec677b6992c4d3e8130c9ffc2a8d8b781",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B09 · Despensa de diario / repostería (propuesto). Retoque de fondo. Mantener la lectura del aparato; aprovechar el armario y los elementos de repostería para identificar el fondo. El voto anterior conserva el original como base."
+   }
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit de campo",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/kit-a.webp?v=3b0dbcb755",
+    "sha256": "3b0dbcb7556af5ddbdae2e555e93c57018ac7917f4c488637b4d43059008e20f"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/kit-b.webp?v=9dd6a727b5",
+    "sha256": "9dd6a727b5b29fcb3dfb7260cb154b7513ebba47188a1d01f66363033802fa98"
+   },
+   "original": {
+    "archivo": "web/revision/estilo-03/kit-b.webp?v=260f289adb",
+    "sha256": "260f289adbaf34c725a08b7b684ef22bae858c468bdda11019c3efe9209a4f67",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B11 · Despacho (propuesto). Retoque de fondo. Anclar el kit al despacho con mesa y reloj de pared. Mantener la lectura del equipo y el acabado de la base elegida."
+   }
+  },
+  {
+   "id": "te",
+   "nombre": "Té de tila",
+   "familia": "Apoyos",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/miniaturas/i09@2x.webp?v=82097b0f97",
+    "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. Té de tila está perfecto. Sin ubicación nueva en el dictado."
+   }
+  },
+  {
+   "id": "resp",
+   "nombre": "Respirar hondo",
+   "familia": "Apoyos",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/resp-b.webp?v=42250730cb",
+    "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "patio · Patio central (lugar indicado). B preferida. El patio central es la ubicación indicada. Mantener a la persona apoyada en un pilar; el piso abierto y la circulación perimetral deben situar la escena."
+   }
+  },
+  {
+   "id": "ruda",
+   "nombre": "Ruda",
+   "familia": "Apoyos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/ruda-a.webp?v=ad76c9bca2",
+    "sha256": "ad76c9bca250d6c32c5f4a4d4207a6c08e59c61bff9824fad837b73ef8922a2f"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/ruda-b.webp?v=7ef46cdf92",
+    "sha256": "7ef46cdf9244567bca15210646afd7777dcbbcf5c7397be5f9476139b7c488b6"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i13@2x.webp?v=a13bfe1ef4",
+    "sha256": "a13bfe1ef4497294f6fcff2469e8391234a744e18177da30d1abfbab765260f6",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B12 · Zaguán (propuesto). Retoque de marco. Mantener la ruda colocada sobre la puerta. Mostrar hoja y jamba, con el portón o el portallaves como referencia espacial."
+   }
+  },
+  {
+   "id": "ros",
+   "nombre": "Rosario",
+   "familia": "Reacciones",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/ros-a.webp?v=9d166b3727",
+    "sha256": "9d166b37278145f42783f314cd95ae5d16deece43a8092b8ab53cdc6b2addd03"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/ros-b.webp?v=a9c654a154",
+    "sha256": "a9c654a154e972ec04046a36b615503bc6f9a5c509f83f55f9ab214e18a4aa54"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i11@2x.webp?v=c5c4fe6fde",
+    "sha256": "c5c4fe6fde008f2cdd6c566df64e1e78ab5bb0a0aa293d73b5d1f985ca54ccb7",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B03 · Capilla (propuesto). Retoque de fondo. Mantener la persona, el rosario y las velas. Sustituir los pilares desalineados por un encuadre que muestre retablo y bancas."
+   }
+  },
+  {
+   "id": "esc",
+   "nombre": "Esconderse",
+   "familia": "Reacciones",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/esc-a.webp?v=8481879647",
+    "sha256": "848187964711b47d3c510ed44126aeffa678daa6197a4c6ee60e2a69b56abca1"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/esc-b.webp?v=4d87bc94fc",
+    "sha256": "4d87bc94fcf0185a1f4df59b36ac735422a34cdd2a1c4467e91a259bfeecb4fe"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i12@2x.webp?v=368ad2b4a0",
+    "sha256": "368ad2b4a0452e5895929ef0332c6bba05fc21796f4310f61157c48cc03c2638",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A11 · Recámara principal (propuesto). Retoque de armario y fondo. Aumentar el armario para que quepa la persona. Usar el acceso D29 hacia la galería; evitar arcos que no corresponden al vano."
+   }
+  },
+  {
+   "id": "ult",
+   "nombre": "Ultraje espiritual",
+   "familia": "Reacciones",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/ult-a.webp?v=4651198933",
+    "sha256": "4651198933a0ad94b7c7c4f67914c1df69fa7b66cdaa56432709b0b1d690516b"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/ult-b.webp?v=59c45093bf",
+    "sha256": "59c45093bf3ed656070c18c57d5f72f79a360267694ecf8d7e426947ef18f2f1"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i15@2x.webp?v=7a3adb3ae3",
+    "sha256": "7a3adb3ae30d0bf679d9907a003c51e5c09ec03d1d33d3c5eb918d706a878acf",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B03 · Capilla (propuesto). Retoque localizado. Conservar el ánima, la persona y la tonalidad del fondo. Retirar el papel picado bajo la figura y junto a la falda; prescindir del copal central. Identificar la capilla por retablo y bancas."
+   }
+  },
+  {
+   "id": "copal",
+   "nombre": "Copal",
+   "familia": "Reacciones",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/copal-a.webp?v=7f946e8a5b",
+    "sha256": "7f946e8a5b7be9305df78b4c9afdf9b00eecbf8920b1ec797dce65472b7b5a3b"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/copal-b.webp?v=e0249f8878",
+    "sha256": "e0249f8878aa11fe69aee9ac99428355385dc8981e54b855c04555b33da48596"
+   },
+   "original": {
+    "archivo": "web/miniaturas/i14@2x.webp?v=5fd76a2b99",
+    "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "patio · Patio central (propuesto). Retoque de fondo y humo. Mantener el copal centrado sobre un soporte entero y visible. Definir el patio sin pilares genéricos y aumentar la legibilidad del círculo de humo. Las flores pasan al fondo."
+   }
+  },
+  {
+   "id": "radio",
+   "nombre": "Radio",
+   "familia": "Objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/radio-a.webp?v=03c9665f98",
+    "sha256": "03c9665f98dfe6488e474adbe36b0aa7b5288d8682ec92dc3813758ff40ba130"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/radio-b.webp?v=fd85893212",
+    "sha256": "fd8589321200e28ddcaa0a99e4d359d4f4409c5fe800fcd30ac479cf32d46129"
+   },
+   "original": {
+    "archivo": "web/revision/ajustes-estilo-03/radio-a.webp?v=a93a572b82",
+    "sha256": "a93a572b82af9788bbb19ac869dfa5b5c64799bebfcc6d72fbf2d6d9d36f65e3",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B11 · Despacho (propuesto). Retoque de fondo. Dar identidad al despacho con el reloj y el tablero o papeles de trabajo. Mantener a Inés y el walkie-talkie de la base escogida."
+   }
+  },
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "familia": "Objetos malditos",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/retoques-06/tablilla-a.webp?v=25ffb1ba01",
+    "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. La tablilla cumple. Mantener la versión vigente con sus glifos y su mesa."
+   }
+  },
+  {
+   "id": "mano",
+   "nombre": "Mano del mono",
+   "familia": "Objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/mano-a.webp?v=3a3774a6c7",
+    "sha256": "3a3774a6c73afaeb85e7e08276c1010634b5d9908349874eaf1a6e9a14df66f0"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/mano-b.webp?v=654b4c8bd9",
+    "sha256": "654b4c8bd95199648499a5c92349b656ab0a9e9ffc344cb934595564b8ededd5"
+   },
+   "original": {
+    "archivo": "web/revision/ajustes-estilo-03/mano-a.webp?v=19af9d74b1",
+    "sha256": "19af9d74b1e0e4e1eeb1f8f37a3e68ec70f3d48962580298f32b6dc2d6b41f05",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A12 · Salón de estrado (propuesto). Retoque de fondo. Conservar foto, posición y composición. La mesa de retrato del salón de estrado permite leer el mueble como un pequeño altar."
+   }
+  },
+  {
+   "id": "limpia",
+   "nombre": "Limpia con huevo",
+   "familia": "Objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/limpia-a.webp?v=8298eaea47",
+    "sha256": "8298eaea478b1d737a41f24adec42617aa26f3d93f27dbe3b3a9c8223e4fe97e"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/limpia-b.webp?v=dfe1ed488a",
+    "sha256": "dfe1ed488af2cd16ea1822d676cd7478e76973b01e3451a4a03a004a220402e6"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o04@2x.webp?v=bedbd6475b",
+    "sha256": "bedbd6475b4d077029c9a4d632eccb44a6399b9a81f8612e8d1b611551b51749",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B14 · Botica (propuesto). Retoque de figura y fondo. Conservar a la señora, el huevo y el humo protector. Completar los pies y piernas, hacer legible que el hombre está sentado con apoyo coherente, retirar el papel picado sobre la mesa y la figura. Identificar la botica por su mostrador y herbolario."
+   }
+  },
+  {
+   "id": "espejo_plata",
+   "nombre": "Espejo de plata",
+   "familia": "Objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/espejo_plata-a.webp?v=1e8d26175f",
+    "sha256": "1e8d26175f2df2bc3e5a3a944e9862568c75f11b34fe37ad7137815bb06aab74"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/espejo_plata-b.webp?v=06d716b8fb",
+    "sha256": "06d716b8fb9994f8a7ee3c25d0b9521d8bd75b498f97a2e3925785af1954deab"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o05@2x.webp?v=bfc9e47d60",
+    "sha256": "bfc9e47d60ce278108097265af9e7098bda28c8cbdaf57429ff3a83cb6baef95",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A14 · Recámara de la hija (propuesto). Retoque de fondo. Quitar el papel que sobresale y las columnas o arcos ajenos al cuarto. Tomar como referencia el muro del espejo y los muebles de la recámara."
+   }
+  },
+  {
+   "id": "tarot",
+   "nombre": "Tarot",
+   "familia": "Objetos malditos",
+   "reverso": "back01",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/tarot-a.webp?v=e3e3dabd23",
+    "sha256": "e3e3dabd2306be08922ee72548378359149ebd2c06a6f731962b19317d0f4010"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/tarot-b.webp?v=c9dd044b77",
+    "sha256": "c9dd044b774a13f80abdd8fcd61d2432e9aec591a512f73df27425ae1d8cdd4b"
+   },
+   "original": {
+    "archivo": "web/miniaturas/o06@2x.webp?v=b92349fac1",
+    "sha256": "b92349fac16d136f2d8f534105fbd4c6297558233e09633966f685a8ce47862f",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A12 · Salón de estrado (propuesto). Retoque de fondo. Mantener la lectura del tarot. Usar mesa y banca del estrado; retirar pilares genéricos y el papel picado cortado."
+   }
+  },
+  {
+   "id": "muneca",
+   "nombre": "Muñeca de la isla",
+   "familia": "Objetos malditos",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/o07@2x.webp?v=8092b6248e",
+    "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Exterior narrativo. Conservar. La isla de las muñecas es el escenario narrativo exterior. La carta está perfecta."
+   }
+  },
+  {
+   "id": "espejo_obsidiana",
+   "nombre": "Espejo de obsidiana",
+   "familia": "Objetos malditos",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/o08@2x.webp?v=49edfb884f",
+    "sha256": "49edfb884fe02424c5186b967d8e74ead4370d0a3d32f61c2cea57b40ff44461",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. Se entiende el concepto; el lugar actual no se reconoce, pero en el dictado no se pidió cambiarlo."
+   }
+  },
+  {
+   "id": "pentagrama",
+   "nombre": "Pentagrama",
+   "familia": "Objetos malditos",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/revision/cierre-03/pentagrama-a.webp?v=32b8e75d7d",
+    "sha256": "32b8e75d7d01cd6d7ee8b1579beba2be839b3f6fac9f9c4f06e229b136e92550",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. La carta funciona. Dejar anotado el posible exceso de detalle, sin encargar un redibujo."
+   }
+  },
+  {
+   "id": "escalofrio",
+   "nombre": "Escalofrío",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/escalofrio-a.webp?v=4b6f888d48",
+    "sha256": "4b6f888d48f83bf4f6c503b2d05093b4c303e19a8a98a3a970dcb1f2c3f139a9"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/escalofrio-b.webp?v=25a0b7b355",
+    "sha256": "25a0b7b355a9561d54937ccc8649ed562aa4971efb236433a76e915ae2be5c54"
+   },
+   "original": {
+    "archivo": "web/miniaturas/a01@2x.webp?v=6632969acc",
+    "sha256": "6632969acc92390ea1c1358ec281ac86f1afb5a243677ed592823f4d0756fadb",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "galeria · Galería alta (referencia de continuidad). Rehacer encuadre y retoques de figura. Situar la escena frente a A14, por el acceso D31. Completar el arte arriba y abajo. Corregir el borde visible de piel/cabello y recuperar las proporciones sin mostrar la cara completa."
+   }
+  },
+  {
+   "id": "portazo",
+   "nombre": "Portazo",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/portazo-a.webp?v=b435b990ac",
+    "sha256": "b435b990ac1a31ebc4b824c3f6831f76bb459d8e021de18f9f80df1325b9388e"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/portazo-b.webp?v=8aa820b4fc",
+    "sha256": "8aa820b4fc7fca85d0627742ca31177daa0fb821d00246bacb2b70293617f853"
+   },
+   "original": {
+    "archivo": "web/miniaturas/a02@2x.webp?v=b69de2b739",
+    "sha256": "b69de2b73940b490edc48a1728ddb922ca3cbb0f27e905159425258e8436f363",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B12 · Zaguán (referencia de continuidad). Retoque localizado. Retirar el papel picado encima de la puerta y el recorte blanco lateral. Usar el portón D41 y la jamba del zaguán."
+   }
+  },
+  {
+   "id": "travesura",
+   "nombre": "Travesura",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/travesura-a.webp?v=a3a1fddbfd",
+    "sha256": "a3a1fddbfd8e205ed29100ca5bfe01527ba6514b2653bea0acb4cbed083c61e1"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/travesura-b.webp?v=bf62f22f03",
+    "sha256": "bf62f22f0362849f57d5ff3c05d6be40df8f519a2aa4e77df97e35dfbc068351"
+   },
+   "original": {
+    "archivo": "web/miniaturas/a03@2x.webp?v=c86fc3558f",
+    "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B08 · Comedor (propuesto). Retoque de fondo. Mantener la acción. Sustituir los pilares genéricos por mesa, sillas o trinchero del comedor."
+   }
+  },
+  {
+   "id": "manifestacion",
+   "nombre": "Manifestación",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/manifestacion-a.webp?v=1bf907549e",
+    "sha256": "1bf907549e75bac6a6bde15c494c2f4b1451805ee28038c17006eb704b885a07"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/manifestacion-b.webp?v=55d1dc4d13",
+    "sha256": "55d1dc4d138c5b730c510b5eb570636fe84fa2ca04de23e28fdeb68a117571c0"
+   },
+   "original": {
+    "archivo": "web/miniaturas/a04@2x.webp?v=4b7852b852",
+    "sha256": "4b7852b85221ae2fc4dd8db6ffb0209a9849af7107921b99ae501122e4722ce9",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A10 · Recámara de la abuela (propuesto). Retoque de fondo. Definir la escena con los muebles de la recámara de la abuela. Retirar el papel picado que sobresale encima de la ventana."
+   }
+  },
+  {
+   "id": "posesion",
+   "nombre": "Posesión demoníaca",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/posesion-a.webp?v=4d4a9973f7",
+    "sha256": "4d4a9973f77838e7c6e457273bc8a7744ca137ac4a5a760230f554bf09c0d7b7"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/posesion-b.webp?v=5715d509b8",
+    "sha256": "5715d509b81fc05d0089e12eb621e539e95126e36f396d21c01dad9a858b45de"
+   },
+   "original": {
+    "archivo": "web/miniaturas/a05@2x.webp?v=fdd786aeb5",
+    "sha256": "fdd786aeb58a8b07b4554210416c062eb66a74d0b91fe10b17faef1315ef681a",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B03 · Capilla (propuesto). Retoque localizado de figura y fondo. Conservar la escena. Hacer claras las rodillas y sus apoyos. Usar altar y bancas para reconocer la capilla."
+   }
+  },
+  {
+   "id": "interferencia",
+   "nombre": "Interferencia",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/interferencia-a.webp?v=878806fea2",
+    "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/interferencia-b.webp?v=658e862449",
+    "sha256": "658e862449a440122aea8d96d3d1cec8ee9b9cb5a57c8b4fcf9d7ba077a70dbc"
+   },
+   "original": {
+    "archivo": "web/miniaturas/a06@2x.webp?v=f18b6d0a6a",
+    "sha256": "f18b6d0a6a49730fc0c14b27e5d1b8573830998e303950321a670a1eb78cce51",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B11 · Despacho (referencia de continuidad). Retoque de fondo y apoyo. Dar a los objetos un apoyo visible sobre la mesa, limpiar el papel picado y ubicar la escena en el despacho."
+   }
+  },
+  {
+   "id": "presencia",
+   "nombre": "Presencia",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/a07@2x.webp?v=c1a06443f2",
+    "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "corredor · Corredor de planta baja (referencia de continuidad). Conservar. La acción funciona. Corredor de planta baja como referencia de continuidad."
+   }
+  },
+  {
+   "id": "caceria",
+   "nombre": "Cacería",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/a08@2x.webp?v=9d8f345b3a",
+    "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "corredor · Corredor de planta baja (referencia de continuidad). Conservar. Mantener la composición del corredor; las hojas quedan como observación menor."
+   }
+  },
+  {
+   "id": "caceria_total",
+   "nombre": "Cacería total",
+   "familia": "Acciones del ánima",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/a09@2x.webp?v=bbd5825ab2",
+    "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. Mantener la carta. Los detalles de las hojas quedan como observación menor."
+   }
+  },
+  {
+   "id": "h0",
+   "nombre": "Helada",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/h01@2x.webp?v=bf0ca379a9",
+    "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "corredor · Corredor de planta baja (referencia de continuidad). Conservar original por decisión posterior. La ficha del retoque previo queda anotada: frente a B06, puerta más alta, eliminar el ícono de frío del arte y transmitirlo con la escena. El voto posterior conserva el original."
+   }
+  },
+  {
+   "id": "h1",
+   "nombre": "Acecho",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/h1-a.webp?v=a8b77fc3f0",
+    "sha256": "a8b77fc3f0a71e4ed2d35e63190043432549a16c621d0fdb75d18c486931ca5b"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/h1-b.webp?v=07ae2b168d",
+    "sha256": "07ae2b168dc44fc7e4daf54db5a05ffa4105ace7b6d1a2ca5a4550ecfa76d17d"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h02@2x.webp?v=9b49f82842",
+    "sha256": "9b49f828424f311da28aa06a5018ed707e0f5f093287b93e4fd56ccd2aec32e3",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "galeria · Galería alta (referencia de continuidad). Completar encuadre y ajustar rastros. Situar frente a A06 por D20. Completar piernas, suelo y parte alta. Debe leerse que la chica huye de algo invisible. Usar huellas en dirección de persecución sin pie gigante."
+   }
+  },
+  {
+   "id": "h2",
+   "nombre": "Lamento",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/h2-a.webp?v=f75b01e46d",
+    "sha256": "f75b01e46df2ce3c43ad20cfa3e46fd4973891f96cd7c33ac5b6076975ac0e9a"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/h2-b.webp?v=bcdc63075b",
+    "sha256": "bcdc63075b8731cb1338b956bedfd5c3b0b456b57153ccc82b4054b62aa3c4dc"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h03@2x.webp?v=7d5fca3544",
+    "sha256": "7d5fca3544b7c960efeb44e837620ad89251a8ce8968dc4ab8728d14e9ff192b",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A08 · Sala de música (referencia de continuidad). Retoque de fondo y continuidad. Identificar la sala de música por piano y biombo. Eliminar arcos genéricos y completar arriba y abajo; conservar la escena y el acabado de papel."
+   }
+  },
+  {
+   "id": "h3",
+   "nombre": "Lluvia de objetos",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "original": {
+    "archivo": "web/miniaturas/h04@2x.webp?v=7c00b91fe1",
+    "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Sin ubicación nueva. Conservar. La carta funciona prácticamente completa y puede quedarse así."
+   }
+  },
+  {
+   "id": "h4",
+   "nombre": "Apagón",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/h4-a.webp?v=96d64e3867",
+    "sha256": "96d64e3867be67996d5a3c6a582f23a76e6c5be2c662f909f8a5da9305da91f6"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/h4-b.webp?v=34c026e190",
+    "sha256": "34c026e1907d65a0c5f32464c0d4bdad16831b4e704f827fc04d96d5af649a2c"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h05@2x.webp?v=a6120cbba8",
+    "sha256": "a6120cbba87a9c314ae9bf3b22f72a6910cc48fb2857bb6a9a4b18fa9301513a",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "B08 · Comedor (referencia de continuidad). Retoque de fondo. Mantener el foco rompiéndose. Usar mesa, sillas y trinchero del comedor para hacer reconocible la sala."
+   }
+  },
+  {
+   "id": "h5",
+   "nombre": "Arrastrar",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/h5-a.webp?v=cdae21ffda",
+    "sha256": "cdae21ffdad0b4acb865de0e235dd3689b3e81f1287037f0b06d6ec46e1c6f0f"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/h5-b.webp?v=bd8d0ba3fe",
+    "sha256": "bd8d0ba3fed2980820bde68cb67e4b28814b545d0f38401652dd2295ae85b313"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h06@2x.webp?v=ded263cf3d",
+    "sha256": "ded263cf3d023515bbafeaa179c6ca7d04c899352f494be6f3d2849238c2347e",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A14 · Recámara de la hija (propuesto). Retoque de fondo y falda. Mantener la acción. Usar el espejo de pared de la recámara de la hija como referencia del espejo de gran tamaño. Quitar las ondulaciones de papel bajo la falda."
+   }
+  },
+  {
+   "id": "h6",
+   "nombre": "Furia",
+   "familia": "Habilidades",
+   "reverso": "back02",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/h6-a.webp?v=61ba471255",
+    "sha256": "61ba4712552b7bfa053ba6a805c44c983f437edaa138eb999cc22273c31c275d"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/h6-b.webp?v=6486f0c72e",
+    "sha256": "6486f0c72e1eed5cb20ffc37a117d2a09769c7b356822e4040bc07a4dac420c9"
+   },
+   "original": {
+    "archivo": "web/miniaturas/h07@2x.webp?v=9a49a7ce1a",
+    "sha256": "9a49a7ce1a4060e607ec7a1aca8fc55a4d1b5179b4648904493275cef00d0efb",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "A07 · Rellano principal (referencia de continuidad). Retoque de figura, borde y fondo. Quitar el papel picado y las ondas que ocultan el cuerpo de torso hacia abajo. Mostrar ambas piernas y su postura, completar la franja inferior al título y hacer legible el rellano principal."
+   }
+  },
+  {
+   "id": "id_anima",
+   "nombre": "Ánima en pena",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/id_anima-a.webp?v=ba27eaf483",
+    "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
+   }
+  },
+  {
+   "id": "id_bruja",
+   "nombre": "Bruja",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/id_bruja-a.webp?v=9390790f27",
+    "sha256": "9390790f27ed7afef93fb9241f481c203407e3eb12ded4d078d049c4cdee054f"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/id_bruja-b.webp?v=d29740c52b",
+    "sha256": "d29740c52b9ffbbedbfcb140b051b7f32d128c5dc3ae576acd5a9e8bd3820443"
+   },
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/id_bruja-b.webp?v=0a81fb2a09",
+    "sha256": "0a81fb2a093a81f74a5ae969d76443b796423f940b0480409c129644d6395df3",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Conservar la pose de B y recuperar el caldero. Lugar según la leyenda."
+   }
+  },
+  {
+   "id": "es_bruja",
+   "nombre": "Aquelarre",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "original": {
+    "archivo": "web/miniaturas/s06@2x.webp?v=3cba512f1b",
+    "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
+   }
+  },
+  {
+   "id": "id_chaneque",
+   "nombre": "Chaneque",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "original": {
+    "archivo": "web/miniaturas/id07@2x.webp?v=cef79f1805",
+    "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Referencia del catálogo. La versión elegida anteriormente sigue por identificar."
+   }
+  },
+  {
+   "id": "es_matlacihuatl",
+   "nombre": "La red",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "original": {
+    "archivo": "web/miniaturas/s11@2x.webp?v=e669c08fb9",
+    "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
+   }
+  },
+  {
+   "id": "id_xtabay",
+   "nombre": "Xtabay",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/id_xtabay-a.webp?v=4ee57e8b31",
+    "sha256": "4ee57e8b31ccca009283c7858ac962c40932bb38e80885392d5853b4f1046380",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
+   }
+  },
+  {
+   "id": "id_malaire",
+   "nombre": "El Mal Aire",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "a": {
+    "archivo": "web/revision/dictado-casona-02/id_malaire-a.webp?v=d8f6393994",
+    "sha256": "d8f6393994ce76c2902a39a9cdd2b9fc0e281954995ae242efb2ecd6fd159b25"
+   },
+   "b": {
+    "archivo": "web/revision/dictado-casona-02/id_malaire-b.webp?v=47b42d28a2",
+    "sha256": "47b42d28a23199308c5efe017c0d67ebd7e112663b5950a06a4ac2906a06c54e"
+   },
+   "original": {
+    "archivo": "web/revision/continuidad-01/id_malaire-a.webp?v=28b44b67aa",
+    "sha256": "28b44b67aa220fbe31b82b7c1bda6ac1cea4d38fbc2eabef210b856d9569b075",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Conservar fantasma y escena de B. Mejorar solo la cripta."
+   }
+  },
+  {
+   "id": "id_guardian",
+   "nombre": "El Guardián del Entierro",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "original": {
+    "archivo": "web/revision/continuidad-01/id_guardian-a.webp?v=af86c7422c",
+    "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Referencia recuperada del Guardián con la mano corregida."
+   }
+  },
+  {
+   "id": "ev0",
+   "nombre": "Bajo cero",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "original": {
+    "archivo": "web/revision/fondos-casona-01/ev0-a.webp?v=fcf381a105",
+    "sha256": "fcf381a105e5f82b96b546f165a2b1602e3bd950524a96d9ea8e5cd68cc052b0",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Se pidió probar la opción A en la ronda anterior."
+   }
+  },
+  {
+   "id": "ev3",
+   "nombre": "Objetos movidos",
+   "familia": "Evidencias",
+   "reverso": "back05",
+   "original": {
+    "archivo": "web/miniaturas/e04@2x.webp?v=82238f267a",
+    "sha256": "82238f267aa6af5d496936cb56b585e0574027a706b59269dfc4c1e1709dae79",
+    "etiqueta": "Referencia de esta ronda",
+    "descripcion": "Según la leyenda o la decisión previa. Original elegido. Evitar la cámara y los cuadros."
+   }
+  }
+ ]
+}
