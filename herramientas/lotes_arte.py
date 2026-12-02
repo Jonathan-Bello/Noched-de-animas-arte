@@ -225,9 +225,14 @@ def comprobar(_p=None):
             total += 1
             if c["id"] not in desc:
                 errores.append(f"{e['lote']}/{c['id']}: el ID no está en el catálogo")
-            ops = list(datos["guionistas"]) if datos.get("guionistas") else list("a" if c.get("una_propuesta") else "ab")
-            if desc.get(c["id"], {}).get("id_arte") or c.get("original"):
-                ops.append("original")
+            if c.get("solo_referencia") is True:
+                if any(op in c for op in "abcd"):
+                    errores.append(f"{e['lote']}/{c['id']}: una carta de referencia contiene propuestas")
+                ops = ["original"]
+            else:
+                ops = list(datos["guionistas"]) if datos.get("guionistas") else list("a" if c.get("una_propuesta") else "ab")
+                if desc.get(c["id"], {}).get("id_arte") or c.get("original"):
+                    ops.append("original")
             for op in ops:
                 x = c.get(op)
                 if not x:

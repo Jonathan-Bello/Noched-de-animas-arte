@@ -11,7 +11,8 @@
     "sha256": "4712b4dfacbb045b268531925ad07d9582f8f194a8e874eba6404d6c5c0bdd92",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "B03 · Capilla (ronda votada). Opción A autorizada. Conservar el altar sobre mesa. A identifica la capilla con retablo, cruz y bancas."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "t1",
@@ -23,7 +24,8 @@
     "sha256": "4c97fa47c441a8b05cd642392aef7cca5c0614915418b7016c3bd98f35471990",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Ya revisada. Mantener la variante aprobada en Retoques 05. El dictado no vuelve a fijar ubicación."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "t2",
@@ -35,7 +37,8 @@
     "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "B06 · Biblioteca (ronda votada). Opción B autorizada. Conservar la casetera. B identifica el fondo con el librero y la puerta rectangular."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "t3",
@@ -47,7 +50,8 @@
     "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. La cámara de movimiento ya quedó correcta. El dictado no vuelve a fijar ubicación."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "t4",
@@ -139,7 +143,8 @@
     "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. Té de tila está perfecto. Sin ubicación nueva en el dictado."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "resp",
@@ -151,7 +156,8 @@
     "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "patio · Patio central (lugar indicado). B preferida. El patio central es la ubicación indicada. Mantener a la persona apoyada en un pilar; el piso abierto y la circulación perimetral deben situar la escena."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "ruda",
@@ -283,7 +289,8 @@
     "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. La tablilla cumple. Mantener la versión vigente con sus glifos y su mesa."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "mano",
@@ -375,7 +382,8 @@
     "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Exterior narrativo. Conservar. La isla de las muñecas es el escenario narrativo exterior. La carta está perfecta."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "espejo_obsidiana",
@@ -387,7 +395,8 @@
     "sha256": "49edfb884fe02424c5186b967d8e74ead4370d0a3d32f61c2cea57b40ff44461",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. Se entiende el concepto; el lugar actual no se reconoce, pero en el dictado no se pidió cambiarlo."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "pentagrama",
@@ -399,7 +408,8 @@
     "sha256": "32b8e75d7d01cd6d7ee8b1579beba2be839b3f6fac9f9c4f06e229b136e92550",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. La carta funciona. Dejar anotado el posible exceso de detalle, sin encargar un redibujo."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "escalofrio",
@@ -531,7 +541,8 @@
     "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "corredor · Corredor de planta baja (referencia de continuidad). Conservar. La acción funciona. Corredor de planta baja como referencia de continuidad."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "caceria",
@@ -543,7 +554,8 @@
     "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "corredor · Corredor de planta baja (referencia de continuidad). Conservar. Mantener la composición del corredor; las hojas quedan como observación menor."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "caceria_total",
@@ -555,7 +567,8 @@
     "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. Mantener la carta. Los detalles de las hojas quedan como observación menor."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "h0",
@@ -567,7 +580,8 @@
     "sha256": "bf0ca379a916be03d0bd432b26e042ce5bb03c6922222e481973e2ff559ceb0b",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "corredor · Corredor de planta baja (referencia de continuidad). Conservar original por decisión posterior. La ficha del retoque previo queda anotada: frente a B06, puerta más alta, eliminar el ícono de frío del arte y transmitirlo con la escena. El voto posterior conserva el original."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "h1",
@@ -619,7 +633,8 @@
     "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Sin ubicación nueva. Conservar. La carta funciona prácticamente completa y puede quedarse así."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "h4",
@@ -691,7 +706,8 @@
     "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "id_bruja",
@@ -723,7 +739,8 @@
     "sha256": "3cba512f1b12543ceeda04f574767481a5d8524b77a3cbc950748176a904ecaa",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "id_chaneque",
@@ -735,7 +752,8 @@
     "sha256": "cef79f1805b7fd2315f5a20a8d16b21cb1b46a4b8cf3c17a018f830d42a95275",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Referencia del catálogo. La versión elegida anteriormente sigue por identificar."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "es_matlacihuatl",
@@ -747,7 +765,8 @@
     "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "id_xtabay",
@@ -759,7 +778,8 @@
     "sha256": "4ee57e8b31ccca009283c7858ac962c40932bb38e80885392d5853b4f1046380",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Según la leyenda o la decisión previa. Consultar el voto anterior."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "id_malaire",
@@ -791,7 +811,8 @@
     "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Según la leyenda o la decisión previa. Referencia recuperada del Guardián con la mano corregida."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "ev0",
@@ -803,7 +824,8 @@
     "sha256": "fcf381a105e5f82b96b546f165a2b1602e3bd950524a96d9ea8e5cd68cc052b0",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Se pidió probar la opción A en la ronda anterior."
-   }
+   },
+   "solo_referencia": true
   },
   {
    "id": "ev3",
@@ -815,7 +837,8 @@
     "sha256": "82238f267aa6af5d496936cb56b585e0574027a706b59269dfc4c1e1709dae79",
     "etiqueta": "Referencia de esta ronda",
     "descripcion": "Según la leyenda o la decisión previa. Original elegido. Evitar la cámara y los cuadros."
-   }
+   },
+   "solo_referencia": true
   }
  ]
 }
