@@ -3,6 +3,11 @@
  "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
  "lotes": [
   {
+   "lote": "dictado-casona-04",
+   "titulo": "Dictado de la casona 04 · 24 cartas",
+   "ruta": "web/revision/dictado-casona-04/lote.json"
+  },
+  {
    "lote": "termometro-retoques-01",
    "titulo": "Termómetro · 2 opciones en grados Celsius",
    "ruta": "web/revision/termometro-retoques-01/lote.json"
