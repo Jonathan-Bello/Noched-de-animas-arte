@@ -3,6 +3,11 @@
  "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
  "lotes": [
   {
+   "lote": "dictado-casona-03",
+   "titulo": "Dictado de la casona 03 · 9 cartas (entrega parcial)",
+   "ruta": "web/revision/dictado-casona-03/lote.json"
+  },
+  {
    "lote": "dictado-casona-02",
    "titulo": "Dictado de la casona 02 · 50 cartas",
    "ruta": "web/revision/dictado-casona-02/lote.json"
