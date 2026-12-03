@@ -1,0 +1,26 @@
+{
+ "lote": "termometro-retoques-01",
+ "cartas": [
+  {
+   "id": "t0",
+   "nombre": "Termómetro",
+   "familia": "Herramientas",
+   "reverso": "back01",
+   "original": {
+    "archivo": "web/revision/dictado-casona-03/t0-a.webp?v=0f41b81b12",
+    "sha256": "0f41b81b12eef4f58193e26a6ea0ddd454631a4ff4eb1bd3f43353baa90c5e01",
+    "etiqueta": "Capilla elegida en Dictado 03"
+   },
+   "a": {
+    "archivo": "web/revision/termometro-retoques-01/t0-a.png?v=8975a75a5c",
+    "sha256": "8975a75a5ce50f7dccfbef05c041e0117d2ca38cddb7bc484beee49db5254272",
+    "etiqueta": "Lectura digital en −4 °C"
+   },
+   "b": {
+    "archivo": "web/revision/termometro-retoques-01/t0-b.png?v=e5a5f7113a",
+    "sha256": "e5a5f7113ab024d639842f8957256c229f49711f6ee0f8955d22161e613b508b",
+    "etiqueta": "Termómetro rústico de madera y latón"
+   }
+  }
+ ]
+}
