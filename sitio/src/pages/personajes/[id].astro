@@ -1,0 +1,67 @@
+---
+import Wiki from "../../layouts/Wiki.astro";
+import WikiIndice from "../../components/WikiIndice.astro";
+import Carta from "../../components/Carta.astro";
+import { investigadores } from "../../lib/personajes";
+import { url } from "../../lib/url";
+
+export function getStaticPaths() {
+  return investigadores.map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const secciones = [
+  { id: "rasgos", nombre: "Rasgos fijos" },
+  { id: "cartas", nombre: "Cartas donde aparece" },
+  { id: "espiritu", nombre: "Como espíritu" },
+  ...(p.en3d ? [{ id: "videojuego", nombre: "En el videojuego 3D" }] : []),
+];
+---
+<Wiki titulo={p.nombre} descripcion={`${p.nombre}, investigador de Noche de Ánimas: rasgos, vestuario y cartas donde aparece.`} actual="personajes">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha wiki-ficha-cabeza">
+      <div>
+        <p class="wiki-rotulo"><a href={url("personajes.html")}>Personajes</a> / Investigadores</p>
+        <h1>{p.nombre}</h1>
+        <p class="wiki-entrada">{p.rasgos}.</p>
+      </div>
+      <figure class="wiki-retrato"><img src={url(p.retrato)} alt={`Retrato de referencia de ${p.nombre}`} decoding="async" fetchpriority="high" /><figcaption>Retrato de referencia</figcaption></figure>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        <section class="wiki-bloque" id="rasgos">
+          <h2>Rasgos fijos</h2>
+          <dl class="wiki-directorio">
+            <div><dt>Rasgos</dt><dd>{p.rasgos}</dd></div>
+            <div><dt>Vestuario</dt><dd>{p.vestuario}</dd></div>
+            <div><dt>Objetos propios</dt><dd>{p.objetos}</dd></div>
+          </dl>
+          <p class="wiki-meta">Estos rasgos no cambian entre cartas. Fuente: biblia de personajes del taller de arte.</p>
+        </section>
+        <section class="wiki-bloque" id="cartas">
+          <h2>Cartas donde aparece</h2>
+          <ul class="wiki-cartas">
+            {p.apariciones.map((a) => (
+              <li><Carta src={a.imagen ?? null} alt={a.nombre} ancho={140} pie={a.nota ? `${a.nombre} · ${a.nota}` : a.nombre} /></li>
+            ))}
+          </ul>
+        </section>
+        <section class="wiki-bloque" id="espiritu">
+          <h2>Como espíritu</h2>
+          <div class="wiki-carta-con-texto">
+            <p>Si muere durante la partida, {p.nombre} sigue jugando como espíritu: la misma figura en tonos azul y verde traslúcidos, con sus objetos propios.</p>
+            <figure class="wiki-retrato"><img src={url(p.espiritu)} alt={`${p.nombre} como espíritu`} loading="lazy" decoding="async" /></figure>
+          </div>
+        </section>
+        {p.en3d && (
+          <section class="wiki-bloque wiki-derivado" id="videojuego">
+            <p class="wiki-rotulo">Videojuego 3D</p>
+            <h2>En el videojuego 3D</h2>
+            <p>El modelo 3D se hizo a partir de esta carta: conserva la silueta, el cabello y el vestuario.</p>
+            <p><a href={url(p.en3d)}>Ver la ficha 3D de {p.nombre}</a></p>
+          </section>
+        )}
+      </div>
+    </div>
+  </div>
+</Wiki>

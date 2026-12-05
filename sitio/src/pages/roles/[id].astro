@@ -1,0 +1,64 @@
+---
+import Wiki from "../../layouts/Wiki.astro";
+import WikiIndice from "../../components/WikiIndice.astro";
+import { roles, emblemaImagen, EMBLEMA_TEXTO } from "../../lib/personajes";
+import { url } from "../../lib/url";
+
+export function getStaticPaths() {
+  return roles.map((r) => ({ params: { id: r.id }, props: { r } }));
+}
+const { r } = Astro.props;
+const mismaPersona = roles.filter((o) => o.persona === r.persona && o.id !== r.id);
+const secciones = [
+  { id: "poder", nombre: "Poder en el juego" },
+  { id: "ilustracion", nombre: "Ilustración" },
+  { id: "rasgos", nombre: "Rasgos fijos" },
+  ...(r.en3d ? [{ id: "videojuego", nombre: "En el videojuego 3D" }] : []),
+];
+---
+<Wiki titulo={`${r.nombre} · ${r.persona}`} descripcion={`${r.nombre}, rol de Noche de Ánimas inspirado en ${r.persona}: poder, ilustración y rasgos.`} actual="personajes">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha wiki-ficha-cabeza">
+      <div>
+        <p class="wiki-rotulo"><a href={url("personajes.html#roles")}>Personajes</a> / Roles</p>
+        <h1>{r.nombre}</h1>
+        <p class="wiki-entrada">Inspirado en {r.persona}.</p>
+        <p class="wiki-emblema-fila"><img class="wiki-emblema" src={url(emblemaImagen(r.emblema))} alt="" width="28" height="28" /> Emblema de familia: {EMBLEMA_TEXTO[r.emblema]}</p>
+      </div>
+      <figure class="wiki-retrato"><a href={url(r.ilustracion)}><img src={url(r.vista)} alt={`Ilustración aprobada de ${r.nombre}`} decoding="async" fetchpriority="high" /></a><figcaption>{r.escena}</figcaption></figure>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        <section class="wiki-bloque" id="poder">
+          <h2>Poder en el juego</h2>
+          {r.poder ? <p class="wiki-poder">{r.poder}</p> : <p class="wiki-meta">Poder por definir en el catálogo.</p>}
+          <p class="wiki-meta">Expansión Los testigos de la casona. El texto sale del catálogo del juego.</p>
+        </section>
+        <section class="wiki-bloque" id="ilustracion">
+          <h2>Ilustración</h2>
+          <p>{r.escena} La ilustración está aprobada sin marco; la carta terminada se arma con el encabezado y el emblema de su familia.</p>
+          <p><a href={url(r.ilustracion)}>Abrir la ilustración completa</a></p>
+        </section>
+        <section class="wiki-bloque" id="rasgos">
+          <h2>Rasgos fijos</h2>
+          <dl class="wiki-directorio">
+            <div><dt>Inspirado en</dt><dd>{r.persona}</dd></div>
+            <div><dt>Rasgos</dt><dd>{r.rasgos}</dd></div>
+            <div><dt>Vestuario y objetos</dt><dd>{r.vestuario}</dd></div>
+          </dl>
+          {mismaPersona.length > 0 && <p>{r.persona} también inspira {mismaPersona.map((o, i) => <>{i > 0 && ", "}<a href={url(`roles/${o.id}.html`)}>{o.nombre}</a></>)}.</p>}
+          <p class="wiki-meta">Los roles solo aparecen en su propia carta de rol. La persona que lo inspira dio permiso para su ilustración.</p>
+        </section>
+        {r.en3d && (
+          <section class="wiki-bloque wiki-derivado" id="videojuego">
+            <p class="wiki-rotulo">Videojuego 3D</p>
+            <h2>En el videojuego 3D</h2>
+            <p>El modelo 3D parte de esta ilustración de carta.</p>
+            <p><a href={url(r.en3d)}>Ver la ficha 3D de {r.nombre}</a></p>
+          </section>
+        )}
+      </div>
+    </div>
+  </div>
+</Wiki>
