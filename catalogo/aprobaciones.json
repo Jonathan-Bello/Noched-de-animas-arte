@@ -220,6 +220,36 @@
         }
       ],
       "evidencia": "«Todas las cartas de roles están aprobadas». Manifestar conserva el original elegido. Guardaespaldas A se registra por el comentario «Aprobado» sin selección marcada, aplicado al único montaje nuevo."
+    },
+    {
+      "id": "dictado-casona-07-espejo_plata-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07/lote.json",
+      "cartas": [
+        {
+          "id": "espejo_plata",
+          "archivo": "web/revision/dictado-casona-07/espejo_plata-a.webp",
+          "sha256": "f3dcde126ad9ba9446630f02101a3b0ee12c5263640c9bfbe44d72457b4083e0"
+        }
+      ],
+      "evidencia": "Espejo de plata, opción A de Dictado 07. Comentario del autor: «se queda»."
+    },
+    {
+      "id": "dictado-casona-07-h6-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07/lote.json",
+      "cartas": [
+        {
+          "id": "h6",
+          "archivo": "web/revision/dictado-casona-07/h6-a.webp",
+          "sha256": "33a20341eabb77c2d98f832b98068546d30073f6be77e9f59c3e0cc521384492"
+        }
+      ],
+      "evidencia": "Furia, opción A de Dictado 07. Comentario del autor: «aprobada»."
     }
   ]
 }
