@@ -38,7 +38,7 @@ import { url } from "../lib/url";
       </div>
       <ul class="wiki-galeria">
         {roles.map((r) => (
-          <li>
+          <li id={`rol-${r.id}`}>
             <a href={url(`roles/${r.id}.html`)}>
               <img src={url(r.vista)} alt={`Ilustración de ${r.nombre}`} loading="lazy" decoding="async" />
               <span class="wiki-galeria-nombre"><img class="wiki-emblema" src={url(emblemaImagen(r.emblema))} alt={`Emblema ${EMBLEMA_TEXTO[r.emblema]}`} width="22" height="22" />{r.nombre}</span>
