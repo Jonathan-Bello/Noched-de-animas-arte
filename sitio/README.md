@@ -16,7 +16,10 @@ npm run build    # genera sitio/dist
 | Carpeta | Qué hay |
 |---|---|
 | `src/pages/` | Una página por sección: `index`, `juego`, `personajes`, `cartas`, `produccion`, `colaborar`, `descargas` |
-| `src/layouts/Base.astro` | Cabecera, navegación (escritorio y celular) y pie, iguales en todo el sitio |
+| `src/layouts/` | `Wiki` (fichas y portada), `Base` (páginas con Tailwind) y `ArchivoPublico` (3D); los tres usan `Cabecera` y `Pie` |
+| `src/components/Cabecera.astro`, `Pie.astro` | El marco común: un solo menú (definido en `src/lib/url.ts`) y el pie con el Taller |
+| `src/estaticos/marco.css` | Hoja del marco sin Tailwind; se publica como `marco.css` para que la usen también las páginas heredadas |
+| `scripts/marco.mjs` | Al empaquetar, sustituye la cabecera y el pie viejos de las páginas heredadas por el marco compilado |
 | `src/components/` | `Carta` (miniatura con su proporción 58 × 88), `Estado` (etiqueta de estado del arte), `Evidencia` (ícono y nombre), `Encabezado` |
 | `src/lib/datos.ts` | Lee los datos del repositorio al compilar: `fabrica/catalogo_juego.json`, `catalogo/ilustraciones_roles_aprobadas.json` |
 | `src/lib/url.ts` | Rutas con la base de GitHub Pages y la navegación |
@@ -34,6 +37,8 @@ npm run build    # genera sitio/dist
 - **Para abrir una pieza a colaboradores**, pon `"abierta": true` en `src/data/produccion.json`: aparece el botón «Tomar esta pieza», que abre el Issue con el id ya escrito.
 
 ## Páginas heredadas
+
+Todas reciben el mismo menú y pie al empaquetar (`scripts/marco.mjs`): no se edita el menú en cada HTML, sino en `src/lib/url.ts`.
 
 Estas páginas aún son el HTML anterior y se copian tal cual: `sistema-de-diseno.html`, `aprobados.html`, `galeria.html` (Historial), `iconos/galeria.html` y `iconos/cartas/*.html`. Se migran a Astro en la siguiente etapa. Como el sitio genera `juego.html` y no `juego/index.html` (`build.format: "file"`), sus enlaces siguen funcionando.
 

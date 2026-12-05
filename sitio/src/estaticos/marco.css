@@ -1,0 +1,111 @@
+/* Marco común del sitio: cabecera, menú y pie.
+   Hoja independiente (sin Tailwind) para que la usen igual las páginas Astro y las heredadas.
+   Se publica como /marco.css; sus tokens son la referencia de color del sitio. */
+@font-face { font-family: "Titulo Carta"; src: url("fuentes/DejaVuSerifCondensed-Bold.woff") format("woff"); font-weight: 700; font-display: swap; }
+
+:root {
+  --na-tinta: #171117;
+  --na-tinta-profunda: #100a10;
+  --na-panel: #231922;
+  --na-panel-alto: #2e202c;
+  --na-linea: #554035;
+  --na-crema: #f7e6c7;
+  --na-tenue: #c3aa93;
+  --na-oro: #eab870;
+  --na-guinda: #712236;
+  --na-petroleo: #2a5055;
+  --na-petroleo-claro: #8fc3c0;
+  --na-titulo: "Titulo Carta", "DejaVu Serif Condensed", Georgia, serif;
+  --na-texto: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --na-margen: clamp(1rem, 4vw, 3.5rem);
+  --na-cabecera: 4.25rem;
+}
+
+.marco-salto {
+  position: fixed; left: .75rem; top: .75rem; z-index: 60;
+  transform: translateY(-200%);
+  background: var(--na-oro); color: var(--na-tinta); padding: .65rem 1rem; font: 600 .9rem var(--na-texto);
+}
+.marco-salto:focus { transform: none; }
+
+header.marco-cabecera {
+  position: sticky; top: 0; z-index: 50;
+  display: block; padding: 0; margin: 0; border: 0;
+  background: color-mix(in srgb, var(--na-tinta) 94%, transparent);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 1px var(--na-linea);
+  font-family: var(--na-texto);
+  color: var(--na-crema);
+}
+.marco-barra {
+  position: relative;
+  width: min(100%, 83rem); margin-inline: auto; padding-inline: var(--na-margen);
+  min-height: var(--na-cabecera);
+  display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+}
+.marco-marca {
+  margin: 0;
+  font: 700 clamp(1.05rem, 2vw, 1.25rem)/1.2 var(--na-titulo);
+  color: var(--na-crema); text-decoration: none; white-space: nowrap;
+}
+.marco-marca span { color: var(--na-oro); margin-right: .35rem; }
+
+/* Las páginas heredadas estilan nav y footer por elemento: se neutraliza dentro del marco. */
+.marco-cabecera nav, .marco-pie nav { display: block; margin: 0; padding: 0; border: 0; max-width: none; font-size: inherit; background: none; }
+
+.marco-lista { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: clamp(.9rem, 2vw, 1.75rem); }
+.marco-cabecera .marco-lista a {
+  margin: 0; padding: 0;
+  display: flex; align-items: center; min-height: 44px;
+  font: 500 .9rem/1.2 var(--na-texto); color: var(--na-tenue); text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.marco-lista a:hover { color: var(--na-crema); }
+.marco-lista a[aria-current="page"] { color: var(--na-oro); border-bottom-color: var(--na-oro); }
+/* El 3D se separa visualmente: es derivado de las cartas. */
+.marco-lista .marco-3d { padding-left: clamp(.9rem, 2vw, 1.75rem); border-left: 1px solid var(--na-linea); }
+.marco-lista .marco-3d a { color: var(--na-petroleo-claro); }
+.marco-lista .marco-3d a[aria-current="page"] { color: var(--na-petroleo-claro); border-bottom-color: var(--na-petroleo-claro); }
+
+.marco-cabecera a:focus-visible, .marco-cabecera summary:focus-visible, .marco-pie a:focus-visible { outline: 2px solid var(--na-oro); outline-offset: 4px; }
+
+.marco-movil { display: none; }
+.marco-movil summary {
+  list-style: none; cursor: pointer;
+  display: flex; align-items: center; min-height: 44px; padding: 0 .75rem;
+  border: 1px solid var(--na-linea); border-radius: 6px;
+  font: 600 .9rem var(--na-texto); color: var(--na-crema);
+}
+.marco-movil summary::-webkit-details-marker { display: none; }
+.marco-actual { color: var(--na-tenue); font-weight: 400; margin-left: .25rem; }
+.marco-movil nav {
+  position: absolute; top: calc(100% + .25rem); left: var(--na-margen); right: var(--na-margen);
+  max-height: calc(100dvh - var(--na-cabecera) - 1rem); overflow-y: auto;
+  padding: .5rem 1rem; background: var(--na-panel); border: 1px solid var(--na-linea); border-radius: 8px;
+  box-shadow: 0 18px 40px #100a10c0;
+}
+.marco-movil .marco-lista { flex-direction: column; align-items: stretch; gap: 0; }
+.marco-movil .marco-lista li + li { border-top: 1px solid color-mix(in srgb, var(--na-linea) 55%, transparent); }
+.marco-movil .marco-lista .marco-3d { padding-left: 0; border-left: 0; border-top: 1px solid var(--na-linea); margin-top: .25rem; }
+.marco-movil .marco-lista a { font-size: 1rem; border-bottom: 0; }
+
+@media (max-width: 860px) {
+  .marco-cabecera .marco-escritorio { display: none; }
+  .marco-cabecera .marco-movil { display: block; }
+}
+
+footer.marco-pie {
+  display: block; margin: 5rem 0 0; padding: 3rem 0 3.5rem; border: 0; border-top: 1px solid var(--na-linea);
+  background: var(--na-tinta-profunda); color: var(--na-tenue); font: 400 .9rem/1.5 var(--na-texto);
+}
+.marco-pie-ancho {
+  width: min(100%, 83rem); margin-inline: auto; padding-inline: var(--na-margen);
+  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem;
+}
+.marco-pie .marco-marca { display: block; margin-bottom: .6rem; }
+.marco-pie-texto { max-width: 42ch; margin: 0; }
+.marco-pie-titulo { margin: 0 0 .5rem; color: var(--na-oro); font: 700 .72rem var(--na-texto); letter-spacing: .16em; text-transform: uppercase; }
+.marco-pie ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.marco-pie ul a { display: inline-block; padding: .3rem 0; color: var(--na-tenue); text-decoration: none; }
+.marco-pie ul a:hover { color: var(--na-crema); text-decoration: underline; }
+@media (max-width: 700px) { .marco-pie-ancho { grid-template-columns: 1fr 1fr; } .marco-pie-ancho > div:first-child { grid-column: 1 / -1; } }

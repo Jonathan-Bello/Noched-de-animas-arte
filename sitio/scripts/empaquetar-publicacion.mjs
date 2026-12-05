@@ -1,6 +1,7 @@
 import { cpSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
 import { resolve, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { aplicarMarco } from "./marco.mjs";
 
 const sitio = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const repo = resolve(sitio, "..");
@@ -39,4 +40,6 @@ if (astroCompleto) {
   }
 }
 
+const conMarco = aplicarMarco(out, dist);
+console.log(`Marco común aplicado a ${conMarco} páginas heredadas.`);
 console.log("Publicación lista: " + (astroCompleto ? "Astro completo" : "sitio híbrido con wiki y archivo 3D"));

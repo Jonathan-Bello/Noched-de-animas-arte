@@ -1,0 +1,22 @@
+---
+import { CONSULTA, REPOSITORIO, TALLER, url } from "../lib/url";
+---
+<footer class="marco-pie" data-marco="pie">
+  <div class="marco-pie-ancho">
+    <div>
+      <p class="marco-marca"><span aria-hidden="true">✦</span> Noche de Ánimas</p>
+      <p class="marco-pie-texto">Juego de cartas de ánimas y leyendas mexicanas. Las cartas son el origen; el videojuego 3D se deriva de ellas.</p>
+    </div>
+    <nav aria-label="Taller">
+      <p class="marco-pie-titulo">Taller de arte</p>
+      <ul>{TALLER.map((n) => <li><a href={url(n.ruta)}>{n.texto}</a></li>)}</ul>
+    </nav>
+    <nav aria-label="Consulta">
+      <p class="marco-pie-titulo">Consulta</p>
+      <ul>
+        {CONSULTA.map((n) => <li><a href={url(n.ruta)}>{n.texto}</a></li>)}
+        <li><a href={REPOSITORIO}>Repositorio ↗</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

@@ -12,16 +12,6 @@ export const wiki = {
   diseno: "guia-editorial.html",
 } as const;
 
-export const rutasWiki = [
-  [wiki.inicio, "Inicio"],
-  [wiki.personaje, "Personajes"],
-  [wiki.anima, "Bestiario"],
-  ["juego.html", "Juegos"],
-  ["archivo-3d.html", "Archivo 3D"],
-  [wiki.diseno, "Diseño"],
-  ["iconos/cartas/sistema-vigente.html", "Íconos"],
-] as const;
-
 export const alex = archivo.personajes.filter((persona) => persona.persona === "alex");
 export const llorona = archivo.formas_verdaderas.find((forma) => forma.id === "llorona")!;
 export const cartaLlorona = canon.base.cartas.find((carta) => carta.id === llorona.referencia_arte_cartas)!;
