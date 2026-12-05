@@ -181,3 +181,31 @@
   .wiki-directorio > div, .wiki-timeline li { grid-template-columns: minmax(0, 1fr); }
 }
 
+
+/* Índices y fichas de personajes */
+.wiki-seccion-cabeza { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1rem 3rem; align-items: end; margin-bottom: 1.75rem; }
+.wiki-seccion-cabeza h2 { margin: 0; }
+.wiki-seccion-cabeza p { color: var(--color-tenue); }
+.wiki-galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: 1.25rem; list-style: none; padding: 0; }
+.wiki-galeria a { display: grid; gap: .35rem; color: inherit; text-decoration: none; }
+.wiki-galeria a > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; background: var(--color-superficie); border: 1px solid var(--color-linea); transition: border-color .15s, transform .15s; }
+.wiki-galeria a:hover > img { border-color: var(--color-oro); transform: translateY(-2px); }
+.wiki-galeria-retratos a > img { aspect-ratio: 1; }
+.wiki-galeria-nombre { display: flex; align-items: center; gap: .45rem; font: 700 1.15rem/1.25 var(--font-titulo); color: var(--color-crema); }
+.wiki-galeria a:hover .wiki-galeria-nombre { color: var(--color-oro); }
+.wiki-galeria-espiritus { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+.wiki-galeria-texto { display: flex; gap: 1rem; align-items: start; }
+.wiki-emblema { width: 1.4rem; height: 1.4rem; object-fit: contain; flex: none; }
+.wiki-emblema-fila { display: flex; align-items: center; gap: .5rem; margin-top: 1rem; color: var(--color-tenue); }
+.wiki-ficha-cabeza { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(12rem, .7fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; }
+.wiki-retrato { margin: 0; }
+.wiki-retrato img { width: 100%; height: auto; border: 1px solid var(--color-linea); box-shadow: 0 1rem 3rem #100a10aa; }
+.wiki-retrato figcaption { margin-top: .5rem; }
+.wiki-cartas { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; padding: 0; }
+.wiki-poder { font: 1.2rem/1.5 var(--font-leyenda); padding: 1rem 1.25rem; background: var(--color-superficie); border-left: 3px solid var(--color-oro); }
+.wiki-derivado { margin-block: 2rem; padding: 1.25rem 1.5rem; border: 1px dashed color-mix(in srgb, var(--color-petroleo) 80%, white 20%); background: color-mix(in srgb, var(--color-petroleo) 18%, transparent); }
+.wiki-derivado .wiki-rotulo { color: #8fc3c0; }
+@media (max-width: 720px) {
+  .wiki-seccion-cabeza, .wiki-ficha-cabeza { grid-template-columns: minmax(0, 1fr); }
+  .wiki-ficha-cabeza .wiki-retrato { width: min(70%, 16rem); }
+}

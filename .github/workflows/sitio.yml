@@ -5,9 +5,9 @@ name: Sitio
 on:
   push:
     branches: [main]
-    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "*.html", "archivo.*", ".github/workflows/sitio.yml"]
+    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "fabrica/PERSONAJES.md", "*.html", "archivo.*", ".github/workflows/sitio.yml"]
   pull_request:
-    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "*.html", "archivo.*", ".github/workflows/sitio.yml"]
+    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "fabrica/PERSONAJES.md", "*.html", "archivo.*", ".github/workflows/sitio.yml"]
   workflow_dispatch:
 
 permissions:

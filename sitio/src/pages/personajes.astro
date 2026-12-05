@@ -1,55 +1,72 @@
 ---
-import Base from "../layouts/Base.astro";
-import Encabezado from "../components/Encabezado.astro";
+import Wiki from "../layouts/Wiki.astro";
 import Carta from "../components/Carta.astro";
-import Estado from "../components/Estado.astro";
-import { cartas, imagenDe } from "../lib/datos";
-
-const roles = cartas.filter((c) => c.tipo === "rol");
-const espiritus = cartas.filter((c) => c.tipo === "espiritu");
-const INVESTIGADORES = ["Inés", "Rafael", "Tomás", "Amalia", "Padre Mateo"];
+import { investigadores, roles, espiritus, emblemaImagen, EMBLEMA_TEXTO, distincion } from "../lib/personajes";
+import { imagenDe } from "../lib/datos";
+import { url } from "../lib/url";
 ---
-<Base titulo="Personajes" descripcion="Investigadores y roles de Noche de Ánimas: quiénes son y qué hace cada uno." actual="personajes">
-  <Encabezado antetitulo="El elenco de la casona" titulo="Personajes" entrada="Los investigadores del juego base y los ocho roles de la expansión Los testigos de la casona.">
-    <p class="mt-6 max-w-2xl rounded-xl border border-oro/40 bg-oro/10 p-4 text-sm">
-      Los personajes de los roles están basados en personas reales que dieron su permiso. No uses su imagen fuera de Noche de Ánimas, y conserva siempre sus rasgos: cara, pelo, lentes, complexión y ropa.
-    </p>
-  </Encabezado>
+<Wiki titulo="Personajes" descripcion="Los cinco investigadores y los ocho roles de Noche de Ánimas: rasgos, cartas e ilustraciones." actual="personajes">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha">
+      <p class="wiki-rotulo">Elenco de la casona</p>
+      <h1>Personajes</h1>
+      <p class="wiki-entrada">Cinco investigadores entran a la casona. Ocho testigos les prestan un oficio.</p>
+    </header>
 
-  <section class="contenedor seccion">
-    <h2>Investigadores</h2>
-    <p class="mt-3 max-w-2xl text-tenue">El juego base tiene cinco investigadores. Sus retratos y hojas de personaje se publicarán aquí.</p>
-    <ul class="mt-6 flex flex-wrap gap-3">
-      {INVESTIGADORES.map((n) => <li class="tarjeta py-3 font-titulo">{n}</li>)}
-    </ul>
-  </section>
+    <section class="wiki-bloque" id="investigadores" aria-labelledby="t-investigadores">
+      <div class="wiki-seccion-cabeza">
+        <h2 id="t-investigadores">Investigadores</h2>
+        <p>Aparecen en las cartas del juego base: herramientas, reacciones, evidencias y efectos del ánima. {distincion}</p>
+      </div>
+      <ul class="wiki-galeria wiki-galeria-retratos">
+        {investigadores.map((p) => (
+          <li>
+            <a href={url(`personajes/${p.id}.html`)}>
+              <img src={url(p.retrato)} alt={`Retrato de ${p.nombre}`} loading="lazy" decoding="async" />
+              <span class="wiki-galeria-nombre">{p.nombre}</span>
+              <span class="wiki-meta">{p.apariciones.length} cartas</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
 
-  <section id="roles" class="contenedor">
-    <h2>Los ocho roles</h2>
-    <p class="mt-3 max-w-2xl text-tenue">Cada investigador puede llevar un rol con una habilidad propia. Las cartas de rol no llevan texto de reglas: solo emblema, título, escena y leyenda.</p>
-    <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {roles.map((c) => (
-        <li id={c.id.replace("rol_", "rol-")} class="tarjeta flex flex-col gap-3">
-          <Carta src={imagenDe(c, true)} alt={`Ilustración de ${c.nombre}`} ancho={220} />
-          <div class="flex flex-wrap items-center gap-2"><Estado estado={c.estado_arte} /></div>
-          <h3>{c.nombre}</h3>
-          <p class="text-sm text-tenue"><b class="text-crema">En el juego.</b> {c.uso}</p>
-        </li>
-      ))}
-    </ul>
-  </section>
+    <section class="wiki-bloque" id="roles" aria-labelledby="t-roles">
+      <div class="wiki-seccion-cabeza">
+        <h2 id="t-roles">Roles · Los testigos de la casona</h2>
+        <p>Cada investigador puede llevar un rol con un poder propio. Los roles están inspirados en personas reales que dieron su permiso; cada ficha dice quién inspiró el rol.</p>
+      </div>
+      <ul class="wiki-galeria">
+        {roles.map((r) => (
+          <li id={`rol-${r.id}`}>
+            <a href={url(`roles/${r.id}.html`)}>
+              <img src={url(r.vista)} alt={`Ilustración de ${r.nombre}`} loading="lazy" decoding="async" />
+              <span class="wiki-galeria-nombre"><img class="wiki-emblema" src={url(emblemaImagen(r.emblema))} alt={`Emblema ${EMBLEMA_TEXTO[r.emblema]}`} width="22" height="22" />{r.nombre}</span>
+              <span class="wiki-meta">Inspirado en {r.persona}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
 
-  <section class="contenedor seccion">
-    <h2>Espíritus</h2>
-    <p class="mt-3 max-w-2xl text-tenue">Lo que puede hacer un investigador que ya murió.</p>
-    <ul class="mt-6 grid gap-4 sm:grid-cols-2">
-      {espiritus.map((c) => (
-        <li class="tarjeta flex gap-4">
-          <Carta src={imagenDe(c)} alt={c.nombre} ancho={120} />
-          <div><Estado estado={c.estado_arte} /><h3 class="mt-2">{c.nombre}</h3><p class="mt-1 text-sm text-tenue">{c.uso}</p></div>
-        </li>
-      ))}
-    </ul>
-  </section>
-<aside class="contenedor seccion"><h2>Archivo visual del juego 3D</h2><p class="mt-4"><a href={import.meta.env.BASE_URL.replace(/\/$/, "") + "/archivo-3d.html"}>Consultar personajes, ánimas, hojas conceptuales y modelos de referencia →</a></p></aside>
-</Base>
+    <section class="wiki-bloque" id="espiritus" aria-labelledby="t-espiritus">
+      <div class="wiki-seccion-cabeza">
+        <h2 id="t-espiritus">Espíritus</h2>
+        <p>Cuando un investigador muere sigue jugando como espíritu: la misma figura en azul y verde traslúcidos, con sus objetos propios.</p>
+      </div>
+      <ul class="wiki-galeria wiki-galeria-espiritus">
+        {espiritus.map((c) => (
+          <li class="wiki-galeria-texto">
+            <Carta src={imagenDe(c)} alt={c.nombre} ancho={160} />
+            <div><span class="wiki-galeria-nombre">{c.nombre}</span><p class="wiki-meta">{c.uso}</p></div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <aside class="wiki-derivado">
+      <p class="wiki-rotulo">Videojuego 3D</p>
+      <p>El elenco también tiene modelos en el videojuego 3D, hechos a partir de estas cartas. <a href={url("archivo-3d.html")}>Ver el elenco 3D</a></p>
+    </aside>
+  </div>
+</Wiki>

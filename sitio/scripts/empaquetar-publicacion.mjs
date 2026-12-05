@@ -25,7 +25,9 @@ if (astroCompleto) {
   const migradas = [
     "index.html",
     "archivo-3d.html",
-    "personajes/alex.html",
+    "personajes.html",
+    "personajes",
+    "roles",
     "bestiario/la-llorona.html",
     "guia-editorial.html",
     "_astro",

@@ -1,7 +1,8 @@
 ---
 import Wiki from "../layouts/Wiki.astro";
 import WikiHistoria from "../components/WikiHistoria.astro";
-import { wiki, biblioteca, llorona, alex } from "../lib/wiki";
+import { wiki, biblioteca, llorona } from "../lib/wiki";
+import { roles } from "../lib/personajes";
 import { url } from "../lib/url";
 import preprensa from "../../../archivo-publico.json";
 ---
@@ -30,8 +31,8 @@ import preprensa from "../../../archivo-publico.json";
       <h2 id="explorar">Desde el archivo</h2>
       <div class="wiki-doble wiki-destacados">
         <article>
-          <a href={url(wiki.personaje)}><img src={url(alex[1].hoja_3d.miniatura)} width={alex[1].hoja_3d.ancho} height={alex[1].hoja_3d.alto} alt="Hoja 3D de Alex como Sensitivo con camisa roja" loading="lazy" decoding="async" /></a>
-          <p class="wiki-rotulo">Elenco</p><h3><a href={url(wiki.personaje)}>Alex, dos variantes</a></h3>
+          <a href={url("personajes.html")}><img src={url(roles[0].vista)} alt={`Ilustración de ${roles[0].nombre}`} loading="lazy" decoding="async" /></a>
+          <p class="wiki-rotulo">Elenco</p><h3><a href={url("personajes.html")}>Investigadores y roles</a></h3>
         </article>
         <article>
           <a href={url(wiki.anima)}><img src={url(llorona.concepto.miniatura)} width={llorona.concepto.ancho} height={llorona.concepto.alto} alt="Hoja conceptual de La Llorona" loading="lazy" decoding="async" /></a>

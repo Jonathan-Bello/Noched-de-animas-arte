@@ -7,7 +7,7 @@ import { url } from "./url";
 
 export const wiki = {
   inicio: "index.html",
-  personaje: "personajes/alex.html",
+  personaje: "personajes.html",
   anima: "bestiario/la-llorona.html",
   diseno: "guia-editorial.html",
 } as const;
