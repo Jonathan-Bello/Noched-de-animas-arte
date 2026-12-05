@@ -28,6 +28,8 @@ if (astroCompleto) {
     "personajes.html",
     "personajes",
     "roles",
+    "animas.html",
+    "animas",
     "bestiario/la-llorona.html",
     "guia-editorial.html",
     "_astro",

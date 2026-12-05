@@ -109,3 +109,18 @@ footer.marco-pie {
 .marco-pie ul a { display: inline-block; padding: .3rem 0; color: var(--na-tenue); text-decoration: none; }
 .marco-pie ul a:hover { color: var(--na-crema); text-decoration: underline; }
 @media (max-width: 700px) { .marco-pie-ancho { grid-template-columns: 1fr 1fr; } .marco-pie-ancho > div:first-child { grid-column: 1 / -1; } }
+
+/* View Transitions entre páginas (navegadores que las admiten; el resto navega normal).
+   La cabecera y el pie no se mueven; las cartas y retratos con view-transition-name viajan de la galería a su ficha. */
+@view-transition { navigation: auto; }
+header.marco-cabecera { view-transition-name: marco-cabecera; }
+footer.marco-pie { view-transition-name: marco-pie; }
+::view-transition-old(root) { animation: 160ms ease-out both marco-salir; }
+::view-transition-new(root) { animation: 220ms ease-out 60ms both marco-entrar; }
+::view-transition-group(*) { animation-duration: 320ms; animation-timing-function: cubic-bezier(.2, .7, .2, 1); }
+@keyframes marco-salir { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes marco-entrar { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

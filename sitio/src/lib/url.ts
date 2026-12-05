@@ -13,7 +13,7 @@ export const NAVEGACION = [
   { seccion: "juego", ruta: "juego.html", texto: "El juego" },
   { seccion: "cartas", ruta: "cartas.html", texto: "Cartas" },
   { seccion: "personajes", ruta: "personajes.html", texto: "Personajes" },
-  { seccion: "animas", ruta: "juego.html#animas", texto: "Ánimas" },
+  { seccion: "animas", ruta: "animas.html", texto: "Ánimas" },
   { seccion: "diseno", ruta: "sistema-de-diseno.html", texto: "Sistema de diseño" },
 ] as const;
 

@@ -24,7 +24,7 @@ const secciones = [
         <h1>{p.nombre}</h1>
         <p class="wiki-entrada">{p.rasgos}.</p>
       </div>
-      <figure class="wiki-retrato"><img src={url(p.retrato)} alt={`Retrato de referencia de ${p.nombre}`} decoding="async" fetchpriority="high" /><figcaption>Retrato de referencia</figcaption></figure>
+      <figure class="wiki-retrato"><img src={url(p.retrato)} alt={`Retrato de referencia de ${p.nombre}`} decoding="async" fetchpriority="high" style={`view-transition-name: retrato-${p.id}`} /><figcaption>Retrato de referencia</figcaption></figure>
     </header>
     <div class="wiki-articulo">
       <WikiIndice secciones={secciones} />

@@ -1,58 +1,15 @@
 ---
-import Wiki from "../../layouts/Wiki.astro";
-import WikiHistoria from "../../components/WikiHistoria.astro";
-import WikiIndice from "../../components/WikiIndice.astro";
-import WikiLamina from "../../components/WikiLamina.astro";
-import { cartaLlorona, llorona, leyendaLlorona, wiki } from "../../lib/wiki";
+// La ficha de prueba de La Llorona pasó a animas/llorona.html. Se conserva la ruta para no romper enlaces.
 import { url } from "../../lib/url";
-const secciones = [
-  { id: "tradicion", nombre: "Tradición oral" },
-  { id: "variantes", nombre: "Variantes regionales" },
-  { id: "proyecto", nombre: "En Noche de Ánimas" },
-  { id: "historial", nombre: "Historial" },
-];
-const unam = "https://unamglobal.unam.mx/global_revista/la-llorona-unam-mito-memoria-xochimilco/";
-const tlalocan = "https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/download/327/325#page=1";
+const destino = url("animas/llorona.html");
 ---
-<Wiki titulo="La Llorona" descripcion="La tradición oral de La Llorona y sus referencias visuales en Noche de Ánimas." actual="animas">
-  <div class="wiki-ancho">
-    <header class="wiki-entrada-ficha wiki-doble wiki-hero-anima">
-      <div><p class="wiki-rotulo">Bestiario</p><h1>{llorona.nombre}</h1><p class="wiki-entrada">Un lamento junto al agua. Cada lugar recuerda el suyo.</p></div>
-      <WikiLamina hoja={llorona.concepto} alt="Concepto de La Llorona con vestido blanco, velo y cabello oscuro" prioritaria />
-    </header>
-    <div class="wiki-articulo">
-      <WikiIndice secciones={secciones} />
-      <div class="wiki-texto">
-        <section class="wiki-bloque" id="tradicion">
-          <h2>Tradición oral</h2>
-          <p>En relatos recogidos en México, una mujer que se lamenta aparece cerca del agua. La antropóloga Angélica Galicia Gordillo comenta para UNAM Global que la figura se asocia con barrancas, lagos y pozos. La historia cambia conforme circula por distintas comunidades.</p>
-          <p><a href={unam}>UNAM Global · La Llorona: entre el mito, la memoria y el agua</a></p>
-        </section>
-        <section class="wiki-bloque" id="variantes">
-          <h2>Variantes regionales</h2>
-          <dl class="wiki-directorio">
-            <div><dt>Xochimilco, Ciudad de México</dt><dd>El relato recogido por UNAM Global describe una figura vestida de blanco sobre el lago. <a href={unam}>Leer el relato</a></dd></div>
-            <div><dt>Río Zahuapan, Tlaxcala</dt><dd>Fernando Horcasitas y Douglas Butter consignan el Zahuapan entre los lugares de aparición recogidos en su estudio comparativo. <a href={tlalocan}>Consultar el estudio en Tlalocan</a></dd></div>
-          </dl>
-        </section>
-        <section class="wiki-bloque wiki-carta-con-texto" id="proyecto">
-          <div>
-            <h2>En Noche de Ánimas</h2>
-            <h3>Juego de cartas</h3>
-            <p>La identidad {cartaLlorona.id.toUpperCase()} lleva el lamento hasta el patio de la casona. Su leyenda forma parte de la ficción del proyecto.</p>
-            <blockquote>«{leyendaLlorona}»</blockquote>
-            <h3>Archivo 3D</h3>
-            <p>{llorona.descripcion} La ficha registra el concepto de forma verdadera.</p>
-            <p><a href={url("archivo-3d.html#ficha-llorona")}>Consultar concepto en la biblioteca</a></p>
-          </div>
-          <figure class="wiki-carta">
-            <a href={url("web/miniaturas/id01@2x.webp")}><img src={url("web/miniaturas/id01.webp")} width="290" height="440" alt="Frente completo de la carta de La Llorona" loading="lazy" decoding="async" /></a>
-            <figcaption>{cartaLlorona.nombre} · {cartaLlorona.id.toUpperCase()}</figcaption>
-          </figure>
-        </section>
-        <section class="wiki-bloque" id="historial"><h2>Historial</h2><WikiHistoria piezas={[llorona.id]} /></section>
-      </div>
-    </div>
-  </div>
-</Wiki>
-
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${destino}`} />
+    <link rel="canonical" href={destino} />
+    <title>La Llorona · Noche de Ánimas</title>
+  </head>
+  <body><p><a href={destino}>La Llorona</a></p></body>
+</html>
