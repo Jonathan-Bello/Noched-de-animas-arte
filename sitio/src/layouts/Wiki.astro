@@ -1,9 +1,10 @@
 ---
 import "../styles/global.css";
 import "../styles/wiki.css";
-import { rutasWiki, wiki } from "../lib/wiki";
-import { url } from "../lib/url";
-interface Props { titulo: string; descripcion: string; actual: string }
+import Cabecera from "../components/Cabecera.astro";
+import Pie from "../components/Pie.astro";
+import { url, type Seccion } from "../lib/url";
+interface Props { titulo: string; descripcion: string; actual?: Seccion }
 const { titulo, descripcion, actual } = Astro.props;
 ---
 <!doctype html>
@@ -15,34 +16,12 @@ const { titulo, descripcion, actual } = Astro.props;
     <link rel="icon" href={url("web/miniaturas/id01.webp")} />
     <meta name="theme-color" content="#171117" />
     <title>{titulo} · Noche de Ánimas</title>
+    <link rel="stylesheet" href={url("marco.css")} />
   </head>
   <body class="wiki">
-    <a class="wiki-salto" href="#contenido">Saltar al contenido</a>
-    <header class="wiki-cabecera">
-      <div class="wiki-ancho wiki-barra">
-        <a class="wiki-marca" href={url(wiki.inicio)}><span aria-hidden="true">✦</span> Noche de Ánimas</a>
-        <nav class="wiki-nav-escritorio" aria-label="Secciones del archivo">
-          <ul>{rutasWiki.map(([ruta, texto]) => <li><a href={url(ruta)} aria-current={ruta === actual ? "page" : undefined}>{texto}</a></li>)}</ul>
-        </nav>
-        <details class="wiki-nav-movil">
-          <summary>Secciones{rutasWiki.find(([ruta]) => ruta === actual)?.[1] && <span class="wiki-nav-actual"> · {rutasWiki.find(([ruta]) => ruta === actual)?.[1]}</span>}</summary>
-          <nav aria-label="Secciones del archivo">
-            <ul>{rutasWiki.map(([ruta, texto]) => <li><a href={url(ruta)} aria-current={ruta === actual ? "page" : undefined}>{texto}</a></li>)}</ul>
-          </nav>
-        </details>
-      </div>
-    </header>
+    <Cabecera actual={actual} />
     <main id="contenido" tabindex="-1"><slot /></main>
-    <footer class="wiki-pie">
-      <div class="wiki-ancho">
-        <p>Noche de Ánimas <span>·</span> Archivo del proyecto</p>
-        <nav aria-label="Archivo y recursos">
-          <a href={url(`${wiki.inicio}#historial`)}>Novedades del archivo</a>
-          <a href={url("descargas.html")}>Descargas</a>
-          <a href={url("galeria.html")}>Historial de arte</a>
-        </nav>
-      </div>
-    </footer>
+    <Pie />
   </body>
 </html>
 

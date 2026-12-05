@@ -31,7 +31,7 @@ const fichas = [
 ];
 const FILTROS = [...TIPOS.filter((t) => fichas.some((f) => f.tipo === t.id)).map((t) => ({ id: t.id, nombre: t.nombre })), { id: "reverso", nombre: "Reversos" }];
 ---
-<Base titulo="Cartas" descripcion="Todas las cartas de Noche de Ánimas: qué hacen, copias, reverso y estado del arte." actual="cartas.html">
+<Base titulo="Cartas" descripcion="Todas las cartas de Noche de Ánimas: qué hacen, copias, reverso y estado del arte." actual="cartas">
   <Encabezado antetitulo="El mazo completo" titulo="Cartas" entrada="Abre una carta para ver qué hace, cuántas copias hay, su reverso y su estado." />
 
   <section class="contenedor seccion">

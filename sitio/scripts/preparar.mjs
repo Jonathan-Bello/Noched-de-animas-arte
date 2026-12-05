@@ -57,6 +57,10 @@ const catalogoPublico = {
 mkdirSync(join(PUBLIC, "fabrica"), { recursive: true });
 writeFileSync(join(PUBLIC, rutaCatalogo), JSON.stringify(catalogoPublico) + "\n");
 generarAvanceRevision(REPO, join(PUBLIC, "web/revision/avance.json"));
+// Marco común (cabecera, menú y pie): hoja independiente y la fuente de títulos.
+cpSync(join(SITIO, "src/estaticos/marco.css"), join(PUBLIC, "marco.css"));
+mkdirSync(join(PUBLIC, "fuentes"), { recursive: true });
+cpSync(join(SITIO, "src/assets/fuentes/DejaVuSerifCondensed-Bold.woff"), join(PUBLIC, "fuentes/DejaVuSerifCondensed-Bold.woff"));
 // .nojekyll: GitHub Pages no debe procesar el sitio.
 cpSync(join(SITIO, "scripts", "nojekyll"), join(PUBLIC, ".nojekyll"));
 const contar = (d) => readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? contar(join(d, e.name)) : 1), 0);

@@ -14,7 +14,7 @@ const info = (id: string, tipo: string) => (prod.piezas as Record<string, any>)[
 const issue = (id: string, nombre: string) =>
   `${REPOSITORIO}/issues/new?template=propuesta-de-arte.yml&carta=${encodeURIComponent(id)}&title=${encodeURIComponent(`[Arte] ${nombre}`)}`;
 ---
-<Base titulo="Producción" descripcion="Estado del arte de Noche de Ánimas: qué falta ilustrar, componer o revisar." actual="produccion.html">
+<Base titulo="Producción" descripcion="Estado del arte de Noche de Ánimas: qué falta ilustrar, componer o revisar." actual="taller">
   <Encabezado antetitulo="Lista de trabajo" titulo="Producción" entrada="Lo que falta para terminar el juego. Los conteos son de cartas distintas, sin contar copias." />
 
   <section class="contenedor seccion">

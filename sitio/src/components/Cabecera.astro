@@ -1,0 +1,32 @@
+---
+// Cabecera única del sitio. Se compila una vez y scripts/marco.mjs la copia a las páginas heredadas.
+import { NAVEGACION, VIDEOJUEGO_3D, url, type Seccion } from "../lib/url";
+interface Props { actual?: Seccion }
+const { actual } = Astro.props;
+const actualTexto = [...NAVEGACION, VIDEOJUEGO_3D].find((n) => n.seccion === actual)?.texto;
+const menus = [
+  { clase: "marco-escritorio", movil: false },
+  { clase: "marco-movil", movil: true },
+];
+---
+<a class="marco-salto" href="#contenido">Saltar al contenido</a>
+<header class="marco-cabecera" data-marco="cabecera">
+  <div class="marco-barra">
+    <a class="marco-marca" href={url("index.html")}><span aria-hidden="true">✦</span> Noche de Ánimas</a>
+    {menus.map(({ clase, movil }) => {
+      const lista = (
+        <nav aria-label="Secciones">
+          <ul class="marco-lista">
+            {NAVEGACION.map((n) => (
+              <li><a href={url(n.ruta)} data-seccion={n.seccion} aria-current={n.seccion === actual ? "page" : undefined}>{n.texto}</a></li>
+            ))}
+            <li class="marco-3d"><a href={url(VIDEOJUEGO_3D.ruta)} data-seccion={VIDEOJUEGO_3D.seccion} aria-current={actual === "3d" ? "page" : undefined}>{VIDEOJUEGO_3D.texto}</a></li>
+          </ul>
+        </nav>
+      );
+      return movil
+        ? <details class={clase}><summary>Menú{actualTexto && <span class="marco-actual"> · {actualTexto}</span>}</summary>{lista}</details>
+        : <div class={clase}>{lista}</div>;
+    })}
+  </div>
+</header>

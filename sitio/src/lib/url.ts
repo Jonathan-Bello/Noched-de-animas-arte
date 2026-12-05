@@ -4,17 +4,37 @@ export const url = (ruta = "") => {
   return `${base}/${ruta.replace(/^\.?\//, "")}`;
 };
 
+/**
+ * Menú único del sitio. Todas las páginas (Astro y heredadas) muestran este menú:
+ * las heredadas lo reciben al empaquetar (scripts/marco.mjs).
+ * `seccion` agrupa las páginas que marcan el mismo enlace como actual.
+ */
 export const NAVEGACION = [
-  { ruta: "index.html", texto: "Inicio" },
-  { ruta: "juego.html", texto: "El juego" },
-  { ruta: "personajes.html", texto: "Personajes" },
-  { ruta: "cartas.html", texto: "Cartas" },
-  { ruta: "sistema-de-diseno.html", texto: "Sistema de diseño" },
-  { ruta: "iconos/cartas/sistema-vigente.html", texto: "Íconos" },
+  { seccion: "juego", ruta: "juego.html", texto: "El juego" },
+  { seccion: "cartas", ruta: "cartas.html", texto: "Cartas" },
+  { seccion: "personajes", ruta: "personajes.html", texto: "Personajes" },
+  { seccion: "animas", ruta: "juego.html#animas", texto: "Ánimas" },
+  { seccion: "diseno", ruta: "sistema-de-diseno.html", texto: "Sistema de diseño" },
+] as const;
+
+/** El videojuego 3D es una obra derivada de las cartas: va aparte del menú de la wiki. */
+export const VIDEOJUEGO_3D = { seccion: "3d", ruta: "archivo-3d.html", texto: "Videojuego 3D" } as const;
+
+/** Taller: trabajo interno del arte. Solo se enlaza desde el pie de página. */
+export const TALLER = [
   { ruta: "produccion.html", texto: "Producción" },
+  { ruta: "revision.html", texto: "Revisión de arte" },
+  { ruta: "aprobados.html", texto: "Aprobaciones" },
+  { ruta: "galeria.html", texto: "Historial de arte" },
   { ruta: "colaborar.html", texto: "Cómo colaborar" },
   { ruta: "descargas.html", texto: "Descargas" },
-  { ruta: "galeria.html", texto: "Historial" },
 ] as const;
+
+export const CONSULTA = [
+  { ruta: "iconos/cartas/sistema-vigente.html", texto: "Íconos de las cartas" },
+  { ruta: "guia-editorial.html", texto: "Guía editorial" },
+] as const;
+
+export type Seccion = (typeof NAVEGACION)[number]["seccion"] | typeof VIDEOJUEGO_3D.seccion | "inicio" | "taller";
 
 export const REPOSITORIO = "https://github.com/Jonathan-Bello/Noched-de-animas-arte";
