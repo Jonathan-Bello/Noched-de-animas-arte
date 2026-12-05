@@ -29,7 +29,7 @@ npm run build    # genera sitio/dist
 
 - **Los datos no se escriben a mano en las páginas.** Qué hace cada carta, copias, reversos y estados salen del catálogo del juego. Si algo está mal, se corrige en el catálogo (`herramientas/catalogo_juego.mjs`).
 - **El sitio nunca carga archivos de Git LFS.** Solo usa `web/` (miniaturas fuera de LFS), los SVG de íconos y los JSON. `preparar.mjs` descarta cualquier puntero LFS.
-- **`fabrica/` no se publica** salvo `catalogo_juego.json`, que es un dato. Las fichas y los prompts son internos.
+- **`fabrica/` no se publica** salvo `catalogo_juego.json`, que se genera con los campos de consulta de la galería. Las fichas y los prompts son internos.
 - **Para editar textos que decide Jonathan** (contacto, crédito, titular), cambia `src/data/sitio.json`. Mientras un valor sea `null`, el sitio muestra «Por definir».
 - **Para abrir una pieza a colaboradores**, pon `"abierta": true` en `src/data/produccion.json`: aparece el botón «Tomar esta pieza», que abre el Issue con el id ya escrito.
 
@@ -37,10 +37,12 @@ npm run build    # genera sitio/dist
 
 Estas páginas aún son el HTML anterior y se copian tal cual: `sistema-de-diseno.html`, `aprobados.html`, `galeria.html` (Historial), `iconos/galeria.html` y `iconos/cartas/*.html`. Se migran a Astro en la siguiente etapa. Como el sitio genera `juego.html` y no `juego/index.html` (`build.format: "file"`), sus enlaces siguen funcionando.
 
+## Portada y fichas de la wiki
+
+La portada en `/Noched-de-animas-arte/index.html` enlaza con las fichas de Alex y La Llorona y con la guía editorial. Las rutas anteriores de personajes y del sistema de diseño siguen disponibles.
+
 ## Publicar
 
-1. En GitHub: **Settings → Pages → Source: GitHub Actions**.
-2. En **Settings → Secrets and variables → Actions → Variables**, crea `SITIO_ASTRO` con el valor `true`.
-3. Cada cambio en `main` compila y publica. Los Pull Requests solo compilan, para comprobar que no se rompe nada.
+GitHub Actions compila Astro y ejecuta `sitio/scripts/empaquetar-publicacion.mjs`. El modo híbrido conserva las páginas heredadas y superpone la portada Astro, las fichas, la guía editorial y `archivo-3d.html`. Los pull requests compilan. Los cambios en `main` pueden desplegarse en el mismo sitio de Pages.
 
-Cuando el sitio de Astro esté publicado, las páginas HTML de la raíz que ya migraron (`index`, `juego`, `personajes`, `cartas`, `produccion`, `colaborar`, `descargas`) se pueden borrar.
+Activa `SITIO_ASTRO=true` sólo después de migrar y validar las rutas existentes, sus anclas y los datos del paquete público. Consulta las fases de la propuesta antes de cambiar la variable.

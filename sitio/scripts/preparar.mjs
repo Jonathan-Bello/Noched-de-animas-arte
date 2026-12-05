@@ -1,6 +1,6 @@
 // Copia a public/ lo que el sitio sirve tal cual desde el repositorio.
 // Solo archivos fuera de Git LFS: el sitio nunca descarga originales (no gasta el límite de LFS).
-import { cpSync, rmSync, mkdirSync, existsSync, readFileSync, statSync, readdirSync } from "node:fs";
+import { cpSync, rmSync, mkdirSync, existsSync, readFileSync, writeFileSync, statSync, readdirSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -19,7 +19,7 @@ const COPIAR = [
   "revision.js", "corredor.js", "revision.css", "catalogo/revision-lote-01.json",
   "web", "iconos", "archivo.css", "archivo.js", "archivo-publico.json",
   "catalogo/archivo-3d.json", "catalogo/canon.cartas.json", "catalogo/aprobaciones.json", "catalogo/ilustraciones_roles_aprobadas.json",
-  "fabrica/catalogo_juego.json", "archivo/arte", ...HEREDADAS,
+  "archivo/arte", ...HEREDADAS,
 ];
 
 const esPunteroLFS = (f) => {
@@ -40,6 +40,22 @@ for (const rel of COPIAR) {
     filter: (f) => { if (statSync(f).isFile() && esPunteroLFS(f)) { saltados++; return false; } return true; },
   });
 }
+// Proyección para el catálogo de arte heredado. El motor y el catálogo fuente
+// conservan sus datos; el JSON de Pages sólo incluye los campos que usa la galería.
+const rutaCatalogo = "fabrica/catalogo_juego.json";
+const catalogo = JSON.parse(readFileSync(join(REPO, rutaCatalogo), "utf8"));
+const camposCarta = ["id", "nombre", "tipo", "id_arte", "cantidad", "reverso", "estado_arte", "vista", "ilustracion_aprobada"];
+const seleccionar = (registro, campos) => Object.fromEntries(
+  campos.filter((campo) => Object.hasOwn(registro, campo)).map((campo) => [campo, registro[campo]]),
+);
+const catalogoPublico = {
+  cartas: catalogo.cartas.map((carta) => seleccionar(carta, carta.tipo === "identidad" || carta.tipo === "espanto"
+    ? camposCarta
+    : [...camposCarta, "uso"])),
+  reversos: catalogo.reversos.map((reverso) => seleccionar(reverso, ["id", "id_arte", "nombre"])),
+};
+mkdirSync(join(PUBLIC, "fabrica"), { recursive: true });
+writeFileSync(join(PUBLIC, rutaCatalogo), JSON.stringify(catalogoPublico) + "\n");
 generarAvanceRevision(REPO, join(PUBLIC, "web/revision/avance.json"));
 // .nojekyll: GitHub Pages no debe procesar el sitio.
 cpSync(join(SITIO, "scripts", "nojekyll"), join(PUBLIC, ".nojekyll"));

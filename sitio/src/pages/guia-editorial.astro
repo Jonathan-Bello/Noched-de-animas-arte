@@ -1,0 +1,102 @@
+---
+import Wiki from "../layouts/Wiki.astro";
+import WikiIndice from "../components/WikiIndice.astro";
+import { wiki } from "../lib/wiki";
+import { url } from "../lib/url";
+const secciones = [
+  { id: "color", nombre: "Color y contraste" },
+  { id: "tipo", nombre: "Tipografías y jerarquía" },
+  { id: "navegacion", nombre: "Navegación y componentes" },
+  { id: "cartas", nombre: "Anatomía de la carta" },
+  { id: "estados", nombre: "Estados del archivo" },
+  { id: "iconos", nombre: "Íconos y referencias" },
+];
+const interfaz = [
+  ["noche", "#171117", "Fondo general"],
+  ["superficie", "#231922", "Paneles y menús"],
+  ["crema", "#F7E6C7", "Texto principal"],
+  ["tenue", "#C3AA93", "Metadatos"],
+  ["oro", "#EAB870", "Enlaces, acciones y foco"],
+];
+const ilustracion = [
+  ["petroleo", "#2A5055", "Petróleo · atmósfera y marco"],
+  ["crema-carta", "#F1DBAC", "Crema · luz y papel"],
+  ["guinda", "#712236", "Guinda · ornamentos y textiles"],
+  ["cempasuchil", "#EE7129", "Cempasúchil · acentos y flores"],
+  ["ambar", "#D8954B", "Ámbar · luz cálida"],
+  ["magenta", "#B12149", "Magenta · capas y detalles"],
+  ["morado", "#5E3C53", "Morado · tejidos y sombras"],
+];
+---
+<Wiki titulo="Sistema de diseño" descripcion="Guía editorial de la interfaz, las fichas y el arte de Noche de Ánimas." actual={wiki.diseno}>
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha">
+      <p class="wiki-rotulo">Guía del archivo</p>
+      <h1>Sistema de diseño</h1>
+      <p class="wiki-entrada">Papel, tinta y luz de veladora. La interfaz da espacio a las ilustraciones y permite consultar sus referencias.</p>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        <section class="wiki-bloque" id="color">
+          <h2>Color y contraste</h2>
+          {[["Interfaz", interfaz], ["Ilustración", ilustracion]].map(([grupo, colores]) => (
+            <div class="wiki-grupo-paleta">
+              <h3>{grupo}</h3>
+              <ul class="wiki-paleta">{(colores as string[][]).map(([token, hex, uso]) => <li>
+                <span class="wiki-muestra-color" style={`background:var(--color-${token})`} aria-hidden="true"></span>
+                <strong>{uso}</strong><code>{hex}</code>
+              </li>)}</ul>
+            </div>
+          ))}
+          <p>En la interfaz, usa crema, tenue y oro sobre noche o superficie. El objetivo para texto normal es 4.5:1 o superior. Mantén los colores del mazo en arte, muestras y detalles ornamentales.</p>
+        </section>
+        <section class="wiki-bloque" id="tipo">
+          <h2>Tipografías y jerarquía</h2>
+          <div class="wiki-muestrario">
+            <p class="wiki-muestra-titulo">La noche de la casona</p>
+            <p class="wiki-meta">DejaVu Serif Condensed Bold · títulos y capítulos</p>
+            <p class="wiki-muestra-leyenda">El río trajo su llanto hasta el patio.</p>
+            <p class="wiki-meta">Liberation Serif · entradas, citas y leyendas de carta</p>
+            <p>Abre la ficha del personaje para comparar sus variantes.</p>
+            <p class="wiki-meta">Sans del sistema · texto de consulta, controles y navegación</p>
+          </div>
+        </section>
+        <section class="wiki-bloque" id="navegacion">
+          <h2>Navegación y componentes</h2>
+          <dl class="wiki-directorio">
+            <div><dt>Encabezado</dt><dd>Marca a la izquierda. Enlaces en escritorio y menú «Secciones» con página actual en móvil. Los enlaces activos llevan subrayado y <code>aria-current</code>.</dd></div>
+            <div><dt>Índice contextual</dt><dd>«En esta página», fijo al costado durante la lectura en escritorio y plegable en móvil. Cada entrada enlaza con el título de su sección.</dd></div>
+            <div><dt>Ficha y lámina</dt><dd>Un título de página y un resumen corto. Mantén la proporción de la imagen, ofrece WebP ampliado y deja el PNG como descarga explícita.</dd></div>
+            <div><dt>Controles y espaciado</dt><dd>Foco visible y controles de al menos 44 px en la navegación táctil. Usa separadores finos y mayor espacio al cambiar de sección. El movimiento sigue la preferencia del sistema.</dd></div>
+          </dl>
+        </section>
+        <section class="wiki-bloque wiki-carta-con-texto" id="cartas">
+          <div>
+            <h2>Anatomía de la carta</h2>
+            <p>Conserva las proporciones de corte de 58 × 88 mm, con título, escena y panel inferior. Muestra la carta completa en pantalla y conserva el reverso asignado por el catálogo.</p>
+            <p>Consulta la ficha de preprensa de cada entrega para sangrado, perfiles y área segura.</p>
+            <p><a href={url("sistema-de-diseno.html#cartas")}>Ver medidas y referencias vigentes</a></p>
+          </div>
+          <figure class="wiki-carta"><img src={url("web/miniaturas/id01.webp")} width="290" height="440" alt="Carta de identidad con título, ilustración central y leyenda inferior" loading="lazy" decoding="async" /><figcaption>Frente de carta · 58 × 88 mm</figcaption></figure>
+        </section>
+        <section class="wiki-bloque" id="estados">
+          <h2>Estados del archivo</h2>
+          <dl class="wiki-directorio">
+            <div><dt>Concepto</dt><dd>Estudio ilustrado con su alcance y procedencia.</dd></div>
+            <div><dt>Hoja histórica</dt><dd>Referencia de una versión identificada por su fecha o revisión.</dd></div>
+            <div><dt>Identidad aprobada</dt><dd>Aprobación de los rasgos que identifica la evidencia.</dd></div>
+            <div><dt>Modelo integrado</dt><dd>Construcción usada en el juego. El GLB del archivo se ofrece como consulta estática.</dd></div>
+          </dl>
+          <p>Expresa los estados siempre con texto. Registra revisiones, correcciones y sustituciones en el historial, junto con su alcance.</p>
+        </section>
+        <section class="wiki-bloque" id="iconos">
+          <h2>Íconos y referencias</h2>
+          <p>Usa los SVG del sistema vigente y acompaña las muestras con sus nombres. Comprueba cada símbolo al tamaño real de la carta.</p>
+          <p><a href={url("iconos/cartas/sistema-vigente.html")}>Abrir el sistema de íconos vigente</a></p>
+        </section>
+      </div>
+    </div>
+  </div>
+</Wiki>
+

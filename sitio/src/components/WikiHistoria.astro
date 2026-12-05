@@ -1,0 +1,23 @@
+---
+import { eventos } from "../lib/wiki";
+interface Props { piezas?: string[] }
+const { piezas } = Astro.props;
+const lista = piezas ? eventos.filter((evento) => evento.piezas.some((id) => piezas.includes(id))) : eventos;
+const formato = new Intl.DateTimeFormat("es-MX", { dateStyle: "long", timeZone: "UTC" });
+---
+<ol class="wiki-timeline">
+  {lista.map((evento) => (
+    <li id={evento.id}>
+      <div class="wiki-timeline-fecha">
+        {evento.fecha ? <time datetime={evento.fecha}>{formato.format(new Date(evento.fecha))}</time> : "Fecha sin documentar"}
+        <span>{evento.tipo}</span>
+      </div>
+      <div>
+        <h3>{evento.titulo}</h3>
+        <p>{evento.alcance}</p>
+        <p class="wiki-meta">{evento.version} · <a href={evento.evidencia.href}>{evento.evidencia.titulo}</a></p>
+      </div>
+    </li>
+  ))}
+</ol>
+

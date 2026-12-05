@@ -10,7 +10,7 @@ export const NAVEGACION = [
   { ruta: "personajes.html", texto: "Personajes" },
   { ruta: "cartas.html", texto: "Cartas" },
   { ruta: "sistema-de-diseno.html", texto: "Sistema de diseño" },
-  { ruta: "iconos/galeria.html", texto: "Íconos" },
+  { ruta: "iconos/cartas/sistema-vigente.html", texto: "Íconos" },
   { ruta: "produccion.html", texto: "Producción" },
   { ruta: "colaborar.html", texto: "Cómo colaborar" },
   { ruta: "descargas.html", texto: "Descargas" },

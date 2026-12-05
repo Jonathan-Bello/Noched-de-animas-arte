@@ -1,0 +1,18 @@
+---
+import { url } from "../lib/url";
+interface Props {
+  hoja: { titulo: string; miniatura: string; vista: string; original: string; ancho: number; alto: number; bytes: number };
+  alt: string;
+  prioritaria?: boolean;
+}
+const { hoja, alt, prioritaria = false } = Astro.props;
+---
+<figure class="wiki-lamina">
+  <a href={url(hoja.vista)} aria-label={`Abrir vista ampliada: ${alt}`}>
+    <img src={url(hoja.miniatura)} srcset={`${url(hoja.miniatura)} 640w, ${url(hoja.vista)} ${Math.min(hoja.ancho, 1600)}w`}
+      sizes="(min-width: 960px) 52vw, 94vw" width={hoja.ancho} height={hoja.alto} alt={alt}
+      loading={prioritaria ? "eager" : "lazy"} fetchpriority={prioritaria ? "high" : "auto"} decoding="async" />
+  </a>
+  <figcaption><span>{hoja.titulo}</span><a href={url(hoja.original)} download>PNG original · {(hoja.bytes / 1048576).toFixed(1)} MB</a></figcaption>
+</figure>
+

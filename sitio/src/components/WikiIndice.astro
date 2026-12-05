@@ -1,0 +1,17 @@
+---
+interface Props { secciones: { id: string; nombre: string }[] }
+const { secciones } = Astro.props;
+---
+<aside class="wiki-indice">
+  <nav aria-label="En esta página" class="wiki-indice-escritorio">
+    <p>En esta página</p>
+    <ul>{secciones.map(({ id, nombre }) => <li><a href={`#${id}`}>{nombre}</a></li>)}</ul>
+  </nav>
+  <details class="wiki-indice-movil">
+    <summary>En esta página</summary>
+    <nav aria-label="En esta página">
+      <ul>{secciones.map(({ id, nombre }) => <li><a href={`#${id}`}>{nombre}</a></li>)}</ul>
+    </nav>
+  </details>
+</aside>
+

@@ -1,0 +1,60 @@
+---
+import Wiki from "../../layouts/Wiki.astro";
+import WikiHistoria from "../../components/WikiHistoria.astro";
+import WikiIndice from "../../components/WikiIndice.astro";
+import WikiLamina from "../../components/WikiLamina.astro";
+import { alex, arteRoles, wiki } from "../../lib/wiki";
+import { url } from "../../lib/url";
+const secciones = [
+  { id: "perfil", nombre: "Perfil ficticio" },
+  { id: "variantes", nombre: "Curandero y Sensitivo" },
+  { id: "cartas", nombre: "Ilustraciones de cartas" },
+  { id: "historial", nombre: "Historial" },
+];
+const roles = [arteRoles.rol_curandero, arteRoles.rol_sensitivo];
+---
+<Wiki titulo="Alex" descripcion="Las variantes Curandero y Sensitivo de Alex en la biblioteca de Noche de Ánimas." actual={wiki.personaje}>
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha">
+      <p class="wiki-rotulo"><a href={url("personajes.html")}>Personajes</a> / Alex</p>
+      <h1>Alex</h1>
+      <p class="wiki-entrada">Un mismo cuerpo y cabello. Dos maneras de entrar a la casona.</p>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        <section class="wiki-bloque" id="perfil">
+          <h2>Perfil ficticio</h2>
+          <p class="wiki-meta">Borrador editorial</p>
+          <p>Alex se detiene al cruzar el zaguán. Deja que los demás enciendan las veladoras y se queda escuchando el patio. Más tarde anota lo ocurrido, incluso los ruidos que nadie recuerda haber oído.</p>
+        </section>
+        <section class="wiki-bloque" id="variantes">
+          <h2>Curandero y Sensitivo</h2>
+          <p>Modelos facetados y mate. La silueta y el cabello sostienen la identidad compartida. Los lentes, el vestuario y el maquillaje distinguen las variantes.</p>
+          <div class="wiki-variantes">
+            {alex.map((variante, indice) => (
+              <article>
+                <h3>{variante.nombre.split(" · ")[1]}</h3>
+                <p>{variante.rasgos}</p>
+                <WikiLamina hoja={variante.hoja_3d} alt={`Hoja histórica de ${variante.nombre}, con vistas de cuerpo completo`} prioritaria={indice === 0} />
+                <p class="wiki-meta">{variante.hoja_3d.estado}</p>
+                <div class="wiki-enlaces">
+                  <a href={url(`archivo-3d.html#ficha-${variante.id}`)}>Ficha visual y visor</a>
+                  <a href={url(variante.modelo.archivo)} download>Descargar GLB</a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+        <section class="wiki-bloque" id="cartas">
+          <h2>Ilustraciones de cartas</h2>
+          <p>El archivo conserva estas ilustraciones aprobadas sin marco para la edición de cartas.</p>
+          <ul class="wiki-lista">{roles.map((rol) => <li><a href={url(rol.vista)}>{rol.nombre} · Ver ilustración</a></li>)}</ul>
+          <p><a href={url("cartas.html")}>Consultar el catálogo de cartas</a></p>
+        </section>
+        <section class="wiki-bloque" id="historial"><h2>Historial</h2><WikiHistoria piezas={alex.map(({ id }) => id)} /></section>
+      </div>
+    </div>
+  </div>
+</Wiki>
+
