@@ -1,0 +1,101 @@
+---
+import Wiki from "../../layouts/Wiki.astro";
+import WikiIndice from "../../components/WikiIndice.astro";
+import { animas, imagenCarta } from "../../lib/animas";
+import { url } from "../../lib/url";
+
+export function getStaticPaths() {
+  return animas.map((a, i) => ({ params: { id: a.id }, props: { a, anterior: animas.at(i - 1)!, siguiente: animas[(i + 1) % animas.length] } }));
+}
+const { a, anterior, siguiente } = Astro.props;
+const secciones = [
+  { id: "carta", nombre: "En el juego" },
+  { id: "origen", nombre: "Origen y leyenda" },
+  { id: "fuentes", nombre: "Fuentes" },
+  ...(a.forma3d ? [{ id: "videojuego", nombre: "En el videojuego 3D" }] : []),
+];
+---
+<Wiki titulo={a.nombre} descripcion={`${a.nombre}: la leyenda, su origen (${a.lore.raiz}) y su carta en Noche de Ánimas.`} actual="animas">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha wiki-ficha-cabeza">
+      <div>
+        <p class="wiki-rotulo"><a href={url("animas.html")}>Ánimas</a> / {a.numero.toString().padStart(2, "0")}</p>
+        <h1>{a.nombre}</h1>
+        <p class="wiki-entrada">{a.lore.entrada}</p>
+        <dl class="wiki-datos">
+          <div><dt>Región</dt><dd>{a.lore.region}</dd></div>
+          <div><dt>Raíz</dt><dd>{a.lore.raiz}</dd></div>
+        </dl>
+      </div>
+      <figure class="wiki-carta-grande">
+        <a href={url(imagenCarta(a.identidad, true)!)}><img src={url(imagenCarta(a.identidad, true)!)} alt={`Carta de identidad de ${a.nombre}`} width="580" height="880" decoding="async" fetchpriority="high" style={`view-transition-name: anima-${a.id}`} /></a>
+        <figcaption>Carta de identidad · {a.identidad.id_arte?.toUpperCase()}</figcaption>
+      </figure>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        <section class="wiki-bloque" id="carta">
+          <h2>En el juego</h2>
+          {a.leyenda && <blockquote>«{a.leyenda}»</blockquote>}
+          <p class="wiki-meta">Leyenda impresa en la carta.</p>
+          <h3>Evidencias que deja</h3>
+          <ul class="wiki-evidencias">
+            {a.evidencias.map((e) => <li><img src={url(e.icono)} alt="" width="28" height="28" />{e.nombre}</li>)}
+          </ul>
+          {a.espanto && (
+            <div class="wiki-carta-con-texto wiki-espanto">
+              <div>
+                <h3>Espanto: {a.espanto.nombre}</h3>
+                <p class="wiki-poder">{a.espanto.uso}</p>
+                {a.espanto.umbral && <p class="wiki-meta">Umbral de cacería: {a.espanto.umbral} o menos.</p>}
+              </div>
+              <figure class="wiki-carta"><a href={url(imagenCarta(a.espanto, true)!)}><img src={url(imagenCarta(a.espanto)!)} alt={`Carta del Espanto ${a.espanto.nombre}`} width="290" height="440" loading="lazy" decoding="async" /></a></figure>
+            </div>
+          )}
+          {a.rasgos && (
+            <>
+              <h3>Cómo se dibuja</h3>
+              <dl class="wiki-directorio">
+                <div><dt>Rasgos fijos</dt><dd>{a.rasgos}</dd></div>
+                {a.paleta && <div><dt>Paleta de su identidad</dt><dd>{a.paleta}</dd></div>}
+              </dl>
+              <p class="wiki-meta">El Espanto repite a la misma figura, en monocromo carmín.</p>
+            </>
+          )}
+        </section>
+        <section class="wiki-bloque" id="origen">
+          <h2>Origen y leyenda</h2>
+          {a.lore.origen.map((p) => <p>{p}</p>)}
+        </section>
+        <section class="wiki-bloque" id="fuentes">
+          <h2>Fuentes</h2>
+          {a.lore.fuentes.length ? (
+            <ol class="wiki-fuentes">
+              {a.lore.fuentes.map((f) => (
+                <li>
+                  <a href={f.url}>{f.titulo}</a>
+                  <span>{f.autor}{f.medio && <>, <i>{f.medio}</i></>}{f.anio && <> ({f.anio})</>}.</span>
+                  <span class="wiki-etiqueta">{f.tipo}</span>
+                </li>
+              ))}
+            </ol>
+          ) : <p class="wiki-meta">Fuente pendiente de verificar.</p>}
+          <p class="wiki-meta">Consultadas el 5 de diciembre de 2026. La carta es una versión libre del proyecto: la ficción de la casona no pretende reproducir una tradición concreta.</p>
+        </section>
+        {a.forma3d && (
+          <section class="wiki-bloque wiki-derivado" id="videojuego">
+            <p class="wiki-rotulo">Videojuego 3D</p>
+            <h2>En el videojuego 3D</h2>
+            <p>El concepto de su forma verdadera en 3D parte de esta carta.</p>
+            <p><a href={url(`archivo-3d.html#ficha-${a.forma3d.id}`)}>Ver «{a.forma3d.nombre}» en el archivo 3D</a></p>
+          </section>
+        )}
+        <nav class="wiki-vecinos" aria-label="Otras ánimas">
+          <a href={url(`animas/${anterior.id}.html`)} rel="prev">← {anterior.nombre}</a>
+          <a href={url(`animas/${siguiente.id}.html`)} rel="next">{siguiente.nombre} →</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</Wiki>
