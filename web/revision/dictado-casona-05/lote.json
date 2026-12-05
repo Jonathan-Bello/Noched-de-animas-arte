@@ -1,0 +1,319 @@
+{
+  "lote": "dictado-casona-05",
+  "cartas": [
+    {
+      "id": "kit",
+      "nombre": "Kit de campo",
+      "familia": "Herramientas",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/kit-a.webp?v=a4d2ec37de",
+        "sha256": "a4d2ec37de55539467e7d91e72db168b4cc30140d33d4201280e8450baf31e46",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/kit-a.webp?v=59563c4a0b",
+        "sha256": "59563c4a0bec2798a238d7473f6537a829d4366397628ee57250f0bb79fe59ca",
+        "etiqueta": "Maletín centrado con sales, cuerda y utensilio"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "ruda",
+      "nombre": "Ruda",
+      "familia": "Apoyos",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/comparativa-01/ruda-a.webp?v=458fa4cb9c",
+        "sha256": "458fa4cb9c114e94c0579a4d5e6a5429cdf9b85988ea0189adbb15a873886482",
+        "etiqueta": "Referencia elegida en Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/ruda-a.webp?v=3335e2acc4",
+        "sha256": "3335e2acc4bd9309904ed5a51354bcfdb567aeb7bdc1886c68bff38c56f25483",
+        "etiqueta": "La mano agita la ruda al cruzar el umbral"
+      },
+      "b": {
+        "archivo": "web/revision/dictado-casona-05/ruda-b.webp?v=3a7142e140",
+        "sha256": "3a7142e1400e597a95cad21f2cf3515287b41300b4fb59c9382a1d70a1570860",
+        "etiqueta": "La ruda colgada detiene al ánima"
+      }
+    },
+    {
+      "id": "ros",
+      "nombre": "Rosario",
+      "familia": "Reacciones",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/ros-b.webp?v=58dd559094",
+        "sha256": "58dd55909479d92eb109cd3d92802fc1e6bfdb0fccb89b8ae191ffeab80a0c77",
+        "etiqueta": "Opción B de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/ros-a.webp?v=135d61fe3a",
+        "sha256": "135d61fe3aa5e39bbf0b184067571a3d46e81c740420379d606b0e6508ae9c8d",
+        "etiqueta": "Rosario más centrado en la capilla"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "esc",
+      "nombre": "Esconderse",
+      "familia": "Reacciones",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/esc-a.webp?v=d794f403a6",
+        "sha256": "d794f403a6051647e506d3f9fa797ab21d1c2bb7da3db6cb24da57231f1f370a",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/esc-a.webp?v=921bb84534",
+        "sha256": "921bb84534de4f4333484f8c42083aa3504094d380cea55194438cdf5d327d0b",
+        "etiqueta": "Armario oscuro frente al balcón"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "radio",
+      "nombre": "Radio",
+      "familia": "Objetos malditos",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/radio-a.webp?v=9d0316f70b",
+        "sha256": "9d0316f70b789b0112fc7ba350bb9a592d8cb290058bf533cd8deb6fe30dfad9",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/radio-a.webp?v=30e3b19502",
+        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
+        "etiqueta": "Mano de la investigadora"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "limpia",
+      "nombre": "Limpia con huevo",
+      "familia": "Objetos malditos",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/limpia-b.webp?v=5487c94b54",
+        "sha256": "5487c94b54b21eb32109958d365b02eac105b801975c80573f0a801354936a31",
+        "etiqueta": "Opción B de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/limpia-a.webp?v=83f3370f60",
+        "sha256": "83f3370f607b5ecaebdc218a9c7ef90363b8485de285aef03729b0bc8c2d8b60",
+        "etiqueta": "Amalia recupera sus rasgos de edad"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "espejo_plata",
+      "nombre": "Espejo de plata",
+      "familia": "Objetos malditos",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/miniaturas/o05@2x.webp?v=bfc9e47d60",
+        "sha256": "bfc9e47d60ce278108097265af9e7098bda28c8cbdaf57429ff3a83cb6baef95",
+        "etiqueta": "Referencia elegida en Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/espejo_plata-a.webp?v=75ac5b14cb",
+        "sha256": "75ac5b14cb2ba678f63a4db037999db3ad319bd1d600e1e20a02f3b5d142926e",
+        "etiqueta": "Reliquia limpia recargada en el ático"
+      },
+      "b": {
+        "archivo": "web/revision/dictado-casona-05/espejo_plata-b.webp?v=9f9758abb7",
+        "sha256": "9f9758abb7325b7d5e3e848864ddf588707bd11eeba7355a8ed11aefb06adc1d",
+        "etiqueta": "Espejo en buró con soporte de ganchos"
+      }
+    },
+    {
+      "id": "tarot",
+      "nombre": "Tarot",
+      "familia": "Objetos malditos",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/tarot-b.webp?v=f686af0189",
+        "sha256": "f686af0189e9f0bf1a1593b152d4e28f74a2483bd244cb9912d4644432acb69c",
+        "etiqueta": "Opción B de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/tarot-a.webp?v=68ca569727",
+        "sha256": "68ca5697271bd3c2df1ce6966169f9bf4e89a7992411eed5c518b37fb0d1db4e",
+        "etiqueta": "Tarot azabache con lámpara de aceite"
+      },
+      "b": {
+        "archivo": "web/revision/dictado-casona-05/tarot-b.webp?v=2864f8f3d5",
+        "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567",
+        "etiqueta": "Tarot azabache sin lámpara"
+      }
+    },
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "familia": "Acciones del ánima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/escalofrio-a.webp?v=b9a110f98d",
+        "sha256": "b9a110f98d9997b2f7270b81f0c7605b7fed1a72abe6ec5ed9ef0506cf979645",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/escalofrio-a.webp?v=609f3318b9",
+        "sha256": "609f3318b98cdf6f19d0c457339efea37d8f97a1b16d76b7ef6dcce4cabde389",
+        "etiqueta": "Ondas de escalofrío junto al cuello"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "posesion",
+      "nombre": "Posesión demoníaca",
+      "familia": "Acciones del ánima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/posesion-b.webp?v=e571bc4b86",
+        "sha256": "e571bc4b86dab482efc702ce131259007cdc49f341d59716411ffa730bb9ce25",
+        "etiqueta": "Opción B de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/posesion-a.webp?v=4b378beb23",
+        "sha256": "4b378beb23eb35e01bd627b9ecec331ced9da6c5b732b8b39750e8adf89d8f5f",
+        "etiqueta": "Equipo del investigador tirado"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h0",
+      "nombre": "Helada",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/h0-b.webp?v=68693a5d8d",
+        "sha256": "68693a5d8d68403c9cd15a72b7932995cb2c871eee7c7bc1ab17ef998acce565",
+        "etiqueta": "Opción B de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/h0-a.webp?v=298833ee72",
+        "sha256": "298833ee72a495ceb473dd83a8faf05ccb777122208ebf06bb715c9fdc562c4a",
+        "etiqueta": "Puerta helada integrada al corredor"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/h1-b.webp?v=233fa76243",
+        "sha256": "233fa76243aee5a27ec9a4a88683d0533f494e85b92f3c1c1bfc7e80c5eb1c5f",
+        "etiqueta": "Opción B de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/h1-a.webp?v=2938186384",
+        "sha256": "29381863844c1868aea751cdb1b570f8c706a7dacfba13f1b3ca93569323994e",
+        "etiqueta": "Las huellas de ceniza siguen a la investigadora"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h4",
+      "nombre": "Apagón",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-03/h4-b.webp?v=ce6fee13f2",
+        "sha256": "ce6fee13f20ad1ba7ce7b5a46a43d66e60ffd898d93793b0fa62f2d51cc0f948",
+        "etiqueta": "Referencia elegida en Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/h4-a.webp?v=09d301f40c",
+        "sha256": "09d301f40cf8e3464ad4340c36a59d9bd4b3df868ee1ee4f1c5bc5aa03940fa9",
+        "etiqueta": "El ánima provoca el apagón desde la ventana"
+      },
+      "b": {
+        "archivo": "web/revision/dictado-casona-05/h4-b.webp?v=116eee18e6",
+        "sha256": "116eee18e60c2e5dae1623b20c9c4e8610bc2163454b017c154c022b929e0d6d",
+        "etiqueta": "El apagón se propaga junto a la fuente"
+      }
+    },
+    {
+      "id": "h6",
+      "nombre": "Furia",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/h6-a.webp?v=8d7a66081f",
+        "sha256": "8d7a66081f79ab0fdebc4d8ec0b2c2029a371a976cebe19a52924c6b202a7b8e",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/h6-a.webp?v=445eac2924",
+        "sha256": "445eac29247f6aca25ff8c3c57ec525a88d9d2633e0ca79612a64b05ac338e5b",
+        "etiqueta": "Escalera y mesa corregidas"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_bruja",
+      "nombre": "Bruja",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/id_bruja-a.webp?v=5074be5aa2",
+        "sha256": "5074be5aa2b42ad24872d3d327486e8eb07a37f0a5cd54750fd6e388ed1a2d4a",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/id_bruja-a.webp?v=819a35a9b4",
+        "sha256": "819a35a9b42c3a8db09e13f03103ac2aa8186c0d5f391def26b24b9272c6b953",
+        "etiqueta": "Caldero mate y ojo de venado"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_malaire",
+      "nombre": "El Mal Aire",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/id_malaire-a.webp?v=3ff5946fe4",
+        "sha256": "3ff5946fe4c17719f0e739db11ea2e7ef37a3cc69a61f5ed60957dbeacd7bf27",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/id_malaire-a.webp?v=ec5882d191",
+        "sha256": "ec5882d1917e858c650774e921f4cd8501edfe09a436bb2758d83a9594dad097",
+        "etiqueta": "El Mal Aire cruza una tumba en la catacumba"
+      },
+      "b": {
+        "archivo": "web/revision/dictado-casona-05/id_malaire-b.webp?v=721091ee73",
+        "sha256": "721091ee73916b4890bb5f22101b282bba91a873e94dc1d1b4e6d0ab8b331649",
+        "etiqueta": "La corriente sin cuerpo ennegrece las flores"
+      },
+      "c": {
+        "archivo": "web/revision/dictado-casona-05/id_malaire-c.webp?v=a36efd4d16",
+        "sha256": "a36efd4d164445139a656479adfc39bb9e83aadeb90ea12bdfb5957e1be9bad1",
+        "etiqueta": "El mal aire se reconoce por sus efectos"
+      }
+    },
+    {
+      "id": "ev3",
+      "nombre": "Objetos movidos",
+      "familia": "Evidencias",
+      "reverso": "back05",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/ev3-a.webp?v=3fd5e49d15",
+        "sha256": "3fd5e49d159e62be007f11e7fe76a3368ba2c6a4c28813bf79653ef2bef53e5b",
+        "etiqueta": "Opción A de Dictado 04"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-05/ev3-a.webp?v=3ec8690ffb",
+        "sha256": "3ec8690ffb7aceb6cf2eb145904d74331d1249f1cdcdc19addb542fcb245d46f",
+        "etiqueta": "Silla volcada, papeles y cuadro inclinado"
+      },
+      "una_propuesta": true
+    }
+  ]
+}
