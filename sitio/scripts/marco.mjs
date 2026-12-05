@@ -53,10 +53,12 @@ export function aplicarMarco(salida, dist) {
     const propia = marcarActual(cabecera, SECCION[rel] ?? "");
     html = html.replace(/<a class="salto"[^>]*>[^<]*<\/a>/, "");
     html = html.replace(/<header class="mast portal-nav">[\s\S]*?<\/header>(<script>const menuArchivo[\s\S]*?<\/script>)?/, propia);
-    html = /<footer>[\s\S]*?<\/footer>/.test(html)
-      ? html.replace(/<footer>[\s\S]*?<\/footer>/, pie)
-      : html.replace("</body>", `${pie}</body>`);
-    html = html.replace("</head>", `<link rel="stylesheet" href="${hoja}"></head>`);
+    // Algunas heredadas omiten </head> y </body> (son opcionales en HTML).
+    if (/<footer>[\s\S]*?<\/footer>/.test(html)) html = html.replace(/<footer>[\s\S]*?<\/footer>/, pie);
+    else if (html.includes("</body>")) html = html.replace("</body>", `${pie}</body>`);
+    else html += pie;
+    const enlace = `<link rel="stylesheet" href="${hoja}">`;
+    html = html.includes("</head>") ? html.replace("</head>", `${enlace}</head>`) : html.replace(propia, `${enlace}${propia}`);
     writeFileSync(archivo, html);
     n++;
   }
