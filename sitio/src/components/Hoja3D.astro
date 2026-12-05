@@ -1,0 +1,5 @@
+---
+import { url } from '../lib/url';
+const { hoja } = Astro.props;
+---
+<figure class="hoja"><a href={url(hoja.vista)} target="_blank" rel="noopener"><img src={url(hoja.miniatura)} width={hoja.ancho} height={hoja.alto} alt={hoja.titulo} loading="lazy" decoding="async" /></a><figcaption><strong>{hoja.titulo}</strong><p>{hoja.estado}</p><a href={url(hoja.original)} download>Descargar PNG original · {(hoja.bytes / 1048576).toFixed(1)} MB</a></figcaption></figure>

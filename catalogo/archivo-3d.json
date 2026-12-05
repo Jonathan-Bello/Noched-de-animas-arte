@@ -1,0 +1,1581 @@
+{
+  "version": 1,
+  "incorporado": "2026-12-05",
+  "titulo": "Archivo 3D · Personajes y ánimas",
+  "alcance": "Archivo público de arte. No contiene GDD, debilidades, combinaciones secretas ni documentación privada.",
+  "criterio": "Separar identidad, concepto ilustrado, hoja histórica y modelo integrado. La incorporación al archivo no cambia el canon de cartas.",
+  "estilo_3d": "Volúmenes facetados, aristas claras, materiales mate y colores sólidos. Abstracción sin rostro, con identidad por silueta, cabello, prendas y accesorios; inspiración principal aprobada: Ashen.",
+  "nota_modelos": "GLB de consulta en pose estática, con jerarquía de nodos. No incluye los clips ni sustituye el sistema de animación procedural del juego.",
+  "enlaces": {
+    "repositorio_arte": "https://github.com/Jonathan-Bello/Noched-de-animas-arte",
+    "juego_3d": "https://jonathan-bello.github.io/Noche-de-animas-3D/juego/",
+    "editor_3d": "https://jonathan-bello.github.io/Noche-de-animas-3D/editor/",
+    "repositorio_3d": "https://github.com/Jonathan-Bello/Noche-de-animas-3D"
+  },
+  "personajes": [
+    {
+      "id": "ines",
+      "nombre": "Inés",
+      "persona": "ines",
+      "grupo": "Investigadores",
+      "silueta": "Falda campana en tres niveles; cintura marcada y rebozo magenta bajo los hombros.",
+      "cabello": "Trenza gruesa continua hasta media espalda, raya diagonal y flor naranja.",
+      "rasgos": "Blusa marfil, bordado guinda, falda ciruela y aros.",
+      "paleta": {
+        "skin": "#C68A5E",
+        "hair": "#2A1418",
+        "shirt": "#F1E4CF",
+        "bottom": "#4A2347"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 164,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-ines-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-ines-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-ines-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2070522,
+        "sha256": "1f96bce0d8a155a504c2075ce5b9c300ed0e1079e31f96e2cd93d10bc65c3968",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/ines_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-ines-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-ines-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-ines-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 81455,
+        "sha256": "8821c119c1c5271dcb53c639e864632bc642ccdd6902c893df281e7b31a1b24d",
+        "procedencia": "Elenco_Revision_v07/vistas/ines_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-ines.glb",
+        "bytes": 269776,
+        "sha256": "df0992583126b3a77f4984c633b05bb0ce520d298d875e42840b3f484abadf96",
+        "vertices": 8130,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rafael",
+      "nombre": "Rafael",
+      "persona": "rafael",
+      "grupo": "Investigadores",
+      "silueta": "Pecho amplio, chaleco verde de trabajo con cuatro bolsillos; mangas remangadas.",
+      "cabello": "Onda oscura barrida hacia atrás y nuca corta; barba compacta facetada.",
+      "rasgos": "Pañuelo rojo, camisa beige y equipo de campo.",
+      "paleta": {
+        "skin": "#B87A4E",
+        "hair": "#2A1A10",
+        "shirt": "#E6D8BC",
+        "bottom": "#6A3E26"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 182,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-rafael-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-rafael-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-rafael-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2142250,
+        "sha256": "ce01e9df5e8c531b528a79faf9d19198b68e9751921630a8e8c28a98576db341",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/rafael_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-rafael-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-rafael-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-rafael-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 72311,
+        "sha256": "1ec5368cd5f2e6c5509f9707aef6619810c739a121edaca97fca5d539f3686c1",
+        "procedencia": "Elenco_Revision_v07/vistas/rafael_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-rafael.glb",
+        "bytes": 180120,
+        "sha256": "1e0a7677b51b49455c04b2c5cb08e947b8e89c29daae815a0107957b039eb798",
+        "vertices": 5496,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mateo",
+      "nombre": "Padre Mateo",
+      "persona": "mateo",
+      "grupo": "Investigadores",
+      "silueta": "Saco vino entallado, faldones cortos, solapas largas y chaleco guinda.",
+      "cabello": "Raya lateral baja, poco volumen y canas discretas en las sienes.",
+      "rasgos": "Sin barba ni bigote; camisa marfil y rosario ámbar.",
+      "paleta": {
+        "skin": "#D0A07C",
+        "hair": "#3A2418",
+        "shirt": "#EEE4D0",
+        "bottom": "#5A3A26"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 175,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-mateo-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-mateo-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-mateo-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 1991595,
+        "sha256": "9ce51970906e77231e8cd901be3577064acd7eafbf025ec666c995e81f3a3532",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/mateo_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-mateo-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-mateo-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-mateo-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 73417,
+        "sha256": "cbf3fdc5d1bccf18b7ace4ca16c1745039d71112670d9647bc493c6dad3e9f4e",
+        "procedencia": "Elenco_Revision_v07/vistas/mateo_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-mateo.glb",
+        "bytes": 228328,
+        "sha256": "2c2fa452710d4364c5cb74afc4f82b32cad0abb2ea5b572fd74768d6551e2de9",
+        "vertices": 6558,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tomas",
+      "nombre": "Tomás",
+      "persona": "tomas",
+      "grupo": "Investigadores",
+      "silueta": "Poncho largo asimétrico sobre un cuerpo estrecho; sombrero de ala amplia.",
+      "cabello": "Pelo corto bajo sombrero; bigote geométrico, sin barba.",
+      "rasgos": "Petróleo y crema, grecas escalonadas y morral de cuero.",
+      "paleta": {
+        "skin": "#BF8052",
+        "hair": "#2A1A10",
+        "shirt": "#EEE4D0",
+        "bottom": "#5A3A26"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 178,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-tomas-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-tomas-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-tomas-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2169684,
+        "sha256": "ea05637a13e066b27e89bd693c3c42503f8f3475042a45e994b9df18b627c958",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/tomas_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-tomas-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-tomas-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-tomas-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 71849,
+        "sha256": "c2b47530e99229eb3fcb82b55631d23d26548bcc75acb5a1de07400840590430",
+        "procedencia": "Elenco_Revision_v07/vistas/tomas_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-tomas.glb",
+        "bytes": 254256,
+        "sha256": "bcb12d0abf06d1e431a7f8796e374dfdec50325ea9e3af76a6c8bef6df2278f1",
+        "vertices": 7314,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "amalia",
+      "nombre": "Amalia",
+      "persona": "amalia",
+      "grupo": "Investigadores",
+      "silueta": "Falda verde en A más estrecha; rebozo marfil triangular con punta larga.",
+      "cabello": "Trenza más estrecha y larga, con canas integradas en la masa.",
+      "rasgos": "Bordado guinda, aros y silueta de manta protectora.",
+      "paleta": {
+        "skin": "#B07A58",
+        "hair": "#2B1A24",
+        "shirt": "#EEE0C8",
+        "bottom": "#5A7A3A"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 160,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-amalia-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-amalia-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-amalia-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2240513,
+        "sha256": "0491b5e3ec9fccf18d14d3eea53730aae4dd38748da034a3e58cc2a1287abe3a",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/amalia_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-amalia-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-amalia-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-amalia-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 80060,
+        "sha256": "f83252233420c4768f34af2513662394321f4330ead6743688233f129281bae3",
+        "procedencia": "Elenco_Revision_v07/vistas/amalia_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-amalia.glb",
+        "bytes": 274668,
+        "sha256": "188284c0c4a17f3ff46915142756968e4aa42230fcc7136d50ca362fa06cba6b",
+        "vertices": 8208,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vigia",
+      "nombre": "Jhonnatan · Vigía",
+      "persona": "vigia",
+      "grupo": "Roles y variantes",
+      "silueta": "Torso alargado, chaleco guinda ajustado, pañuelo verde y morral cruzado.",
+      "cabello": "Raya central con alas laterales y nuca media, sin mechas rojas.",
+      "rasgos": "Camisa azul y bordado ocre; sin lentes ni barba.",
+      "paleta": {
+        "skin": "#C6865A",
+        "hair": "#3A2016",
+        "shirt": "#4E72B0",
+        "bottom": "#3A2A2A"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 176,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-vigia-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-vigia-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-vigia-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2418914,
+        "sha256": "678d40cfb925990d6559cb06bb54169e77088dd4d7b2875a71213e43dc201683",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/vigia_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-vigia-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-vigia-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-vigia-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 74712,
+        "sha256": "024b2ad8bee2ba5e13d470eb2d3c3c3ee8b9e61ca58983ae2c7174b3f4b67a6e",
+        "procedencia": "Elenco_Revision_v07/vistas/vigia_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-vigia.glb",
+        "bytes": 202332,
+        "sha256": "d77145426c9a4ad05f5e116aefdfdbac3e10c243c1170fceeeb67f9a16322463",
+        "vertices": 6096,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "improvisador",
+      "nombre": "Ángel · Improvisador",
+      "persona": "improvisador",
+      "grupo": "Roles y variantes",
+      "silueta": "Chaqueta roja más estrecha, capucha recogida con volumen y dobladillo recto.",
+      "cabello": "Flequillo angular irregular y volumen superior compacto, sin esferas.",
+      "rasgos": "Lentes rectangulares negros gruesos, bordados y cordones crema.",
+      "paleta": {
+        "skin": "#D0955E",
+        "hair": "#1A1414",
+        "shirt": "#A6192E",
+        "bottom": "#3A2E30"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 171,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-improvisador-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-improvisador-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-improvisador-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2345021,
+        "sha256": "1e282ca2b2ed97293656f0550184ea1d4c08286fc2f3ba04f1f789d896a7e321",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/improvisador_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-improvisador-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-improvisador-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-improvisador-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 73500,
+        "sha256": "89f20275c22162ece9b34fb27e4bf2d18653f64ecb149e45d031d9d5647728d5",
+        "procedencia": "Elenco_Revision_v07/vistas/improvisador_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-improvisador.glb",
+        "bytes": 214852,
+        "sha256": "fca2e50a73f7218bcb3607b9c9e6c324582f9b9d08db5f501946defedd516781",
+        "vertices": 6270,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tecnico",
+      "nombre": "Robert · Técnico",
+      "persona": "tecnico",
+      "grupo": "Roles y variantes",
+      "silueta": "Hombros anchos, torso robusto, overol ocre y pantalón de trabajo amplio.",
+      "cabello": "Base corta y un mechón elevado grande, barrido hacia un lado.",
+      "rasgos": "Pañuelo MORADO solicitado, camisa marfil y herramientas en peto.",
+      "paleta": {
+        "skin": "#B8744A",
+        "hair": "#2A1A10",
+        "shirt": "#EEE2C8",
+        "bottom": "#C07A28",
+        "purpleScarf": "#72509A",
+        "acento_morado": "#72509A"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 184,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-tecnico-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-tecnico-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-tecnico-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2211470,
+        "sha256": "840ab93440f6cc05302969b3eb02bae04122222897329e363e6814845d0d89af",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/tecnico_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-tecnico-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-tecnico-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-tecnico-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 81293,
+        "sha256": "55f2c0146b5e47bec1bf99a41027be48e5e8e43faa830c98c985da90ffde024d",
+        "procedencia": "Elenco_Revision_v07/vistas/tecnico_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-tecnico.glb",
+        "bytes": 175564,
+        "sha256": "e53707f89d937daaa7cf5d66114dbeead009813b5f9a9cc78aacb1641afb6e02",
+        "vertices": 5238,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "detective",
+      "nombre": "Fermín · Detective",
+      "persona": "detective",
+      "grupo": "Roles y variantes",
+      "silueta": "Poncho más corto y simétrico que el de Tomás, sombrero más compacto.",
+      "cabello": "Onda superior corta, laterales limpios; sin barba ni bigote.",
+      "rasgos": "Petróleo, grecas crema, morral y hebilla ámbar.",
+      "paleta": {
+        "skin": "#CF9A6A",
+        "hair": "#2A1A14",
+        "shirt": "#EEE4D0",
+        "bottom": "#5A3A26"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 174,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-detective-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-detective-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-detective-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2257566,
+        "sha256": "0d32aeb032c15df0b68f7f23d30ceec8901d192aadf03a2ec94f2154d3b1cf2e",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/detective_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-detective-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-detective-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-detective-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 74125,
+        "sha256": "b6f77b6488d1d82ac3212993d2d3aa1622a00f87a72d061a66fdcc0be477ff23",
+        "procedencia": "Elenco_Revision_v07/vistas/detective_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-detective.glb",
+        "bytes": 249668,
+        "sha256": "13d96abfef6560e9397f56956aa3881b043e3a6b8cff44dce9942e1c4790d9f4",
+        "vertices": 7182,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "curandero",
+      "nombre": "Alex · Curandero",
+      "persona": "alex",
+      "grupo": "Roles y variantes",
+      "silueta": "Versión aprobada, sin cambio de proporciones ni cuello.",
+      "cabello": "Tres masas aprobadas, raya central y mechas rojizas.",
+      "rasgos": "Lentes redondos, camisa vino, chaleco petróleo y rebozo verde.",
+      "paleta": {
+        "skin": "#D8A070",
+        "hair": "#1A1210",
+        "shirt": "#7A1F2E",
+        "bottom": "#5A3A26"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 170,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-curandero-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-curandero-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-curandero-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2255881,
+        "sha256": "1d98536acd8759e98b8559f011602d8ecb18fd12c329874dfbaf90cdcc23f6f3",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/curandero_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-curandero-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-curandero-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-curandero-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 79427,
+        "sha256": "bd5c8e1fd2056fe037cb98a6b32db5a3e3370852b3d89834b03ff88c807f8076",
+        "procedencia": "Elenco_Revision_v07/vistas/curandero_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-curandero.glb",
+        "bytes": 209564,
+        "sha256": "35c8c05d6a22645e095eb0b7dc3d2783502d9fe8ef492364989014634ac69fc5",
+        "vertices": 6288,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sensitivo",
+      "nombre": "Alex · Sensitivo",
+      "persona": "alex",
+      "grupo": "Roles y variantes",
+      "silueta": "Mismo cuerpo y cabello aprobados de Alex / Curandero; camisa roja elegante y pintura de catrín, sin lentes.",
+      "cabello": "Exactamente el cabello aprobado de Alex.",
+      "rasgos": "Alex vivo pintado de catrin rojo y vino, camisa roja elegante y adornos rojo oscuro; mismo cuerpo y cabello aprobado, sin lentes.",
+      "paleta": {
+        "skin": "#D8A070",
+        "hair": "#1A1210",
+        "shirt": "#AD2237",
+        "bottom": "#3A1418",
+        "embroidery": "#651729",
+        "makeupRed": "#B5263C",
+        "makeupWine": "#591221"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 170,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-sensitivo-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-sensitivo-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-sensitivo-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2055257,
+        "sha256": "08a6875c47c42a5621bc46c4c3e33a4c9d559959ebc0ab153042577de93b16f9",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/sensitivo_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-sensitivo-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-sensitivo-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-sensitivo-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 78307,
+        "sha256": "24847b4fe1ab9aa6f3b647438d5b228fd2ed81867a40ae17444efb9905733ecb",
+        "procedencia": "Elenco_Revision_v07/vistas/sensitivo_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-sensitivo.glb",
+        "bytes": 240776,
+        "sha256": "4ca7b40559a54fd828b0f9ced404da1ed4fe63fec593305a42755dff4007581d",
+        "vertices": 6732,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "devota",
+      "nombre": "Jenny · Devota",
+      "persona": "devota",
+      "grupo": "Roles y variantes",
+      "silueta": "Falda vino con caída más recogida arriba y vuelo al bajo; rebozo petróleo diagonal.",
+      "cabello": "Bob castaño rojizo hasta la nuca, ondas amplias y puntas angulares.",
+      "rasgos": "Blusa marfil con bordado guinda, aros y rosario.",
+      "paleta": {
+        "skin": "#D8A070",
+        "hair": "#8A3A1A",
+        "shirt": "#F2E6D0",
+        "bottom": "#860C33"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 166,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-devota-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-devota-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-devota-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2405310,
+        "sha256": "251d449b208fd5bda23fe281e8b7df81d38ab6f2fe0907ccf64886e873d835d1",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/devota_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-devota-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-devota-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-devota-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 84731,
+        "sha256": "f44c155bacb9a0c335a69217a0762d60424dd6890db4db1422adca5b74025a27",
+        "procedencia": "Elenco_Revision_v07/vistas/devota_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-devota.glb",
+        "bytes": 340176,
+        "sha256": "cacc089748ab1be9cc17c3443ebe3573126495763dbc0c931f23d8df0e13a359",
+        "vertices": 9264,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guardaespaldas",
+      "nombre": "Jorge · Guardaespaldas",
+      "persona": "guardaespaldas",
+      "grupo": "Roles y variantes",
+      "silueta": "Trapecio robusto con abrigo largo taupe, solapas grandes y abertura frontal.",
+      "cabello": "Corte corto con flequillo sesgado y matices vino; sin barba.",
+      "rasgos": "Lentes rectangulares finos, interior oscuro, cinturón posterior.",
+      "paleta": {
+        "skin": "#D8A080",
+        "hair": "#4A1A26",
+        "shirt": "#2A1827",
+        "bottom": "#2A1827"
+      },
+      "materiales": "Mate; colores sólidos, roughness 1, metalness 0",
+      "escala_cm": 180,
+      "nota_escala": "Escala de modelado del juego; no es estatura personal confirmada.",
+      "biografia": null,
+      "estado_biografia": "Por documentar: la biografía ficticia se redactará en la siguiente etapa.",
+      "modelo_estado": "Diseño aprobado e integrado al videojuego 3D. La descarga es una instantánea estática de consulta.",
+      "fuente_diseno": "https://github.com/Jonathan-Bello/Noche-de-animas-3D/blob/a546feddd88efdce3a137eccbbd85e60469ecf1b/docs/arte-elenco.md",
+      "concepto": {
+        "titulo": "Hoja conceptual ilustrada",
+        "estado": "Referencia conceptual archivada. Las diferencias posteriores se leen en la ficha del modelo 3D.",
+        "original": "web/3d/originales/personaje-guardaespaldas-concepto.png",
+        "miniatura": "web/3d/imagenes/personaje-guardaespaldas-concepto-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-guardaespaldas-concepto-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2121159,
+        "sha256": "5da4068d942c01916f271a4184acf8158d7b9b7f3f2a40a228df816ea38ba273",
+        "procedencia": "Arte_Produccion_3D_v02/03_personajes/guardaespaldas_hoja.png"
+      },
+      "hoja_3d": {
+        "titulo": "Hoja 3D del diseño aprobado v07",
+        "estado": "Hoja histórica del diseño aprobado v07. El GLB registra la construcción integrada y sus reparaciones posteriores de ropa.",
+        "original": "web/3d/originales/personaje-guardaespaldas-hoja-3d.png",
+        "miniatura": "web/3d/imagenes/personaje-guardaespaldas-hoja-3d-miniatura.webp",
+        "vista": "web/3d/imagenes/personaje-guardaespaldas-hoja-3d-vista.webp",
+        "ancho": 2048,
+        "alto": 1536,
+        "bytes": 72249,
+        "sha256": "6954090b61273a3bdd0386d3baa3eea32be2b9865046c6516bb7ac2959925c0f",
+        "procedencia": "Elenco_Revision_v07/vistas/guardaespaldas_hoja.png"
+      },
+      "modelo": {
+        "archivo": "web/3d/modelos/personaje-guardaespaldas.glb",
+        "bytes": 184088,
+        "sha256": "221cef5fd83a5f4a80299b0600a84d9de30b50c869107e90a699a1af3e9c4caf",
+        "vertices": 5658,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    }
+  ],
+  "apariencias": [
+    {
+      "id": "velo",
+      "nombre": "La Encapuchada",
+      "descripcion": "Rebozo guinda y magenta de papel picado, capucha profunda y paños angulares con calados.",
+      "estado": "Diseño 3D aprobado e integrado",
+      "concepto": {
+        "titulo": "Hoja conceptual de apariencia",
+        "estado": "Concepto ilustrado. Consultar el modelo 3D para la versión integrada.",
+        "original": "web/3d/originales/apariencia-velo.png",
+        "miniatura": "web/3d/imagenes/apariencia-velo-miniatura.webp",
+        "vista": "web/3d/imagenes/apariencia-velo-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2903035,
+        "sha256": "601006c94631cef7ac14a9ba95b2a24f747e73a0f3b13159b907def3ef106745",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/apariencia_encapuchada.png"
+      },
+      "nota": "Apariencia visual del videojuego; no se asigna automáticamente a una leyenda o identidad concreta.",
+      "modelo": {
+        "archivo": "web/3d/modelos/apariencia-velo.glb",
+        "bytes": 59520,
+        "sha256": "feee31cbb3abdb3cd2976e39ee67af29b874c20b423164c6873d249449b8b8a3",
+        "vertices": 1512,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanca",
+      "nombre": "Mujer de blanco",
+      "descripcion": "Vestido marfil largo, pliegues dominantes y cabello oscuro en masas grandes.",
+      "estado": "Diseño 3D aprobado e integrado",
+      "concepto": {
+        "titulo": "Hoja conceptual de apariencia",
+        "estado": "Concepto ilustrado. Consultar el modelo 3D para la versión integrada.",
+        "original": "web/3d/originales/apariencia-blanca.png",
+        "miniatura": "web/3d/imagenes/apariencia-blanca-miniatura.webp",
+        "vista": "web/3d/imagenes/apariencia-blanca-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2312522,
+        "sha256": "f6c97df5b9460abf9c3bfd270c412ab34ec7be2bfcb0d6fa0eeb979ff713032a",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/apariencia_mujer_blanco.png"
+      },
+      "nota": "Apariencia visual del videojuego; no se asigna automáticamente a una leyenda o identidad concreta.",
+      "modelo": {
+        "archivo": "web/3d/modelos/apariencia-blanca.glb",
+        "bytes": 43696,
+        "sha256": "1b44f4428d264e3b90c29aace2f258dc52420da4d416a142f91bbbf9f8505e9b",
+        "vertices": 1128,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sombra",
+      "nombre": "Sombra alta",
+      "descripcion": "Silueta estrecha, hombros angulares y brazos muy largos; violeta casi negro.",
+      "estado": "Diseño 3D aprobado e integrado",
+      "concepto": {
+        "titulo": "Hoja conceptual de apariencia",
+        "estado": "Concepto ilustrado. Consultar el modelo 3D para la versión integrada.",
+        "original": "web/3d/originales/apariencia-sombra.png",
+        "miniatura": "web/3d/imagenes/apariencia-sombra-miniatura.webp",
+        "vista": "web/3d/imagenes/apariencia-sombra-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2623190,
+        "sha256": "3399818cdf5146a5f5d916f78e56c030e8891f368f40e0f1ebc72cf4ca3a9792",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/apariencia_sombra_alta.png"
+      },
+      "nota": "Apariencia visual del videojuego; no se asigna automáticamente a una leyenda o identidad concreta.",
+      "modelo": {
+        "archivo": "web/3d/modelos/apariencia-sombra.glb",
+        "bytes": 38340,
+        "sha256": "ce45db4bf08cfa8494918df083a71942dfd0b9cdefd44545c26fbd1dbbefddb2",
+        "vertices": 924,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nino",
+      "nombre": "Niño en camisón",
+      "descripcion": "Escala infantil, camisón hueso antiguo, puños amplios y pies pequeños; sin violencia gráfica.",
+      "estado": "Diseño 3D aprobado e integrado",
+      "concepto": {
+        "titulo": "Hoja conceptual de apariencia",
+        "estado": "Concepto ilustrado. Consultar el modelo 3D para la versión integrada.",
+        "original": "web/3d/originales/apariencia-nino.png",
+        "miniatura": "web/3d/imagenes/apariencia-nino-miniatura.webp",
+        "vista": "web/3d/imagenes/apariencia-nino-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2514389,
+        "sha256": "72d08e5cac4ae4236f059b4ffaf931b211279b95c4f13d99309ba087832dacef",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/apariencia_nino.png"
+      },
+      "nota": "Apariencia visual del videojuego; no se asigna automáticamente a una leyenda o identidad concreta.",
+      "modelo": {
+        "archivo": "web/3d/modelos/apariencia-nino.glb",
+        "bytes": 45652,
+        "sha256": "2a0f741b6010a2c445779aeaa17e79c82e1427c406f88d86f19352ffce5acf65",
+        "vertices": 1164,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anciano",
+      "nombre": "Anciano del sarape",
+      "descripcion": "Sombrero ancho, sarape vino con franjas crema y ocre, bastón facetado y silueta ancha.",
+      "estado": "Diseño 3D aprobado e integrado",
+      "concepto": {
+        "titulo": "Hoja conceptual de apariencia",
+        "estado": "Concepto ilustrado. Consultar el modelo 3D para la versión integrada.",
+        "original": "web/3d/originales/apariencia-anciano.png",
+        "miniatura": "web/3d/imagenes/apariencia-anciano-miniatura.webp",
+        "vista": "web/3d/imagenes/apariencia-anciano-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2711088,
+        "sha256": "ab950f9db960227ea87f69289e34d4934a5fba38f0ae7008b50ba2a3a6a39d86",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/apariencia_anciano.png"
+      },
+      "nota": "Apariencia visual del videojuego; no se asigna automáticamente a una leyenda o identidad concreta.",
+      "modelo": {
+        "archivo": "web/3d/modelos/apariencia-anciano.glb",
+        "bytes": 48844,
+        "sha256": "2b034843d6db2db78dc64b591a051941c74ca9ed2f9866633b862a361906efe1",
+        "vertices": 1344,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "humo",
+      "nombre": "Nube de humo con ojos",
+      "descripcion": "Se conserva la nube original del juego. No se adopta la propuesta de volutas de la revisión v09.",
+      "estado": "Original conservado",
+      "concepto": {
+        "titulo": "Hoja conceptual de apariencia",
+        "estado": "Concepto ilustrado. Consultar el modelo 3D para la versión integrada.",
+        "original": "web/3d/originales/apariencia-humo.png",
+        "miniatura": "web/3d/imagenes/apariencia-humo-miniatura.webp",
+        "vista": "web/3d/imagenes/apariencia-humo-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2734917,
+        "sha256": "90a2028342163c29ccf9598438236c2aad79d477437f32e2994a04b6333c6d35",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/apariencia_humo.png"
+      },
+      "nota": "Apariencia visual del videojuego; no se asigna automáticamente a una leyenda o identidad concreta.",
+      "modelo": {
+        "archivo": "web/3d/modelos/apariencia-humo.glb",
+        "bytes": 17776,
+        "sha256": "19586a6c06ae2d918cb584d3fc714586aa94aed1b92b2b4c252b6560b4b8f2a1",
+        "vertices": 360,
+        "estado": "Instantánea estática de la construcción integrada; no es un nuevo diseño ni una exportación de animaciones.",
+        "exportado": "2026-12-05",
+        "fuentes": [
+          {
+            "archivo": "src/chars3d.js",
+            "sha256": "a382b2ce284696fe8238a71967f58b95afa6c62c02ec7065a6e98a4598c78ce9"
+          },
+          {
+            "archivo": "src/alex-art.js",
+            "sha256": "860b9ea0655f919be5bee7690f5d5256d43de0fdf329ab1e6fe3921576310441"
+          },
+          {
+            "archivo": "src/character-qc.js",
+            "sha256": "3badf4a0fe702c4affa8562be4a9c68c011ffd0979e1eb47b2f5552f28b7700a"
+          },
+          {
+            "archivo": "src/elenco-art.js",
+            "sha256": "1c0877765d58ec14dd9a912e9ebf989e083918799216b7c02330140526c17f9b"
+          },
+          {
+            "archivo": "src/anima-art.js",
+            "sha256": "6a96580b3d2c2333d90dcd8a8803dc19e668bbcd73f15710070d5caf3db3de4c"
+          }
+        ]
+      }
+    }
+  ],
+  "formas_verdaderas": [
+    {
+      "id": "anima_pena",
+      "nombre": "Ánima en pena",
+      "referencia_arte_cartas": "id03",
+      "descripcion": "Figura encapuchada, rebozo guinda y magenta con motivos florales y una vela.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-anima_pena.png",
+        "miniatura": "web/3d/imagenes/forma-anima_pena-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-anima_pena-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2743115,
+        "sha256": "b6b98582aac9cf8d2feb16e63282c0ee4997c7ba16745b090a612266d36174bd",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_anima_pena.png"
+      }
+    },
+    {
+      "id": "nachito",
+      "nombre": "Nachito",
+      "referencia_arte_cartas": null,
+      "descripcion": "Figura infantil de cabello oscuro, camisón crema, pies descalzos y juguete como accesorio.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-nachito.png",
+        "miniatura": "web/3d/imagenes/forma-nachito-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-nachito-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2504005,
+        "sha256": "3c0f025c0e1775881e7e5d89fa44900b331fe490436901fc17d1deff463d25ef",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_nachito.png"
+      }
+    },
+    {
+      "id": "llorona",
+      "nombre": "La Llorona",
+      "referencia_arte_cartas": "id01",
+      "descripcion": "Vestido blanco, velo prolongado, cabello oscuro largo y silueta de duelo.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-llorona.png",
+        "miniatura": "web/3d/imagenes/forma-llorona-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-llorona-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 3095382,
+        "sha256": "44d24a05f8a8bdce2db66f9b423fa8715e1188e510ec6270f7f4d4e691ad5a36",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_llorona.png"
+      }
+    },
+    {
+      "id": "chaneque",
+      "nombre": "Chaneque",
+      "referencia_arte_cartas": "id07",
+      "descripcion": "Figura pequeña de orejas puntiagudas, cabello corto y prendas con formas de hojas.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-chaneque.png",
+        "miniatura": "web/3d/imagenes/forma-chaneque-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-chaneque-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2810163,
+        "sha256": "29405a22c6fff454856b1a8d85347dfea5753f576189b628f28060ca2c63f8dd",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_chaneque.png"
+      }
+    },
+    {
+      "id": "matlacihuatl",
+      "nombre": "Matlacíhuatl",
+      "referencia_arte_cartas": "id11",
+      "descripcion": "Blusa marfil bordada, falda vino, flor en el cabello y trenzas que evocan una red.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-matlacihuatl.png",
+        "miniatura": "web/3d/imagenes/forma-matlacihuatl-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-matlacihuatl-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 3051676,
+        "sha256": "a299b4a7f88dd34a0cb97c49fa1b84b6cafe219cda7b6fa72201463d331f2474",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_matlacihuatl.png"
+      }
+    },
+    {
+      "id": "cucuy",
+      "nombre": "El Cucuy",
+      "referencia_arte_cartas": "id17",
+      "descripcion": "Figura de sombra alargada y amenazante; conservar la silueta de la referencia.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-cucuy.png",
+        "miniatura": "web/3d/imagenes/forma-cucuy-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-cucuy-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2365019,
+        "sha256": "e3b07e185b4a4f8e95c205661e822fdc61a9ff606d2a224a06b80f38fe65e1e8",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_cucuy.png"
+      }
+    },
+    {
+      "id": "guardian",
+      "nombre": "El Guardián del Entierro",
+      "referencia_arte_cartas": "id16",
+      "descripcion": "Guardián de aspecto anciano, sombrero y sarape; tonos petróleo y detalles asociados al entierro.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-guardian.png",
+        "miniatura": "web/3d/imagenes/forma-guardian-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-guardian-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 1898235,
+        "sha256": "6bb0c117555be3e9c5cebaa35bfafd8e5c33bac64dcded6038b7aeb41488b0c0",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_guardian.png"
+      }
+    },
+    {
+      "id": "nahual",
+      "nombre": "Nahual",
+      "referencia_arte_cartas": "id02",
+      "descripcion": "Correspondencia visual entre figura humana de sombrero y sarape, y una silueta animal secundaria.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-nahual.png",
+        "miniatura": "web/3d/imagenes/forma-nahual-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-nahual-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2708417,
+        "sha256": "ca6607c93a0fdad13fa11ecfb0ffd9c5d037df6bb2a62e71628ae0d97bc0cd9b",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_nahual.png"
+      }
+    },
+    {
+      "id": "demonio",
+      "nombre": "Demonio",
+      "referencia_arte_cartas": "id04",
+      "descripcion": "Silueta compacta y oscura, formas angulares y rasgos rojizos contenidos.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-demonio.png",
+        "miniatura": "web/3d/imagenes/forma-demonio-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-demonio-vista.webp",
+        "ancho": 1774,
+        "alto": 887,
+        "bytes": 2749169,
+        "sha256": "61cefb7a5c2a0f3c056769f83c43fc8b8dac4dd26b81d85ec3995e9689e969f9",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_demonio.png"
+      }
+    },
+    {
+      "id": "planchada",
+      "nombre": "La Planchada",
+      "referencia_arte_cartas": "id13",
+      "descripcion": "Enfermera de vestido largo marfil, cofia antigua y cabello recogido.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-planchada.png",
+        "miniatura": "web/3d/imagenes/forma-planchada-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-planchada-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2820362,
+        "sha256": "d4034978b5bf0d862b26d229beb94b183ed58e1f7ebdd005b55b97fe41b00db7",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_planchada.png"
+      }
+    },
+    {
+      "id": "chocarrero",
+      "nombre": "Espíritu Chocarrero",
+      "referencia_arte_cartas": "id19",
+      "descripcion": "Espíritu de silueta flotante acompañado por objetos cotidianos.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-chocarrero.png",
+        "miniatura": "web/3d/imagenes/forma-chocarrero-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-chocarrero-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2187026,
+        "sha256": "5d6bd5e8a5282f6c773b878b35645c37a410d3fe22a48e5b9647404b1c97fd94",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_chocarrero.png"
+      }
+    },
+    {
+      "id": "tlahuelpuchi",
+      "nombre": "Tlahuelpuchi",
+      "referencia_arte_cartas": "s10",
+      "descripcion": "Forma de ave semejante a un guajolote, con plumaje por capas guinda, magenta y crema.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-tlahuelpuchi.png",
+        "miniatura": "web/3d/imagenes/forma-tlahuelpuchi-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-tlahuelpuchi-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2541597,
+        "sha256": "7a3349cf353134cba3d70a15a7c92136b547222bf84e77bde1391227a9f4a821",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_tlahuelpuchi.png"
+      }
+    },
+    {
+      "id": "mal_aire",
+      "nombre": "El Mal Aire",
+      "referencia_arte_cartas": "id15",
+      "descripcion": "Estudio simbólico de viento y vaho por capas; representación conceptual de la entidad.",
+      "estado": "Concepto documentado; no equivale a un modelo específico implementado.",
+      "historia": null,
+      "estado_historia": "La historia de la leyenda y sus fuentes se documentarán en la siguiente etapa.",
+      "concepto": {
+        "titulo": "Hoja conceptual de forma verdadera",
+        "estado": "Concepto visual archivado; no se promueve al canon de cartas ni se presenta como implementación 3D.",
+        "original": "web/3d/originales/forma-mal_aire.png",
+        "miniatura": "web/3d/imagenes/forma-mal_aire-miniatura.webp",
+        "vista": "web/3d/imagenes/forma-mal_aire-vista.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 2756853,
+        "sha256": "073e9e65730946ecd69f42bac627bd7b7a8a595437b1b16411f9ef51f19d336a",
+        "procedencia": "Arte_Produccion_3D_v02/04_anima/verdadera_mal_aire.png"
+      }
+    }
+  ]
+}

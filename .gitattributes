@@ -11,3 +11,6 @@ iconos/cartas/svg/*.svg -text
 iconos/cartas/recursos-juego/*.svg -text
 web/revision/** -filter -diff -merge -text
 web/mesa/** -filter -diff -merge -text
+
+# Referencias públicas 3D: originales y vistas accesibles sin Git LFS.
+web/3d/** -filter -diff -merge -text

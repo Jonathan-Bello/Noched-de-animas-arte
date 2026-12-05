@@ -1,7 +1,7 @@
 // Copia a public/ lo que el sitio sirve tal cual desde el repositorio.
 // Solo archivos fuera de Git LFS: el sitio nunca descarga originales (no gasta el límite de LFS).
 import { cpSync, rmSync, mkdirSync, existsSync, readFileSync, statSync, readdirSync } from "node:fs";
-import { join, dirname } from "node:path";
+import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { generarAvanceRevision } from "./avance-revision.mjs";
@@ -18,7 +18,7 @@ export const HEREDADAS = [
 const COPIAR = [
   "revision.js", "corredor.js", "revision.css", "catalogo/revision-lote-01.json",
   "web", "iconos", "archivo.css", "archivo.js", "archivo-publico.json",
-  "catalogo/canon.cartas.json", "catalogo/aprobaciones.json", "catalogo/ilustraciones_roles_aprobadas.json",
+  "catalogo/archivo-3d.json", "catalogo/canon.cartas.json", "catalogo/aprobaciones.json", "catalogo/ilustraciones_roles_aprobadas.json",
   "fabrica/catalogo_juego.json", "archivo/arte", ...HEREDADAS,
 ];
 
@@ -28,6 +28,7 @@ const esPunteroLFS = (f) => {
   return readFileSync(f, "utf8").startsWith("version https://git-lfs.github.com/spec/");
 };
 
+if (resolve(PUBLIC) !== resolve(SITIO, "public") || !resolve(PUBLIC).startsWith(resolve(REPO) + "/") && !resolve(PUBLIC).startsWith(resolve(REPO) + "\\")) throw new Error("Ruta public/ fuera del repositorio");
 rmSync(PUBLIC, { recursive: true, force: true });
 mkdirSync(PUBLIC, { recursive: true });
 let saltados = 0;

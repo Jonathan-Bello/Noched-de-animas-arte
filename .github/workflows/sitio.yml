@@ -34,13 +34,16 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npm run build
+      - run: node scripts/empaquetar-publicacion.mjs
+        env:
+          SITIO_ASTRO: ${{ vars.SITIO_ASTRO }}
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: sitio/dist
+          path: sitio/publicacion
 
   publicar:
-    # Requiere Settings → Pages → Source: «GitHub Actions», y la variable de repositorio SITIO_ASTRO=true.
-    if: github.event_name != 'pull_request' && vars.SITIO_ASTRO == 'true'
+    # Source: GitHub Actions. Sin SITIO_ASTRO se conserva el sitio actual y se añade solo el archivo 3D.
+    if: github.event_name != 'pull_request'
     needs: compilar
     runs-on: ubuntu-latest
     environment:
