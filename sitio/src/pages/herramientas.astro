@@ -37,9 +37,9 @@ const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c
       <div class="wiki-texto">
         <section class="wiki-bloque" id="kit">
           <h2>{kit.nombre}</h2>
-          <div class="wiki-carta-con-texto">
-            <a href={url(frente(kit))} class="inline-block w-fit self-start" aria-label="Ver carta completa del Kit de campo">
-              <Carta src={frente(kit)} alt={kit.nombre} ancho={190} />
+          <div class="equipo-ficha">
+            <a href={url(frente(kit))} class="equipo-carta" aria-label="Ver carta completa del Kit de campo">
+              <Carta src={frente(kit)} alt={kit.nombre} ancho={280} />
             </a>
             <div>
               <p>{kit.uso}</p>
@@ -55,9 +55,9 @@ const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c
         </section>
         {fichas.map(f => <section class="wiki-bloque" id={f.id}>
           <h2>{f.carta.nombre}</h2>
-          <div class="wiki-carta-con-texto">
-            <a href={url(frente(f.carta))} class="inline-block w-fit self-start" aria-label={`Ver carta completa de ${f.carta.nombre}`}>
-              <Carta src={frente(f.carta)} alt={f.carta.nombre} ancho={190} />
+          <div class="equipo-ficha">
+            <a href={url(frente(f.carta))} class="equipo-carta" aria-label={`Ver carta completa de ${f.carta.nombre}`}>
+              <Carta src={frente(f.carta)} alt={f.carta.nombre} ancho={280} />
             </a>
             <div>
               <dl class="wiki-directorio">
@@ -82,6 +82,29 @@ const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c
 </Wiki>
 
 <style>
+  .equipo-ficha {
+    display: grid;
+    grid-template-columns: clamp(13rem, 34%, 17.5rem) minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+  .equipo-carta {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+  }
+  .equipo-carta :global(figure) {
+    max-width: 100%;
+  }
+  @media (max-width: 620px) {
+    .equipo-ficha {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1rem;
+    }
+    .equipo-carta {
+      justify-self: center;
+    }
+  }
   .equipo-kit {
     width: fit-content;
     margin: 0.75rem 0;
