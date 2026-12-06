@@ -5,8 +5,15 @@ import { url } from "./url";
 
 export { primera, segunda, tercera };
 export const oficial = "03";
-export const catalogoOriginal = "https://media.githubusercontent.com/media/Jonathan-Bello/Noched-de-animas-arte/"
-  + `${primera.catalogo.commit}/${primera.catalogo.archivo}`;
+const archivoHistorico = (fuente: { commit: string; archivo: string }) =>
+  `https://media.githubusercontent.com/media/Jonathan-Bello/Noched-de-animas-arte/${fuente.commit}/${fuente.archivo}`;
+export const catalogoOriginal = archivoHistorico(primera.impresion);
+export const catalogoVisualHistorico = archivoHistorico(primera.catalogo);
+export const tituloEdicionActual = tercera.estado_editorial === "en_revision" ? "En revisión" : "Edición oficial";
+
+export interface VistaImpresion { archivo: string; columna: number; fila: number }
+export const posicionVista = (vista: VistaImpresion) =>
+  `background-image:url(${url(vista.archivo)});background-position:${vista.columna * 100 / 3}% ${vista.fila * 100 / 3}%`;
 
 export const estadosEdicion = {
   frente_aprobado: "Frente aprobado",

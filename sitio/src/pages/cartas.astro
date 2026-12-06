@@ -2,13 +2,14 @@
 import Base from "../layouts/Base.astro";
 import Encabezado from "../components/Encabezado.astro";
 import { TIPOS } from "../lib/datos";
-import { catalogoOriginal, esReedicion, estadosEdicion, oficial, primera, recursoEdicion, segunda, tercera } from "../lib/ediciones";
+import { catalogoOriginal, esReedicion, estadosEdicion, oficial, primera, posicionVista, recursoEdicion, segunda, tercera, tituloEdicionActual } from "../lib/ediciones";
 import { url } from "../lib/url";
 
 const ediciones = [
-  { clave: oficial, titulo: "Edición oficial", datos: tercera },
+  { clave: oficial, titulo: tituloEdicionActual, datos: tercera },
   { clave: "02", titulo: segunda.titulo, datos: segunda },
 ];
+const actuales = new Map(tercera.cartas.map(c => [c.id, c]));
 const fichas = ediciones.flatMap(({ clave, datos }) => {
   const reversos = new Map(datos.reversos.map(r => [r.id, {
     nombre: r.nombre, img: recursoEdicion(clave, "reversos", r.id, r.arte.archivo),
@@ -23,6 +24,7 @@ const fichas = ediciones.flatMap(({ clave, datos }) => {
         reedicion: clave === oficial && esReedicion(c),
         img: recursoEdicion(clave, "frentes", c.id, c.frente.archivo),
         vuelta: reverso?.img,
+        revision: "revision" in c ? c.revision : undefined,
         seleccion: "seleccion" in c ? c.seleccion : undefined,
         nota: "nota" in c ? c.nota : undefined,
         datos: [
@@ -38,7 +40,7 @@ const fichas = ediciones.flatMap(({ clave, datos }) => {
     }),
     ...Array.from(reversos, ([id, r]) => ({
       clave, id, nombre: `Reverso · ${r.nombre}`, tipo: "reverso", estado: "" as const, reedicion: false,
-      img: r.img, vuelta: undefined, seleccion: undefined, nota: undefined, datos: [["Id del reverso", id]],
+      img: r.img, vuelta: undefined, revision: undefined, seleccion: undefined, nota: undefined, datos: [["Id del reverso", id]],
     })),
   ];
 });
@@ -47,7 +49,7 @@ const normalizar = (valor: string) => valor.normalize("NFD").replace(/\p{Diacrit
 const actualizadas = tercera.cartas.filter(esReedicion).length;
 ---
 <Base titulo="Cartas" descripcion="Busca las cartas de Noche de Ánimas con el arte elegido para cada edición." actual="cartas">
-  <Encabezado titulo="Cartas" entrada="Explora la edición oficial de Noche de Ánimas y consulta cómo era la baraja en las tandas anteriores." />
+  <Encabezado titulo="Cartas" entrada="Consulta las cartas actuales y compara sus ilustraciones con las de las primeras ediciones." />
 
   <section class="contenedor seccion" data-oficial={oficial}>
     <div class="flex flex-wrap items-end gap-4">
@@ -67,6 +69,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
           <option value="reedicion">Reediciones · {actualizadas}</option>
           <option value="aprobado">Arte aprobado</option>
           <option value="provisional_conservado">Provisionales</option>
+          <option value="revision_abierta">Retoques pendientes</option>
           <option value="frente_por_confirmar">Versión por confirmar</option>
         </select>
       </label>
@@ -83,25 +86,60 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
     <p id="resultados" role="status" class="mt-4 text-sm text-tenue">{tercera.totales.frentes} cartas y {tercera.totales.reversos} reversos</p>
 
     <article id="catalogo-original" class="tarjeta mt-4" hidden>
-      <h2>01 · {primera.titulo}</h2>
-      <p class="mt-2 text-sm text-tenue">El catálogo original reúne {primera.animas.length} ánimas con sus Espantos.</p>
-      <a class="mt-3 inline-block" href={catalogoOriginal}>Abrir catálogo original (PDF)</a>
-      <ul class="mt-3 grid gap-2 sm:grid-cols-2 md:grid-cols-3">
-        {primera.animas.map(nombre => <li data-anima={normalizar(nombre)}>{nombre}</li>)}
-      </ul>
+      <h2>01 · Primera tirada</h2>
+      <p class="mt-2 text-sm text-tenue">{primera.impresion.frentes} diseños de frente, {primera.animas.length} ánimas y sus Espantos, sin roles. Abre una ficha para compararla con la edición 03.</p>
+      <a class="mt-3 inline-block" href={catalogoOriginal}>Abrir PDF de imprenta</a>
     </article>
+    <p id="revision-abierta" class="mt-4 text-sm text-tenue">La tanda 03 está en revisión. Falta identificar la ficha mencionada como «{tercera.referencia_por_identificar}».</p>
     <ul id="rejilla" class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+      {primera.cartas.map(c => {
+        const actual = actuales.get(c.id);
+        const categoria = filtros.find(t => t.id === c.tipo)?.nombre ?? c.tipo;
+        const pdf = (pagina: number) => `${catalogoOriginal}#page=${pagina}`;
+        return <li hidden data-edicion="01" data-tipo={c.tipo} data-texto={normalizar(`${c.nombre} ${actual?.nombre ?? ""} ${c.id} ${categoria}`)}>
+          <button type="button" class="group w-full text-left" data-ficha={c.id} aria-haspopup="dialog">
+            <span class="vista-impresa block w-full rounded-md shadow-lg shadow-black/40 transition group-hover:-translate-y-1" style={posicionVista(c.vista)} aria-hidden="true"></span>
+            <span class="mt-2 block font-titulo text-sm text-crema group-hover:text-oro">{c.nombre}</span>
+          </button>
+          <template>
+            <h2 id="detalle-titulo" class="mt-1 mb-4">{c.nombre}</h2>
+            <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
+              <figure>
+                <a href={pdf(c.pagina)} aria-label={`Ampliar ${c.nombre} en el PDF de imprenta`}>
+                  <span class="vista-impresa block w-full rounded-md" style={posicionVista(c.vista)} aria-hidden="true"></span>
+                </a>
+                <figcaption class="mt-2 text-sm">01 · {c.nombre}</figcaption>
+              </figure>
+              {actual && <figure>
+                <a href={recursoEdicion(oficial, "frentes", actual.id, actual.frente.archivo)} aria-label={`Ampliar ${actual.nombre} de la edición 03`}>
+                  <img src={recursoEdicion(oficial, "frentes", actual.id, actual.frente.archivo)} alt="" width="232" height="352" class="w-full rounded-md" />
+                </a>
+                <figcaption class="mt-2 text-sm">03 · {actual.nombre}</figcaption>
+              </figure>}
+              {c.vista_reverso && c.reverso && <figure>
+                <a href={pdf(c.reverso)} aria-label={`Ampliar el reverso de ${c.nombre} en el PDF de imprenta`}>
+                  <span class="vista-impresa block w-full rounded-md" style={posicionVista(c.vista_reverso)} aria-hidden="true"></span>
+                </a>
+                <figcaption class="mt-2 text-sm">01 · Reverso</figcaption>
+              </figure>}
+            </div>
+            {c.id === "es_anima" && <p class="mt-4 text-sm text-tenue">El Espanto del Ánima en pena figura como Cadenas en la primera tirada. El catálogo del juego importado para la edición 02 usa el nombre Penitencia para ese mismo Espanto.</p>}
+            <p class="mt-4 text-sm text-tenue">Página {c.pagina}{c.reverso && ` · Reverso en la página ${c.reverso}`} del PDF de imprenta.</p>
+          </template>
+        </li>;
+      })}
       {fichas.map(f => {
-        const seleccion = f.clave === oficial ? "Arte oficial" : "Arte de la edición 02";
+        const seleccion = f.clave === oficial ? "Arte de la edición 03" : "Arte de la edición 02";
         const categoria = filtros.find(t => t.id === f.tipo)?.nombre ?? f.tipo;
-        return <li hidden={f.clave !== oficial} data-edicion={f.clave} data-tipo={f.tipo} data-estado={f.estado} data-reedicion={f.reedicion ? "si" : undefined}
+        return <li hidden={f.clave !== oficial} data-edicion={f.clave} data-tipo={f.tipo} data-estado={f.revision ? "revision_abierta" : f.estado} data-reedicion={f.reedicion ? "si" : undefined}
           data-texto={normalizar(`${f.nombre} ${f.id} ${f.tipo} ${categoria}`)}>
           <button type="button" class="group w-full text-left" data-ficha={f.id} aria-haspopup="dialog">
             <img src={f.img} alt="" width="145" height="220" loading="lazy" decoding="async" class="aspect-[58/88] w-full rounded-md object-contain shadow-lg shadow-black/40 transition group-hover:-translate-y-1" />
             <span class="mt-2 block font-titulo text-sm text-crema group-hover:text-oro">{f.nombre}</span>
             <span class:list={["block text-xs", f.clave === oficial ? "text-oro" : "text-tenue"]}>{seleccion}{f.reedicion && " · Reedición"}</span>
             {f.estado === "provisional_conservado" && <span class="block text-xs text-tenue">Provisional</span>}
-            {f.estado === "frente_por_confirmar" && <span class="block text-xs text-tenue">Versión por confirmar</span>}
+            {f.revision && <span class="block text-xs text-tenue">Retoque pendiente</span>}
+            {!f.revision && f.estado === "frente_por_confirmar" && <span class="block text-xs text-tenue">Versión por confirmar</span>}
           </button>
           <template>
             <div class="grid gap-5 sm:grid-cols-[220px_1fr]">
@@ -112,9 +150,15 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
               <div class="min-w-0">
                 <p class="antetitulo">{seleccion}{f.reedicion && " · Reedición"}</p>
                 <h2 id="detalle-titulo" class="mt-1">{f.nombre}</h2>
-                {f.estado && <p class="mt-2 text-sm text-tenue">{estadosEdicion[f.estado]}</p>}
+                {f.estado && !f.revision && <p class="mt-2 text-sm text-tenue">{estadosEdicion[f.estado]}</p>}
+                {f.revision && <div class="mt-2 text-sm text-tenue">
+                  <p>{f.revision.nota}</p>
+                  {f.revision.opciones && <ul class="mt-2 space-y-1">
+                    {f.revision.opciones.map(o => <li><a href={url(o.archivo)}>{o.lote} · Opción {o.opcion.toUpperCase()}</a></li>)}
+                  </ul>}
+                </div>}
                 {f.seleccion && <p class="mt-2 text-sm"><a href={url(`revision.html?lote=${f.seleccion.lote}`)}>{f.seleccion.lote} · {f.seleccion.opcion === "original" ? "Original" : `Opción ${f.seleccion.opcion.toUpperCase()}`}</a></p>}
-                {f.estado === "frente_por_confirmar" && f.nota && <p class="mt-2 text-sm text-tenue">{f.nota}</p>}
+                {!f.revision && f.estado === "frente_por_confirmar" && f.nota && <p class="mt-2 text-sm text-tenue">{f.nota}</p>}
                 <dl class="mt-4 space-y-2 text-sm">
                   {f.datos.map(([k, v]) => <div><dt class="text-tenue">{k}</dt><dd class="text-crema">{v}</dd></div>)}
                 </dl>
@@ -135,6 +179,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
 <style>
   @reference "../styles/global.css";
   [hidden] { display: none; }
+  .vista-impresa { aspect-ratio: 232 / 352; background-size: 400% 400%; background-repeat: no-repeat; }
   .filtro { @apply rounded-full border border-linea bg-superficie px-3 py-1.5 text-sm text-crema hover:border-oro; }
   .filtro[aria-pressed="true"] { @apply border-oro bg-oro text-noche; }
 </style>
@@ -144,7 +189,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
   const items = [...document.querySelectorAll<HTMLLIElement>("#rejilla > li")];
   const rejilla = document.querySelector<HTMLElement>("#rejilla")!;
   const anterior = document.querySelector<HTMLElement>("#catalogo-original")!;
-  const animas = [...anterior.querySelectorAll<HTMLLIElement>("[data-anima]")];
+  const avisoRevision = document.querySelector<HTMLElement>("#revision-abierta")!;
   const categorias = document.querySelector<HTMLElement>("#categorias")!;
   const edicion = document.querySelector<HTMLSelectElement>("#edicion")!;
   const busqueda = document.querySelector<HTMLInputElement>("#busqueda")!;
@@ -159,17 +204,10 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
     const q = busqueda.value.trim().normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
     const historica = edicion.value === "01";
     anterior.hidden = !historica;
-    rejilla.hidden = historica;
-    categorias.hidden = historica;
+    avisoRevision.hidden = edicion.value !== oficial;
+    botones.forEach(b => { b.hidden = historica && b.dataset.filtro === "reverso"; });
     filtroArte.hidden = edicion.value !== oficial;
     enlaces.forEach(a => { a.hidden = a.dataset.edicionEnlace !== edicion.value; });
-
-    if (historica) {
-      animas.forEach(li => { li.hidden = !li.dataset.anima!.includes(q); });
-      const n = animas.filter(li => !li.hidden).length;
-      resultados.textContent = `${n} ${n === 1 ? "ánima" : "ánimas"} en el catálogo original`;
-      return;
-    }
 
     const filtro = edicion.value === oficial ? estado.value : "";
     let cartas = 0;
@@ -211,6 +249,10 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
     else actual.searchParams.set("edicion", edicion.value);
     history.pushState(null, "", actual);
     estado.value = "";
+    if (edicion.value === "01" && tipo === "reverso") {
+      tipo = "";
+      botones.forEach(b => b.setAttribute("aria-pressed", String(!b.dataset.filtro)));
+    }
     aplicar();
   });
   window.addEventListener("popstate", leerEdicion);
