@@ -30,15 +30,23 @@
             "credito": "Tony Webster · Wikimedia Commons",
             "licencia": "CC BY 2.0",
             "url_licencia": "https://creativecommons.org/licenses/by/2.0/"
-          }
+          },
+          "modelo": null
         },
         {
           "titulo": "Termómetro de líquido con escala de madera",
           "fuente": "https://collection.sciencemuseumgroup.org.uk/objects/co55324/minimum-thermometer",
           "rasgo": "La escala y el tubo se leen juntos. Es la referencia de construcción para la tablilla del kit.",
-          "imagen": null
+          "imagen": null,
+          "modelo": null
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "El termómetro de infrarrojos toma la temperatura de una superficie a distancia. Para revisar una zona de aire frío se usa un termómetro ambiental y se compara con otros puntos del cuarto.",
+        "tradicion": "En relatos de casas embrujadas, un frío repentino se interpreta como señal de una presencia. Quienes investigan suelen registrar dónde y cuándo aparece para revisar corrientes de aire, ventilación o paredes frías. La carta traduce ese relato a la evidencia Bajo cero.",
+        "titulo": "Temperatura en experiencias de casas embrujadas",
+        "fuente": "https://cpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/b/160/files/2017/04/haunttempprimer-1ml070k.pdf"
+      }
     },
     {
       "id": "t1",
@@ -64,9 +72,16 @@
           "titulo": "Linternas UV GEM8UV y GEM10UV",
           "fuente": "https://www.nitecore.com/storage/images/album/uploads/FLASHLIGHTS/download/gem8.pdf#page=1",
           "rasgo": "El manual muestra un tubo de mano y la óptica en un extremo. Sirve para la lente y la dirección del haz de la versión dedicada.",
-          "imagen": null
+          "imagen": null,
+          "modelo": null
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "La luz ultravioleta hace visibles algunos materiales fluorescentes que pasan desapercibidos con luz común. En una inspección sirve para buscar y fotografiar rastros en una superficie, que pueden venir de fibras, residuos o productos de limpieza.",
+        "tradicion": "La idea de que una aparición deje una marca que solo se revela bajo cierta luz pertenece al folclore visual del género. En Noche de Ánimas la lámpara revela el interior de las pisadas impresas en la ceniza. Esa fluorescencia es una regla de ficción del juego.",
+        "titulo": "Manual de examen de huellas latentes",
+        "fuente": "https://www.dea.gov/sites/default/files/2020-05/2020%20Latent%20Print%20Examination%20Manual%20DEA.pdf#page=146"
+      }
     },
     {
       "id": "t2",
@@ -97,9 +112,16 @@
             "credito": "Amitbalani · Wikimedia Commons",
             "licencia": "CC0 1.0",
             "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
-          }
+          },
+          "modelo": null
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "Una grabadora registra el sonido ambiente y las preguntas que se hacen durante una sesión. El registro permite anotar la hora y volver a escuchar el mismo fragmento para comparar lo que interpretan distintas personas.",
+        "tradicion": "Algunas personas buscan un fenómeno de voz electrónica, o EVP, y atribuyen palabras que aparecen al reproducir la cinta a una voz del otro lado. Un estudio explora cómo las expectativas influyen en oír palabras en sonidos ambiguos. El juego toma esa idea para Susurros.",
+        "titulo": "Estudio sobre pareidolia auditiva y EVP",
+        "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473424/"
+      }
     },
     {
       "id": "t3",
@@ -127,12 +149,26 @@
       },
       "referencias": [
         {
-          "titulo": "Kodak No. 2 Brownie",
+          "titulo": "Bushnell CORE DS · cámara activada por movimiento",
+          "fuente": "https://www.bushnell.com/on/demandware.static/-/Library-Sites-HuntShootAccessoriesSharedLibrary/default/dwd9ac3a01/productPdfFiles/119936C_119938C__119975C_119977C_Core_Trail%20_Camera_rev11.pdf#page=3",
+          "rasgo": "El manual ilustra un equipo que se deja fijo y registra actividad cuando se activa su sensor. Es la referencia funcional para el aparato dedicado del juego.",
+          "imagen": null,
+          "modelo": "Equipo dedicado"
+        },
+        {
+          "titulo": "Kodak No. 2 Brownie · cámara de caja",
           "fuente": "https://collection.sciencemuseumgroup.org.uk/objects/co16427/kodak-no-2-brownie-box-camera",
-          "rasgo": "La caja y el objetivo frontal ofrecen una referencia de silueta. La base baja se diseñó para la versión de campo del juego.",
-          "imagen": null
+          "rasgo": "La ficha del museo incluye una foto de la caja y su objetivo. La versión básica del juego toma esa silueta y le añade la base plegable.",
+          "imagen": null,
+          "modelo": "Equipo básico"
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "Una cámara con disparo por movimiento puede dejar un registro de una zona sin que alguien sostenga el equipo. Una toma fija permite comparar la posición de un objeto antes y después, y revisar hora, sombras, insectos u otras causas del aviso.",
+        "tradicion": "En la investigación paranormal se usa con la esperanza de captar un movimiento cuando el cuarto parece vacío. Las cámaras sensibles a infrarrojo también alimentan la idea de que algo podría quedar registrado fuera de lo que ve el ojo. El juego se concentra en la mecedora que se mueve.",
+        "titulo": "Estudio sobre prácticas de investigación paranormal",
+        "fuente": "https://libraetd.lib.virginia.edu/downloads/2b88qc97p?filename=1_Wise_Daniel_2020_PHD.pdf#page=70"
+      }
     },
     {
       "id": "t4",
@@ -158,9 +194,16 @@
           "titulo": "Medidor K-II en uso",
           "fuente": "https://static1.squarespace.com/static/5e87ee2f8358474e91e319a7/t/665881f4c69fe80f9d05a927/1717076484805/Corey-Davenport-The-Veil-Is-Thin-Photobook.pdf#page=48",
           "rasgo": "La fotografía muestra cómo se ve una hilera de luces en un medidor sostenido con una mano. La aguja del kit es otra solución visual.",
-          "imagen": null
+          "imagen": null,
+          "modelo": null
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "Un detector EMF registra campos electromagnéticos dentro de su rango. En una visita se puede comparar una lectura con el nivel habitual del sitio y anotar si cambia cerca de cableado, motores o aparatos encendidos.",
+        "tradicion": "Algunos grupos atribuyen cambios repentinos a una presencia que interactúa con la electricidad. La carta convierte esa creencia en una conexión con las Luces parpadeantes. Una lectura aislada puede tener un origen eléctrico cotidiano.",
+        "titulo": "Estudio sobre el uso de medidores EMF en investigaciones",
+        "fuente": "https://libraetd.lib.virginia.edu/downloads/2b88qc97p?filename=1_Wise_Daniel_2020_PHD.pdf#page=80"
+      }
     },
     {
       "id": "t5",
@@ -196,9 +239,16 @@
             "credito": "The Metropolitan Museum of Art",
             "licencia": "Dominio público",
             "url_licencia": null
-          }
+          },
+          "modelo": null
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "Un espejo permite inspeccionar una superficie o un rincón fuera de la vista directa. Al registrar una forma en el reflejo conviene considerar el ángulo, las luces y los objetos que tiene detrás.",
+        "tradicion": "En prácticas de adivinación se ha mirado fijamente una superficie reflectante esperando ver figuras o recibir mensajes. El espejo de obsidiana asociado a John Dee es un ejemplo histórico. La carta traslada esa tradición al espejo de mano que devuelve una cara ajena.",
+        "titulo": "Espejo de obsidiana asociado a John Dee · British Museum",
+        "fuente": "https://artsandculture.google.com/asset/dr-dee-s-mirror/AQFN97GL18mFyw?hl=en"
+      }
     },
     {
       "id": "t6",
@@ -229,9 +279,16 @@
           "titulo": "Bomba manual Dräger accuro",
           "fuente": "https://www.draeger.com/en-us_us/Products/tube-pump-accuro",
           "rasgo": "La bomba y el tubo separados sirven como analogía visual para el muestreador de campo. La pera de la propuesta es una adaptación del juego.",
-          "imagen": null
+          "imagen": null,
+          "modelo": null
         }
-      ]
+      ],
+      "investigacion": {
+        "real": "Un equipo de muestreo se usa para examinar si hay gases específicos que puedan explicar un olor reportado. La lectura depende del gas y del tipo de indicador o sensor. Sirve para investigar el ambiente del lugar.",
+        "tradicion": "La asociación entre azufre, fuego infernal y cercanía del demonio aparece en el folclore europeo cristiano. Noche de Ánimas la convierte en la evidencia Olor a azufre. El aparato real mide una condición del ambiente.",
+        "titulo": "Azufre y folclore del olor · Odeuropa",
+        "fuente": "https://encyclopedia.odeuropa.eu/items/show/20"
+      }
     }
   ]
 }

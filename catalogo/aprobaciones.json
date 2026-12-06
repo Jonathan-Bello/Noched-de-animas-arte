@@ -700,6 +700,21 @@
         }
       ],
       "evidencia": "Opción A aprobada en los votos de Dictado 06."
+    },
+    {
+      "id": "edicion-03-recuperacion-interferencia",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-02/lote.json",
+      "objetos": [
+        {
+          "id": "interferencia",
+          "archivo": "web/revision/dictado-casona-02/interferencia-a.webp",
+          "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d"
+        }
+      ],
+      "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
     }
   ]
 }

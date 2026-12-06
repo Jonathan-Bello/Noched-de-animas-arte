@@ -619,21 +619,20 @@
       "expansion": "base",
       "uso": "Reacción: una herramienta falla.",
       "frente": {
-        "archivo": "web/mesa/cartas/interferencia.webp",
-        "sha256": "1a5c2d0bfcd718a0557f907aa9ade85b215c13da4dc5a81e86932af8b3717360",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/interferencia.webp",
+        "sha256": "b66bb7d133a1f481043fb461b9a4b8b1b8a0326d9a8a28dec4f75584cd550919"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "La opción A de Dictado 02 recibió tu voto con «Mucho mejor». Para el siguiente retoque, conservar la mano espectral, los aparatos y el adorno blanco. Quitar el papel picado flotante y resolver el fondo con una mesa visible que sostenga todos los objetos, incluidas las velas.",
-        "opciones": [
-          {
-            "lote": "dictado-casona-02",
-            "opcion": "a",
-            "archivo": "web/revision/dictado-casona-02/interferencia-a.webp",
-            "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d"
-          }
-        ]
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/interferencia-a.webp",
+        "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d",
+        "commit": "d4c4eebd36b37cdd74651e4116fdf947603836a0"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "a",
+        "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d",
+        "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
       }
     },
     {

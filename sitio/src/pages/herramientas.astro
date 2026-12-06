@@ -39,7 +39,7 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
             <div>
               <p>{kit.uso}</p>
               <p>El kit reúne versiones sencillas que los investigadores llevan en un mismo maletín. Un instrumento dedicado busca su propia evidencia y tiene un umbral de detección más bajo.</p>
-              <p>La idea parte de los <a href={conceptos.fuente_inspiracion}>niveles de equipo de Phasmophobia</a>. En Noche de Ánimas, la diferencia se ve en el diseño del aparato y en las reglas de la carta.</p>
+              <p>La idea parte de los <a href={conceptos.fuente_inspiracion} target="_blank" rel="noopener noreferrer">niveles de equipo de Phasmophobia</a>. En Noche de Ánimas, la diferencia se ve en el diseño del aparato y en las reglas de la carta.</p>
             </div>
           </div>
         </section>
@@ -70,17 +70,26 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
                 <div><dt>Origen del modelo básico</dt><dd>{f.origen_kit}</dd></div>
                 <div><dt>Continuidad entre cartas</dt><dd>{f.continuidad}</dd></div>
               </dl>
+              <h3 class="mt-5">Uso real e investigación paranormal</h3>
+              <p>{f.investigacion.real}</p>
+              <p>{f.investigacion.tradicion}</p>
+              <p class="wiki-meta"><a class="equipo-enlace" href={f.investigacion.fuente} target="_blank" rel="noopener noreferrer">
+                {f.investigacion.titulo} <span aria-hidden="true">↗</span>
+              </a></p>
               <h3 class="mt-5">Referencias reales</h3>
               <ul class="equipo-referencias">
                 {f.referencias.map(r => <li>
-                  {r.imagen && <a href={r.fuente} tabindex="-1" aria-hidden="true">
+                  {r.imagen && <a href={r.fuente} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
                     <img src={r.imagen.url} alt="" loading="lazy" decoding="async" />
                   </a>}
                   <div>
-                    <a href={r.fuente}>{r.titulo}</a>
+                    {r.modelo && <strong class="equipo-modelo">{r.modelo}</strong>}
+                    <a class="equipo-enlace" href={r.fuente} target="_blank" rel="noopener noreferrer">
+                      {r.titulo} <span aria-hidden="true">↗</span>
+                    </a>
                     <p>{r.rasgo}</p>
                     {r.imagen && <p class="wiki-meta">
-                      {r.imagen.credito} · {r.imagen.url_licencia ? <a href={r.imagen.url_licencia}>{r.imagen.licencia}</a> : r.imagen.licencia}
+                      {r.imagen.credito} · {r.imagen.url_licencia ? <a href={r.imagen.url_licencia} target="_blank" rel="noopener noreferrer">{r.imagen.licencia}</a> : r.imagen.licencia}
                     </p>}
                   </div>
                 </li>)}
@@ -141,6 +150,15 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
     object-fit: contain;
     border-radius: 0.25rem;
     background: var(--color-fondo);
+  }
+  .equipo-modelo {
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+  .equipo-enlace {
+    color: var(--color-crema);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .equipo-referencias p {
     margin-block: 0.25rem 0;
