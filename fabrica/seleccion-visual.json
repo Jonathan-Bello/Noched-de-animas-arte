@@ -281,13 +281,13 @@
   {
    "id": "esc",
    "nombre": "Esconderse",
-   "lote": "dictado-casona-07-ronda-4",
+   "lote": "dictado-casona-07-ronda-5",
    "voto": "a",
-   "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-4/esc-a.webp",
-   "sha256": "62b0614310da229dcf8fa253085e077d2cb9e722041d042fdd72d9175b1ffd54",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/dictado-casona-07-ronda-5/esc-a.webp",
+   "sha256": "e8c3eb8103335b6c4e063bf61c0fb7099e2af41aa936871303bde48766c51bee",
    "registrado": "2026-12-05",
-   "nota": "Está un poco proporcionado, la puerta debería de no verse la parte superior del Marco, porque de esa manera se ve muy grande la persona y el armario",
+   "nota": "Aprobada",
    "historial": [
     {
      "id": "esc",
@@ -352,6 +352,17 @@
      "sha256": "e44963314ab44b7534c639ebfb7216ae55f04a0c83cf49383690f7f1148eb549",
      "registrado": "2026-12-05",
      "nota": "Me quedo con esta opción, solamente que hacerle un poquito más de zoom para hacia el apartado o sea prácticamente que la imagen llegue hasta el borde de la puerta, para que se note que es un puso un arco de puerta"
+    },
+    {
+     "id": "esc",
+     "nombre": "Esconderse",
+     "lote": "dictado-casona-07-ronda-4",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-4/esc-a.webp",
+     "sha256": "62b0614310da229dcf8fa253085e077d2cb9e722041d042fdd72d9175b1ffd54",
+     "registrado": "2026-12-05",
+     "nota": "Está un poco proporcionado, la puerta debería de no verse la parte superior del Marco, porque de esa manera se ve muy grande la persona y el armario"
     }
    ]
   },
@@ -615,13 +626,13 @@
   {
    "id": "escalofrio",
    "nombre": "Escalofrío",
-   "lote": "dictado-casona-07-ronda-4",
+   "lote": "dictado-casona-07-ronda-5",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-4/escalofrio-a.webp",
-   "sha256": "6c265c9e5dcfc3ef97eba03d154d207e70e964fb265527707d8c29d848b3140b",
+   "archivo": "web/revision/dictado-casona-07-ronda-5/escalofrio-a.webp",
+   "sha256": "36133c71b3e57a7a2b17b9f6ca2ddb897aecf9273c790208a74affeaa6aacf72",
    "registrado": "2026-12-05",
-   "nota": "Me quedo con esta opción, pero no me hiciste la variante simplificada con los tonos de piel palidos",
+   "nota": "Ok creo que me gusta. Más  pero como las líneas son blancas, no se entiende bien: hazlas medio azuladas y revisa las reglas de color para que sea acorde a una fórmula matemática de color y sea más agradable a la vista y se parezca más. El vestido por lo general igual es blanco con detalles guinda. Revisa las cartas de cacería por ejemplo para que sea acorde a los colores de esa carta ",
    "historial": [
     {
      "id": "escalofrio",
@@ -685,6 +696,17 @@
      "sha256": "cea32a50c3f2be60b60bd51205a12180c4adc33a0238808f9a0e2d1a4cb201bd",
      "registrado": "2026-12-05",
      "nota": "Perfecto, ahora solamente necesito que me me generes dos variantes la verdad es que me gustó mucho nada más que como que siento que hay mucho zoom en la imagen. A lo mejor ahí sería cambiarlo para que no esté mejor y necesito que me hagas dos variantes, una que sería la variante que sería siguiendo estos tonos de colores y intentemos ver qué tal quedaría la variante donde respetemos la regla del color de la piel ya que he dado hacer una carta de ánimas, se debería de utilizar la versión certificada de los personajes en este caso, el personaje de Inés"
+    },
+    {
+     "id": "escalofrio",
+     "nombre": "Escalofrío",
+     "lote": "dictado-casona-07-ronda-4",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-4/escalofrio-a.webp",
+     "sha256": "6c265c9e5dcfc3ef97eba03d154d207e70e964fb265527707d8c29d848b3140b",
+     "registrado": "2026-12-05",
+     "nota": "Me quedo con esta opción, pero no me hiciste la variante simplificada con los tonos de piel palidos"
     }
    ]
   },
@@ -887,13 +909,13 @@
   {
    "id": "h1",
    "nombre": "Acecho",
-   "lote": "dictado-casona-07-ronda-4",
+   "lote": "dictado-casona-07-ronda-5",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-4/h1-a.webp",
-   "sha256": "0f363b538264c770abf425e6da766a94467345db030f7e19b0813b4e524332b9",
+   "archivo": "web/revision/dictado-casona-07-ronda-5/h1-a.webp",
+   "sha256": "9ef0de3b08ab4accbd55ac3dfe13732235f370e4693b9a3f545a604f8ab443b2",
    "registrado": "2026-12-05",
-   "nota": "Está bien pero el brillo no se parece a la de la herramienta. Y primero haz el az de luz y luego coloca la linterna alienada aquí no lo está.",
+   "nota": "Solo de que ahora se ve mucho detalle hazlo más mate. Y haz que el haz venga detalle fuera de la pantalla. Así se dará a entender que es una linterna tirada dame 4 opciones y haz más grande a la pero da corriendo así que  solo haz como que está más cerca esto será una carta y ser debe entender ",
    "historial": [
     {
      "id": "h1",
@@ -947,6 +969,17 @@
      "sha256": "e53c589656b25b6e1d8c0421fe1253673383fa417e2a3d4b2c86b2cd4458d8ef",
      "registrado": "2026-12-05",
      "nota": "Está bien, solamente acuérdate que cuando es la luz alta violeta, se supone que como que brilla el interior de donde se hizo la pisada y hay que alinear la linterna para que se note bien el que está alineada al haz de luz que genera"
+    },
+    {
+     "id": "h1",
+     "nombre": "Acecho",
+     "lote": "dictado-casona-07-ronda-4",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-4/h1-a.webp",
+     "sha256": "0f363b538264c770abf425e6da766a94467345db030f7e19b0813b4e524332b9",
+     "registrado": "2026-12-05",
+     "nota": "Está bien pero el brillo no se parece a la de la herramienta. Y primero haz el az de luz y luego coloca la linterna alienada aquí no lo está."
     }
    ]
   },
