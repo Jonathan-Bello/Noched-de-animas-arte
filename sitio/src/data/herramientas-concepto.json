@@ -11,6 +11,33 @@
         531,
         85,
         165
+      ],
+      "recorte_dedicado": [
+        112,
+        222,
+        399,
+        495
+      ],
+      "continuidad": "Conservar la empuñadura y los dos botones bajo el visor. En una escena de Bajo cero, la lectura se puede ver de frente.",
+      "propuesta": null,
+      "referencias": [
+        {
+          "titulo": "Termómetro infrarrojo de mano",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Infrared_Thermometer_Handheld_Gun.jpg",
+          "rasgo": "La empuñadura y la lectura en un cuerpo que cabe en la mano.",
+          "imagen": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Infrared_Thermometer_Handheld_Gun.jpg/330px-Infrared_Thermometer_Handheld_Gun.jpg",
+            "credito": "Tony Webster · Wikimedia Commons",
+            "licencia": "CC BY 2.0",
+            "url_licencia": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        },
+        {
+          "titulo": "Termómetro de líquido con escala de madera",
+          "fuente": "https://collection.sciencemuseumgroup.org.uk/objects/co55324/minimum-thermometer",
+          "rasgo": "La escala y el tubo se leen juntos. Es la referencia de construcción para la tablilla del kit.",
+          "imagen": null
+        }
       ]
     },
     {
@@ -23,6 +50,22 @@
         533,
         67,
         160
+      ],
+      "recorte_dedicado": [
+        29,
+        346,
+        238,
+        205
+      ],
+      "continuidad": "Repetir el cilindro, el botón y la correa. Dibujar primero el eje desde el centro de la lente. Sobre la ceniza, brilla el interior de las pisadas alcanzadas por el haz.",
+      "propuesta": null,
+      "referencias": [
+        {
+          "titulo": "Linternas UV GEM8UV y GEM10UV",
+          "fuente": "https://www.nitecore.com/storage/images/album/uploads/FLASHLIGHTS/download/gem8.pdf#page=1",
+          "rasgo": "El manual muestra un tubo de mano y la óptica en un extremo. Sirve para la lente y la dirección del haz de la versión dedicada.",
+          "imagen": null
+        }
       ]
     },
     {
@@ -35,6 +78,27 @@
         526,
         113,
         166
+      ],
+      "recorte_dedicado": [
+        121,
+        292,
+        326,
+        392
+      ],
+      "continuidad": "Mantener el casete de dos carretes, el altavoz perforado, el piloto y las teclas arriba. La versión de maletín se lee por su ventanilla y su formato más angosto.",
+      "propuesta": null,
+      "referencias": [
+        {
+          "titulo": "Grabadora Sony TCM-757",
+          "fuente": "https://commons.wikimedia.org/wiki/File:Sony_Portable_Audio_Cassette_Recorder.jpg",
+          "rasgo": "Un grabador de mano con compartimento de cinta y controles físicos. La forma y los colores del juego se toman de sus cartas.",
+          "imagen": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sony_Portable_Audio_Cassette_Recorder.jpg/250px-Sony_Portable_Audio_Cassette_Recorder.jpg",
+            "credito": "Amitbalani · Wikimedia Commons",
+            "licencia": "CC0 1.0",
+            "url_licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        }
       ]
     },
     {
@@ -42,7 +106,33 @@
       "origen": "La forma de cámara compacta se entiende por el cuerpo rectangular, el objetivo que mira a la escena, el piloto rojo y el trípode. El soporte fija el encuadre y deja clara la dirección en la que la cámara está observando.",
       "nombre_kit": "Cámara de caja con soporte bajo",
       "origen_kit": "La propuesta parte de la silueta rectangular y del objetivo frontal de la carta. El modelo de campo reduciría el trípode a una base baja y plegable y conservaría un piloto pequeño. La investigadora encuadraría un solo objeto desde una mesa o el suelo. El soporte corto reduce la altura y el rango de encuadre que facilita el trípode dedicado.",
-      "recorte_kit": null
+      "recorte_kit": null,
+      "recorte_dedicado": [
+        20,
+        413,
+        180,
+        377
+      ],
+      "continuidad": "La cámara apunta al mueble que se mueve. Se reconoce por el cuerpo rectangular, el piloto rojo y el soporte. En la propuesta básica, la base se pliega y queda cerca de la superficie.",
+      "propuesta": {
+        "archivo": "web/wiki/herramientas/camara-base-estudio.png",
+        "ancho": 2172,
+        "alto": 724,
+        "recorte": [
+          140,
+          201,
+          498,
+          423
+        ]
+      },
+      "referencias": [
+        {
+          "titulo": "Kodak No. 2 Brownie",
+          "fuente": "https://collection.sciencemuseumgroup.org.uk/objects/co16427/kodak-no-2-brownie-box-camera",
+          "rasgo": "La caja y el objetivo frontal ofrecen una referencia de silueta. La base baja se diseñó para la versión de campo del juego.",
+          "imagen": null
+        }
+      ]
     },
     {
       "id": "t4",
@@ -54,6 +144,22 @@
         535,
         117,
         156
+      ],
+      "recorte_dedicado": [
+        121,
+        254,
+        321,
+        467
+      ],
+      "continuidad": "Conservar cinco luces de verde a rojo, escala debajo y rejilla crema. Si el objeto está en el kit, usar la aguja y una sola escala. El aparato y las luminarias de la casona deben leerse por separado.",
+      "propuesta": null,
+      "referencias": [
+        {
+          "titulo": "Medidor K-II en uso",
+          "fuente": "https://static1.squarespace.com/static/5e87ee2f8358474e91e319a7/t/665881f4c69fe80f9d05a927/1717076484805/Corey-Davenport-The-Veil-Is-Thin-Photobook.pdf#page=48",
+          "rasgo": "La fotografía muestra cómo se ve una hilera de luces en un medidor sostenido con una mano. La aguja del kit es otra solución visual.",
+          "imagen": null
+        }
       ]
     },
     {
@@ -61,14 +167,71 @@
       "origen": "El espejo de mano deriva del tocador. El vidrio ovalado, el marco crema calado y el mango son la silueta que identifica la herramienta. El mango permite variar el ángulo y el óvalo reserva espacio para que se lean las marcas del reflejo.",
       "nombre_kit": "Espejo ovalado de bolsillo",
       "origen_kit": "La propuesta conserva el óvalo y comprime el marco calado en un borde liso, con un agarre corto integrado. Se podría guardar plano y acercar con una mano a una zona pequeña. El reflejo sigue siendo la forma de buscar marcas, con menos superficie visible por intento que en el espejo de mano.",
-      "recorte_kit": null
+      "recorte_kit": null,
+      "recorte_dedicado": [
+        240,
+        131,
+        287,
+        562
+      ],
+      "continuidad": "El dedicado conserva el óvalo, el marco calado y el mango largo. La propuesta de bolsillo mantiene el óvalo y simplifica el calado en un borde liso con lengüeta.",
+      "propuesta": {
+        "archivo": "web/wiki/herramientas/espejo-sensor-base-estudio.png",
+        "ancho": 1672,
+        "alto": 941,
+        "recorte": [
+          550,
+          125,
+          469,
+          710
+        ]
+      },
+      "referencias": [
+        {
+          "titulo": "Espejo de mano de 1874–75",
+          "fuente": "https://www.metmuseum.org/art/collection/search/210738",
+          "rasgo": "Los materiales y el agarre se distinguen por el marco, el vidrio y el mango. El óvalo ornamental se fija con el frente de la carta.",
+          "imagen": {
+            "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/210738/482706/main-image",
+            "credito": "The Metropolitan Museum of Art",
+            "licencia": "Dominio público",
+            "url_licencia": null
+          }
+        }
+      ]
     },
     {
       "id": "t6",
       "origen": "El instrumento retoma la forma de un medidor portátil de muestreo. La manguera dirige la atención al punto que se examina y la aguja muestra el resultado. Mantener juntos la carcasa petróleo, la entrada y el dial ayuda a reconocerlo en otras cartas.",
       "nombre_kit": "Muestreador manual con indicador",
       "origen_kit": "La propuesta conserva la toma separada del cuerpo y reduce el conjunto a una pera manual y un indicador pequeño. La toma se llevaría cerca de un punto concreto y el indicador se consultaría allí mismo. Así se conserva el gesto de recoger y leer una muestra, con una lectura más puntual que la que sugiere la manguera del modelo dedicado.",
-      "recorte_kit": null
+      "recorte_kit": null,
+      "recorte_dedicado": [
+        27,
+        248,
+        512,
+        478
+      ],
+      "continuidad": "En la carta, seguir la conexión continua entre la toma, la manguera y la carcasa. La aguja es la lectura. Para la versión básica, la silueta distingue la pera y el tubo indicador.",
+      "propuesta": {
+        "archivo": "web/wiki/herramientas/espejo-sensor-base-estudio.png",
+        "ancho": 1672,
+        "alto": 941,
+        "recorte": [
+          1023,
+          295,
+          615,
+          375
+        ]
+      },
+      "referencias": [
+        {
+          "titulo": "Bomba manual Dräger accuro",
+          "fuente": "https://www.draeger.com/en-us_us/Products/tube-pump-accuro",
+          "rasgo": "La bomba y el tubo separados sirven como analogía visual para el muestreador de campo. La pera de la propuesta es una adaptación del juego.",
+          "imagen": null
+        }
+      ]
     }
   ]
 }
