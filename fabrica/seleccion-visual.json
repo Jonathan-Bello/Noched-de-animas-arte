@@ -281,13 +281,13 @@
   {
    "id": "esc",
    "nombre": "Esconderse",
-   "lote": "dictado-casona-07-ronda-3",
+   "lote": "dictado-casona-07-ronda-4",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-3/esc-a.webp",
-   "sha256": "e44963314ab44b7534c639ebfb7216ae55f04a0c83cf49383690f7f1148eb549",
+   "archivo": "web/revision/dictado-casona-07-ronda-4/esc-a.webp",
+   "sha256": "62b0614310da229dcf8fa253085e077d2cb9e722041d042fdd72d9175b1ffd54",
    "registrado": "2026-12-05",
-   "nota": "Me quedo con esta opción, solamente que hacerle un poquito más de zoom para hacia el apartado o sea prácticamente que la imagen llegue hasta el borde de la puerta, para que se note que es un puso un arco de puerta",
+   "nota": "Está un poco proporcionado, la puerta debería de no verse la parte superior del Marco, porque de esa manera se ve muy grande la persona y el armario",
    "historial": [
     {
      "id": "esc",
@@ -341,6 +341,17 @@
      "sha256": "5678f1ae116fec261a73cfe00fd03c5b400a81a5c2e605604a224879fe859f22",
      "registrado": "2026-12-05",
      "porque": "Conservo la original, porque como tal el fondo no lo cambiaste, no se distingue qué es se tienes que definir bien qué es lo que está de fondo estructuralmente que tiene como está orientada la pose del armario y demás dentro del lo que sería la arquitectura de la imagen y de la casona, y como que no es como que es un pasillo que lleva una pared el fantasma como que no se entiende bien, sería modificar justamente el fondo "
+    },
+    {
+     "id": "esc",
+     "nombre": "Esconderse",
+     "lote": "dictado-casona-07-ronda-3",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-3/esc-a.webp",
+     "sha256": "e44963314ab44b7534c639ebfb7216ae55f04a0c83cf49383690f7f1148eb549",
+     "registrado": "2026-12-05",
+     "nota": "Me quedo con esta opción, solamente que hacerle un poquito más de zoom para hacia el apartado o sea prácticamente que la imagen llegue hasta el borde de la puerta, para que se note que es un puso un arco de puerta"
     }
    ]
   },
@@ -604,13 +615,13 @@
   {
    "id": "escalofrio",
    "nombre": "Escalofrío",
-   "lote": "dictado-casona-07-ronda-3",
+   "lote": "dictado-casona-07-ronda-4",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-3/escalofrio-a.webp",
-   "sha256": "cea32a50c3f2be60b60bd51205a12180c4adc33a0238808f9a0e2d1a4cb201bd",
+   "archivo": "web/revision/dictado-casona-07-ronda-4/escalofrio-a.webp",
+   "sha256": "6c265c9e5dcfc3ef97eba03d154d207e70e964fb265527707d8c29d848b3140b",
    "registrado": "2026-12-05",
-   "nota": "Perfecto, ahora solamente necesito que me me generes dos variantes la verdad es que me gustó mucho nada más que como que siento que hay mucho zoom en la imagen. A lo mejor ahí sería cambiarlo para que no esté mejor y necesito que me hagas dos variantes, una que sería la variante que sería siguiendo estos tonos de colores y intentemos ver qué tal quedaría la variante donde respetemos la regla del color de la piel ya que he dado hacer una carta de ánimas, se debería de utilizar la versión certificada de los personajes en este caso, el personaje de Inés",
+   "nota": "Me quedo con esta opción, pero no me hiciste la variante simplificada con los tonos de piel palidos",
    "historial": [
     {
      "id": "escalofrio",
@@ -663,6 +674,17 @@
      "sha256": "945ab244505fbd3e295547920b7f705dbcd8db5faa6918c873f9008ed81643ac",
      "registrado": "2026-12-05",
      "nota": "\nEstá bien, sólo que darle más empastada justamente la onomatopeya de ahorita se ven muy chiquitas, dime primero sugerencias en un plan para ver cómo se puede prestar de mejor manera el escalofrío"
+    },
+    {
+     "id": "escalofrio",
+     "nombre": "Escalofrío",
+     "lote": "dictado-casona-07-ronda-3",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-3/escalofrio-a.webp",
+     "sha256": "cea32a50c3f2be60b60bd51205a12180c4adc33a0238808f9a0e2d1a4cb201bd",
+     "registrado": "2026-12-05",
+     "nota": "Perfecto, ahora solamente necesito que me me generes dos variantes la verdad es que me gustó mucho nada más que como que siento que hay mucho zoom en la imagen. A lo mejor ahí sería cambiarlo para que no esté mejor y necesito que me hagas dos variantes, una que sería la variante que sería siguiendo estos tonos de colores y intentemos ver qué tal quedaría la variante donde respetemos la regla del color de la piel ya que he dado hacer una carta de ánimas, se debería de utilizar la versión certificada de los personajes en este caso, el personaje de Inés"
     }
    ]
   },
@@ -865,13 +887,13 @@
   {
    "id": "h1",
    "nombre": "Acecho",
-   "lote": "dictado-casona-07-ronda-3",
+   "lote": "dictado-casona-07-ronda-4",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-3/h1-a.webp",
-   "sha256": "e53c589656b25b6e1d8c0421fe1253673383fa417e2a3d4b2c86b2cd4458d8ef",
+   "archivo": "web/revision/dictado-casona-07-ronda-4/h1-a.webp",
+   "sha256": "0f363b538264c770abf425e6da766a94467345db030f7e19b0813b4e524332b9",
    "registrado": "2026-12-05",
-   "nota": "Está bien, solamente acuérdate que cuando es la luz alta violeta, se supone que como que brilla el interior de donde se hizo la pisada y hay que alinear la linterna para que se note bien el que está alineada al haz de luz que genera",
+   "nota": "Está bien pero el brillo no se parece a la de la herramienta. Y primero haz el az de luz y luego coloca la linterna alienada aquí no lo está.",
    "historial": [
     {
      "id": "h1",
@@ -914,6 +936,17 @@
      "sha256": "f8882d3d764984dcc660718d9faff5eda424c5d5f5da2fa428ed7b2f31c14e97",
      "registrado": "2026-12-05",
      "nota": "Solamente que pues no se nota, o sea están muy bien los montos de ceniza, pero no se nota que alguien pues los pisó y dejó la huella estaría bien a lo mejor dejar por ahí tirada la linterna V para que se note cómo inclusive brillan esos huecos con forma de pie, hechos encima de la ceniza, así como la propia carta de las evidencias, sólo que pues en más cantidad aquí solamente hay tres bultos a lo mejor pon otros dos, y que se note cómo sigue la solución persiguiendo a la persona "
+    },
+    {
+     "id": "h1",
+     "nombre": "Acecho",
+     "lote": "dictado-casona-07-ronda-3",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-3/h1-a.webp",
+     "sha256": "e53c589656b25b6e1d8c0421fe1253673383fa417e2a3d4b2c86b2cd4458d8ef",
+     "registrado": "2026-12-05",
+     "nota": "Está bien, solamente acuérdate que cuando es la luz alta violeta, se supone que como que brilla el interior de donde se hizo la pisada y hay que alinear la linterna para que se note bien el que está alineada al haz de luz que genera"
     }
    ]
   },
