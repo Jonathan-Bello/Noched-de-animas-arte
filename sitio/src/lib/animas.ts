@@ -5,7 +5,8 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import lore from "../data/animas.json";
 import archivo3d from "../../../catalogo/archivo-3d.json";
-import { cartas, leyendaDe, miniatura, iconoEvidencia, type CartaJuego } from "./datos";
+import { cartas, leyendaDe, iconoEvidencia, type CartaJuego } from "./datos";
+import { estadosEdicion, oficial, rutaRecursoEdicion, tercera } from "./ediciones";
 
 const biblia = readFileSync(join(process.cwd(), "..", "fabrica/PERSONAJES.md"), "utf8");
 const rasgosPorNombre = new Map(
@@ -16,7 +17,13 @@ const rasgosPorNombre = new Map(
 );
 
 export interface Fuente { titulo: string; autor: string; medio?: string; anio?: string; tipo: string; url: string }
-interface Lore { region: string; raiz: string; entrada: string; origen: string[]; aspecto: string; fuentes: Fuente[] }
+interface Lore {
+  region: string; raiz: string; entrada: string; origen: string[]; aspecto: string;
+  fuentes: Fuente[];
+  variantes: { titulo: string; texto: string; fuentes: number[] }[];
+  juego: { identidad: string; espanto: string };
+  relacionadas: string[];
+}
 
 export interface Anima {
   id: string; numero: number; nombre: string;
@@ -46,4 +53,14 @@ export const animas: Anima[] = cartas
     };
   });
 
-export const imagenCarta = (c: CartaJuego | undefined, grande = false) => (c ? miniatura(c.id_arte, grande) : null);
+const frentesVigentes = new Map(tercera.cartas.map(carta => [carta.id, carta]));
+export const frenteVigente = (c: CartaJuego) => {
+  const frente = frentesVigentes.get(c.id);
+  if (!frente) throw new Error(`No hay un frente de edición 03 para ${c.id}`);
+  return frente;
+};
+export const imagenCarta = (c: CartaJuego) => {
+  const { id, frente } = frenteVigente(c);
+  return rutaRecursoEdicion(oficial, "frentes", id, frente.archivo);
+};
+export const estadoFrente = (c: CartaJuego) => estadosEdicion[frenteVigente(c).estado];

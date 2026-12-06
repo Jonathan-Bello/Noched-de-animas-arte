@@ -16,6 +16,8 @@ Conservar intactas las cartas elegidas en la guía de estilo y los reversos ilus
 
 ## Retoques de la edición 03
 
+Consulta el [plan vigente de retoques por carta](https://jonathan-bello.github.io/Noched-de-animas-arte/retoques-arte.html). Cada intervención se revisa sobre el frente de la edición 03.
+
 - [ ] **Limpia con huevo (`limpia`).** Sustituir únicamente el rostro de la mujer que sostiene el huevo por el de Amalia. Tomar su retrato de referencia y adaptar el rostro al ángulo y a la luz de la escena. Conservar el cabello, el rebozo, la pose, las manos, el huevo, el fondo y la composición.
 
 ## Evolución del sitio
