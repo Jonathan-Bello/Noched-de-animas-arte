@@ -17,8 +17,12 @@ const fichas = conceptos.fichas.map(f => {
   if (!basica.recorte) throw new Error(`Falta la referencia básica de ${f.id}`);
   return { ...f, carta, basica: { ...basica, recorte: basica.recorte } };
 });
+const ceniza = conceptos.ceniza;
+const kitPropuesto = conceptos.kit_propuesto;
+const evidenciaCeniza = porId.get("ev1")!;
+const acecho = porId.get("h1")!;
 const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", nombre: "Referencias de diseño" },
-  ...fichas.map(f => ({ id: f.id, nombre: f.carta.nombre }))];
+  ...fichas.map(f => ({ id: f.id, nombre: f.carta.nombre })), { id: "ceniza", nombre: ceniza.nombre }];
 ---
 <Wiki titulo="Herramientas" descripcion="Diseño y función de las herramientas de Noche de Ánimas, con sus equivalentes del kit de campo." actual="cartas">
   <div class="wiki-ancho">
@@ -40,6 +44,18 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
               <p>{kit.uso}</p>
               <p>El kit reúne versiones sencillas que los investigadores llevan en un mismo maletín. Un instrumento dedicado busca su propia evidencia y tiene un umbral de detección más bajo.</p>
               <p>La idea parte de los <a href={conceptos.fuente_inspiracion} target="_blank" rel="noopener noreferrer">niveles de equipo de Phasmophobia</a>. En Noche de Ánimas, la diferencia se ve en el diseño del aparato y en las reglas de la carta.</p>
+              <h3 class="mt-5">Propuesta de actualización del maletín</h3>
+              <figure class="equipo-kit-propuesto">
+                <a href={url(kitPropuesto.archivo)}>
+                  <img src={url(kitPropuesto.archivo)} alt={kitPropuesto.alt} width={kitPropuesto.ancho} height={kitPropuesto.alto}
+                    loading="lazy" decoding="async" class="w-full rounded-lg" />
+                </a>
+                <figcaption class="wiki-meta">Arte conceptual pendiente de aprobación</figcaption>
+              </figure>
+              <dl class="wiki-directorio">
+                {kitPropuesto.bandejas.map(([nombre, equipo]) => <div><dt>{nombre}</dt><dd>{equipo}</dd></div>)}
+              </dl>
+              <p>Inés saca el instrumento que corresponde al indicio. Para buscar pisadas, el frasco de <a href="#ceniza">ceniza</a> y la <a href="#t1">UV</a> se muestran como un par.</p>
             </div>
           </div>
         </section>
@@ -70,6 +86,12 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
                 <div><dt>Origen del modelo básico</dt><dd>{f.origen_kit}</dd></div>
                 <div><dt>Continuidad entre cartas</dt><dd>{f.continuidad}</dd></div>
               </dl>
+              <h3 class="mt-5">Cómo se usa</h3>
+              <div class="equipo-uso">
+                <DetalleHerramienta {...f.uso_visual.ilustracion} titulo={f.uso_visual.titulo}
+                  pie={f.uso_visual.descripcion} />
+              </div>
+              {f.id === "t1" && <p><a href="#ceniza">Ver la preparación de la ceniza</a>.</p>}
               <h3 class="mt-5">Uso real e investigación paranormal</h3>
               <p>{f.investigacion.real}</p>
               <p>{f.investigacion.tradicion}</p>
@@ -97,6 +119,27 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
             </div>
           </div>
         </section>)}
+        <section class="wiki-bloque" id="ceniza">
+          <h2>{ceniza.nombre}</h2>
+          <div class="equipo-ficha">
+            <a href={url(frente(evidenciaCeniza))} class="equipo-carta" aria-label={`Ver carta completa de ${evidenciaCeniza.nombre}`}>
+              <Carta src={frente(evidenciaCeniza)} alt={evidenciaCeniza.nombre} ancho={280} />
+            </a>
+            <div>
+              <p>{ceniza.tipo}</p>
+              <dl class="wiki-directorio">
+                <div><dt>Continuidad entre cartas</dt><dd>{ceniza.aparato}</dd></div>
+                <div><dt>Uso real e interpretación</dt><dd>{ceniza.real}</dd></div>
+              </dl>
+              <p class="wiki-meta"><a class="equipo-enlace" href={ceniza.fuente} target="_blank" rel="noopener noreferrer">Manual de luz UV en el examen de rastros <span aria-hidden="true">↗</span></a></p>
+              <h3 class="mt-5">Cómo se usa</h3>
+              <div class="equipo-uso">
+                <DetalleHerramienta {...ceniza.uso_visual.ilustracion} titulo={ceniza.uso_visual.titulo} pie={ceniza.uso_visual.descripcion} />
+              </div>
+              <p>Consulta la <a href="#t1">lámpara UV</a> para ver el paso de inspección y <a href={url(frente(acecho))}>Acecho</a> para ver la ceniza en escena.</p>
+            </div>
+          </div>
+        </section>
       </div>
     </div>
   </div>
@@ -125,6 +168,10 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
     .equipo-carta {
       justify-self: center;
     }
+  }
+  .equipo-kit-propuesto, .equipo-uso {
+    max-width: 26rem;
+    margin: 0.75rem 0 1.25rem;
   }
   .equipo-comparativa {
     display: grid;
