@@ -1,0 +1,53 @@
+{
+  "lote": "dictado-casona-07-ronda-6",
+  "cartas": [
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "familia": "Acciones del ánima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-5/escalofrio-a.webp?v=36133c71b3",
+        "sha256": "36133c71b3e57a7a2b17b9f6ca2ddb897aecf9273c790208a74affeaa6aacf72",
+        "etiqueta": "Opción A de la quinta ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/escalofrio-a.webp?v=1284a97327",
+        "sha256": "1284a9732736f7c73b2119463f58b74189f2b22783ae4e4bcc68192d5dad0038",
+        "etiqueta": "Trazos azul humo y vestido marfil con bordado guinda"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-5/h1-a.webp?v=9ef0de3b08",
+        "sha256": "9ef0de3b08ab4accbd55ac3dfe13732235f370e4693b9a3f545a604f8ab443b2",
+        "etiqueta": "Opción A de la quinta ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/h1-a.webp?v=ffe997eaa9",
+        "sha256": "ffe997eaa960063d3e11f5b7a055c1594d95186335b6d2e86ab973954433b4ed",
+        "etiqueta": "Perspectiva frontal con haz desde la izquierda"
+      },
+      "b": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/h1-b.webp?v=eb2123e7f8",
+        "sha256": "eb2123e7f8f2cbfc158716b722d861ae3aafbbc3a29294236a745d5cbc8f34a2",
+        "etiqueta": "Encuadre diagonal con haz desde la derecha"
+      },
+      "c": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/h1-c.webp?v=21abaa595e",
+        "sha256": "21abaa595e166d9f575de9d491734324d1e4489bf5473c96ee22c52ace8a0d49",
+        "etiqueta": "Plano cercano con rastro en curva"
+      },
+      "d": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/h1-d.webp?v=a1edec8b51",
+        "sha256": "a1edec8b51412909db46fda8daef15418bd3c33c85cc96d0462d36959d310c09",
+        "etiqueta": "Vista elevada con piso ajedrezado"
+      }
+    }
+  ]
+}
