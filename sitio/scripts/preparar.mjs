@@ -3,6 +3,7 @@
 import { cpSync, rmSync, mkdirSync, existsSync, readFileSync, writeFileSync, statSync, readdirSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFileSync } from "node:child_process";
 
 import { generarAvanceRevision } from "./avance-revision.mjs";
 
@@ -56,6 +57,7 @@ const catalogoPublico = {
 };
 mkdirSync(join(PUBLIC, "fabrica"), { recursive: true });
 writeFileSync(join(PUBLIC, rutaCatalogo), JSON.stringify(catalogoPublico) + "\n");
+execFileSync("python3", [join(SITIO, "scripts/ediciones.py")], { stdio: "inherit" });
 generarAvanceRevision(REPO, join(PUBLIC, "web/revision/avance.json"));
 // Marco común (cabecera, menú y pie): hoja independiente y la fuente de títulos.
 cpSync(join(SITIO, "src/estaticos/marco.css"), join(PUBLIC, "marco.css"));

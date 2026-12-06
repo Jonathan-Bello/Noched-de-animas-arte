@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+import Encabezado from "../components/Encabezado.astro";
+import { url } from "../lib/url";
+import primera from "../../../web/ediciones/01.json";
+import segunda from "../../../web/ediciones/02.json";
+import tercera from "../../../web/ediciones/03.json";
+
+const original = `https://media.githubusercontent.com/media/Jonathan-Bello/Noched-de-animas-arte/${primera.catalogo.commit}/${primera.catalogo.archivo}`;
+const actualizadas = tercera.cartas.filter((c, i) => c.frente.sha256 !== segunda.cartas[i].frente.sha256).length;
+---
+<Base titulo="Ediciones de la baraja" descripcion="Archivo de las tres tandas de cartas de Noche de Ánimas." actual="cartas">
+  <Encabezado titulo="Ediciones de la baraja" entrada="Consulta la evolución del juego y descarga la baraja que corresponde a cada edición." />
+  <section class="contenedor seccion grid gap-4 md:grid-cols-3">
+    <article class="tarjeta">
+      <h2 class="text-xl">01 · Tanda original</h2>
+      <p class="mt-2 text-sm text-tenue">{primera.animas.length} ánimas con sus Espantos. Catálogo de prueba de {primera.catalogo.paginas} páginas.</p>
+      <a class="mt-3 inline-block" href={original}>Abrir catálogo original (PDF)</a>
+      <details class="mt-3 text-sm"><summary>Ver las 14 ánimas</summary><ul class="mt-2 list-disc pl-5">{primera.animas.map(nombre => <li>{nombre}</li>)}</ul></details>
+    </article>
+    <article class="tarjeta">
+      <h2 class="text-xl">02 · Tanda anterior</h2>
+      <p class="mt-2 text-sm text-tenue">La baraja de mesa previa al cierre, con {segunda.totales.animas} ánimas.</p>
+      <div class="mt-3 flex flex-col gap-2"><a href={url("ediciones/02.html")}>Ver cartas y reversos</a><a href={url("web/ediciones/noche-de-animas-edicion-02.zip")}>Descargar edición 02 (ZIP)</a></div>
+    </article>
+    <article class="tarjeta">
+      <h2 class="text-xl">03 · Tanda cerrada para jugar</h2>
+      <p class="mt-2 text-sm text-tenue">{tercera.totales.animas} ánimas y {actualizadas} frentes actualizados respecto a la tanda anterior. Incluye {tercera.totales.frentes} diseños, {tercera.totales.piezas} piezas por cantidad y {tercera.totales.reversos} diseños de reverso.</p>
+      <div class="mt-3 flex flex-col gap-2"><a href={url("ediciones/03.html")}>Ver cartas y reversos</a><a href={url("web/ediciones/noche-de-animas-edicion-03.zip")}>Descargar edición 03 (ZIP)</a></div>
+    </article>
+  </section>
+</Base>

@@ -26,6 +26,7 @@ export const TALLER = [
   { ruta: "revision.html", texto: "Revisión de arte" },
   { ruta: "aprobados.html", texto: "Aprobaciones" },
   { ruta: "galeria.html", texto: "Historial de arte" },
+  { ruta: "ediciones.html", texto: "Ediciones de la baraja" },
   { ruta: "colaborar.html", texto: "Cómo colaborar" },
   { ruta: "descargas.html", texto: "Descargas" },
 ] as const;
