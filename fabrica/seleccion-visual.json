@@ -626,13 +626,13 @@
   {
    "id": "escalofrio",
    "nombre": "Escalofrío",
-   "lote": "dictado-casona-07-ronda-5",
+   "lote": "dictado-casona-07-ronda-6",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-5/escalofrio-a.webp",
-   "sha256": "36133c71b3e57a7a2b17b9f6ca2ddb897aecf9273c790208a74affeaa6aacf72",
+   "archivo": "web/revision/dictado-casona-07-ronda-6/escalofrio-a.webp",
+   "sha256": "1284a9732736f7c73b2119463f58b74189f2b22783ae4e4bcc68192d5dad0038",
    "registrado": "2026-12-05",
-   "nota": "Ok creo que me gusta. Más  pero como las líneas son blancas, no se entiende bien: hazlas medio azuladas y revisa las reglas de color para que sea acorde a una fórmula matemática de color y sea más agradable a la vista y se parezca más. El vestido por lo general igual es blanco con detalles guinda. Revisa las cartas de cacería por ejemplo para que sea acorde a los colores de esa carta ",
+   "nota": "El fondo y el color de cabello se pierde un poco.",
    "historial": [
     {
      "id": "escalofrio",
@@ -707,6 +707,17 @@
      "sha256": "6c265c9e5dcfc3ef97eba03d154d207e70e964fb265527707d8c29d848b3140b",
      "registrado": "2026-12-05",
      "nota": "Me quedo con esta opción, pero no me hiciste la variante simplificada con los tonos de piel palidos"
+    },
+    {
+     "id": "escalofrio",
+     "nombre": "Escalofrío",
+     "lote": "dictado-casona-07-ronda-5",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-5/escalofrio-a.webp",
+     "sha256": "36133c71b3e57a7a2b17b9f6ca2ddb897aecf9273c790208a74affeaa6aacf72",
+     "registrado": "2026-12-05",
+     "nota": "Ok creo que me gusta. Más  pero como las líneas son blancas, no se entiende bien: hazlas medio azuladas y revisa las reglas de color para que sea acorde a una fórmula matemática de color y sea más agradable a la vista y se parezca más. El vestido por lo general igual es blanco con detalles guinda. Revisa las cartas de cacería por ejemplo para que sea acorde a los colores de esa carta "
     }
    ]
   },
@@ -909,13 +920,13 @@
   {
    "id": "h1",
    "nombre": "Acecho",
-   "lote": "dictado-casona-07-ronda-5",
+   "lote": "dictado-casona-07-ronda-6",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-5/h1-a.webp",
-   "sha256": "9ef0de3b08ab4accbd55ac3dfe13732235f370e4693b9a3f545a604f8ab443b2",
+   "archivo": "web/revision/dictado-casona-07-ronda-6/h1-a.webp",
+   "sha256": "ffe997eaa960063d3e11f5b7a055c1594d95186335b6d2e86ab973954433b4ed",
    "registrado": "2026-12-05",
-   "nota": "Solo de que ahora se ve mucho detalle hazlo más mate. Y haz que el haz venga detalle fuera de la pantalla. Así se dará a entender que es una linterna tirada dame 4 opciones y haz más grande a la pero da corriendo así que  solo haz como que está más cerca esto será una carta y ser debe entender ",
+   "nota": "Tiene más sentido esta opción  pero haz que sean más grande  y los. Montones de ceniza deben verse como en la siguiente imagen: https://i.ytimg.com/vi/amZN3azwu9Y/sddefault.jpg\n\nSon morones en línea gruesa de ceniza y no deben llegar hasta donde está la investigadora, para que se vea que no ha alcanzado aún a la cazadora y lo anda persiguiendo. Y que brillen las dos primeras pisadas. E intercala las pisadas con pie izquierdo y derecho",
    "historial": [
     {
      "id": "h1",
@@ -980,6 +991,17 @@
      "sha256": "0f363b538264c770abf425e6da766a94467345db030f7e19b0813b4e524332b9",
      "registrado": "2026-12-05",
      "nota": "Está bien pero el brillo no se parece a la de la herramienta. Y primero haz el az de luz y luego coloca la linterna alienada aquí no lo está."
+    },
+    {
+     "id": "h1",
+     "nombre": "Acecho",
+     "lote": "dictado-casona-07-ronda-5",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-5/h1-a.webp",
+     "sha256": "9ef0de3b08ab4accbd55ac3dfe13732235f370e4693b9a3f545a604f8ab443b2",
+     "registrado": "2026-12-05",
+     "nota": "Solo de que ahora se ve mucho detalle hazlo más mate. Y haz que el haz venga detalle fuera de la pantalla. Así se dará a entender que es una linterna tirada dame 4 opciones y haz más grande a la pero da corriendo así que  solo haz como que está más cerca esto será una carta y ser debe entender "
     }
    ]
   },
