@@ -10,6 +10,9 @@ export const catalogoOriginal = "https://media.githubusercontent.com/media/Jonat
 
 export const estadosEdicion = {
   frente_aprobado: "Frente aprobado",
+  frente_elegido: "Frente elegido por el autor",
+  ilustracion_elegida_montada: "Ilustración elegida, montada en carta",
+  frente_por_confirmar: "Versión corregida por confirmar",
   ilustracion_aprobada_montada: "Ilustración aprobada, montada en carta",
   frente_de_mesa_conservado: "Frente conservado de la edición 02",
   provisional_conservado: "Provisional de esta edición",
