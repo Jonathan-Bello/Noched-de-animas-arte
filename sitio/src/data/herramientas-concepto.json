@@ -39,6 +39,13 @@
           "rasgo": "La escala y el tubo se leen juntos. Es la referencia de construcción para la tablilla del kit.",
           "imagen": null,
           "modelo": null
+        },
+        {
+          "titulo": "Termometría infrarroja y registro de audio durante vigilias",
+          "fuente": "https://www.assap.ac.uk/articles/detail/infrasound-evp-and-ir-thermometers",
+          "rasgo": "Guía de la ASSAP que explica cómo interpretar una temperatura de superficie y qué pueden registrar los micrófonos.",
+          "imagen": null,
+          "modelo": null
         }
       ],
       "investigacion": {
@@ -147,21 +154,21 @@
         }
       ],
       "investigacion": {
-        "real": "Una grabadora registra el sonido ambiente y las preguntas que se hacen durante una sesión. El registro permite anotar la hora y volver a escuchar el mismo fragmento para comparar lo que interpretan distintas personas.",
+        "real": "Una grabadora registra el sonido ambiente y las preguntas que se hacen durante una sesión. El registro permite anotar la hora y volver a escuchar el mismo fragmento para comparar lo que interpretan distintas personas. Un ensayo breve permite identificar el ruido de fondo y el roce de manos sobre la carcasa. Se puede luego contrastar un fragmento con el sonido ambiente registrado.",
         "tradicion": "Algunas personas buscan un fenómeno de voz electrónica, o EVP, y atribuyen palabras que aparecen al reproducir la cinta a una voz del otro lado. Un estudio explora cómo las expectativas influyen en oír palabras en sonidos ambiguos. El juego toma esa idea para Susurros.",
         "titulo": "Estudio sobre pareidolia auditiva y EVP",
         "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473424/"
       },
       "uso_visual": {
-        "titulo": "Inés inicia una grabación de ambiente",
-        "descripcion": "Apoya la grabadora en una superficie estable, deja libre el micrófono y pulsa la tecla de grabación. La toma conserva el sonido del lugar y las preguntas de la sesión.",
+        "titulo": "Inés inicia una grabación en el escritorio",
+        "descripcion": "Desde arriba se leen la ventana del casete, la rejilla frontal y la tecla de grabación bajo su dedo. La carcasa está apoyada sobre el escritorio y el micrófono queda libre.",
         "ilustracion": {
-          "archivo": "web/wiki/herramientas/uso/uso-a.png",
+          "archivo": "web/wiki/herramientas/uso/usos-r02.png",
           "ancho": 1254,
           "alto": 1254,
           "recorte": [
-            8,
             634,
+            632,
             612,
             612
           ]
@@ -247,7 +254,7 @@
         321,
         467
       ],
-      "continuidad": "Conservar cinco luces de verde a rojo, escala debajo y rejilla crema. Si el objeto está en el kit, usar la aguja y una sola escala. El aparato y las luminarias de la casona deben leerse por separado.",
+      "continuidad": "Conservar la carcasa, la rejilla y los cinco diodos. Para representar el nivel 4, encender verde, lima, amarillo y naranja. Dejar el quinto rojo apagado y hacer legible el parpadeo de los apliques en un plano separado.",
       "propuesta": null,
       "referencias": [
         {
@@ -259,21 +266,21 @@
         }
       ],
       "investigacion": {
-        "real": "Un detector EMF registra campos electromagnéticos dentro de su rango. En una visita se puede comparar una lectura con el nivel habitual del sitio y anotar si cambia cerca de cableado, motores o aparatos encendidos.",
+        "real": "Un detector EMF registra campos electromagnéticos dentro de su rango. En una visita se puede comparar una lectura con el nivel habitual del sitio y anotar si cambia cerca de cableado, motores o aparatos encendidos. Para que la observación se pueda comparar, registrar qué aparato o luminaria estaba encendido y la posición del medidor al subir la lectura.",
         "tradicion": "Algunos grupos atribuyen cambios repentinos a una presencia que interactúa con la electricidad. La carta convierte esa creencia en una conexión con las Luces parpadeantes. Una lectura aislada puede tener un origen eléctrico cotidiano.",
         "titulo": "Estudio sobre el uso de medidores EMF en investigaciones",
         "fuente": "https://libraetd.lib.virginia.edu/downloads/2b88qc97p?filename=1_Wise_Daniel_2020_PHD.pdf#page=80"
       },
       "uso_visual": {
-        "titulo": "Inés consulta las luces del detector EMF",
-        "descripcion": "Toma el detector por la parte baja para que la escala quede visible. Puede comparar la lectura cerca de la luminaria con la que obtuvo en otro punto del cuarto.",
+        "titulo": "Inés registra nivel 4 durante el parpadeo de los apliques",
+        "descripcion": "Los cuatro primeros indicadores están encendidos y el quinto permanece oscuro. La lectura y el parpadeo se registran juntos como parte de una misma observación.",
         "ilustracion": {
-          "archivo": "web/wiki/herramientas/uso/uso-b.png",
+          "archivo": "web/wiki/herramientas/uso/usos-r02.png",
           "ancho": 1254,
           "alto": 1254,
           "recorte": [
-            8,
-            8,
+            10,
+            632,
             612,
             612
           ]
@@ -316,24 +323,31 @@
             "url_licencia": null
           },
           "modelo": null
+        },
+        {
+          "titulo": "Ilusiones de rostros extraños al mirar un espejo",
+          "fuente": "https://pubmed.ncbi.nlm.nih.gov/20866001/",
+          "rasgo": "Estudio de Giovanni B. Caputo sobre la percepción del reflejo con iluminación baja. La viñeta toma la penumbra y el cambio percibido como punto de partida.",
+          "imagen": null,
+          "modelo": null
         }
       ],
       "investigacion": {
-        "real": "Un espejo permite inspeccionar una superficie o un rincón fuera de la vista directa. Al registrar una forma en el reflejo conviene considerar el ángulo, las luces y los objetos que tiene detrás.",
+        "real": "En penumbra, mirar el propio reflejo puede hacer que parezca cambiar el rostro. Esta ilusión visual se ha estudiado en condiciones de baja iluminación. La luz disponible y el ángulo importan al interpretar lo que se ve.",
         "tradicion": "En prácticas de adivinación se ha mirado fijamente una superficie reflectante esperando ver figuras o recibir mensajes. El espejo de obsidiana asociado a John Dee es un ejemplo histórico. La carta traslada esa tradición al espejo de mano que devuelve una cara ajena.",
         "titulo": "Espejo de obsidiana asociado a John Dee · British Museum",
         "fuente": "https://artsandculture.google.com/asset/dr-dee-s-mirror/AQFN97GL18mFyw?hl=en"
       },
       "uso_visual": {
-        "titulo": "Inés mira debajo de una mesa con el espejo",
-        "descripcion": "Sujeta el mango, ajusta el ángulo del óvalo y mira el reflejo del espacio bajo la mesa. El marco queda fuera de las zonas que necesita ver.",
+        "titulo": "Inés observa su espejo de mano en penumbra",
+        "descripcion": "Lo sostiene por el mango y deja que la luz tenue revele apenas el vidrio. En la escena del juego, una cara ajena toma forma dentro del reflejo.",
         "ilustracion": {
-          "archivo": "web/wiki/herramientas/uso/uso-b.png",
+          "archivo": "web/wiki/herramientas/uso/usos-r02.png",
           "ancho": 1254,
           "alto": 1254,
           "recorte": [
             634,
-            8,
+            9,
             612,
             612
           ]
@@ -397,33 +411,33 @@
     }
   ],
   "kit_propuesto": {
-    "archivo": "web/wiki/herramientas/uso/kit.png",
-    "ancho": 1086,
-    "alto": 1448,
-    "alt": "Maletín guinda abierto con las siete herramientas básicas y un frasco de ceniza",
+    "archivo": "web/wiki/herramientas/uso/kit-patio-r02.png",
+    "ancho": 1017,
+    "alto": 1547,
+    "alt": "Maletín abierto sobre una mesa del patio central, con fuente de cantera y corredor al fondo",
     "bandejas": [
       [
-        "Bandeja superior",
-        "Termómetro de líquido, detector EMF de aguja, barra UV y grabadora compacta de casete."
+        "Bandeja inferior",
+        "Termómetro sobre tablilla, medidor de aguja, barra UV, grabadora de casete y cámara compacta con soporte bajo."
       ],
       [
-        "Bandeja inferior",
-        "Cámara con base baja, espejo oval de bolsillo, muestreador manual y frasco de ceniza."
+        "Tapa",
+        "Muestreador manual, frasco de ceniza y espejo ovalado de bolsillo. El cable y el rosario van sujetos."
       ]
     ]
   },
   "ceniza": {
     "nombre": "Ceniza",
     "uso_visual": {
-      "titulo": "Inés prepara la franja de ceniza para registrar una pisada",
-      "descripcion": "En el juego, Inés prepara una franja gris mate. El paso hunde y desplaza la ceniza. La lámpara UV permite examinar el interior de la hendidura.",
+      "titulo": "Inés vierte la ceniza directamente en el suelo",
+      "descripcion": "Inclina el frasco cerca de las baldosas del patio y deja una franja fina que una pisada pueda hundir o desplazar. La inspección con UV se hace después.",
       "ilustracion": {
-        "archivo": "web/wiki/herramientas/uso/uso-b.png",
+        "archivo": "web/wiki/herramientas/uso/usos-r02.png",
         "ancho": 1254,
         "alto": 1254,
         "recorte": [
-          634,
-          634,
+          10,
+          9,
           612,
           612
         ]
@@ -431,8 +445,9 @@
     },
     "autor": "Inés",
     "tipo": "Material auxiliar de la lámpara UV.",
-    "aparato": "Frasco con tapa y ceniza gris mate. La silueta de la pisada se forma por la hendidura en el material, con un reborde irregular. Bajo UV, la escena reserva el violeta para el interior iluminado.",
+    "aparato": "Frasco pequeño con tapa y ceniza gris mate. Se vierte directamente en el suelo. La pisada se distingue por la hendidura y su reborde irregular. En la escena con UV el violeta se concentra en el interior alcanzado por el haz.",
     "real": "Una pisada puede formar relieve al hundir y desplazar un material suelto. La luz UV se usa en algunos exámenes para revelar materiales que fluorescen. El brillo dentro de la pisada es la interpretación de Noche de Ánimas.",
-    "fuente": "https://www.dea.gov/sites/default/files/2025-02/508_LOM%207700%20-%20Examination%20of%20Latent%20Print%20Evidence.pdf#page=113"
+    "fuente": "https://www.dea.gov/sites/default/files/2025-02/508_LOM%207700%20-%20Examination%20of%20Latent%20Print%20Evidence.pdf#page=113",
+    "rastroFuente": "https://www.oregon.gov/osp/Docs/Forensic%20Field%20Guide.pdf#page=35"
   }
 }

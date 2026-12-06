@@ -9,7 +9,8 @@ import { url } from "../lib/url";
     <header class="wiki-entrada-ficha">
       <p class="wiki-rotulo">Bestiario de la casona</p>
       <h1>Las 21 ánimas</h1>
-      <p class="wiki-entrada">Cada ánima sale de una leyenda que alguien contó primero. Aquí está la carta, la leyenda y de dónde viene.</p>
+      <p class="wiki-entrada">Consulta las cartas de la edición 03, las variantes de las leyendas y cómo las adaptamos a los Espantos.</p>
+      <p><a href={url("retoques-arte.html")}>Consultar el plan de retoques de la edición 03</a></p>
     </header>
     <section class="wiki-bloque" aria-labelledby="t-evidencias">
       <div class="wiki-seccion-cabeza">
@@ -25,7 +26,7 @@ import { url } from "../lib/url";
         {animas.map((a) => (
           <li>
             <a href={url(`animas/${a.id}.html`)}>
-              <img src={url(imagenCarta(a.identidad)!)} alt={`Carta de ${a.nombre}`} loading="lazy" decoding="async" style={`view-transition-name: anima-${a.id}`} />
+              <img src={url(imagenCarta(a.identidad))} alt={`Carta de ${a.nombre}`} loading="lazy" decoding="async" style={`view-transition-name: anima-${a.id}`} />
               <span class="wiki-galeria-nombre">{a.nombre}</span>
               <span class="wiki-meta">{a.lore.region}</span>
               <span class="wiki-evidencias-mini" aria-label={`Evidencias: ${a.evidencias.map((e) => e.nombre).join(", ")}`}>

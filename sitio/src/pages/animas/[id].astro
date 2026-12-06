@@ -1,13 +1,18 @@
 ---
 import Wiki from "../../layouts/Wiki.astro";
 import WikiIndice from "../../components/WikiIndice.astro";
-import { animas, imagenCarta } from "../../lib/animas";
+import { animas, estadoFrente, frenteVigente, imagenCarta } from "../../lib/animas";
 import { url } from "../../lib/url";
 
 export function getStaticPaths() {
   return animas.map((a, i) => ({ params: { id: a.id }, props: { a, anterior: animas.at(i - 1)!, siguiente: animas[(i + 1) % animas.length] } }));
 }
 const { a, anterior, siguiente } = Astro.props;
+const relacionadas = a.lore.relacionadas.map(id => {
+  const ficha = animas.find(anima => anima.id === id);
+  if (!ficha) throw new Error(`Ánima relacionada desconocida: ${id}`);
+  return ficha;
+});
 const secciones = [
   { id: "carta", nombre: "En el juego" },
   { id: "origen", nombre: "Origen y leyenda" },
@@ -28,8 +33,8 @@ const secciones = [
         </dl>
       </div>
       <figure class="wiki-carta-grande">
-        <a href={url(imagenCarta(a.identidad, true)!)}><img src={url(imagenCarta(a.identidad, true)!)} alt={`Carta de identidad de ${a.nombre}`} width="580" height="880" decoding="async" fetchpriority="high" style={`view-transition-name: anima-${a.id}`} /></a>
-        <figcaption>Carta de identidad · {a.identidad.id_arte?.toUpperCase()}</figcaption>
+        <a href={url(imagenCarta(a.identidad))}><img src={url(imagenCarta(a.identidad))} alt={`Carta de identidad de ${a.nombre}`} width="580" height="880" decoding="async" fetchpriority="high" style={`view-transition-name: anima-${a.id}`} /></a>
+        <figcaption>Identidad · Edición 03 · {estadoFrente(a.identidad)}</figcaption>
       </figure>
     </header>
     <div class="wiki-articulo">
@@ -38,7 +43,9 @@ const secciones = [
         <section class="wiki-bloque" id="carta">
           <h2>En el juego</h2>
           {a.leyenda && <blockquote>«{a.leyenda}»</blockquote>}
-          <p class="wiki-meta">Leyenda impresa en la carta.</p>
+          <p class="wiki-meta">Leyenda del catálogo.</p>
+          <h3>Qué representa la identidad</h3>
+          <p>{a.lore.juego.identidad}</p>
           <h3>Evidencias que deja</h3>
           <ul class="wiki-evidencias">
             {a.evidencias.map((e) => <li><img src={url(e.icono)} alt="" width="28" height="28" />{e.nombre}</li>)}
@@ -47,10 +54,12 @@ const secciones = [
             <div class="wiki-carta-con-texto wiki-espanto">
               <div>
                 <h3>Espanto: {a.espanto.nombre}</h3>
-                <p class="wiki-poder">{a.espanto.uso}</p>
+                <p class="wiki-poder">{frenteVigente(a.espanto).uso}</p>
+                <p>{a.lore.juego.espanto}</p>
+                <p class="wiki-meta">Edición 03 · {estadoFrente(a.espanto)}</p>
                 {a.espanto.umbral && <p class="wiki-meta">Umbral de cacería: {a.espanto.umbral} o menos.</p>}
               </div>
-              <figure class="wiki-carta"><a href={url(imagenCarta(a.espanto, true)!)}><img src={url(imagenCarta(a.espanto)!)} alt={`Carta del Espanto ${a.espanto.nombre}`} width="290" height="440" loading="lazy" decoding="async" /></a></figure>
+              <figure class="wiki-carta"><a href={url(imagenCarta(a.espanto))}><img src={url(imagenCarta(a.espanto))} alt={`Carta del Espanto ${a.espanto.nombre}`} width="290" height="440" loading="lazy" decoding="async" /></a></figure>
             </div>
           )}
           {a.rasgos && (
@@ -67,21 +76,31 @@ const secciones = [
         <section class="wiki-bloque" id="origen">
           <h2>Origen y leyenda</h2>
           {a.lore.origen.map((p) => <p>{p}</p>)}
+          <h3>Versiones y lugares</h3>
+          {a.lore.variantes.map(v => <div class="anima-variante">
+            <h4>{v.titulo}</h4>
+            <p>{v.texto}</p>
+            <p class="wiki-meta">
+              {v.fuentes.map((n, i) => <>{i > 0 && " · "}<a href={`#fuente-${n}`} aria-label={`Fuente ${n}: ${a.lore.fuentes[n - 1].titulo}`}>[{n}] {a.lore.fuentes[n - 1].titulo}</a></>)}
+            </p>
+          </div>)}
+          <h3>Ánimas relacionadas</h3>
+          <ul>{relacionadas.map(anima => <li><a href={url(`animas/${anima.id}.html#origen`)}>{anima.nombre}</a></li>)}</ul>
         </section>
         <section class="wiki-bloque" id="fuentes">
           <h2>Fuentes</h2>
           {a.lore.fuentes.length ? (
             <ol class="wiki-fuentes">
-              {a.lore.fuentes.map((f) => (
-                <li>
-                  <a href={f.url}>{f.titulo}</a>
+              {a.lore.fuentes.map((f, i) => (
+                <li id={`fuente-${i + 1}`}>
+                  <a href={f.url} target="_blank" rel="noopener noreferrer">[{i + 1}] {f.titulo}</a>
                   <span>{f.autor}{f.medio && <>, <i>{f.medio}</i></>}{f.anio && <> ({f.anio})</>}.</span>
                   <span class="wiki-etiqueta">{f.tipo}</span>
                 </li>
               ))}
             </ol>
           ) : <p class="wiki-meta">Fuente pendiente de verificar.</p>}
-          <p class="wiki-meta">Consultadas el 5 de diciembre de 2026. La carta es una versión libre del proyecto: la ficción de la casona no pretende reproducir una tradición concreta.</p>
+          <p class="wiki-meta">Las notas del origen remiten a estas referencias. La sección de juego explica la adaptación de la casona.</p>
         </section>
         {a.forma3d && (
           <section class="wiki-bloque wiki-derivado" id="videojuego">
@@ -99,3 +118,10 @@ const secciones = [
     </div>
   </div>
 </Wiki>
+
+<style>
+  .anima-variante { margin-block: 1.25rem; }
+  .anima-variante h4 { margin: 0; font-weight: 700; }
+  .anima-variante a { text-decoration: underline; }
+  .wiki-fuentes li { scroll-margin-top: 7rem; }
+</style>

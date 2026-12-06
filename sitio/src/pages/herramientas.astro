@@ -50,11 +50,12 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
                   <img src={url(kitPropuesto.archivo)} alt={kitPropuesto.alt} width={kitPropuesto.ancho} height={kitPropuesto.alto}
                     loading="lazy" decoding="async" class="w-full rounded-lg" />
                 </a>
-                <figcaption class="wiki-meta">Arte conceptual pendiente de aprobación</figcaption>
+                <figcaption class="wiki-meta">Propuesta en el patio central de la casona · Pendiente de aprobación</figcaption>
               </figure>
               <dl class="wiki-directorio">
                 {kitPropuesto.bandejas.map(([nombre, equipo]) => <div><dt>{nombre}</dt><dd>{equipo}</dd></div>)}
               </dl>
+              <p>La fuente de cantera, el piso de mosaico y el corredor ubican el maletín en el patio central. El borde y las patas de la mesa muestran dónde descansa.</p>
               <p>Inés saca el instrumento que corresponde al indicio. Para buscar pisadas, el frasco de <a href="#ceniza">ceniza</a> y la <a href="#t1">UV</a> se muestran como un par.</p>
             </div>
           </div>
@@ -131,7 +132,7 @@ const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", n
                 <div><dt>Continuidad entre cartas</dt><dd>{ceniza.aparato}</dd></div>
                 <div><dt>Uso real e interpretación</dt><dd>{ceniza.real}</dd></div>
               </dl>
-              <p class="wiki-meta"><a class="equipo-enlace" href={ceniza.fuente} target="_blank" rel="noopener noreferrer">Manual de luz UV en el examen de rastros <span aria-hidden="true">↗</span></a></p>
+              <p class="wiki-meta"><a class="equipo-enlace" href={ceniza.fuente} target="_blank" rel="noopener noreferrer">Manual de luz UV en el examen de rastros <span aria-hidden="true">↗</span></a> · <a class="equipo-enlace" href={ceniza.rastroFuente} target="_blank" rel="noopener noreferrer">Registro de huellas con relieve <span aria-hidden="true">↗</span></a></p>
               <h3 class="mt-5">Cómo se usa</h3>
               <div class="equipo-uso">
                 <DetalleHerramienta {...ceniza.uso_visual.ilustracion} titulo={ceniza.uso_visual.titulo} pie={ceniza.uso_visual.descripcion} />

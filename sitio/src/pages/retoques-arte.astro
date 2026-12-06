@@ -1,0 +1,70 @@
+---
+import Wiki from "../layouts/Wiki.astro";
+import WikiIndice from "../components/WikiIndice.astro";
+import { estadosEdicion, oficial, recursoEdicion, tercera } from "../lib/ediciones";
+import plan from "../data/retoques-arte.json";
+import { url } from "../lib/url";
+
+const vigentes = new Map(tercera.cartas.map(carta => [carta.id, carta]));
+const ficha = (nota: typeof plan.arte[number]) => {
+  const carta = vigentes.get(nota.id);
+  if (!carta) throw new Error(`Falta la carta de edición 03 ${nota.id}`);
+  return {
+    ...nota, nombre: carta.nombre, estado: estadosEdicion[carta.estado],
+    imagen: recursoEdicion(oficial, "frentes", carta.id, carta.frente.archivo),
+  };
+};
+const secciones = [
+  { id: "localizados", nombre: "Recuperaciones y retoques" },
+  { id: "redisenos", nombre: "Rediseños" },
+  { id: "validacion", nombre: "Frentes provisionales" },
+];
+const grupos = [
+  { ...secciones[0], cartas: plan.arte.filter(carta => !carta.tipo.startsWith("Rediseño")).map(ficha) },
+  { ...secciones[1], cartas: plan.arte.filter(carta => carta.tipo.startsWith("Rediseño")).map(ficha) },
+  { ...secciones[2], cartas: plan.validacion.map(ficha) },
+];
+---
+<Wiki titulo="Plan de retoques" descripcion="Retoques de Noche de Ánimas para revisar carta por carta." actual="cartas">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha">
+      <p class="wiki-rotulo"><a href={url("cartas.html")}>Cartas</a> / Edición 03</p>
+      <h1>Plan de retoques</h1>
+      <p class="wiki-entrada">{plan.arte.length} cartas para revisión artística y {plan.validacion.length} frentes provisionales para cotejo.</p>
+      <p>Las acciones y criterios de cada fila están listos para revisión. Cada imagen enlaza al frente vigente de la edición 03.</p>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        {grupos.map(grupo => <section class="wiki-bloque" id={grupo.id}>
+          <h2>{grupo.nombre} <span class="wiki-meta">({grupo.cartas.length})</span></h2>
+          {grupo.cartas.map(carta => <article class="retoque" id={carta.id}>
+            <a href={carta.imagen} aria-label={`Ampliar ${carta.nombre}`}>
+              <img src={carta.imagen} alt={`Frente vigente de ${carta.nombre}`} width="100" height="152" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3>{carta.nombre}</h3>
+              <p class="wiki-meta">{carta.tipo} · {carta.estado}</p>
+              <p>{carta.accion}</p>
+              <p><strong>Comprobar.</strong> {carta.comprobacion}</p>
+            </div>
+          </article>)}
+        </section>)}
+      </div>
+    </div>
+  </div>
+</Wiki>
+
+<style>
+  .retoque {
+    display: grid;
+    grid-template-columns: minmax(4.25rem, 6.25rem) minmax(0, 1fr);
+    align-items: start;
+    gap: 1rem;
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--color-linea);
+    scroll-margin-top: 7rem;
+  }
+  .retoque h3 { margin-top: 0; }
+  .retoque img { width: 100%; height: auto; border-radius: 0.375rem; }
+</style>

@@ -1,456 +1,1079 @@
 {
- "nota": "Lore de las 21 ánimas para la wiki. Cada dato de origen se apoya en las fuentes listadas, consultadas el 5-dic-2026. El texto de la carta (evidencias, Espanto, leyenda impresa) sale del catálogo, no de aquí.",
- "animas": {
-  "llorona": {
-   "region": "Centro de México; variantes en todo el país",
-   "raiz": "Tradición oral mestiza",
-   "entrada": "Un lamento junto al agua. Cada lugar recuerda el suyo.",
-   "origen": [
-    "En relatos recogidos en México, una mujer que se lamenta aparece cerca del agua: barrancas, lagos, ríos y pozos. La historia cambia conforme circula entre comunidades.",
-    "Los estudios comparativos registran lugares de aparición tan distintos como el lago de Xochimilco, en Ciudad de México, y el río Zahuapan, en Tlaxcala."
-   ],
-   "fuentes": [
-    {
-     "titulo": "La Llorona: entre el mito, la memoria y el agua",
-     "autor": "UNAM Global (entrevista a Angélica Galicia Gordillo)",
-     "tipo": "divulgación académica",
-     "url": "https://unamglobal.unam.mx/global_revista/la-llorona-unam-mito-memoria-xochimilco/"
+  "nota": "Lore de las 21 ánimas para la wiki. Cada dato de origen se apoya en las fuentes listadas, consultadas el 5-dic-2026. El texto de la carta (evidencias, Espanto, leyenda impresa) sale del catálogo, no de aquí.",
+  "animas": {
+    "llorona": {
+      "region": "Centro de México; variantes en todo el país",
+      "raiz": "Tradición oral mestiza",
+      "entrada": "Un lamento junto al agua. Cada lugar recuerda el suyo.",
+      "origen": [
+        "En relatos recogidos en México, una mujer que se lamenta aparece cerca del agua: barrancas, lagos, ríos y pozos. La historia cambia conforme circula entre comunidades.",
+        "Los estudios comparativos registran lugares de aparición tan distintos como el lago de Xochimilco, en Ciudad de México, y el río Zahuapan, en Tlaxcala."
+      ],
+      "fuentes": [
+        {
+          "titulo": "La Llorona: entre el mito, la memoria y el agua",
+          "autor": "UNAM Global (entrevista a Angélica Galicia Gordillo)",
+          "tipo": "divulgación académica",
+          "url": "https://unamglobal.unam.mx/global_revista/la-llorona-unam-mito-memoria-xochimilco/"
+        },
+        {
+          "titulo": "La Llorona: estudio comparativo",
+          "autor": "Fernando Horcasitas y Douglas Butterworth",
+          "medio": "Tlalocan",
+          "tipo": "académica",
+          "url": "https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/download/327/325#page=1"
+        },
+        {
+          "titulo": "Textos narrativos tradicionales del Valle de San Francisco",
+          "autor": "El Colegio de San Luis",
+          "medio": "Repositorio institucional",
+          "anio": "",
+          "tipo": "Recopilación regional",
+          "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/323/3/Textos%20narrativos%20tradicionales%20del%20Valle%20de%20San%20Francisco%20motivos%2C%20temas%2C%20t%C3%B3picos%20y%20fronteras%20gen%C3%A9ricas.pdf#page=55"
+        }
+      ],
+      "aspecto": "Su carta la pone de espaldas, con el velo hasta el agua.",
+      "variantes": [
+        {
+          "titulo": "Xochimilco y Tlaxcala",
+          "texto": "Los canales de Xochimilco sitúan el lamento en un paisaje lacustre. En la comparación de Horcasitas y Butterworth también aparece el Zahuapan, en Tlaxcala, y una versión sitúa el ahogamiento en la bahía de Veracruz. Cambia el lugar incluso cuando se conserva el motivo de la mujer que llora.",
+          "fuentes": [
+            1,
+            2
+          ]
+        },
+        {
+          "titulo": "Valle de San Francisco",
+          "texto": "La recopilación de El Colegio de San Luis documenta un relato que acerca la Llorona a otra figura, La Planchada. Es un ejemplo de cómo la tradición oral mezcla motivos de personajes que la baraja presenta por separado.",
+          "fuentes": [
+            3
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad retiene la figura reconocible por el lamento. En la casona, esa presencia puede percibirse desde lejos y tiene sentido que su primera señal se lea como una intrusión sonora.",
+        "espanto": "Llanto eterno convierte un lamento que alcanza a todos en una pérdida colectiva antes de la cacería. El orden del efecto deja que la voz debilite al grupo antes del peligro directo."
+      },
+      "relacionadas": [
+        "planchada",
+        "aparecido"
+      ]
     },
-    {
-     "titulo": "La Llorona: estudio comparativo",
-     "autor": "Fernando Horcasitas y Douglas Butterworth",
-     "medio": "Tlalocan",
-     "tipo": "académica",
-     "url": "https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/download/327/325#page=1"
-    }
-   ],
-   "aspecto": "Su carta la pone de espaldas, con el velo hasta el agua."
-  },
-  "nahual": {
-   "region": "Mesoamérica; vivo en pueblos indígenas y mestizos",
-   "raiz": "Mesoamericana (náhuatl: nahualli)",
-   "entrada": "Un vecino de día. De noche, otra cosa camina en su lugar.",
-   "origen": [
-    "En el posclásico, nahualli nombraba la capacidad de ciertas personas para transformarse en un animal o en un fenómeno natural.",
-    "La palabra también se asociaba con el engaño y el disimulo: las fuentes dudan entre un disfraz y una transformación verdadera. La tradición oral actual sigue contando nahuales que roban o que pagan favores."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Nahualismo y poder: un viejo binomio mesoamericano",
-     "autor": "Federico Navarrete Linares",
-     "medio": "El héroe entre el mito y la historia, UNAM",
-     "anio": "2000",
-     "tipo": "académica",
-     "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/374/374_04_08_nahualismopoder.pdf"
+    "nahual": {
+      "region": "Mesoamérica; vivo en pueblos indígenas y mestizos",
+      "raiz": "Mesoamericana (náhuatl: nahualli)",
+      "entrada": "Un vecino de día. De noche, otra cosa camina en su lugar.",
+      "origen": [
+        "Nahualismo reúne varias concepciones mesoamericanas, entre ellas el vínculo con un compañero no humano y el poder de cambiar de forma. Las fuentes coloniales y el registro contemporáneo permiten distinguir esos relatos.",
+        "La palabra también se asociaba con el engaño y el disimulo: las fuentes dudan entre un disfraz y una transformación verdadera. La tradición oral actual sigue contando nahuales que roban o que pagan favores."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Nahualismo y poder: un viejo binomio mesoamericano",
+          "autor": "Federico Navarrete Linares",
+          "medio": "El héroe entre el mito y la historia, UNAM",
+          "anio": "2000",
+          "tipo": "académica",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/374/374_04_08_nahualismopoder.pdf"
+        },
+        {
+          "titulo": "Tesoros, diablos y aparecidos: relatos orales tradicionales",
+          "autor": "Berenice Araceli Granados Vázquez",
+          "medio": "Tesis, FFyL UNAM",
+          "tipo": "recopilación oral",
+          "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000650152/3/0650152_A1.pdf"
+        },
+        {
+          "titulo": "El nahualismo",
+          "autor": "Roberto Martínez González",
+          "medio": "Instituto de Investigaciones Antropológicas, UNAM",
+          "anio": "",
+          "tipo": "Estudio comparativo",
+          "url": "https://www.iia.unam.mx/publicacion/el-nahualismo"
+        }
+      ],
+      "aspecto": "Su carta muestra a un hombre de sarape cuya sombra tiene hocico.",
+      "variantes": [
+        {
+          "titulo": "Coesencia en Mesoamérica",
+          "texto": "El estudio comparativo de Martínez González distingue la relación con una entidad compañera de la facultad de cambiar de forma. Son ideas que pueden coincidir dentro de un relato. La palabra reúne usos que dependen de la comunidad y la época.",
+          "fuentes": [
+            3
+          ]
+        },
+        {
+          "titulo": "Lecturas de la transformación",
+          "texto": "Entre los materiales coloniales y contemporáneos aparecen transformaciones que sirven para ejercer poder, ayudar o hacer daño. La comparación con el Uay Chivo muestra un caso regional concreto sin reducir todo el nahualismo a esa bestia.",
+          "fuentes": [
+            1,
+            3
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad selecciona la transformación y la vuelve legible en una sola figura. La carta representa una versión amenazante del motivo, entre varias que existen en la tradición.",
+        "espanto": "La bestia lleva el cambio de forma a su punto de mayor amenaza. La cacería alcanza a todo el grupo con el umbral más amplio de la edición, como traducción del encuentro directo con la criatura."
+      },
+      "relacionadas": [
+        "uaychivo",
+        "tlahuelpuchi"
+      ]
     },
-    {
-     "titulo": "Tesoros, diablos y aparecidos: relatos orales tradicionales",
-     "autor": "Berenice Araceli Granados Vázquez",
-     "medio": "Tesis, FFyL UNAM",
-     "tipo": "recopilación oral",
-     "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000650152/3/0650152_A1.pdf"
-    }
-   ],
-   "aspecto": "Su carta muestra a un hombre de sarape cuya sombra tiene hocico."
-  },
-  "anima": {
-   "region": "Toda la Nueva España; vivo en el Día de Muertos",
-   "raiz": "Católica novohispana",
-   "entrada": "Vuelve de noche a pedir lo que le deben: una misa, una oración.",
-   "origen": [
-    "En la Nueva España se contaban apariciones de ánimas del purgatorio que buscaban de noche a sus deudos para pedirles sufragios: misas y oraciones que las liberaran.",
-    "Si los parientes no cumplían, las ánimas insistían, a veces con violencia. La Iglesia promovía misas e indulgencias por ellas."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Apariciones de ánimas del purgatorio",
-     "autor": "Gisela von Wobeser",
-     "medio": "Apariciones de seres celestiales y demoniacos en la Nueva España, UNAM-IIH",
-     "anio": "2016",
-     "tipo": "académica",
-     "url": "https://ru.historicas.unam.mx/bitstream/20.500.12525/410/2/670_R_04_animas.pdf"
-    }
-   ],
-   "aspecto": "Lleva una vela apagada entre las manos."
-  },
-  "demonio": {
-   "region": "Todo México",
-   "raiz": "Católica, mezclada con creencias locales",
-   "entrada": "Nunca entra completo. Basta con lo que se alcanza a ver.",
-   "origen": [
-    "En leyendas y cuentos mexicanos el diablo cambia de forma: galán que ofrece construir un puente a cambio de un alma, catrín tahúr que gana apuestas a un borracho, venado o charro.",
-    "La constante es el trato: concede algo y cobra con el alma."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Constantes y variantes en las formas de representación del diablo en leyendas y cuentos mexicanos",
-     "autor": "Donají Cuéllar Escamilla",
-     "medio": "Conciliábulo sobrenatural, El Colegio de San Luis",
-     "anio": "2020",
-     "tipo": "académica",
-     "url": "https://www.uv.mx/personal/dcuellar/files/2021/08/Cap_17-Constantes-y-variantes-del-diablo.pdf"
-    }
-   ],
-   "aspecto": "Solo se ven dos ojos rojos y cuernos insinuados."
-  },
-  "aparecido": {
-   "region": "Pueblos y caminos de todo México",
-   "raiz": "Tradición oral mestiza",
-   "entrada": "Un difunto conocido, en el camino de siempre.",
-   "origen": [
-    "La tradición oral llama aparecidos a los muertos que se dejan ver u oír en pueblos y caminos. Los relatos distinguen apariciones sonoras (pasos, voces) y visuales.",
-    "Suelen ser personas reconocibles para quien las ve, y su regreso tiene un motivo pendiente."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz",
-     "autor": "Adriana Guillén Ortiz",
-     "medio": "Tesis, San Luis Potosí",
-     "anio": "2016",
-     "tipo": "académica",
-     "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+    "anima": {
+      "region": "Toda la Nueva España; vivo en el Día de Muertos",
+      "raiz": "Católica novohispana",
+      "entrada": "Vuelve de noche a pedir lo que le deben: una misa, una oración.",
+      "origen": [
+        "En la Nueva España se contaban apariciones de ánimas del purgatorio que buscaban de noche a sus deudos para pedirles sufragios: misas y oraciones que las liberaran.",
+        "Si los parientes no cumplían, las ánimas insistían, a veces con violencia. La Iglesia promovía misas e indulgencias por ellas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Apariciones de ánimas del purgatorio",
+          "autor": "Gisela von Wobeser",
+          "medio": "Apariciones de seres celestiales y demoniacos en la Nueva España, UNAM-IIH",
+          "anio": "2016",
+          "tipo": "académica",
+          "url": "https://ru.historicas.unam.mx/bitstream/20.500.12525/410/2/670_R_04_animas.pdf"
+        }
+      ],
+      "aspecto": "Lleva una vela apagada entre las manos.",
+      "variantes": [
+        {
+          "titulo": "Nueva España",
+          "texto": "Los expedientes y relatos reunidos por Gisela von Wobeser incluyen ánimas que regresan a pedir sufragios. La aparición vuelve visible una obligación pendiente de quienes siguen vivos, con la oración como forma de responder.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Entre aviso y exigencia",
+          "texto": "Una visita puede leerse como petición de ayuda o como amenaza cuando la obligación no se atiende. Ese contraste distingue el ánima que busca descanso de un monstruo que persigue por instinto.",
+          "fuentes": [
+            1
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad representa un muerto retenido por una deuda espiritual. Su apariencia penitente remite a la dificultad de conseguir descanso.",
+        "espanto": "Penitencia pone esa obligación en manos del grupo. Cada Rosario entregado cuesta un recurso, mientras que quienes no lo tienen sufren la pérdida de cordura antes de que empiece la cacería."
+      },
+      "relacionadas": [
+        "aparecido",
+        "guardian"
+      ]
     },
-    {
-     "titulo": "Tesoros, diablos y aparecidos: relatos orales tradicionales",
-     "autor": "Berenice Araceli Granados Vázquez",
-     "medio": "Tesis, FFyL UNAM",
-     "tipo": "recopilación oral",
-     "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000650152/3/0650152_A1.pdf"
-    }
-   ],
-   "aspecto": "Un anciano de bigote blanco y sombrero de palma."
-  },
-  "bruja": {
-   "region": "Todo México",
-   "raiz": "Mesoamericana y europea",
-   "entrada": "De noche se ve una bola de fuego sobre los árboles.",
-   "origen": [
-    "En la tradición oral las brujas comparten relatos con los nahuales: se transforman, vuelan como bolas de fuego y atacan de noche.",
-    "La figura mezcla la brujería perseguida por la Inquisición en la Nueva España con creencias indígenas sobre la transformación."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz (sección «Brujas, nahuales y bolas de fuego»)",
-     "autor": "Adriana Guillén Ortiz",
-     "anio": "2016",
-     "tipo": "académica",
-     "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+    "demonio": {
+      "region": "Todo México",
+      "raiz": "Católica, mezclada con creencias locales",
+      "entrada": "Nunca entra completo. Basta con lo que se alcanza a ver.",
+      "origen": [
+        "En leyendas y cuentos mexicanos el diablo cambia de forma: galán que ofrece construir un puente a cambio de un alma, catrín tahúr que gana apuestas a un borracho, venado o charro.",
+        "La constante es el trato: concede algo y cobra con el alma."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Constantes y variantes en las formas de representación del diablo en leyendas y cuentos mexicanos",
+          "autor": "Donají Cuéllar Escamilla",
+          "medio": "Conciliábulo sobrenatural, El Colegio de San Luis",
+          "anio": "2020",
+          "tipo": "académica",
+          "url": "https://www.uv.mx/personal/dcuellar/files/2021/08/Cap_17-Constantes-y-variantes-del-diablo.pdf"
+        }
+      ],
+      "aspecto": "Solo se ven dos ojos rojos y cuernos insinuados.",
+      "variantes": [
+        {
+          "titulo": "Adaptación en México",
+          "texto": "El diablo de la tradición cristiana se vuelve local en relatos que lo insertan en oficios, poblados y apuestas. El repertorio mexicano documentado incluye un seductor, un tahúr y figuras animales, con apariciones reconocibles por lo que ofrecen y por lo que exigen.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Del aspecto humano a la figura animal",
+          "texto": "La variedad de formas permite que el peligro se descubra solo cuando la negociación ya comenzó. El charro aparece como una forma posible de ese mismo motivo en algunos relatos, mientras que la baraja les da identidades y efectos propios.",
+          "fuentes": [
+            1
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad elige el Demonio como amenaza directa. La escalera y la oscuridad construyen un lugar de aparición dentro de la casona.",
+        "espanto": "Infierno lleva la amenaza al grupo completo y anula el Copal. Es una regla de escalada del juego que vuelve insuficiente una defensa habitual."
+      },
+      "relacionadas": [
+        "charro",
+        "uaychivo"
+      ]
     },
-    {
-     "titulo": "Las luces del cerro de Patagalana: fuegos fatuos, brujas y tesoros enterrados",
-     "autor": "Jorge Luis Torres Magallón",
-     "medio": "Revista de Literaturas Populares XVIII-1",
-     "anio": "2018",
-     "tipo": "académica",
-     "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7091/1/Populares_33_2018_Torres_115-135.pdf"
-    }
-   ],
-   "aspecto": "Una anciana de rebozo guinda con un ojo de venado colgado."
-  },
-  "chaneque": {
-   "region": "Veracruz, Tabasco y Chiapas",
-   "raiz": "Prehispánica (golfo de México)",
-   "entrada": "Algo pequeño esconde las cosas y se ríe.",
-   "origen": [
-    "Los chaneques son seres pequeños, parecidos a niños o duendes, que cuidan montes, manantiales y animales.",
-    "Esconden objetos, desorientan a los caminantes y, en algunas versiones, se llevan a los niños."
-   ],
-   "fuentes": [
-    {
-     "titulo": "La leyenda de los chaneques",
-     "autor": "Cultura Genial",
-     "tipo": "divulgación",
-     "url": "https://www.culturagenial.com/es/leyenda-de-los-chaneques/"
-    }
-   ],
-   "aspecto": "Orejas puntiagudas y ropa de hojas secas."
-  },
-  "yohualtepuztli": {
-   "region": "Altiplano central (mexicas)",
-   "raiz": "Prehispánica, registrada por Sahagún",
-   "entrada": "En el camino suenan hachazos y nadie corta leña.",
-   "origen": [
-    "El yohualtepuztli, «hacha nocturna», es una de las apariciones nocturnas de Tezcatlipoca que fray Bernardino de Sahagún registró en el libro V de la Historia general, dedicado a los agüeros.",
-    "Se anunciaba con un sonido de hacha en la noche y era un hombre sin cabeza con el pecho abierto. Quien se atrevía a arrancarle el corazón podía pedirle un don; los nahuas leían estas apariciones como anuncios del destino."
-   ],
-   "fuentes": [
-    {
-     "titulo": "El miedo a las «apariciones nocturnas» de Tezcatlipoca",
-     "autor": "Nemian Navarro",
-     "medio": "Estudios de Cultura Náhuatl 70",
-     "anio": "2025",
-     "tipo": "académica",
-     "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78734/69759/234473"
+    "aparecido": {
+      "region": "Pueblos y caminos de todo México",
+      "raiz": "Tradición oral mestiza",
+      "entrada": "Un difunto conocido, en el camino de siempre.",
+      "origen": [
+        "La tradición oral llama aparecidos a los muertos que se dejan ver u oír en pueblos y caminos. Los relatos distinguen apariciones sonoras (pasos, voces) y visuales.",
+        "Suelen ser personas reconocibles para quien las ve, y su regreso tiene un motivo pendiente."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz",
+          "autor": "Adriana Guillén Ortiz",
+          "medio": "Tesis, San Luis Potosí",
+          "anio": "2016",
+          "tipo": "académica",
+          "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+        },
+        {
+          "titulo": "Tesoros, diablos y aparecidos: relatos orales tradicionales",
+          "autor": "Berenice Araceli Granados Vázquez",
+          "medio": "Tesis, FFyL UNAM",
+          "tipo": "recopilación oral",
+          "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000650152/3/0650152_A1.pdf"
+        }
+      ],
+      "aspecto": "Un anciano de bigote blanco y sombrero de palma.",
+      "variantes": [
+        {
+          "titulo": "Coatepec, Veracruz",
+          "texto": "Adriana Guillén Ortiz estudia cómo los sitios concretos de Coatepec se vuelven reconocibles en la tradición oral sobrenatural. El entorno importa porque el encuentro suele recordarse como algo que pasó en un camino, una casa o un lugar del pueblo.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Apariciones y asuntos pendientes",
+          "texto": "La recopilación de tesoros, diablos y aparecidos permite comparar el regreso del muerto con otros encuentros que se cuentan en caminos o cerca de riquezas escondidas. Reconocer al difunto y preguntarse por qué vuelve son motivos que no requieren un aspecto monstruoso.",
+          "fuentes": [
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "El sombrero, las puertas y la figura reconocible hacen que el encuentro ocurra en un umbral. La identidad se sostiene en el regreso de alguien que parece familiar.",
+        "espanto": "Aparición final estrecha la respuesta a un solo recurso, el Rosario. Esa decisión convierte la irrupción del difunto en una prueba inmediata para quienes habían confiado en otras defensas."
+      },
+      "relacionadas": [
+        "anima",
+        "guardian"
+      ]
     },
-    {
-     "titulo": "Hacha Nocturna, una leyenda prehispánica",
-     "autor": "México Desconocido",
-     "tipo": "divulgación",
-     "url": "https://www.mexicodesconocido.com.mx/leyenda-hacha-nocturna.html"
-    }
-   ],
-   "aspecto": "Hombre sin cabeza con el pecho encendido en rojo."
-  },
-  "cihuateteo": {
-   "region": "Altiplano central y golfo (mexicas, totonacos)",
-   "raiz": "Prehispánica",
-   "entrada": "En el cruce de caminos lloran cinco mujeres.",
-   "origen": [
-    "Las cihuateteo eran mujeres muertas en su primer parto, honradas como diosas que acompañaban al Sol desde el mediodía hasta el ocaso.",
-    "Según la creencia mexica bajaban como espectros a los cruces de caminos. Su imagen aparece en el Códice Borgia y en esculturas de El Zapotal y El Cocuite, en Veracruz."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Las cihuateteo totonacas, mujeres divinizadas al morir en el parto",
-     "autor": "México Desconocido",
-     "tipo": "divulgación",
-     "url": "https://www.mexicodesconocido.com.mx/cihuateteo-totonacas.html"
-    }
-   ],
-   "aspecto": "Mujer de rostro de calavera con flores en el cabello."
-  },
-  "tlahuelpuchi": {
-   "region": "Tlaxcala y centro-sur de México",
-   "raiz": "Indígena del altiplano",
-   "entrada": "Junto al fogón quedaron dos piernas sin dueña.",
-   "origen": [
-    "En el Tlaxcala rural se cree en brujas que se transforman en animales para chupar la sangre de bebés dormidos, entre la medianoche y la madrugada.",
-    "El antropólogo Hugo Nutini documentó estas creencias y cómo cambiaron en una generación. Se dice que de noche se ven como luces o bolas de fuego en los árboles."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Bloodsucking Witchcraft: An Epistemological Study of Anthropomorphic Supernaturalism in Rural Tlaxcala",
-     "autor": "Hugo G. Nutini",
-     "anio": "1993",
-     "tipo": "académica",
-     "url": "https://digitalcommons.usf.edu/kip_monographs/438"
+    "bruja": {
+      "region": "Todo México",
+      "raiz": "Mesoamericana y europea",
+      "entrada": "De noche se ve una bola de fuego sobre los árboles.",
+      "origen": [
+        "En la tradición oral las brujas comparten relatos con los nahuales: se transforman, vuelan como bolas de fuego y atacan de noche.",
+        "La figura mezcla la brujería perseguida por la Inquisición en la Nueva España con creencias indígenas sobre la transformación."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz (sección «Brujas, nahuales y bolas de fuego»)",
+          "autor": "Adriana Guillén Ortiz",
+          "anio": "2016",
+          "tipo": "académica",
+          "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+        },
+        {
+          "titulo": "Las luces del cerro de Patagalana: fuegos fatuos, brujas y tesoros enterrados",
+          "autor": "Jorge Luis Torres Magallón",
+          "medio": "Revista de Literaturas Populares XVIII-1",
+          "anio": "2018",
+          "tipo": "académica",
+          "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7091/1/Populares_33_2018_Torres_115-135.pdf"
+        }
+      ],
+      "aspecto": "Una anciana de rebozo guinda con un ojo de venado colgado.",
+      "variantes": [
+        {
+          "titulo": "Coatepec, Veracruz",
+          "texto": "La tradición oral estudiada en Coatepec entrelaza brujas, nahuales y luces nocturnas. La bola de fuego funciona como un indicio narrativo que distintas personas pueden interpretar de manera diferente.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Cerro de Patagalana",
+          "texto": "Torres Magallón compara materiales orales, literarios e inquisitoriales en los que las luces se relacionan tanto con brujas como con tesoros ocultos. La misma señal cambia de sentido según quién la cuente.",
+          "fuentes": [
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La figura de la Bruja combina señales nocturnas y transformación para volver visible una amenaza que en los relatos suele anunciarse de manera indirecta.",
+        "espanto": "Aquelarre primero fija la atención en un investigador y lo debilita. Después abre la cacería a los demás, como si el rito empezara con un blanco y terminara por involucrar a toda la mesa."
+      },
+      "relacionadas": [
+        "tlahuelpuchi",
+        "guardian"
+      ]
     },
-    {
-     "titulo": "Tlahuelpuchis, las vampiras tlaxcaltecas",
-     "autor": "México Desconocido",
-     "tipo": "divulgación",
-     "url": "https://www.mexicodesconocido.com.mx/la-leyenda-de-las-tlahuelpuchis-las-terribles-vampiras-de-tlaxcala.html"
-    }
-   ],
-   "aspecto": "Un guajolote de ojos rojos que deja sus piernas humanas junto al fogón."
-  },
-  "matlacihuatl": {
-   "region": "Veracruz, Oaxaca y centro de México",
-   "raiz": "Mesoamericana (náhuatl: «mujer de la red»)",
-   "entrada": "Junto al río, su cabello parecía una red.",
-   "origen": [
-    "Se presenta como una mujer hermosa de cabello largo, a veces con el rostro de alguien conocido. Al acercarse se transforma: rostro de calavera, patas de animal o cuernos.",
-    "Acecha cerros, ríos y pozos; seduce a borrachos, infieles y caminantes nocturnos y les roba el alma, que los lleva a la locura o la muerte. En Oaxaca se le llama Matlacihua."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Orígenes y función social de la Matlazihua y la Matki",
-     "autor": "Donají Cuéllar Escamilla",
-     "medio": "El Pez y la Flecha 3 (7), Universidad Veracruzana",
-     "anio": "2023",
-     "tipo": "académica",
-     "url": "https://elpezylaflecha.uv.mx/index.php/elpezylaflecha/article/download/119/103/223"
+    "chaneque": {
+      "region": "Veracruz, Tabasco y Chiapas",
+      "raiz": "Prehispánica (golfo de México)",
+      "entrada": "Algo pequeño esconde las cosas y se ríe.",
+      "origen": [
+        "Los chaneques son seres pequeños, parecidos a niños o duendes, que cuidan montes, manantiales y animales.",
+        "Esconden objetos, desorientan a los caminantes y, en algunas versiones, se llevan a los niños."
+      ],
+      "fuentes": [
+        {
+          "titulo": "La leyenda de los chaneques",
+          "autor": "Cultura Genial",
+          "tipo": "divulgación",
+          "url": "https://www.culturagenial.com/es/leyenda-de-los-chaneques/"
+        },
+        {
+          "titulo": "Formas comunicativas en rituales de curación en Calería, Veracruz",
+          "autor": "Universidad Veracruzana",
+          "medio": "Biblioteca Digital de Humanidades",
+          "anio": "",
+          "tipo": "Etnografía",
+          "url": "https://www.uv.mx/bdh/files/2014/01/Arano-rituales.pdf#page=92"
+        }
+      ],
+      "aspecto": "Orejas puntiagudas y ropa de hojas secas.",
+      "variantes": [
+        {
+          "titulo": "Los Tuxtlas, Veracruz",
+          "texto": "La investigación sobre rituales de curación en Calería recoge alusiones a los chaneques en el paisaje regional. Los relatos sobre el monte orientan el respeto a ciertos lugares y explican por qué un encuentro puede desorientar a quien pasa.",
+          "fuentes": [
+            2
+          ]
+        },
+        {
+          "titulo": "Travesura y custodia",
+          "texto": "El repertorio divulgativo reúne motivos como perder objetos o apartarse del camino. El chaneque puede leerse como custodio del entorno y como figura traviesa, según el episodio.",
+          "fuentes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "El tamaño del personaje y su relación con el monte hacen que la amenaza se entienda por la alteración del entorno más que por la fuerza física.",
+        "espanto": "Juego del monte reduce las manos a una sola carta al azar antes de la cacería. Perder la mayoría de los recursos recrea la desorientación y las pertenencias que desaparecen."
+      },
+      "relacionadas": [
+        "chocarrero",
+        "malaire"
+      ]
     },
-    {
-     "titulo": "La Matlacihua, una leyenda viva",
-     "autor": "La Razón",
-     "tipo": "periodística",
-     "url": "https://www.razon.com.mx/cultura/la-matlacihua-una-leyenda-viva/"
-    }
-   ],
-   "aspecto": "Mujer de cabello larguísimo trenzado como red."
-  },
-  "charro": {
-   "region": "Centro de México (Puebla, Tlaxcala, Veracruz)",
-   "raiz": "Tradición oral mestiza",
-   "entrada": "Ofrece monedas sin bajarse del caballo.",
-   "origen": [
-    "Un jinete vestido de charro negro ofrece oro a cambio del alma. En una versión fue un hombre endeudado que pactó con el diablo y, al morir, siguió cabalgando para cobrar almas codiciosas.",
-    "La tradición veracruzana lo cuenta como una forma del Demonio."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz (relato «El Charro»)",
-     "autor": "Adriana Guillén Ortiz",
-     "anio": "2016",
-     "tipo": "académica",
-     "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+    "yohualtepuztli": {
+      "region": "Altiplano central (mexicas)",
+      "raiz": "Prehispánica, registrada por Sahagún",
+      "entrada": "En el camino suenan hachazos y nadie corta leña.",
+      "origen": [
+        "El yohualtepuztli, «hacha nocturna», es una de las apariciones nocturnas de Tezcatlipoca que fray Bernardino de Sahagún registró en el libro V de la Historia general, dedicado a los agüeros.",
+        "Se anunciaba con un sonido de hacha en la noche y era un hombre sin cabeza con el pecho abierto. Quien se atrevía a arrancarle el corazón podía pedirle un don; los nahuas leían estas apariciones como anuncios del destino."
+      ],
+      "fuentes": [
+        {
+          "titulo": "El miedo a las «apariciones nocturnas» de Tezcatlipoca",
+          "autor": "Nemian Navarro",
+          "medio": "Estudios de Cultura Náhuatl 70",
+          "anio": "2025",
+          "tipo": "académica",
+          "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/78734"
+        },
+        {
+          "titulo": "Hacha Nocturna, una leyenda prehispánica",
+          "autor": "México Desconocido",
+          "tipo": "divulgación",
+          "url": "https://www.mexicodesconocido.com.mx/leyenda-hacha-nocturna.html"
+        }
+      ],
+      "aspecto": "Hombre sin cabeza con el pecho encendido en rojo.",
+      "variantes": [
+        {
+          "titulo": "Agüeros nahuas del centro de México",
+          "texto": "El Libro V de la obra de Sahagún reunió agüeros asociados, entre otros seres, a Tezcatlipoca. El análisis de Nemian Navarro sitúa las apariciones nocturnas en un marco de miedo y destino que va más allá del susto.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Retos durante el encuentro",
+          "texto": "El relato divulgado del hacha nocturna pone primero el ruido y después el cuerpo que lo produce. Afrontarlo permite negociar o pedir un don en algunas versiones. El juego toma esa prueba y cambia su consecuencia.",
+          "fuentes": [
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad traduce el ruido nocturno en una silueta que inquieta por el pecho abierto. La aparición no depende de dibujar un hacha literal en la mano.",
+        "espanto": "Hacha nocturna bloquea dos defensas habituales. El Ultraje ofrece un enfrentamiento que cuesta la vida del investigador y detiene el Espanto para los demás, una inversión del desafío del corazón en el relato."
+      },
+      "relacionadas": [
+        "cihuateteo",
+        "cucuy"
+      ]
     },
-    {
-     "titulo": "Charro Negro",
-     "autor": "USC Digital Folklore Archives",
-     "tipo": "archivo de folclor",
-     "url": "https://folklore.usc.edu/charro-negro/"
-    }
-   ],
-   "aspecto": "Traje de charro con botonadura de plata y caballo de ojos rojos."
-  },
-  "planchada": {
-   "region": "Ciudad de México y hospitales de todo el país",
-   "raiz": "Leyenda urbana del siglo XX",
-   "entrada": "Me arregló la sábana. Nadie la había llamado.",
-   "origen": [
-    "Se cuenta que Eulalia, enfermera del antiguo Hospital de San Pablo (hoy Hospital Juárez de México), se enamoró de un médico que se casó con otra. Desolada, descuidó a sus pacientes.",
-    "Su fantasma, de uniforme impecable, atiende a los enfermos en momentos críticos y desaparece cuando intentan darle las gracias."
-   ],
-   "fuentes": [
-    {
-     "titulo": "La leyenda de la Planchada, la enfermera a quien le rompieron el corazón",
-     "autor": "México Desconocido",
-     "tipo": "divulgación",
-     "url": "https://www.mexicodesconocido.com.mx/la-leyenda-de-la-planchada-la-enfermera-a-quien-le-rompieron-el-corazon.html"
-    }
-   ],
-   "aspecto": "Enfermera de uniforme almidonado y cofia."
-  },
-  "xtabay": {
-   "region": "Península de Yucatán",
-   "raiz": "Maya yucateca",
-   "entrada": "Alguien cantaba bajo la ceiba.",
-   "origen": [
-    "La leyenda opone a dos mujeres: Xkeban, de amores libres y buen corazón, y Utz-Colel, virtuosa en apariencia pero orgullosa. De la tumba de Xkeban nació la flor xtabentún; Utz-Colel volvió como la Xtabay.",
-    "Aparece de noche junto a ceibas, cenotes y caminos, y atrae a los hombres hasta perderlos."
-   ],
-   "fuentes": [
-    {
-     "titulo": "La leyenda de la Xtabay: un relato de origen maya",
-     "autor": "Cultura Genial",
-     "tipo": "divulgación",
-     "url": "https://www.culturagenial.com/es/leyenda-de-la-xtabay/"
-    }
-   ],
-   "aspecto": "Mujer maya de cabello negro con flores, bajo la ceiba."
-  },
-  "malaire": {
-   "region": "Mesoamérica; muy vivo en la zona maya",
-   "raiz": "Medicina tradicional indígena",
-   "entrada": "Olía a monte quemado y las flores amanecieron negras.",
-   "origen": [
-    "Los «malos vientos» (k'aak'as iik' en maya) son padecimientos que se atribuyen a vientos nocivos que golpean o entran al cuerpo de personas vulnerables.",
-    "Se les relaciona con seres sobrenaturales, ciertos lugares y horas del día. Se curan con plantas, limpias y santiguas."
-   ],
-   "fuentes": [
-    {
-     "titulo": "El «mal viento» entre los mayas de Yucatán: etnografía y etnobotánica médica de una enfermedad popular",
-     "autor": "Ginni Noelia Ku Kinil",
-     "medio": "Tesis de maestría, UNAM",
-     "anio": "2022",
-     "tipo": "académica",
-     "url": "https://investigacion.inah.gob.mx/_flysystem/fedora/2024-06/mm-el-mal-viento-entre-los-mayas-de-yucatan.pdf"
-    }
-   ],
-   "aspecto": "Un viento verde que toma forma de rostro y marchita lo que toca."
-  },
-  "guardian": {
-   "region": "Todo México",
-   "raiz": "Tradición oral sobre entierros",
-   "entrada": "Bajo la losa, algo cuenta monedas en la oscuridad.",
-   "origen": [
-    "Un «entierro» es un tesoro escondido. Sobre él aparecen luces verdosas o azuladas, y el alma de quien lo ocultó queda condenada a cuidarlo.",
-    "Se dice que solo lo encuentra la persona indicada: un familiar, o alguien a quien el ánima se le aparece en sueños."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Las luces del cerro de Patagalana: fuegos fatuos, brujas y tesoros enterrados",
-     "autor": "Jorge Luis Torres Magallón",
-     "medio": "Revista de Literaturas Populares XVIII-1",
-     "anio": "2018",
-     "tipo": "académica",
-     "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7091/1/Populares_33_2018_Torres_115-135.pdf"
-    }
-   ],
-   "aspecto": "Un anciano espectral de tono azulado con monedas de oro."
-  },
-  "cucuy": {
-   "region": "España, Portugal y toda Hispanoamérica",
-   "raiz": "Ibérica (el Coco)",
-   "entrada": "La puerta del ropero no estaba así cuando apagué la luz.",
-   "origen": [
-    "El Coco nació en el norte de Portugal y Galicia; su rima más antigua conocida es del siglo XVII. Llegó a América con la colonización y en México se le llama Cucuy.",
-    "Es una figura sin forma fija que se esconde en el ropero o bajo la cama para llevarse a los niños que no se duermen."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Coco (folklore)",
-     "autor": "Wikipedia",
-     "tipo": "enciclopedia",
-     "url": "https://en.wikipedia.org/wiki/Coco_(folklore)"
-    }
-   ],
-   "aspecto": "Cuerpo de jirones grises y dedos larguísimos; vive en el ropero."
-  },
-  "cadejo": {
-   "region": "Sur de México y Centroamérica",
-   "raiz": "Mesoamericana y colonial",
-   "entrada": "Detrás de mí, las cadenas seguían mi paso.",
-   "origen": [
-    "El cadejo es un perro sobrenatural que sigue a los caminantes de noche, sobre todo a los que beben. En Guatemala es una figura maligna; en El Salvador hay un cadejo protector.",
-    "En la Ciudad de México se dice que un perro negro sin cola puede ser un brujo, y en el sur se le llama cadejo."
-   ],
-   "fuentes": [
-    {
-     "titulo": "El mito del Cadejo en obras escogidas de Miguel Ángel Asturias y Manlio Argueta",
-     "autor": "Lois Marie Jaeck",
-     "medio": "Ciencia Ergo Sum 12 (3)",
-     "anio": "2005",
-     "tipo": "académica",
-     "url": "https://dialnet.unirioja.es/descarga/articulo/5167088.pdf"
+    "cihuateteo": {
+      "region": "Altiplano central y golfo (mexicas, totonacos)",
+      "raiz": "Prehispánica",
+      "entrada": "En el cruce de caminos lloran cinco mujeres.",
+      "origen": [
+        "Las cihuateteo eran mujeres muertas en su primer parto, honradas como diosas que acompañaban al Sol desde el mediodía hasta el ocaso.",
+        "En relatos mexicas se aparecen en cruces de caminos. Las representaciones del Golfo aportan un contexto visual distinto, como las figuras de barro conservadas en El Zapotal."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Las cihuateteo totonacas, mujeres divinizadas al morir en el parto",
+          "autor": "México Desconocido",
+          "tipo": "divulgación",
+          "url": "https://www.mexicodesconocido.com.mx/cihuateteo-totonacas.html"
+        },
+        {
+          "titulo": "Museo de Sitio El Zapotal",
+          "autor": "Secretaría de Cultura",
+          "medio": "Sistema de Información Cultural",
+          "anio": "",
+          "tipo": "Registro de museo",
+          "url": "https://sic.gob.mx/ficha.php?table=museo&table_id=134"
+        }
+      ],
+      "aspecto": "Mujer de rostro de calavera con flores en el cabello.",
+      "variantes": [
+        {
+          "titulo": "Centro de México",
+          "texto": "En el imaginario mexica, el cruce de caminos es un lugar de encuentro con estas figuras. La relación con la muerte en el parto y el recorrido del Sol explica su carácter sagrado y peligroso.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "El Zapotal, Veracruz",
+          "texto": "El museo de sitio conserva figuras de barro identificadas como Señoras de la Tierra. Es una referencia material que permite comparar la representación del Golfo con el motivo del cruce que usa la carta.",
+          "fuentes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad usa el cruce como signo de una presencia que puede llegar desde más de una dirección. La escena se apoya en el lugar de encuentro, además de la figura.",
+        "espanto": "Encrucijada obliga a pasar por dos cacerías sucesivas. El regreso del peligro después del primer encuentro materializa la idea de tomar un camino y seguir dentro de su alcance."
+      },
+      "relacionadas": [
+        "yohualtepuztli",
+        "matlacihuatl"
+      ]
     },
-    {
-     "titulo": "Espectros, brujos en forma de can y otras leyendas de perros",
-     "autor": "Chilango",
-     "tipo": "periodística",
-     "url": "https://www.chilango.com/ocio/leyendas-de-perros-en-cdmx/"
+    "tlahuelpuchi": {
+      "region": "Tlaxcala y centro-sur de México",
+      "raiz": "Indígena del altiplano",
+      "entrada": "Junto al fogón quedaron dos piernas sin dueña.",
+      "origen": [
+        "En el Tlaxcala rural se cree en brujas que se transforman en animales para chupar la sangre de bebés dormidos, entre la medianoche y la madrugada.",
+        "El antropólogo Hugo Nutini documentó estas creencias y cómo cambiaron en una generación. Se dice que de noche se ven como luces o bolas de fuego en los árboles."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Bloodsucking Witchcraft: An Epistemological Study of Anthropomorphic Supernaturalism in Rural Tlaxcala",
+          "autor": "Hugo G. Nutini",
+          "anio": "1993",
+          "tipo": "académica",
+          "url": "https://digitalcommons.usf.edu/kip_monographs/438"
+        },
+        {
+          "titulo": "Tlahuelpuchis, las vampiras tlaxcaltecas",
+          "autor": "México Desconocido",
+          "tipo": "divulgación",
+          "url": "https://www.mexicodesconocido.com.mx/la-leyenda-de-las-tlahuelpuchis-las-terribles-vampiras-de-tlaxcala.html"
+        }
+      ],
+      "aspecto": "Un guajolote de ojos rojos que deja sus piernas humanas junto al fogón.",
+      "variantes": [
+        {
+          "titulo": "Tlaxcala rural",
+          "texto": "La etnografía de Hugo Nutini estudia un conjunto de creencias sobre brujería nocturna y ataques a bebés, junto con la manera en que los vecinos interpretaban señales y atribuían responsabilidades. La lectura pertenece a su contexto histórico y social.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Animal y luz nocturna",
+          "texto": "Las versiones divulgadas describen tanto la transformación animal como luces que anuncian el vuelo. Se puede comparar ese motivo luminoso con las brujas de Veracruz sin tratar ambas figuras como idénticas.",
+          "fuentes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La silueta nocturna y la amenaza que cambia de forma concentran la lectura de esta identidad. La baraja adopta el motivo del perseguidor que busca a quien está en desventaja.",
+        "espanto": "Vuelo de sangre empieza por el investigador de menor cordura y avanza hacia los demás blancos vulnerables. La Ruda y el Copal dan un papel concreto a dos protecciones de la ficción."
+      },
+      "relacionadas": [
+        "bruja",
+        "nahual"
+      ]
+    },
+    "matlacihuatl": {
+      "region": "Veracruz, Oaxaca y centro de México",
+      "raiz": "Mesoamericana (náhuatl: «mujer de la red»)",
+      "entrada": "Junto al río, su cabello parecía una red.",
+      "origen": [
+        "Se presenta como una mujer hermosa de cabello largo, a veces con el rostro de alguien conocido. Al acercarse se transforma: rostro de calavera, patas de animal o cuernos.",
+        "Acecha cerros, ríos y pozos; seduce a borrachos, infieles y caminantes nocturnos y les roba el alma, que los lleva a la locura o la muerte. En Oaxaca se le llama Matlacihua."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Orígenes y función social de la Matlazihua y la Matki",
+          "autor": "Donají Cuéllar Escamilla",
+          "medio": "El Pez y la Flecha 3 (7), Universidad Veracruzana",
+          "anio": "2023",
+          "tipo": "académica",
+          "url": "https://elpezylaflecha.uv.mx/index.php/elpezylaflecha/article/download/119/103/223"
+        },
+        {
+          "titulo": "La Matlacihua, una leyenda viva",
+          "autor": "La Razón",
+          "tipo": "periodística",
+          "url": "https://www.razon.com.mx/cultura/la-matlacihua-una-leyenda-viva/"
+        }
+      ],
+      "aspecto": "Mujer de cabello larguísimo trenzado como red.",
+      "variantes": [
+        {
+          "titulo": "Matlazihua en Oaxaca",
+          "texto": "El estudio de la Universidad Veracruzana contrasta versiones oaxaqueñas en las que la aparición atrae a caminantes. A medida que cambia la comunidad, cambian el aspecto de la mujer y el lugar del encuentro.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Matki en Veracruz",
+          "texto": "El mismo estudio compara la Matki y explica la importancia del encanto donde habita. Es un personaje relacionado por la estructura del encuentro, y la comparación permite mantener su contexto propio.",
+          "fuentes": [
+            1
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad muestra un señuelo y reserva el peligro para cuando el caminante ya se ha acercado. Las rocas y el entorno ayudan a ubicar la aparición.",
+        "espanto": "La red convierte la atracción en una cacería que alcanza al grupo. El Rosario queda inutilizado para dar peso al motivo de quedar atrapado por el engaño."
+      },
+      "relacionadas": [
+        "xtabay",
+        "cihuateteo"
+      ]
+    },
+    "charro": {
+      "region": "Centro de México (Puebla, Tlaxcala, Veracruz)",
+      "raiz": "Tradición oral mestiza",
+      "entrada": "Ofrece monedas sin bajarse del caballo.",
+      "origen": [
+        "Un jinete vestido de charro negro ofrece oro a cambio del alma. En una versión fue un hombre endeudado que pactó con el diablo y, al morir, siguió cabalgando para cobrar almas codiciosas.",
+        "La tradición veracruzana lo cuenta como una forma del Demonio."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz (relato «El Charro»)",
+          "autor": "Adriana Guillén Ortiz",
+          "anio": "2016",
+          "tipo": "académica",
+          "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+        },
+        {
+          "titulo": "Charro Negro",
+          "autor": "USC Digital Folklore Archives",
+          "tipo": "archivo de folclor",
+          "url": "https://folklore.usc.edu/charro-negro/"
+        },
+        {
+          "titulo": "Leyenda",
+          "autor": "Enciclopedia de la Literatura en México",
+          "medio": "Fundación para las Letras Mexicanas",
+          "anio": "",
+          "tipo": "Ejemplo de Jiquipilco",
+          "url": "https://www.elem.mx/genero/datos/20"
+        }
+      ],
+      "aspecto": "Traje de charro con botonadura de plata y caballo de ojos rojos.",
+      "variantes": [
+        {
+          "titulo": "Coatepec, Veracruz",
+          "texto": "El relato del Charro aparece entre las historias sobrenaturales recogidas en Coatepec. El caballo y el atuendo convierten al desconocido en una figura reconocible antes de descubrirse el peligro.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Jiquipilco, Estado de México",
+          "texto": "La Enciclopedia de la Literatura en México recoge un ejemplo situado en Jiquipilco. El jinete nocturno permanece como núcleo aunque cambien el sitio y los detalles de su aparición. Los relatos del trato añaden a esa figura la tentación de obtener un beneficio.",
+          "fuentes": [
+            2,
+            3
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "El caballo y el atuendo negro dan identidad al jinete desde lejos. En la casona representa el peligro de un trato que parece favorable antes de que se cobre.",
+        "espanto": "Trato con el diablo le quita una carta a cada investigador y cierra el Ultraje como respuesta. La pérdida llega antes de la cacería, igual que el cobro que abre la parte más peligrosa del pacto."
+      },
+      "relacionadas": [
+        "demonio",
+        "uaychivo"
+      ]
+    },
+    "planchada": {
+      "region": "Ciudad de México y hospitales de todo el país",
+      "raiz": "Leyenda urbana del siglo XX",
+      "entrada": "Me arregló la sábana. Nadie la había llamado.",
+      "origen": [
+        "Una versión popular la llama Eulalia y sitúa la historia en el antiguo Hospital de San Pablo, asociado al Hospital Juárez de México. El desengaño con un médico y el descuido de sus pacientes forman parte de esa narración.",
+        "Su fantasma, de uniforme impecable, atiende a los enfermos en momentos críticos y desaparece cuando intentan darle las gracias."
+      ],
+      "fuentes": [
+        {
+          "titulo": "La leyenda de la Planchada, la enfermera a quien le rompieron el corazón",
+          "autor": "México Desconocido",
+          "tipo": "divulgación",
+          "url": "https://www.mexicodesconocido.com.mx/la-leyenda-de-la-planchada-la-enfermera-a-quien-le-rompieron-el-corazon.html"
+        },
+        {
+          "titulo": "La Planchada, enfermera fantasma de los hospitales mexicanos",
+          "autor": "Eduardo Luna Ordaz",
+          "medio": "Revista de Literaturas Populares",
+          "anio": "2006",
+          "tipo": "Recopilación de tradición oral",
+          "url": "https://ru.atheneadigital.filos.unam.mx/jspui/handle/FFYL_UNAM/6812"
+        }
+      ],
+      "aspecto": "Enfermera de uniforme almidonado y cofia.",
+      "variantes": [
+        {
+          "titulo": "El relato del Hospital Juárez",
+          "texto": "La versión de Eulalia explica la ronda como un deber que la enfermera sigue cumpliendo después de morir. El uniforme perfectamente planchado permite reconocer a la visitante sin necesidad de que diga su nombre.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Otros hospitales mexicanos",
+          "texto": "La recopilación de Luna Ordaz documenta la circulación de la enfermera visitante en distintos hospitales de la Ciudad de México y del país. El encuentro con el personal o con pacientes puede contarse sin la misma historia de amor.",
+          "fuentes": [
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "El uniforme y la ronda permiten reconocer a la enfermera sin explicaciones. La carta transforma una visita que también se cuenta como benévola en una presencia que sigue su recorrido aun cuando las puertas están cerradas.",
+        "espanto": "Ronda nocturna hace inútil Esconderse. La enfermera revisa sucesivamente los lugares donde alguien podría ocultarse. La cacería convierte ese recorrido en una regla de la casona."
+      },
+      "relacionadas": [
+        "llorona",
+        "aparecido"
+      ]
+    },
+    "xtabay": {
+      "region": "Península de Yucatán",
+      "raiz": "Maya yucateca",
+      "entrada": "Alguien cantaba bajo la ceiba.",
+      "origen": [
+        "La leyenda opone a dos mujeres: Xkeban, de amores libres y buen corazón, y Utz-Colel, virtuosa en apariencia pero orgullosa. De la tumba de Xkeban nació la flor xtabentún; Utz-Colel volvió como la Xtabay.",
+        "Aparece de noche junto a ceibas, cenotes y caminos, y atrae a los hombres hasta perderlos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "La leyenda de la Xtabay: un relato de origen maya",
+          "autor": "Cultura Genial",
+          "tipo": "divulgación",
+          "url": "https://www.culturagenial.com/es/leyenda-de-la-xtabay/"
+        },
+        {
+          "titulo": "Del Biguidibela a la Xabentún",
+          "autor": "INPI",
+          "medio": "Recopilación de leyendas sobre flora y fauna",
+          "anio": "",
+          "tipo": "Recopilación",
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/830843/Libro-Breve-recopilacion-leyendas-indigenas-flora-fauna-INPI.pdf#page=46"
+        },
+        {
+          "titulo": "La Xtabay",
+          "autor": "Portal Académico CCH",
+          "medio": "UNAM",
+          "anio": "",
+          "tipo": "Versión de la leyenda",
+          "url": "https://portalacademico.cch.unam.mx/materiales/al/cont/tall/tlriid/tlriid1/reconstruyeHistoria/img/laXtabay.pdf"
+        }
+      ],
+      "aspecto": "Mujer maya de cabello negro con flores, bajo la ceiba.",
+      "variantes": [
+        {
+          "titulo": "La flor y las dos mujeres",
+          "texto": "El relato recogido por el INPI contrapone la reputación pública de dos mujeres con su conducta hacia otras personas. La flor asociada a Xkeban sirve para distinguir la fortuna de cada una después de su muerte.",
+          "fuentes": [
+            2
+          ]
+        },
+        {
+          "titulo": "La aparición y el camino",
+          "texto": "En la versión difundida por el CCH, Utz-Colel regresa como una figura capaz de enamorar y perder a los hombres. Los episodios de la planta y de la aparición se pueden contar juntos o destacar por separado.",
+          "fuentes": [
+            1,
+            3
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad retiene la figura que llama desde la vegetación y usa la ceiba como señal visual del encuentro. El juego concentra la atención en la atracción antes del ataque.",
+        "espanto": "Canto de la ceiba vuelve más fuerte el efecto inicial mientras haya más investigadores vivos. El coste de cordura hace que reunir más gente no baste para proteger al grupo antes de cazar."
+      },
+      "relacionadas": [
+        "matlacihuatl",
+        "uaychivo"
+      ]
+    },
+    "malaire": {
+      "region": "Mesoamérica; muy vivo en la zona maya",
+      "raiz": "Medicina tradicional indígena",
+      "entrada": "Olía a monte quemado y las flores amanecieron negras.",
+      "origen": [
+        "Los «malos vientos» (k'aak'as iik' en maya) son padecimientos que se atribuyen a vientos nocivos que golpean o entran al cuerpo de personas vulnerables.",
+        "En testimonios etnográficos se relaciona con determinados lugares, momentos y entidades. Algunos relatos y prácticas locales mencionan limpias, rezos o plantas. Son prácticas y explicaciones culturales recogidas en la investigación."
+      ],
+      "fuentes": [
+        {
+          "titulo": "El «mal viento» entre los mayas de Yucatán: etnografía y etnobotánica médica de una enfermedad popular",
+          "autor": "Ginni Noelia Ku Kinil",
+          "medio": "Tesis de maestría, UNAM",
+          "anio": "2022",
+          "tipo": "académica",
+          "url": "https://repositorio.unam.mx/contenidos/3645912"
+        }
+      ],
+      "aspecto": "Un viento verde que toma forma de rostro y marchita lo que toca.",
+      "variantes": [
+        {
+          "titulo": "Registros en Yucatán",
+          "texto": "La etnografía de Ginni Noelia Ku Kinil estudia cómo distintas personas explican el mal viento y qué lugares, momentos y agentes relacionan con él. Su interés es documentar un padecimiento popular y la forma en que cada comunidad lo entiende.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Del lugar al cuerpo",
+          "texto": "En algunos relatos importa el sitio por donde se pasa. En otros, el momento del encuentro o la condición de la persona que recibe el aire. La variedad explica por qué el juego toma el motivo de un ambiente que cambia, sin darle una biografía tradicional a una criatura única.",
+          "fuentes": [
+            1
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La baraja personifica una amenaza que en la etnografía se puede sentir antes de identificarla. Bajo cero, Luces parpadeantes y Marcas en el espejo dejan leer su paso como un cambio de frío, iluminación y reflejo.",
+        "espanto": "Soplo del mal viento restringe las defensas al Rosario, la Ruda y el Copal. Esas opciones reúnen motivos de resguardo ritual del universo del juego. Sus efectos pertenecen a la baraja."
+      },
+      "relacionadas": [
+        "chaneque",
+        "guardian"
+      ]
+    },
+    "guardian": {
+      "region": "Todo México",
+      "raiz": "Tradición oral sobre entierros",
+      "entrada": "Bajo la losa, algo cuenta monedas en la oscuridad.",
+      "origen": [
+        "En el repertorio oral, un «entierro» es un tesoro escondido. Las luces nocturnas se cuentan como señales de que puede haber algo oculto, junto con otras interpretaciones como la brujería.",
+        "La asociación del oro con un guardián individual es el punto de partida de la baraja. El estudio de Patagalana permite situar el motivo de las luces y los tesoros sin atribuir una biografía única al guardián."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Las luces del cerro de Patagalana: fuegos fatuos, brujas y tesoros enterrados",
+          "autor": "Jorge Luis Torres Magallón",
+          "medio": "Revista de Literaturas Populares XVIII-1",
+          "anio": "2018",
+          "tipo": "académica",
+          "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7091/1/Populares_33_2018_Torres_115-135.pdf"
+        }
+      ],
+      "aspecto": "Un anciano espectral de tono azulado con monedas de oro.",
+      "variantes": [
+        {
+          "titulo": "Patagalana",
+          "texto": "El estudio de Torres Magallón muestra cómo los fuegos fatuos se interpretan al lado de motivos como tesoros ocultos y brujería. Una luz nocturna puede anunciar riqueza y, al mismo tiempo, advertir del peligro de buscarla.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "El entierro como motivo narrativo",
+          "texto": "La carta reúne la idea del tesoro oculto con la de la presencia que reclama su custodia. En el material comparado, el foco puede estar en la señal luminosa, en el hallazgo o en el encuentro sobrenatural que lo rodea.",
+          "fuentes": [
+            1
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La nueva identidad da rasgos constantes al guardián y centra el conflicto en el oro custodiado. Susurros y objetos movidos ayudan a contar la presencia sin mostrarla siempre junto al tesoro.",
+        "espanto": "Maldición del entierro hace que cada investigador decida si paga con dos cartas para devolver el oro. Retenerlo expone a una cacería al margen de su cordura, como consecuencia de transgredir la custodia."
+      },
+      "relacionadas": [
+        "bruja",
+        "anima"
+      ]
+    },
+    "cucuy": {
+      "region": "Península ibérica y mundo hispánico, incluido México",
+      "raiz": "Ibérica (el Coco)",
+      "entrada": "La puerta del ropero no estaba así cuando apagué la luz.",
+      "origen": [
+        "Las nanas hispánicas invocan al Coco como amenaza que se acerca cuando el niño no se duerme. Su aspecto queda abierto a la imaginación y el miedo se transmite al cantarlo sin precisar qué es.",
+        "Hay referencias ibéricas en la literatura del Siglo de Oro y un uso mexicano documentado en Sor Juana. El monstruo bajo la cama o dentro del ropero es una forma moderna de representar una amenaza que suele sentirse antes de verse."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Amor y miedo en las nanas de tradición hispánica",
+          "autor": "Biblioteca Virtual Miguel de Cervantes",
+          "medio": "Portal de literatura",
+          "anio": "",
+          "tipo": "Estudio de tradición oral",
+          "url": "https://www.cervantesvirtual.com/portales/portal_nacional_bolivia/obra-visor/amor-y-miedo-en-las-nanas-de-tradicion-hispanica/html/4d2ceae0-6bf0-4413-a79d-72bc6d2c5a40_2.html"
+        }
+      ],
+      "aspecto": "Cuerpo de jirones grises y dedos larguísimos; vive en el ropero.",
+      "variantes": [
+        {
+          "titulo": "Nanas de tradición hispánica",
+          "texto": "En las nanas, el Coco sirve para nombrar una amenaza que se acerca al niño si no duerme. La tradición literaria ibérica demuestra que el nombre circulaba antes de las versiones modernas del monstruo de oscuridad.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Recepción mexicana",
+          "texto": "Sor Juana menciona el miedo al coco en sus redondillas. El uso muestra que la figura ya era comprensible en el mundo novohispano sin tener que precisar su aspecto ni fijar un lugar único de origen.",
+          "fuentes": [
+            1
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad deja buena parte de la figura en sombra para que la imaginación complete su forma. El nombre Cucuy acerca ese motivo a una forma familiar en el juego.",
+        "espanto": "Desde la penumbra vuelve a cazar al investigador con más cordura entre los elegibles. El segundo ataque convierte en amenaza la idea de que alguien aparentemente a salvo todavía puede ser elegido."
+      },
+      "relacionadas": [
+        "chocarrero",
+        "yohualtepuztli"
+      ]
+    },
+    "cadejo": {
+      "region": "Sur de México y Centroamérica",
+      "raiz": "Mesoamericana y colonial",
+      "entrada": "Detrás de mí, las cadenas seguían mi paso.",
+      "origen": [
+        "El Cadejo es un perro sobrenatural de la tradición centroamericana. Se aparece de noche a caminantes y puede perseguirlos, amenazarlos o acompañarlos hasta el final de un trayecto.",
+        "El carácter cambia según la versión. El estudio que compara a Miguel Ángel Asturias y Manlio Argueta permite observar esas dos vertientes sin fijar un solo comportamiento para cada país."
+      ],
+      "fuentes": [
+        {
+          "titulo": "El mito del Cadejo en obras escogidas de Miguel Ángel Asturias y Manlio Argueta",
+          "autor": "Lois Marie Jaeck",
+          "medio": "Ciencia Ergo Sum 12 (3)",
+          "anio": "2005",
+          "tipo": "académica",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/5167088.pdf"
+        },
+        {
+          "titulo": "Espectros, brujos en forma de can y otras leyendas de perros",
+          "autor": "Chilango",
+          "tipo": "periodística",
+          "url": "https://www.chilango.com/ocio/leyendas-de-perros-en-cdmx/"
+        }
+      ],
+      "aspecto": "Un perro negro enorme de ojos rojos que arrastra cadenas.",
+      "variantes": [
+        {
+          "titulo": "Guatemala y El Salvador",
+          "texto": "El análisis de obras de Asturias y Argueta permite comparar al Cadejo que causa daño y al que protege a un vulnerable. Las dos lecturas literarias remiten a una figura centroamericana que cambia de papel según quién la denomina y cuenta.",
+          "fuentes": [
+            1
+          ]
+        },
+        {
+          "titulo": "Espectros caninos en México",
+          "texto": "Los relatos mexicanos de perros sobrenaturales ofrecen un paralelo por su forma y sus apariciones nocturnas. Sus nombres, orígenes y funciones pueden ser distintos al Cadejo de Centroamérica.",
+          "fuentes": [
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad selecciona la vertiente amenazante del perro nocturno. Las cadenas hacen visible el vínculo forzado que el Espanto impone a dos investigadores.",
+        "espanto": "Arrastre de cadenas une a quienes tienen más y menos cordura. El peligro de arrastrar al otro consigo es una invención mecánica del juego. En Duelo cambia la regla para conservar una amenaza con menos jugadores."
+      },
+      "relacionadas": [
+        "nahual",
+        "anima"
+      ]
+    },
+    "chocarrero": {
+      "region": "Tradición léxica mexicana y motivo doméstico compartido",
+      "raiz": "Término documentado y personaje compuesto para el juego",
+      "entrada": "Alguien se reía cada vez que caía una taza.",
+      "origen": [
+        "En el español de México, «chocarrero» alude al carácter burlón. La expresión «espíritu chocarrero» figura también en un vocabulario mixteco publicado por la Secretaría de Cultura.",
+        "La casona reúne ese nombre y el motivo del espíritu que mueve objetos en un personaje propio. El registro de la expresión documenta su uso, sin establecer una biografía, un lugar de nacimiento o una versión única de la leyenda."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Chocarrero",
+          "autor": "El Colegio de México",
+          "medio": "Diccionario del español de México",
+          "anio": "",
+          "tipo": "Referencia lingüística",
+          "url": "https://dem.colmex.mx/ver/chocarrero"
+        },
+        {
+          "titulo": "Participa y aprende dialecto mixteco",
+          "autor": "Centro de Información y Documentación Alberto Beltrán",
+          "medio": "Secretaría de Cultura",
+          "anio": "",
+          "tipo": "Registro impreso de vocabulario",
+          "url": "https://cid-albertobeltran.cultura.gob.mx/wp-content/uploads/2026/01/Participa-aprende-dialecto-mixteco-.pdf#page=66"
+        }
+      ],
+      "aspecto": "Un fantasma femenino blanco y burlón que lanza platos y sillas.",
+      "variantes": [
+        {
+          "titulo": "El término en México",
+          "texto": "El Diccionario del español de México permite rastrear la idea de la burla en la palabra. La aparición del nombre en un vocabulario mixteco indica un uso publicado de la locución, con un alcance documental distinto al de una leyenda narrada.",
+          "fuentes": [
+            1,
+            2
+          ]
+        },
+        {
+          "titulo": "Un espíritu doméstico para la casona",
+          "texto": "Para el juego, el motivo doméstico se ubica entre muebles y trastes de una cocina. Esta ubicación y la acción del tornado son decisiones de la baraja. Las travesuras del Chaneque sirven de contraste temático desde otro entorno.",
+          "fuentes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad se construye alrededor de una presencia que altera lo cotidiano. La cocina y su utilería hacen legible esa intervención en un espacio doméstico.",
+        "espanto": "Tornado de objetos hace que una mano grande cueste más cordura antes de la cacería. La regla convierte la acumulación de objetos y el desorden de la ilustración en una desventaja para quien carga más."
+      },
+      "relacionadas": [
+        "chaneque",
+        "cucuy"
+      ]
+    },
+    "mulata": {
+      "region": "Córdoba, Veracruz",
+      "raiz": "Leyenda novohispana (siglo XVII)",
+      "entrada": "En la pared de la celda quedó un barco, y nadie adentro.",
+      "origen": [
+        "Se cuenta que en Córdoba, en el siglo XVII, una mujer conocida por sus remedios fue acusada de brujería y llevada ante el Santo Oficio.",
+        "Mientras esperaba su juicio dibujó con carbón un barco en la pared de su celda, subió a él y desapareció ante el carcelero."
+      ],
+      "fuentes": [
+        {
+          "titulo": "La mulata de Córdoba: la fascinante leyenda mexicana",
+          "autor": "Cultura Genial",
+          "tipo": "divulgación",
+          "url": "https://www.culturagenial.com/es/la-mulata-de-cordoba/"
+        },
+        {
+          "titulo": "La Mulata de Córdoba",
+          "autor": "INAH",
+          "medio": "Fortaleza de San Juan de Ulúa",
+          "anio": "",
+          "tipo": "Versión divulgativa institucional",
+          "url": "https://www.sanjuandeulua.inah.gob.mx/leyendas-de-la-fortaleza/la-mulata-de-cordoba"
+        },
+        {
+          "titulo": "¿Quién era la Mulata de Córdoba?",
+          "autor": "Consulado de México en San Pedro Sula",
+          "medio": "SRE",
+          "anio": "",
+          "tipo": "Versión divulgativa",
+          "url": "https://consulmex.sre.gob.mx/sanpedrosula/images/pdf/boletines/Boletin22.pdf#page=7"
+        }
+      ],
+      "aspecto": "Mujer de pañuelo rojo que dibuja barcos con carbón.",
+      "variantes": [
+        {
+          "titulo": "Córdoba y San Juan de Ulúa",
+          "texto": "La versión divulgada en la fortaleza conserva la acusación, el encierro y el dibujo del barco con carbón. En ella, la fuga deja al carcelero solo frente a lo inesperado.",
+          "fuentes": [
+            2
+          ]
+        },
+        {
+          "titulo": "El nombre y la fuga",
+          "texto": "El relato publicado por la SRE le da el nombre de Soledad. El dibujo del barco es el punto que comparten las versiones citadas, mientras el nombre y las circunstancias cambian. El tema de la acusación debe leerse en el contexto colonial del relato.",
+          "fuentes": [
+            2,
+            3
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad destaca el control de la mujer sobre su propia salida. El motivo del barco convierte la pared que la encierra en el lugar desde donde escapa.",
+        "espanto": "El barco en la pared hace circular las manos antes de la cacería. Como el dibujo que cambia las reglas del encierro, el Espanto altera de golpe los recursos que cada persona creía tener."
+      },
+      "relacionadas": [
+        "bruja",
+        "aparecido"
+      ]
+    },
+    "uaychivo": {
+      "region": "Península de Yucatán",
+      "raiz": "Maya yucateca (wáay: brujo que se transforma)",
+      "entrada": "En el camino me cerró el paso algo con cuernos de chivo.",
+      "origen": [
+        "El wáay chivo es un brujo que se transforma en una criatura negra, mitad chivo y mitad demonio, de ojos brillantes, que asusta a los viajeros en el camino.",
+        "Un relato de Sacalum cuenta que, herido por un perro y por hierbas, huyó dejando un rastro de sangre hasta su casa, donde murió con forma humana."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Maya legend: Huay Chivo",
+          "autor": "Yucatán Today",
+          "tipo": "divulgación",
+          "url": "https://yucatantoday.com/en/maya-legend-huay-chivo"
+        },
+        {
+          "titulo": "Estudio sobre figuras caprinas y el Way chivo",
+          "autor": "Universidad Autónoma Benito Juárez de Oaxaca",
+          "medio": "Biblioteca digital",
+          "anio": "",
+          "tipo": "Referencia comparativa",
+          "url": "https://uabjo.slm.cloud/?a=book.main&d=true&id=8RATC3wBuGQNBlBvIfBI&tf=book#page=52"
+        }
+      ],
+      "aspecto": "Pelaje oscuro, cuernos curvos y pupilas de cabra.",
+      "variantes": [
+        {
+          "titulo": "Península de Yucatán",
+          "texto": "Fuentes regionales alternan las grafías Uay, Huay o Way. Los relatos escogidos lo describen como una persona que puede asumir forma caprina y convertirse en amenaza para quienes transitan de noche.",
+          "fuentes": [
+            1,
+            2
+          ]
+        },
+        {
+          "titulo": "El relato de Sacalum y el pacto",
+          "texto": "La versión divulgativa da importancia al regreso de la criatura hacia una casa y a la forma humana. Otra lectura enfatiza el pacto y los rasgos caprinos o demoniacos. El motivo común es el cambio de forma, con explicaciones distintas según el relato.",
+          "fuentes": [
+            1,
+            2
+          ]
+        }
+      ],
+      "juego": {
+        "identidad": "La identidad conserva los cuernos y la mirada de una criatura reconocible en la oscuridad. La baraja retiene un caso regional de transformación, con un diseño distinto del Nahual.",
+        "espanto": "Mirada de cabra fija a un investigador y restringe su defensa al Rosario, con la posibilidad de que otro lo proteja mediante Copal. La mirada se vuelve una amenaza individual antes de que el peligro alcance al grupo."
+      },
+      "relacionadas": [
+        "nahual",
+        "demonio"
+      ]
     }
-   ],
-   "aspecto": "Un perro negro enorme de ojos rojos que arrastra cadenas."
-  },
-  "chocarrero": {
-   "region": "Casas antiguas de todo México",
-   "raiz": "Tradición oral hispánica",
-   "entrada": "Alguien se reía cada vez que caía una taza.",
-   "origen": [
-    "«Chocarrero» significa burlón. El espíritu chocarrero de las casas antiguas no hace daño grave: avienta trastes, mueve sillas y se ríe.",
-    "Esta ficha aún no tiene una fuente académica verificada; se completará en la siguiente revisión del lore."
-   ],
-   "fuentes": [],
-   "aspecto": "Un fantasma femenino blanco y burlón que lanza platos y sillas."
-  },
-  "mulata": {
-   "region": "Córdoba, Veracruz",
-   "raiz": "Leyenda novohispana (siglo XVII)",
-   "entrada": "En la pared de la celda quedó un barco, y nadie adentro.",
-   "origen": [
-    "Se cuenta que en Córdoba, en el siglo XVII, una mujer conocida por sus remedios fue acusada de brujería y llevada ante el Santo Oficio.",
-    "Mientras esperaba su juicio dibujó con carbón un barco en la pared de su celda, subió a él y desapareció ante el carcelero."
-   ],
-   "fuentes": [
-    {
-     "titulo": "La mulata de Córdoba: la fascinante leyenda mexicana",
-     "autor": "Cultura Genial",
-     "tipo": "divulgación",
-     "url": "https://www.culturagenial.com/es/la-mulata-de-cordoba/"
-    }
-   ],
-   "aspecto": "Mujer de pañuelo rojo que dibuja barcos con carbón."
-  },
-  "uaychivo": {
-   "region": "Península de Yucatán",
-   "raiz": "Maya yucateca (wáay: brujo que se transforma)",
-   "entrada": "En el camino me cerró el paso algo con cuernos de chivo.",
-   "origen": [
-    "El wáay chivo es un brujo que se transforma en una criatura negra, mitad chivo y mitad demonio, de ojos brillantes, que asusta a los viajeros en el camino.",
-    "Un relato de Sacalum cuenta que, herido por un perro y por hierbas, huyó dejando un rastro de sangre hasta su casa, donde murió con forma humana."
-   ],
-   "fuentes": [
-    {
-     "titulo": "Maya legend: Huay Chivo",
-     "autor": "Yucatán Today",
-     "tipo": "divulgación",
-     "url": "https://yucatantoday.com/en/maya-legend-huay-chivo"
-    }
-   ],
-   "aspecto": "Pelaje oscuro, cuernos curvos y pupilas de cabra."
   }
- }
 }
