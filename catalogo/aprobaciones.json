@@ -310,6 +310,36 @@
         }
       ],
       "evidencia": "Esconderse, opción A de la quinta ronda. Comentario del autor: «Aprobada»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-9-escalofrio-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-9/lote.json",
+      "cartas": [
+        {
+          "id": "escalofrio",
+          "archivo": "web/revision/dictado-casona-07-ronda-9/escalofrio-a.webp",
+          "sha256": "7de9471977326f4c893bcfb160d74eac8e1bec5ea3e817f1900b51484110b4a7"
+        }
+      ],
+      "evidencia": "Escalofrío, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-9-h1-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-9/lote.json",
+      "cartas": [
+        {
+          "id": "h1",
+          "archivo": "web/revision/dictado-casona-07-ronda-9/h1-a.webp",
+          "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720"
+        }
+      ],
+      "evidencia": "Acecho, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
     }
   ]
 }
