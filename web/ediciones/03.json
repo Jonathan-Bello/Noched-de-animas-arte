@@ -518,7 +518,7 @@
       },
       "estado": "frente_aprobado",
       "revision": {
-        "nota": "Bajar el contraste y la saturación del fondo para integrarlo a la baraja. Conservar a Inés, el vestido y las líneas azuladas de temblor."
+        "nota": "Sustituir el fondo púrpura por un espacio legible de la casona, con color más discreto y contraste que devuelva el foco a la mano fantasmal. Conservar a Inés, el vestido y las líneas de temblor."
       }
     },
     {
@@ -625,7 +625,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Conservar la mano espectral y el efecto sobre los aparatos. Quitar el papel picado de los arcos y dar un apoyo visible a las velas.",
+        "nota": "La opción A de Dictado 02 recibió tu voto con «Mucho mejor». Para el siguiente retoque, conservar la mano espectral, los aparatos y el adorno blanco. Quitar el papel picado flotante y resolver el fondo con una mesa visible que sostenga todos los objetos, incluidas las velas.",
         "opciones": [
           {
             "lote": "dictado-casona-02",
@@ -1038,7 +1038,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Rehacer el fondo para ubicar la escena y diferenciar su motivo de las cadenas del Cadejo Negro. En la primera tirada este Espanto se llamaba Cadenas."
+        "nota": "Rehacer la escena completa para expresar el Espanto del Ánima en pena. Diferenciar el encuadre y la acción de la carta de identidad, y evitar repetir el motivo de las cadenas del Cadejo Negro."
       }
     },
     {
@@ -1062,7 +1062,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Corregir el fondo del sótano. Quitar la vela que atraviesa un peldaño y el recorte que sobresale del primer escalón."
+        "nota": "Conservar la composición. Retirar la vela de la escalera y el papel picado que sobresale del primer escalón."
       }
     },
     {
@@ -1106,7 +1106,10 @@
         "sha256": "01bcb7652de0d831eac4698756fe6dd92eb35830747f30207144c02152c19976",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Retirar el papel picado debajo del cinturón y conservar la escena. La aprobación localizada corresponde al Espanto Aparición final, una ficha distinta. Falta localizar el retoque de la identidad."
+      }
     },
     {
       "id": "es_aparecido",
@@ -1251,7 +1254,24 @@
         "sha256": "dcaa528148858d22becc08159b957e7d4139becb092bdbeac59e49cc277c177b",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Retirar el papel picado de la identidad de Yohualtepuztli. Revisar también el cielo, las rocas y la continuidad del camino de piedra.",
+        "opciones": [
+          {
+            "lote": "continuidad-01",
+            "opcion": "a",
+            "archivo": "web/revision/continuidad-01/id_yohualtepuztli-a.webp",
+            "sha256": "e7faca6e6148edad92691c3f2ff929d41621dbdb25287b44cb499d795a11a444"
+          },
+          {
+            "lote": "continuidad-01",
+            "opcion": "b",
+            "archivo": "web/revision/ajustes-estilo-03/id_yohualtepuztli-a.webp",
+            "sha256": "68facb0f8f327df71e6c1019236b43ae92d66939bc8cdeb0793c24ac9aa0ac59"
+          }
+        ]
+      }
     },
     {
       "id": "es_yohualtepuztli",
@@ -1269,7 +1289,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Cotejar las versiones recuperadas de Hacha nocturna.",
+        "nota": "Revisar y limpiar el papel picado en Hacha nocturna. Cotejar las opciones recuperadas de Continuidad 01.",
         "opciones": [
           {
             "lote": "continuidad-01",
@@ -1361,7 +1381,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Cotejar la corrección del papel picado del horno y del borde superior e inferior.",
+        "nota": "Retirar el papel picado de la parte superior y cotejar las variantes previas antes de retocar el fondo.",
         "opciones": [
           {
             "lote": "continuidad-01",
@@ -1413,7 +1433,10 @@
         "sha256": "33d2590a69e58367016b03f1e384aa367c8a3c95dc0cbef8c5c8a357d0aba567",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Retirar el papel picado de las rocas de Matlacíhuatl, ánima 11. Conservar la composición."
+      }
     },
     {
       "id": "es_matlacihuatl",
@@ -1458,7 +1481,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Conservar la pose del charro y su caballo. Corregir el fondo, el suelo y el papel picado debajo del caballo. Buscar la versión previa de esa corrección."
+        "nota": "Rehacer la composición con el charro y su caballo como motivo. Dar al fondo una ubicación legible y reconstruir el borde para que ninguna parte del caballo se repita ni quiebre la silueta."
       }
     },
     {
@@ -1477,7 +1500,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Buscar el frente corregido de Trato con el diablo y revisar el escenario del Espanto."
+        "nota": "Corregir únicamente el fondo. Conservar la pose, los personajes y la acción del trato."
       }
     },
     {
@@ -1518,7 +1541,7 @@
       "estado": "frente_por_confirmar",
       "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa corrección.",
       "revision": {
-        "nota": "Rehacer el fondo de Ronda nocturna. Mantener la ambientación de sala hospitalaria, retirar los pacientes de las primeras camas y usar una cama vacía."
+        "nota": "Recuperar la versión en que se retiraron los dos primeros pacientes incompletos. Las copias cotejadas aún muestran a los dos. Conservar la ambientación hospitalaria y resolver las camas delanteras vacías si hace falta retocar."
       }
     },
     {
@@ -1653,7 +1676,24 @@
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
       "estado": "frente_por_confirmar",
-      "nota": "Hay una selección de guion. Falta identificar la ilustración terminada que quedó aprobada para este Espanto."
+      "nota": "Hay una selección de guion. Falta identificar la ilustración terminada que quedó aprobada para este Espanto.",
+      "revision": {
+        "nota": "Actualizar el Espanto para que respete la apariencia y los rasgos del Guardián del Entierro rediseñado. Usar la identidad aprobada de Continuidad 01, opción A, como referencia de personaje.",
+        "opciones": [
+          {
+            "lote": "continuidad-01",
+            "opcion": "a",
+            "archivo": "web/revision/continuidad-01/es_guardian-a.webp",
+            "sha256": "80322fe0a0309b2e91297f88f5511e90bd0b44b1bcac77b296e16f4093647dd9"
+          },
+          {
+            "lote": "continuidad-01",
+            "opcion": "b",
+            "archivo": "web/revision/continuidad-01/es_guardian-b.webp",
+            "sha256": "0e16c874c752904d6745a70a029cf1ae242305e8acc7129de8774b2608e7ffd6"
+          }
+        ]
+      }
     },
     {
       "id": "id_cucuy",
@@ -1970,7 +2010,7 @@
       },
       "estado": "frente_de_mesa_conservado",
       "revision": {
-        "nota": "Hacer legible la habitación y el apoyo de los focos. Quitar el papel picado incongruente y moderar el amarillo de la luz.",
+        "nota": "Replantear toda la composición. Hacer que el parpadeo sea el foco en una habitación reconocible, con focos instalados de manera creíble y una iluminación que se lea a tamaño de carta.",
         "opciones": [
           {
             "lote": "continuidad-01",
@@ -2546,7 +2586,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 3,
+  "revision_arte": 4,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }
