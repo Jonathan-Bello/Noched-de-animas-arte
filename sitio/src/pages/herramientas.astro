@@ -1,0 +1,64 @@
+---
+import Wiki from "../layouts/Wiki.astro";
+import WikiIndice from "../components/WikiIndice.astro";
+import Carta from "../components/Carta.astro";
+import conceptos from "../data/herramientas-concepto.json";
+import { oficial, recursoEdicion, tercera } from "../lib/ediciones";
+import { url } from "../lib/url";
+
+const porId = new Map(tercera.cartas.map(c => [c.id, c]));
+const kit = porId.get("kit")!;
+const fichas = conceptos.fichas.map(f => {
+  const carta = porId.get(f.id);
+  if (!carta || carta.tipo !== "herramienta") throw new Error(`Herramienta desconocida: ${f.id}`);
+  return { ...f, carta };
+});
+const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", nombre: "Arte conceptual" },
+  ...fichas.map(f => ({ id: f.id, nombre: f.carta.nombre }))];
+const frente = (c: typeof kit) => recursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
+---
+<Wiki titulo="Herramientas" descripcion="Diseño y función de las herramientas de Noche de Ánimas, con sus equivalentes del kit de campo." actual="cartas">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha">
+      <p class="wiki-rotulo"><a href={url("cartas.html")}>Cartas</a> / Herramientas</p>
+      <h1>Herramientas</h1>
+      <p class="wiki-entrada">El equipo de los investigadores, desde el maletín básico hasta los instrumentos dedicados.</p>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+        <section class="wiki-bloque" id="kit">
+          <h2>{kit.nombre}</h2>
+          <div class="wiki-carta-con-texto">
+            <Carta src={frente(kit)} alt={kit.nombre} ancho={160} />
+            <div>
+              <p>{kit.uso}</p>
+              <p>El kit reúne versiones sencillas que los investigadores llevan en un mismo maletín. Un instrumento dedicado busca su propia evidencia y tiene un umbral de detección más bajo.</p>
+              <p>La idea parte de los <a href={conceptos.fuente_inspiracion}>niveles de equipo de Phasmophobia</a>. En Noche de Ánimas, la diferencia se ve en el diseño del aparato y en las reglas de la carta.</p>
+            </div>
+          </div>
+        </section>
+        <section class="wiki-bloque" id="arte-conceptual">
+          <h2>Arte conceptual</h2>
+          {conceptos.laminas.map(l => <figure class="my-6">
+            <h3>{l.titulo}</h3>
+            <a href={url(l.archivo)}><img src={url(l.archivo)} alt={`Comparativa de ${l.orden.join(", ")} de izquierda a derecha. Modelos dedicados arriba y básicos abajo.`} width="1536" height="1024" loading="lazy" class="w-full rounded-lg" /></a>
+            <figcaption class="wiki-meta">{l.orden.join(" · ")}. {l.nota}</figcaption>
+          </figure>)}
+        </section>
+        {fichas.map(f => <section class="wiki-bloque" id={f.id}>
+          <h2>{f.carta.nombre}</h2>
+          <div class="wiki-carta-con-texto">
+            <Carta src={frente(f.carta)} alt={f.carta.nombre} ancho={160} />
+            <dl class="wiki-directorio">
+              <div><dt>Origen de diseño</dt><dd>{f.origen}</dd></div>
+              <div><dt>En juego</dt><dd>{f.carta.uso}</dd></div>
+              <div><dt>Continuidad visual</dt><dd>{f.lectura}</dd></div>
+              <div><dt>{f.estado === "visible" ? "Visible en el kit" : "Propuesta de versión básica"}</dt><dd>{f.kit}</dd></div>
+            </dl>
+          </div>
+        </section>)}
+      </div>
+    </div>
+  </div>
+</Wiki>

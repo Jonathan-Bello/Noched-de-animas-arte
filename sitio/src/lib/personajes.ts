@@ -5,7 +5,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import rolesAprobados from "../../../catalogo/ilustraciones_roles_aprobadas.json";
 import archivo3d from "../../../catalogo/archivo-3d.json";
-import { cartas, imagenDe, type CartaJuego } from "./datos";
+import { cartas } from "./datos";
+import aparicionesRegistradas from "../../../catalogo/apariciones-edicion-03.json";
+import { oficial, recursoEdicion, tercera } from "./ediciones";
 
 const REPO = join(process.cwd(), "..");
 const biblia = readFileSync(join(REPO, "fabrica/PERSONAJES.md"), "utf8");
@@ -25,13 +27,15 @@ const tabla = (primera: string): string[][] => {
 const limpio = (s: string) => s.replace(/\*\*/g, "").trim();
 const slug = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-const porNombre = new Map(cartas.map((c) => [slug(c.nombre), c]));
-export interface Aparicion { nombre: string; nota?: string; carta?: CartaJuego; imagen?: string | null }
-const apariciones = (lista: string): Aparicion[] =>
-  lista.split(",").map((t) => {
-    const [, nombre, nota] = t.trim().match(/^(.*?)(?:\s*\((.*)\))?$/)!;
-    const carta = porNombre.get(slug(nombre));
-    return { nombre, nota, carta, imagen: carta ? imagenDe(carta) : null };
+const frentes = new Map(tercera.cartas.map(c => [c.id, c]));
+export interface Aparicion { nombre: string; nota: string; imagen: string }
+type InvestigadorId = keyof typeof aparicionesRegistradas.investigadores;
+const apariciones = (id: InvestigadorId): Aparicion[] =>
+  aparicionesRegistradas.investigadores[id].flatMap(a => {
+    const carta = frentes.get(a.id);
+    if (!carta) throw new Error(`Aparición con carta desconocida: ${id} / ${a.id}`);
+    if (carta.frente.sha256 !== a.sha256) return [];
+    return [{ nombre: carta.nombre, nota: a.nota, imagen: recursoEdicion(oficial, "frentes", carta.id, carta.frente.archivo) }];
   });
 
 const ficha3d = (id: string) => archivo3d.personajes.find((p) => p.id === id);
@@ -39,16 +43,20 @@ const ficha3d = (id: string) => archivo3d.personajes.find((p) => p.id === id);
 export interface Investigador {
   id: string; nombre: string; rasgos: string; vestuario: string; objetos: string;
   apariciones: Aparicion[]; retrato: string; espiritu: string; en3d?: string;
+  protagonista: boolean; concepto?: { vista: string; ancho: number; alto: number; silueta: string; rasgos: string };
 }
-const ID_INVESTIGADOR: Record<string, string> = { "Inés": "ines", "Rafael": "rafael", "Tomás": "tomas", "Amalia": "amalia", "Padre Mateo": "mateo" };
+const ID_INVESTIGADOR: Record<string, InvestigadorId> = { "Inés": "ines", "Rafael": "rafael", "Tomás": "tomas", "Amalia": "amalia", "Padre Mateo": "mateo" };
 
-export const investigadores: Investigador[] = tabla("Investigador").map(([n, rasgos, vestuario, objetos, cartasDonde]) => {
+export const investigadores: Investigador[] = tabla("Investigador").map(([n, rasgos, vestuario, objetos]) => {
   const nombre = limpio(n);
   const id = ID_INVESTIGADOR[nombre];
   if (!id) throw new Error(`Investigador sin id: ${nombre}`);
+  const referencia = ficha3d(id);
   return {
     id, nombre, rasgos: limpio(rasgos), vestuario: limpio(vestuario), objetos: limpio(objetos),
-    apariciones: apariciones(cartasDonde),
+    apariciones: apariciones(id),
+    protagonista: id === "ines" || id === "rafael",
+    concepto: referencia && { ...referencia.concepto, silueta: referencia.silueta, rasgos: referencia.rasgos },
     retrato: `web/mesa/arte/inv_${id}.webp`,
     espiritu: `web/mesa/arte/inv_${id}_espiritu.webp`,
     en3d: ficha3d(id) ? `archivo-3d.html#ficha-${id}` : undefined,

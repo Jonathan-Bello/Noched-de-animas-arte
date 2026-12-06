@@ -1,0 +1,53 @@
+[
+  {
+    "familia": "Herramientas",
+    "id": "t5",
+    "criterio": "Leer primero el objeto. En el espejo se distinguen metal calado, vidrio, piel y bordado, cada uno con su propio acabado.",
+    "fuente": "Punto de estilo y referencia de material",
+    "referencia": "web/miniaturas/i06@2x.webp"
+  },
+  {
+    "familia": "Herramientas",
+    "id": "kit",
+    "criterio": "Mantener la caja y cada instrumento reconocibles. Los cierres, compartimentos y cantos dan volumen con detalle localizado.",
+    "fuente": "Frente aprobado de Dictado 06"
+  },
+  {
+    "familia": "Acciones del ánima",
+    "id": "travesura",
+    "criterio": "Leer el efecto en la escena. Las capas de humo y el suelo sitúan la acción; el fondo deja respirar el gesto.",
+    "fuente": "Punto de estilo",
+    "referencia": "web/miniaturas/a03@2x.webp"
+  },
+  {
+    "familia": "Identidades",
+    "id": "id_llorona",
+    "criterio": "Preservar silueta, vestuario y color identificables. Usar el fondo para indicar lugar y profundidad.",
+    "fuente": "Punto de estilo",
+    "referencia": "web/miniaturas/id01@2x.webp"
+  },
+  {
+    "familia": "Espantos",
+    "id": "es_aparecido",
+    "criterio": "Anclar el efecto en el ánima y el entorno. Mantener la familia carmín con crema y oro como luces.",
+    "fuente": "Original conservado en Estilo 03"
+  },
+  {
+    "familia": "Apoyos y reacciones",
+    "id": "ros",
+    "criterio": "Explicar el gesto con postura y apoyo físico. Separar los planos de ropa, madera y luz.",
+    "fuente": "Frente aprobado de Dictado 06"
+  },
+  {
+    "familia": "Evidencias",
+    "id": "ev0",
+    "criterio": "La señal se lee primero. Los planos del lugar sostienen la escena sin competir con el indicio.",
+    "fuente": "Frente aprobado de Dictado 04"
+  },
+  {
+    "familia": "Objetos malditos",
+    "id": "mano",
+    "criterio": "Dar escala y foco al objeto. Sostener el volumen mediante cantos, contacto y cambios de tono.",
+    "fuente": "Ilustración aprobada de Dictado 02"
+  }
+]

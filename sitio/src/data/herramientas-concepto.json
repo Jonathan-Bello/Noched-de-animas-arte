@@ -1,0 +1,80 @@
+{
+  "estado": "propuestas_visuales",
+  "fecha": "2026-12-06",
+  "fuente_inspiracion": "https://www.kineticgames.co.uk/news/phasmophobia-ascension",
+  "laminas": [
+    {
+      "archivo": "web/wiki/herramientas/concepto-kit.webp",
+      "titulo": "Modelos que ya se ven en el kit",
+      "orden": [
+        "Termómetro",
+        "Lámpara UV",
+        "Grabadora",
+        "Detector EMF"
+      ],
+      "nota": "Arriba, el instrumento dedicado. Abajo, la interpretación conceptual de su equivalente visible en el kit.",
+      "fuente_visual": "web/revision/dictado-casona-06/kit-a.webp"
+    },
+    {
+      "archivo": "web/wiki/herramientas/concepto-complementos.webp",
+      "titulo": "Propuestas para completar la familia",
+      "orden": [
+        "Cámara de movimiento",
+        "Espejo de mano",
+        "Sensor de gases"
+      ],
+      "nota": "Los formatos básicos de abajo son propuestas. La ilustración vigente del kit todavía no los muestra."
+    }
+  ],
+  "fichas": [
+    {
+      "id": "t0",
+      "origen": "Instrumentos de lectura térmica portátiles.",
+      "lectura": "La pantalla hace visible la caída de temperatura. Mantener el cuerpo petróleo con empuñadura crema, pantalla y botones físicos.",
+      "kit": "Termómetro de líquido con tira de madera. Se lee la columna a ojo.",
+      "estado": "visible"
+    },
+    {
+      "id": "t1",
+      "origen": "Linternas portátiles de luz ultravioleta.",
+      "lectura": "El haz sale del centro de la lente y alcanza las pisadas en ceniza. Mantener el cuerpo cilíndrico y la lente frontal.",
+      "kit": "Barra UV. Da luz cercana y difusa para inspeccionar el suelo.",
+      "estado": "visible"
+    },
+    {
+      "id": "t2",
+      "origen": "Grabadoras portátiles de casete.",
+      "lectura": "Busca susurros al reproducir la cinta. Mantener los dos carretes visibles, el altavoz y las teclas físicas.",
+      "kit": "Grabadora compacta de casete, con menos controles.",
+      "estado": "visible"
+    },
+    {
+      "id": "t3",
+      "origen": "Cámaras compactas montadas en un soporte.",
+      "lectura": "Su lente apunta al objeto que se mueve. Mantener el cuerpo rectangular, el piloto rojo y el trípode legible.",
+      "kit": "Cámara de caja con disparador mecánico y soporte bajo.",
+      "estado": "propuesta"
+    },
+    {
+      "id": "t4",
+      "origen": "Medidores portátiles de campos electromagnéticos.",
+      "lectura": "Cotejar la reacción del aparato con las luces de los cuartos. Mantener los cinco indicadores del verde al rojo, el cuerpo petróleo y la rejilla.",
+      "kit": "Medidor de aguja de una sola escala, sin indicadores luminosos.",
+      "estado": "visible"
+    },
+    {
+      "id": "t5",
+      "origen": "Espejos de tocador de mano y marcos calados.",
+      "lectura": "El reflejo revela las marcas. Mantener el óvalo, el mango y el calado, diferenciando vidrio y montura.",
+      "kit": "Espejo de bolsillo de latón, sin marco ornamental.",
+      "estado": "propuesta"
+    },
+    {
+      "id": "t6",
+      "origen": "Medidores portátiles con toma de muestreo.",
+      "lectura": "La entrada y la aguja muestran una sola acción. Mantener el cuerpo petróleo, la manguera y el indicador de aguja.",
+      "kit": "Pera manual con tubo indicador como recurso visual.",
+      "estado": "propuesta"
+    }
+  ]
+}

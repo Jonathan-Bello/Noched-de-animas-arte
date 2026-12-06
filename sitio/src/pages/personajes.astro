@@ -10,7 +10,7 @@ import { url } from "../lib/url";
     <header class="wiki-entrada-ficha">
       <p class="wiki-rotulo">Elenco de la casona</p>
       <h1>Personajes</h1>
-      <p class="wiki-entrada">Cinco investigadores entran a la casona. Ocho testigos les prestan un oficio.</p>
+      <p class="wiki-entrada">Inés y Rafael llevan el papel principal en las nuevas ilustraciones. Tomás, Amalia y el Padre Mateo completan el equipo.</p>
     </header>
 
     <section class="wiki-bloque" id="investigadores" aria-labelledby="t-investigadores">
@@ -24,7 +24,7 @@ import { url } from "../lib/url";
             <a href={url(`personajes/${p.id}.html`)}>
               <img src={url(p.retrato)} alt={`Retrato de ${p.nombre}`} loading="lazy" decoding="async" style={`view-transition-name: retrato-${p.id}`} />
               <span class="wiki-galeria-nombre">{p.nombre}</span>
-              <span class="wiki-meta">{p.apariciones.length} cartas</span>
+              <span class="wiki-meta">{p.protagonista && "Protagonista visual · "}{p.apariciones.length} {p.apariciones.length === 1 ? "aparición verificada" : "apariciones verificadas"}</span>
             </a>
           </li>
         ))}
