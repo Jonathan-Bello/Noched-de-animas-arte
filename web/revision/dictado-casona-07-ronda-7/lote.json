@@ -1,0 +1,39 @@
+{
+  "lote": "dictado-casona-07-ronda-7",
+  "cartas": [
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "familia": "Acciones del ánima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/escalofrio-a.webp?v=1284a97327",
+        "sha256": "1284a9732736f7c73b2119463f58b74189f2b22783ae4e4bcc68192d5dad0038",
+        "etiqueta": "Opción A de la sexta ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-7/escalofrio-a.webp?v=6db93ca583",
+        "sha256": "6db93ca5839da34cb3e4390a3f91c427d314385b47f9602c756d00edd38df376",
+        "etiqueta": "Cabello berenjena sobre un fondo ciruela más claro"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-6/h1-a.webp?v=ffe997eaa9",
+        "sha256": "ffe997eaa960063d3e11f5b7a055c1594d95186335b6d2e86ab973954433b4ed",
+        "etiqueta": "Opción A de la sexta ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-7/h1-a.webp?v=ae46ae3bba",
+        "sha256": "ae46ae3bba175e11c261b78ed9b216b85383c5c9aa8dcf1ce206a8ff162c5a2d",
+        "etiqueta": "Franjas de ceniza con pisadas alternadas y dos huellas UV"
+      },
+      "una_propuesta": true
+    }
+  ]
+}
