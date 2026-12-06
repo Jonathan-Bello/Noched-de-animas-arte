@@ -17,3 +17,9 @@ Fechas de modificación observadas; no equivalen a creación original. Aprobacio
 - **03. Tanda cerrada para jugar.** Mismas reglas, cantidades y parejas de frente y reverso, con 21 frentes actualizados. Los montajes se identifican por su origen. Pentagrama, Velar y la plantilla de cordura quedan como provisionales utilizables.
 
 La página de [ediciones](https://jonathan-bello.github.io/Noched-de-animas-arte/ediciones.html) reúne el catálogo original y las galerías y paquetes de las tandas 02 y 03. Las próximas ediciones se agregan con un número nuevo. Los manifiestos publicados fijan cada cara por SHA-256 y registran el commit de origen cuando se reutiliza un recurso existente.
+
+### 6 de diciembre de 2026 · Corrección de la edición 03
+
+Se recuperaron 42 frentes a partir de los votos de Dictado 02 a 06, Fondos de la casona, Estilo 03, Ajustes y la revisión del Termómetro. El [manifiesto de la edición oficial](web/ediciones/03.json) registra el lote, la opción y el SHA-256 de cada elección recuperada. Las aprobaciones expresas constan en el [catálogo de aprobaciones](catalogo/aprobaciones.json).
+
+El Guardián del Entierro es la identidad aprobada de Continuidad 01. Ronda nocturna y Maldición del entierro conservan sus frentes de mesa y quedan señaladas mientras se identifica el archivo de la revisión elegida de cada Espanto. Interferencia conserva la versión que el autor ratificó en la edición oficial.

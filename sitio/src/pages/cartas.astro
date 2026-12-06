@@ -23,6 +23,8 @@ const fichas = ediciones.flatMap(({ clave, datos }) => {
         reedicion: clave === oficial && esReedicion(c),
         img: recursoEdicion(clave, "frentes", c.id, c.frente.archivo),
         vuelta: reverso?.img,
+        seleccion: "seleccion" in c ? c.seleccion : undefined,
+        nota: "nota" in c ? c.nota : undefined,
         datos: [
           ["Qué hace", secreto ? "" : c.uso],
           ["Evidencias", secreto ? "" : ("evidencias" in c ? c.evidencias?.join(", ") : undefined) ?? ("evidencia" in c ? c.evidencia : "")],
@@ -36,7 +38,7 @@ const fichas = ediciones.flatMap(({ clave, datos }) => {
     }),
     ...Array.from(reversos, ([id, r]) => ({
       clave, id, nombre: `Reverso · ${r.nombre}`, tipo: "reverso", estado: "" as const, reedicion: false,
-      img: r.img, vuelta: undefined, datos: [["Id del reverso", id]],
+      img: r.img, vuelta: undefined, seleccion: undefined, nota: undefined, datos: [["Id del reverso", id]],
     })),
   ];
 });
@@ -65,6 +67,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
           <option value="reedicion">Reediciones · {actualizadas}</option>
           <option value="aprobado">Arte aprobado</option>
           <option value="provisional_conservado">Provisionales</option>
+          <option value="frente_por_confirmar">Versión por confirmar</option>
         </select>
       </label>
     </div>
@@ -98,6 +101,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
             <span class="mt-2 block font-titulo text-sm text-crema group-hover:text-oro">{f.nombre}</span>
             <span class:list={["block text-xs", f.clave === oficial ? "text-oro" : "text-tenue"]}>{seleccion}{f.reedicion && " · Reedición"}</span>
             {f.estado === "provisional_conservado" && <span class="block text-xs text-tenue">Provisional</span>}
+            {f.estado === "frente_por_confirmar" && <span class="block text-xs text-tenue">Versión por confirmar</span>}
           </button>
           <template>
             <div class="grid gap-5 sm:grid-cols-[220px_1fr]">
@@ -109,6 +113,8 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
                 <p class="antetitulo">{seleccion}{f.reedicion && " · Reedición"}</p>
                 <h2 id="detalle-titulo" class="mt-1">{f.nombre}</h2>
                 {f.estado && <p class="mt-2 text-sm text-tenue">{estadosEdicion[f.estado]}</p>}
+                {f.seleccion && <p class="mt-2 text-sm"><a href={url(`revision.html?lote=${f.seleccion.lote}`)}>{f.seleccion.lote} · {f.seleccion.opcion === "original" ? "Original" : `Opción ${f.seleccion.opcion.toUpperCase()}`}</a></p>}
+                {f.estado === "frente_por_confirmar" && f.nota && <p class="mt-2 text-sm text-tenue">{f.nota}</p>}
                 <dl class="mt-4 space-y-2 text-sm">
                   {f.datos.map(([k, v]) => <div><dt class="text-tenue">{k}</dt><dd class="text-crema">{v}</dd></div>)}
                 </dl>

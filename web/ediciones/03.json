@@ -18,11 +18,21 @@
       "uso": "Busca Bajo cero; detecta con 4 o más. Cuesta 1 de cordura.",
       "evidencia": "Bajo cero",
       "frente": {
-        "archivo": "web/mesa/cartas/t0.webp",
-        "sha256": "d6f6c1aef112e956e9b8d36c2feb1b7a3bc48a7b807d9f8e13c2b20ca45bcb5b",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/t0.webp",
+        "sha256": "c5ce957d4b6eb94e34002b4b16025f08c36d5c32a1859bab4c32bfb232b6f941"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/termometro-retoques-01/t0-a.png",
+        "sha256": "8975a75a5ce50f7dccfbef05c041e0117d2ca38cddb7bc484beee49db5254272",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "termometro-retoques-01",
+        "opcion": "a",
+        "sha256": "8975a75a5ce50f7dccfbef05c041e0117d2ca38cddb7bc484beee49db5254272",
+        "evidencia": "Versión digital a −4 °C elegida tras la comparación de la capilla."
+      }
     },
     {
       "id": "t1",
@@ -36,13 +46,19 @@
       "evidencia": "Huellas de ceniza",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t1.webp",
-        "sha256": "ae17a57a1323904c40b3590cedb5858c7067e1a3c0fb615eff4fc69f5ad3c6f7"
+        "sha256": "707052d533df5c5061df2cf48f09fe5eed067e3265478e6ab21a3ff7a4871310"
       },
       "estado": "ilustracion_aprobada_montada",
       "ilustracion": {
-        "archivo": "web/revision/retoques-05/t1-a.webp",
-        "sha256": "4c97fa47c441a8b05cd642392aef7cca5c0614915418b7016c3bd98f35471990",
-        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
+        "archivo": "web/revision/dictado-casona-03/t1-a.webp",
+        "sha256": "c6e4b66500fc3aa4fd55ba2d34345b602720117265d43d7871e5363d25da8750",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-03",
+        "opcion": "a",
+        "sha256": "c6e4b66500fc3aa4fd55ba2d34345b602720117265d43d7871e5363d25da8750",
+        "evidencia": "Corrección elegida en los votos de Dictado 03."
       }
     },
     {
@@ -56,11 +72,21 @@
       "uso": "Busca Susurros; detecta con 4 o más. Cuesta 1 de cordura.",
       "evidencia": "Susurros",
       "frente": {
-        "archivo": "web/mesa/cartas/t2.webp",
-        "sha256": "1c015180d278e96257ef0a6245d1f789770e5af1f59dbe0ad24c8f21668ab51a",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/t2.webp",
+        "sha256": "16f6dd256864848571afe6bed30f045263cb9e99681345b553fd2afe9966ce8d"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/fondos-casona-01/t2-b.webp",
+        "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c",
+        "evidencia": "Grabadora B autorizada en Fondos Casona 01 y conservada en Dictado 02."
+      }
     },
     {
       "id": "t3",
@@ -94,11 +120,21 @@
       "uso": "Busca Luces parpadeantes; detecta con 4 o más. Cuesta 1 de cordura.",
       "evidencia": "Luces parpadeantes",
       "frente": {
-        "archivo": "web/mesa/cartas/t4.webp",
-        "sha256": "89eda8320cdac8baa7979a38f93135f9dfc9772850b29548fc46304862a41f4b",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/t4.webp",
+        "sha256": "909961a32c9b12f2e97e74fa4b330c56bb1717fadb4c72b9b951390f53a46249"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/t4-a.webp",
+        "sha256": "e9b90f2bc15dbe4b48c701f6c184fd31285b72ffc89326b1ae783cf13c158534",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "a",
+        "sha256": "e9b90f2bc15dbe4b48c701f6c184fd31285b72ffc89326b1ae783cf13c158534",
+        "evidencia": "Me gusta más el tamaño"
+      }
     },
     {
       "id": "t5",
@@ -111,11 +147,21 @@
       "uso": "Busca Marcas en el espejo; detecta con 4 o más. Cuesta 1 de cordura.",
       "evidencia": "Marcas en el espejo",
       "frente": {
-        "archivo": "web/mesa/cartas/t5.webp",
-        "sha256": "0852f10ecd29e8d0bc940f64658b586e1e10840c8036987d0670ddfc9d94e17a",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/t5.webp",
+        "sha256": "cfefe2e05a98a85ffad882422b7b59342b98a2ff2fa4e91ba82ad32f4f8d340d"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/t5-a.webp",
+        "sha256": "4201a23bf56ed176a72cd074ee67144461b839504a09d2e9770517217a06b207",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "a",
+        "sha256": "4201a23bf56ed176a72cd074ee67144461b839504a09d2e9770517217a06b207",
+        "evidencia": "Me gusta más el fondo"
+      }
     },
     {
       "id": "t6",
@@ -128,11 +174,21 @@
       "uso": "Busca Olor a azufre; detecta con 4 o más. Cuesta 1 de cordura.",
       "evidencia": "Olor a azufre",
       "frente": {
-        "archivo": "web/mesa/cartas/t6.webp",
-        "sha256": "da9415b2c70da3149eacd984431832c899d1cc954ca3cb675902d8a9278d9930",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/t6.webp",
+        "sha256": "e1ee2c0d11e351948b9b026c93e99e778a9db5bcf7a63198c5df97f8ae21eb4e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/t6-b.webp",
+        "sha256": "519893e644c5caea67ce0f817fb008894ac51a99cacb3be0c7eae6eea7851fd5",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "b",
+        "sha256": "519893e644c5caea67ce0f817fb008894ac51a99cacb3be0c7eae6eea7851fd5",
+        "evidencia": "Es mejor le da más énfasis al  olor y el fondo es entendible pero sutil"
+      }
     },
     {
       "id": "kit",
@@ -160,11 +216,17 @@
       "expansion": "base",
       "uso": "Recuperas 2 de cordura.",
       "frente": {
-        "archivo": "web/mesa/cartas/te.webp",
-        "sha256": "cdcd35a762f51d8f4321eb5df20049bd240663d0c6622a98a96d2043edcc4106",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/i09@2x.webp",
+        "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "resp",
@@ -176,11 +238,21 @@
       "expansion": "base",
       "uso": "Recuperas 1 de cordura y robas 1 carta.",
       "frente": {
-        "archivo": "web/mesa/cartas/resp.webp",
-        "sha256": "9ce4c8e52fbd46be717a0f87261d27574efae5db86c805047214dceb138ca76b",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/resp.webp",
+        "sha256": "17dd54f5f9c9acb25736401f9130b1cf2d0b86583650a853301b7aa7cfa5523d"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/fondos-casona-01/resp-b.webp",
+        "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "ros",
@@ -192,11 +264,17 @@
       "expansion": "base",
       "uso": "Reacción: cancela una cacería contra ti.",
       "frente": {
-        "archivo": "web/mesa/cartas/ros.webp",
-        "sha256": "f106f55fa37cc1750fdc2315acbce1db3af445017adb84dd9d8ef41f36a2175f",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-06/ros-a.webp",
+        "sha256": "fbe8e8b3c94a01d36d8e74c7ca6c87489c2b019c0103f986c32fa94cbf20cd62",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-06",
+        "opcion": "a",
+        "sha256": "fbe8e8b3c94a01d36d8e74c7ca6c87489c2b019c0103f986c32fa94cbf20cd62",
+        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      }
     },
     {
       "id": "esc",
@@ -224,11 +302,17 @@
       "expansion": "base",
       "uso": "Reacción: cancela una cacería; el ánima roba 1 carta.",
       "frente": {
-        "archivo": "web/mesa/cartas/ult.webp",
-        "sha256": "e5621c19107a6e3390671b4527a75179cd5020021e85c02f81e90e418443bc82",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/ult-b.webp",
+        "sha256": "e6befa9914abc57189d37c707c3b122249f66ec53bbb67f60228f6cdeaab5d5e",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "b",
+        "sha256": "e6befa9914abc57189d37c707c3b122249f66ec53bbb67f60228f6cdeaab5d5e",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "ruda",
@@ -256,11 +340,17 @@
       "expansion": "base",
       "uso": "Reacción de cualquiera: cancela una carta del ánima o salva de un Espanto.",
       "frente": {
-        "archivo": "web/mesa/cartas/copal.webp",
-        "sha256": "cd1152fe71378dfbf9596d2786be84f47d4524d9779b9fcdf896a8e4936c9a27",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/i14@2x.webp",
+        "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
+        "evidencia": "El original es mejor. Se siente más místico"
+      }
     },
     {
       "id": "alba",
@@ -288,11 +378,17 @@
       "expansion": "objetos",
       "uso": "Pasa 1 carta de tu mano a otro investigador vivo.",
       "frente": {
-        "archivo": "web/mesa/cartas/radio.webp",
-        "sha256": "0143332a51c043ec36fc8cd6d46b0bfa42c6f646eb8e467a478593cf74dbb4a1",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-05/radio-a.webp",
+        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-05",
+        "opcion": "a",
+        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
+        "evidencia": "Dictado 05. Nota del autor «aprobada», aplicada a la única propuesta nueva del lote."
+      }
     },
     {
       "id": "tablilla",
@@ -304,11 +400,21 @@
       "expansion": "objetos",
       "uso": "Elige a un espíritu: desde ahora puede hablar con normalidad.",
       "frente": {
-        "archivo": "web/mesa/cartas/tablilla.webp",
-        "sha256": "5778779be020bdb249bba7db4ffb88a5dada1ce6ea40176fa4400d2273b3ad72",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/tablilla.webp",
+        "sha256": "f2454573701b54eadd743583e25d8bee2f50205c09c15a228748367a31f6fc7d"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-06/tablilla-a.webp",
+        "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "mano",
@@ -320,11 +426,21 @@
       "expansion": "objetos",
       "uso": "Solo si hay un muerto. Tira el dado: con 1–3 mueres tú; con 4–6 revive el compañero que elijas, con 5 de cordura.",
       "frente": {
-        "archivo": "web/mesa/cartas/mano.webp",
-        "sha256": "fa7b154e8cb47da15e60fc4a819b4ad62dda659115e8dcc7ccc94b87f66ac4e7",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/mano.webp",
+        "sha256": "1d15682ef4f5383d883e85c8603a8a3099346e5f641c7422e3f8b43c75ef4431"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/mano-a.webp",
+        "sha256": "3a3774a6c73afaeb85e7e08276c1010634b5d9908349874eaf1a6e9a14df66f0",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "a",
+        "sha256": "3a3774a6c73afaeb85e7e08276c1010634b5d9908349874eaf1a6e9a14df66f0",
+        "evidencia": "Aprobada"
+      }
     },
     {
       "id": "limpia",
@@ -336,11 +452,17 @@
       "expansion": "objetos",
       "uso": "Quita la Muñeca y el Pentagrama; cada vivo recupera 2 de cordura.",
       "frente": {
-        "archivo": "web/mesa/cartas/limpia.webp",
-        "sha256": "e0ec95be06f47191c7d3cc3bb6c6c0c404091cf51933882cc62c23f171992324",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/limpia-b.webp",
+        "sha256": "5487c94b54b21eb32109958d365b02eac105b801975c80573f0a801354936a31",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "b",
+        "sha256": "5487c94b54b21eb32109958d365b02eac105b801975c80573f0a801354936a31",
+        "evidencia": "Dictado 05 conserva la versión B anterior y descarta el nuevo retoque de Amalia."
+      }
     },
     {
       "id": "espejo_plata",
@@ -368,11 +490,17 @@
       "expansion": "objetos",
       "uso": "Tira el dado: con 5 o 6, el ánima dice una evidencia que no tiene.",
       "frente": {
-        "archivo": "web/mesa/cartas/tarot.webp",
-        "sha256": "38d47d617d967ea527b371b8bb6ae21968ebd51e2d28cc40f5d0f0123864ec2a",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-05/tarot-b.webp",
+        "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-05",
+        "opcion": "b",
+        "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567",
+        "evidencia": "Dictado 05. Nota del autor «Aprobada»."
+      }
     },
     {
       "id": "escalofrio",
@@ -400,11 +528,17 @@
       "expansion": "base",
       "uso": "Cada investigador descarta 1 carta al azar.",
       "frente": {
-        "archivo": "web/mesa/cartas/portazo.webp",
-        "sha256": "133ac23d59174f3a47462c317d51075908a2bd649f8d14629bf5e7c3114d48f5",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/portazo-a.webp",
+        "sha256": "18d730c92cae50f5df825d0ddac57cf66bda5c3995aa8043b997f0d798bc0b45",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "a",
+        "sha256": "18d730c92cae50f5df825d0ddac57cf66bda5c3995aa8043b997f0d798bc0b45",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "travesura",
@@ -416,11 +550,17 @@
       "expansion": "base",
       "uso": "Todos cambian su mano completa.",
       "frente": {
-        "archivo": "web/mesa/cartas/travesura.webp",
-        "sha256": "97b56afb549a1a20e1ee2cd2305d72cc132d80527f97b610b76d9159d0c30262",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/a03@2x.webp",
+        "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+        "evidencia": "El fondo es muy detallado de las otras. No funcionan porque le quitan énfasis al arte"
+      }
     },
     {
       "id": "manifestacion",
@@ -432,11 +572,17 @@
       "expansion": "base",
       "uso": "Elige a uno: pierde 2 de cordura.",
       "frente": {
-        "archivo": "web/mesa/cartas/manifestacion.webp",
-        "sha256": "e691c2a5c99fffdee22ff69df554ae4ba9758590e3b99776bdc6ec8503ffc57e",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/manifestacion-a.webp",
+        "sha256": "761b51aa76bfebd76cb06ce55aea319a5f67307d673fd34282b32178a46ecef7",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "a",
+        "sha256": "761b51aa76bfebd76cb06ce55aea319a5f67307d673fd34282b32178a46ecef7",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "posesion",
@@ -448,11 +594,17 @@
       "expansion": "base",
       "uso": "Elige a uno: cambia su mano completa.",
       "frente": {
-        "archivo": "web/mesa/cartas/posesion.webp",
-        "sha256": "a77f9850b743ffe099d7a36fd278c20916e7072711916f8142f748b3d64f118c",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-06/posesion-a.webp",
+        "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-06",
+        "opcion": "a",
+        "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394",
+        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      }
     },
     {
       "id": "interferencia",
@@ -480,11 +632,17 @@
       "expansion": "base",
       "uso": "Robas 2 cartas.",
       "frente": {
-        "archivo": "web/mesa/cartas/presencia.webp",
-        "sha256": "7db909a1a9b58008433940dca9a99dc08ebe4d062a9ac57845eb80388ba08c0d",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/a07@2x.webp",
+        "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "caceria",
@@ -496,11 +654,17 @@
       "expansion": "base",
       "uso": "Caza a uno con 4 o menos de cordura (en Duelo, 3 o menos).",
       "frente": {
-        "archivo": "web/mesa/cartas/caceria.webp",
-        "sha256": "98651e32f4b1a5269e0f5ea7049b1887227ac8f4f84284606e602abd95b552cd",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/a08@2x.webp",
+        "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "caceria_total",
@@ -512,11 +676,17 @@
       "expansion": "base",
       "uso": "Caza a todos con 4 o menos (en Duelo, 3 o menos).",
       "frente": {
-        "archivo": "web/mesa/cartas/caceria_total.webp",
-        "sha256": "9800751953a32550a1845c270f6a98ca49b66871460b2a46c1bb807919fed6ee",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/a09@2x.webp",
+        "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "h0",
@@ -563,11 +733,21 @@
       "uso": "Deja una pista de Susurros. Todos pierden 2 de cordura.",
       "evidencia": "Susurros",
       "frente": {
-        "archivo": "web/mesa/cartas/h2.webp",
-        "sha256": "2e2484dee0fe30c114bd2640384c2633f27749f17096ec0e687e49e8fbb856d6",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/h2.webp",
+        "sha256": "6b28338f0f1efe07be73bf98dcc60527c436140a3fa53ddaebcf704c63c615d5"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/h2-b.webp",
+        "sha256": "bcdc63075b8731cb1338b956bedfd5c3b0b456b57153ccc82b4054b62aa3c4dc",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "b",
+        "sha256": "bcdc63075b8731cb1338b956bedfd5c3b0b456b57153ccc82b4054b62aa3c4dc",
+        "evidencia": "Me agrada como quedó."
+      }
     },
     {
       "id": "h3",
@@ -580,11 +760,17 @@
       "uso": "Deja una pista de Objetos movidos. Cada uno descarta 2 cartas al azar.",
       "evidencia": "Objetos movidos",
       "frente": {
-        "archivo": "web/mesa/cartas/h3.webp",
-        "sha256": "f51eeb4b80b79e55bd61e6df7838ec8f038dae6d8c5487f5d5ebbbb7253b93e7",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/h04@2x.webp",
+        "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "h4",
@@ -614,11 +800,21 @@
       "uso": "Deja una pista de Marcas en el espejo. El de menos cordura pierde 3.",
       "evidencia": "Marcas en el espejo",
       "frente": {
-        "archivo": "web/mesa/cartas/h5.webp",
-        "sha256": "aabcc709ce37a3700b82481c8492a745620a3b3b9f04a12bdaca4d7c9be82bc3",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/h5.webp",
+        "sha256": "4f042c8ac4b6e80d1673d383b88ed9e80995e6f7cde7a080f942bb4edb12653d"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-02/h5-a.webp",
+        "sha256": "cdae21ffdad0b4acb865de0e235dd3689b3e81f1287037f0b06d6ec46e1c6f0f",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "a",
+        "sha256": "cdae21ffdad0b4acb865de0e235dd3689b3e81f1287037f0b06d6ec46e1c6f0f",
+        "evidencia": "Es mejor este fondo más simple, para no quitar foco al evento y aprobado"
+      }
     },
     {
       "id": "h6",
@@ -647,11 +843,17 @@
       "expansion": "objetos",
       "uso": "Frente a un investigador: pierde 1 de cordura al inicio de cada turno suyo.",
       "frente": {
-        "archivo": "web/mesa/cartas/muneca.webp",
-        "sha256": "da32de46e6611e2eb70d9db7861fc910cc5c168161d5f5506a141053264d9e87",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/o07@2x.webp",
+        "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "espejo_obsidiana",
@@ -663,11 +865,17 @@
       "expansion": "objetos",
       "uso": "Mira en secreto la mano de un investigador.",
       "frente": {
-        "archivo": "web/mesa/cartas/espejo_obsidiana.webp",
-        "sha256": "240bc2a818e2fd9c2f7d0ff360c12622dbd9a8dfa5c1c9c9a53e567863b82e71",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/espejo_obsidiana-b.webp",
+        "sha256": "0d0f21a849b8f17e22f2f5be50e48fb39bcb7e7078278d31650f284aceb9351a",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "b",
+        "sha256": "0d0f21a849b8f17e22f2f5be50e48fb39bcb7e7078278d31650f284aceb9351a",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "pentagrama",
@@ -679,12 +887,21 @@
       "expansion": "objetos",
       "uso": "Durante tus 2 siguientes turnos nadie puede usar Copal.",
       "frente": {
-        "archivo": "web/mesa/cartas/pentagrama.webp",
-        "sha256": "1bb450446859ecfd9058608a7ae8368f157d0314f29f351c44b7b2c07824273b",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/pentagrama.webp",
+        "sha256": "90dbc6959b5c6eb1774296d1dc2e98526d7ee05578077aa3eca22fa7c3ecbd95"
       },
-      "estado": "provisional_conservado",
-      "nota": "Frente provisional de mesa"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/dictado-casona-03/pentagrama-a.webp",
+        "sha256": "6a20a48d2a5a0f9d2e28053144f6ece1e23abd8c7cfbb1c2dda6a3c8b7a21143",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-03",
+        "opcion": "a",
+        "sha256": "6a20a48d2a5a0f9d2e28053144f6ece1e23abd8c7cfbb1c2dda6a3c8b7a21143",
+        "evidencia": "Corrección elegida en los votos de Dictado 03."
+      }
     },
     {
       "id": "id_llorona",
@@ -775,11 +992,21 @@
         "Luces parpadeantes"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_anima.webp",
-        "sha256": "277d25475dc5f27a06d55787f581757d0e9b951eed7b13b5529ac458aeaa2317",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_anima.webp",
+        "sha256": "aa569897deb9273f6e03fdc18d664e2ed82fd2f6c4b9ad8305182944c89d2655"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/fondos-casona-01/id_anima-a.webp",
+        "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
+        "evidencia": "Se queda me gusta"
+      }
     },
     {
       "id": "es_anima",
@@ -828,11 +1055,17 @@
       "expansion": "base",
       "uso": "Cacería a todos con 5 o menos; el Copal no salva a nadie",
       "frente": {
-        "archivo": "web/mesa/cartas/es_demonio.webp",
-        "sha256": "f1778d8068d42fd32daa25e28b0a1cc73c91167d396ebcaac37c28838858a81a",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/s04@2x.webp",
+        "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "estilo-03",
+        "opcion": "original",
+        "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5",
+        "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+      }
     },
     {
       "id": "id_aparecido",
@@ -865,11 +1098,17 @@
       "expansion": "base",
       "uso": "Cacería a todos con 4 o menos; solo sirve el Rosario",
       "frente": {
-        "archivo": "web/mesa/cartas/es_aparecido.webp",
-        "sha256": "238f7a64dd3a92b112460e4d21be091042eb9448d5f3f68875a25e9e70641831",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/s05@2x.webp",
+        "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "estilo-03",
+        "opcion": "original",
+        "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152",
+        "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+      }
     },
     {
       "id": "id_bruja",
@@ -886,11 +1125,17 @@
         "Olor a azufre"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_bruja.webp",
-        "sha256": "671d4e3f0ff0d5812676b96111babd4c0799d0deb7bc0778bdf70d14b25e81ed",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-06/id_bruja-a.webp",
+        "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-06",
+        "opcion": "a",
+        "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d",
+        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      }
     },
     {
       "id": "es_bruja",
@@ -902,11 +1147,17 @@
       "expansion": "base",
       "uso": "El ánima elige a un investigador: pierde 4 de cordura; después, cacería a todos con 5 o menos",
       "frente": {
-        "archivo": "web/mesa/cartas/es_bruja.webp",
-        "sha256": "63d5b44b88b9bc4b82996f794345949601cea4ef139aab8077480d9b34793da4",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/es_bruja-a.webp",
+        "sha256": "f7119e166df448b761e74a3cab6a3fd9a38167b0bec4bdd7eb759ecac7aae684",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "a",
+        "sha256": "f7119e166df448b761e74a3cab6a3fd9a38167b0bec4bdd7eb759ecac7aae684",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "id_chaneque",
@@ -923,11 +1174,21 @@
         "Objetos movidos"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_chaneque.webp",
-        "sha256": "c69a0fc55270c1148eb4446efd99cf9ad491bd9d46a81646d3a5a5e39d985fe3",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_chaneque.webp",
+        "sha256": "41277985fc8898e6a512f610710a270ddb4af1ef639600b7a4ec18ea6481a9f6"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/ajustes-estilo-03/id_chaneque-a.webp",
+        "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "ajustes-estilo-03",
+        "opcion": "a",
+        "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
+        "evidencia": "Versión recuperada para el autor en la revisión del Guardián y el Chaneque."
+      }
     },
     {
       "id": "es_chaneque",
@@ -939,11 +1200,17 @@
       "expansion": "base",
       "uso": "Cada investigador se queda con una sola carta al azar; después, cacería a todos con 4 o menos",
       "frente": {
-        "archivo": "web/mesa/cartas/es_chaneque.webp",
-        "sha256": "5e321cd6a02d84cd84590f59fddf6d736ad1671fd37d551fb6238191a726b158",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/s07@2x.webp",
+        "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "estilo-03",
+        "opcion": "original",
+        "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a",
+        "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+      }
     },
     {
       "id": "id_yohualtepuztli",
@@ -1087,11 +1354,17 @@
       "expansion": "base",
       "uso": "Cacería a todos con 4 o menos; el Rosario no sirve",
       "frente": {
-        "archivo": "web/mesa/cartas/es_matlacihuatl.webp",
-        "sha256": "48fc6c56277e9979dfa1e08ca818ad58d38845e03dcfdc25b54e741bc47884c0",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/miniaturas/s11@2x.webp",
+        "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_elegido",
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
+        "evidencia": "Versión conservada en el voto del autor."
+      }
     },
     {
       "id": "id_charro",
@@ -1165,7 +1438,8 @@
         "sha256": "49ca4a617f175fe23f1d407c40f5577f4cc4c0c8546c3fecd8e33e9d64fb2d37",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_por_confirmar",
+      "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa corrección."
     },
     {
       "id": "id_xtabay",
@@ -1182,11 +1456,17 @@
         "Marcas en el espejo"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_xtabay.webp",
-        "sha256": "ea22ff7c448553d8563bd0ff139cc15122388c8ef7798958098aedfc929e2a2d",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/id_xtabay-a.webp",
+        "sha256": "bab18dcf1f3ab1385732f6b67af0aacb2f7ffde4c8a48c92ac672c1739bcc13f",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "a",
+        "sha256": "bab18dcf1f3ab1385732f6b67af0aacb2f7ffde4c8a48c92ac672c1739bcc13f",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "es_xtabay",
@@ -1219,11 +1499,17 @@
         "Marcas en el espejo"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_malaire.webp",
-        "sha256": "9c0ca08a4bb1205fa645bf1450d3d31d9b4dfcbec9473fab677600ac4629f2d7",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-06/id_malaire-a.webp",
+        "sha256": "a025483263df1b41180689a3d0a93afb46c402c0fd4d9a88f93b5fbf2517ac60",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-06",
+        "opcion": "a",
+        "sha256": "a025483263df1b41180689a3d0a93afb46c402c0fd4d9a88f93b5fbf2517ac60",
+        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      }
     },
     {
       "id": "es_malaire",
@@ -1256,11 +1542,21 @@
         "Objetos movidos"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_guardian.webp",
-        "sha256": "c84f7952ed315e599653ea82ccd670637375e9522cbf92c46008abe431de6f39",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_guardian.webp",
+        "sha256": "f9bd9beafca53b1c0b9949efeb771eb65f9df0470b1773a9c0ba6ae7fee4c572"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/continuidad-01/id_guardian-a.webp",
+        "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+      },
+      "seleccion": {
+        "lote": "dictado-casona-02",
+        "opcion": "original",
+        "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7",
+        "evidencia": "Perfecto y aprobado"
+      }
     },
     {
       "id": "es_guardian",
@@ -1276,7 +1572,8 @@
         "sha256": "b01d35ec90e1ff4a886460a13769df7f35f4e5f1d83edf14e9d16afd58f80cde",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_por_confirmar",
+      "nota": "Hay una selección de guion. Falta identificar la ilustración terminada que quedó aprobada para este Espanto."
     },
     {
       "id": "id_cucuy",
@@ -1473,11 +1770,17 @@
       "expansion": "base",
       "uso": "La busca: Termómetro. El ánima la entrega cuando se confirma.",
       "frente": {
-        "archivo": "web/mesa/cartas/ev0.webp",
-        "sha256": "91ef99fb99a455a25efa40779ea4bb6bc57714a421fb129fba41c88a55dabe4f",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-04/ev0-a.webp",
+        "sha256": "09b3e01398c09380fb94935fce26fb84438c69eb1a9d3ba5195a7dc5724051b2",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-04",
+        "opcion": "a",
+        "sha256": "09b3e01398c09380fb94935fce26fb84438c69eb1a9d3ba5195a7dc5724051b2",
+        "evidencia": "Aprobada en el cierre de Dictado 04."
+      }
     },
     {
       "id": "ev1",
@@ -1529,11 +1832,17 @@
       "expansion": "base",
       "uso": "La busca: Cámara de movimiento. El ánima la entrega cuando se confirma.",
       "frente": {
-        "archivo": "web/mesa/cartas/ev3.webp",
-        "sha256": "fd58a143c0264d6adb3bde6a213ae60ba39978abd0df9862e3b2e21d644a5d62",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/dictado-casona-06/ev3-a.webp",
+        "sha256": "654bbbbc14cae4ca7377415aa0e327b28fd729dd2324d5598733eb8e61b20c84",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "dictado-casona-06",
+        "opcion": "a",
+        "sha256": "654bbbbc14cae4ca7377415aa0e327b28fd729dd2324d5598733eb8e61b20c84",
+        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      }
     },
     {
       "id": "ev4",
@@ -2109,5 +2418,6 @@
     "archivo": "web/mesa/consulta.css",
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
-  }
+  },
+  "revision_arte": 2
 }

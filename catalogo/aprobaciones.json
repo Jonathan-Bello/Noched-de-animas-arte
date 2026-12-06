@@ -340,6 +340,366 @@
         }
       ],
       "evidencia": "Acecho, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
+    },
+    {
+      "id": "edicion-03-recuperacion-t0",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/termometro-retoques-01/lote.json",
+      "objetos": [
+        {
+          "id": "t0",
+          "archivo": "web/revision/termometro-retoques-01/t0-a.png",
+          "sha256": "8975a75a5ce50f7dccfbef05c041e0117d2ca38cddb7bc484beee49db5254272"
+        }
+      ],
+      "evidencia": "Versión digital a −4 °C elegida tras la comparación de la capilla."
+    },
+    {
+      "id": "edicion-03-recuperacion-t1",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-03/lote.json",
+      "objetos": [
+        {
+          "id": "t1",
+          "archivo": "web/revision/dictado-casona-03/t1-a.webp",
+          "sha256": "c6e4b66500fc3aa4fd55ba2d34345b602720117265d43d7871e5363d25da8750"
+        }
+      ],
+      "evidencia": "Corrección elegida en los votos de Dictado 03."
+    },
+    {
+      "id": "edicion-03-recuperacion-t2",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-02/lote.json",
+      "objetos": [
+        {
+          "id": "t2",
+          "archivo": "web/revision/fondos-casona-01/t2-b.webp",
+          "sha256": "a59b538a3a6a4c1491dfaacaf7fa10efb08e07a70760fad4c89565a49564d47c"
+        }
+      ],
+      "evidencia": "Grabadora B autorizada en Fondos Casona 01 y conservada en Dictado 02."
+    },
+    {
+      "id": "edicion-03-recuperacion-ros",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-06/lote.json",
+      "objetos": [
+        {
+          "id": "ros",
+          "archivo": "web/revision/dictado-casona-06/ros-a.webp",
+          "sha256": "fbe8e8b3c94a01d36d8e74c7ca6c87489c2b019c0103f986c32fa94cbf20cd62"
+        }
+      ],
+      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+    },
+    {
+      "id": "edicion-03-recuperacion-ult",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "ult",
+          "archivo": "web/revision/dictado-casona-04/ult-b.webp",
+          "sha256": "e6befa9914abc57189d37c707c3b122249f66ec53bbb67f60228f6cdeaab5d5e"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-radio",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-05/lote.json",
+      "objetos": [
+        {
+          "id": "radio",
+          "archivo": "web/revision/dictado-casona-05/radio-a.webp",
+          "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81"
+        }
+      ],
+      "evidencia": "Dictado 05. Nota del autor «aprobada», aplicada a la única propuesta nueva del lote."
+    },
+    {
+      "id": "edicion-03-recuperacion-mano",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-02/lote.json",
+      "objetos": [
+        {
+          "id": "mano",
+          "archivo": "web/revision/dictado-casona-02/mano-a.webp",
+          "sha256": "3a3774a6c73afaeb85e7e08276c1010634b5d9908349874eaf1a6e9a14df66f0"
+        }
+      ],
+      "evidencia": "Aprobada"
+    },
+    {
+      "id": "edicion-03-recuperacion-tarot",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-05/lote.json",
+      "objetos": [
+        {
+          "id": "tarot",
+          "archivo": "web/revision/dictado-casona-05/tarot-b.webp",
+          "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567"
+        }
+      ],
+      "evidencia": "Dictado 05. Nota del autor «Aprobada»."
+    },
+    {
+      "id": "edicion-03-recuperacion-portazo",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "portazo",
+          "archivo": "web/revision/dictado-casona-04/portazo-a.webp",
+          "sha256": "18d730c92cae50f5df825d0ddac57cf66bda5c3995aa8043b997f0d798bc0b45"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-manifestacion",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "manifestacion",
+          "archivo": "web/revision/dictado-casona-04/manifestacion-a.webp",
+          "sha256": "761b51aa76bfebd76cb06ce55aea319a5f67307d673fd34282b32178a46ecef7"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-posesion",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-06/lote.json",
+      "objetos": [
+        {
+          "id": "posesion",
+          "archivo": "web/revision/dictado-casona-06/posesion-a.webp",
+          "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394"
+        }
+      ],
+      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+    },
+    {
+      "id": "edicion-03-recuperacion-h5",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-02/lote.json",
+      "objetos": [
+        {
+          "id": "h5",
+          "archivo": "web/revision/dictado-casona-02/h5-a.webp",
+          "sha256": "cdae21ffdad0b4acb865de0e235dd3689b3e81f1287037f0b06d6ec46e1c6f0f"
+        }
+      ],
+      "evidencia": "Es mejor este fondo más simple, para no quitar foco al evento y aprobado"
+    },
+    {
+      "id": "edicion-03-recuperacion-espejo_obsidiana",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "espejo_obsidiana",
+          "archivo": "web/revision/dictado-casona-04/espejo_obsidiana-b.webp",
+          "sha256": "0d0f21a849b8f17e22f2f5be50e48fb39bcb7e7078278d31650f284aceb9351a"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-pentagrama",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-03/lote.json",
+      "objetos": [
+        {
+          "id": "pentagrama",
+          "archivo": "web/revision/dictado-casona-03/pentagrama-a.webp",
+          "sha256": "6a20a48d2a5a0f9d2e28053144f6ece1e23abd8c7cfbb1c2dda6a3c8b7a21143"
+        }
+      ],
+      "evidencia": "Corrección elegida en los votos de Dictado 03."
+    },
+    {
+      "id": "edicion-03-recuperacion-es_demonio",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/estilo-03/lote.json",
+      "objetos": [
+        {
+          "id": "es_demonio",
+          "archivo": "web/miniaturas/s04@2x.webp",
+          "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5"
+        }
+      ],
+      "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+    },
+    {
+      "id": "edicion-03-recuperacion-es_aparecido",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/estilo-03/lote.json",
+      "objetos": [
+        {
+          "id": "es_aparecido",
+          "archivo": "web/miniaturas/s05@2x.webp",
+          "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152"
+        }
+      ],
+      "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+    },
+    {
+      "id": "edicion-03-recuperacion-id_bruja",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-06/lote.json",
+      "objetos": [
+        {
+          "id": "id_bruja",
+          "archivo": "web/revision/dictado-casona-06/id_bruja-a.webp",
+          "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d"
+        }
+      ],
+      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+    },
+    {
+      "id": "edicion-03-recuperacion-es_bruja",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "es_bruja",
+          "archivo": "web/revision/dictado-casona-04/es_bruja-a.webp",
+          "sha256": "f7119e166df448b761e74a3cab6a3fd9a38167b0bec4bdd7eb759ecac7aae684"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-es_chaneque",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/estilo-03/lote.json",
+      "objetos": [
+        {
+          "id": "es_chaneque",
+          "archivo": "web/miniaturas/s07@2x.webp",
+          "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a"
+        }
+      ],
+      "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+    },
+    {
+      "id": "edicion-03-recuperacion-id_xtabay",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "id_xtabay",
+          "archivo": "web/revision/dictado-casona-04/id_xtabay-a.webp",
+          "sha256": "bab18dcf1f3ab1385732f6b67af0aacb2f7ffde4c8a48c92ac672c1739bcc13f"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-id_malaire",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-06/lote.json",
+      "objetos": [
+        {
+          "id": "id_malaire",
+          "archivo": "web/revision/dictado-casona-06/id_malaire-a.webp",
+          "sha256": "a025483263df1b41180689a3d0a93afb46c402c0fd4d9a88f93b5fbf2517ac60"
+        }
+      ],
+      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+    },
+    {
+      "id": "edicion-03-recuperacion-id_guardian",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-02/lote.json",
+      "objetos": [
+        {
+          "id": "id_guardian",
+          "archivo": "web/revision/continuidad-01/id_guardian-a.webp",
+          "sha256": "af86c7422ccbf1f4534ab1d8e3d90a02691abb5683ccd87903901628dd8b41a7"
+        }
+      ],
+      "evidencia": "Perfecto y aprobado"
+    },
+    {
+      "id": "edicion-03-recuperacion-ev0",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-04/lote.json",
+      "objetos": [
+        {
+          "id": "ev0",
+          "archivo": "web/revision/dictado-casona-04/ev0-a.webp",
+          "sha256": "09b3e01398c09380fb94935fce26fb84438c69eb1a9d3ba5195a7dc5724051b2"
+        }
+      ],
+      "evidencia": "Aprobada en el cierre de Dictado 04."
+    },
+    {
+      "id": "edicion-03-recuperacion-ev3",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/dictado-casona-06/lote.json",
+      "objetos": [
+        {
+          "id": "ev3",
+          "archivo": "web/revision/dictado-casona-06/ev3-a.webp",
+          "sha256": "654bbbbc14cae4ca7377415aa0e327b28fd729dd2324d5598733eb8e61b20c84"
+        }
+      ],
+      "evidencia": "Opción A aprobada en los votos de Dictado 06."
     }
   ]
 }
