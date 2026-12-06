@@ -1,0 +1,80 @@
+{
+  "id": "id_aparecido",
+  "nombre": "Aparecido",
+  "familia": "Identidades de las ánimas",
+  "lectura_clave": "El sombrero antes que la cara.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoque-aparecido-01/hojas/id_aparecido-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Quitar los tres lóbulos perforados de papel picado bajo el cinturón, detrás del cempasúchil central. Reconstruir la tela en sombra y el contorno de la flor donde se tocaban.",
+      "adjuntadas": [
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "d3c8efb817dc877bd695105e82af94b7cafcc7280b18458081a798a47ddee4b0",
+      "lectura_ciega": "Un hombre mayor de sombrero de paja abre dos puertas rojas entre flores. Detrás se ve un patio nocturno.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se verificó el original y el retoque a 58 × 88 mm y en ampliación. La transición bajo la hebilla queda integrada con la sombra y los pétalos conservan el volumen.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "La escena mantiene sus bordes, encuadre y planos.",
+        "textura_comparada": "El parche conserva el moteado y los tonos medios de las telas contiguas, cotejados con La Llorona y el máster.",
+        "construccion": "La flor queda delante de la tela en sombra, con la hebilla íntegra y sin remanente detrás."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Umbral del patio nocturno.",
+        "evidencia": "Máster archivado de la identidad 05, con el mismo encuadre y composición que el frente de mesa.",
+        "encuadre": "Se conserva el encuadre frontal entre las dos puertas.",
+        "anclas": "Puertas rojas, arquería y flores del umbral.",
+        "paleta_y_luz": "Azul noche con luz cálida de ventanas y acentos de cempasúchil.",
+        "profundidad": "Flores delante de la figura y patio detrás del umbral.",
+        "revision": "El control de píxeles preserva el fondo completo."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "objetos/62/62c57fd4ec70d98340a8cc93dec7be0fdbe80e8532a04ceb6944aa598bcb28c8.png",
+          "sha256": "62c57fd4ec70d98340a8cc93dec7be0fdbe80e8532a04ceb6944aa598bcb28c8"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoque-aparecido-01/control/mascaras/id_aparecido.png",
+          "sha256": "57a66b18b718730ae03e75c1c8a541e7df5e9f3f1591c0e93141ac6716a57594"
+        }
+      }
+    }
+  }
+}
