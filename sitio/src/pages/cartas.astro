@@ -123,7 +123,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
                 <figcaption class="mt-2 text-sm">01 · Reverso</figcaption>
               </figure>}
             </div>
-            {c.id === "es_anima" && <p class="mt-4 text-sm text-tenue">El Espanto del Ánima en pena figura como Cadenas en la primera tirada. El catálogo del juego importado para la edición 02 usa el nombre Penitencia para ese mismo Espanto.</p>}
+            {c.id === "es_anima" && <p class="mt-4 text-sm text-tenue">El Espanto del Ánima en pena figura como Cadenas en la primera tirada. La <a href="https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit/44e7c4d2ed288a16f6b0369abc7598a79ce39678">actualización de la demo del 15 de noviembre</a> cambió su nombre y su frente a Penitencia. Ese mismo día, el <a href="https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit/15574c781d7f08cfe392556b2c320dc3bd8fda3c">reglamento v5</a> cambió también su efecto.</p>}
             <p class="mt-4 text-sm text-tenue">Página {c.pagina}{c.reverso && ` · Reverso en la página ${c.reverso}`} del PDF de imprenta.</p>
           </template>
         </li>;

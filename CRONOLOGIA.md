@@ -28,6 +28,6 @@ El Guardián del Entierro es la identidad aprobada de Continuidad 01. Ronda noct
 
 El archivo de imprenta `Noche_de_Animas_Imprenta_Margenes_Corregidos.pdf` conserva 128 cartas físicas en 79 diseños de frente y 10 fichas de consulta. Contiene 14 identidades y sus Espantos, sin roles. El catálogo web presenta sus páginas y las compara con la edición 03. El PDF del catálogo visual previo sigue disponible como pieza histórica independiente.
 
-En la página 185 del PDF de imprenta, el Espanto del Ánima en pena se titula **Cadenas**. En la edición 02, el catálogo del juego ya le asigna el nombre **Penitencia** al ID `es_anima`. El documento acredita ambos nombres, aunque no atribuye el renombrado a una petición concreta.
+En la página 185 del PDF de imprenta, el Espanto del Ánima en pena se titula **Cadenas**. En la edición 02, el catálogo del juego ya le asigna el nombre **Penitencia** al ID `es_anima`. El [cambio de la demo del 15 de noviembre](https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit/44e7c4d2ed288a16f6b0369abc7598a79ce39678) renombró el Espanto y cambió el frente y el arte de su final. La [actualización al reglamento v5](https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit/15574c781d7f08cfe392556b2c320dc3bd8fda3c) modificó después su efecto en el motor.
 
 El autor mantiene en revisión la edición 03. La ficha de la Mulata de Córdoba incorpora la opción A de Retoques 04. El manifiesto registra los retoques pendientes y enlaza las variantes que se pudieron recuperar.
