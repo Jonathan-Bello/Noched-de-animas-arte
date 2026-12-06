@@ -220,6 +220,126 @@
         }
       ],
       "evidencia": "«Todas las cartas de roles están aprobadas». Manifestar conserva el original elegido. Guardaespaldas A se registra por el comentario «Aprobado» sin selección marcada, aplicado al único montaje nuevo."
+    },
+    {
+      "id": "dictado-casona-07-espejo_plata-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07/lote.json",
+      "cartas": [
+        {
+          "id": "espejo_plata",
+          "archivo": "web/revision/dictado-casona-07/espejo_plata-a.webp",
+          "sha256": "f3dcde126ad9ba9446630f02101a3b0ee12c5263640c9bfbe44d72457b4083e0"
+        }
+      ],
+      "evidencia": "Espejo de plata, opción A de Dictado 07. Comentario del autor: «se queda»."
+    },
+    {
+      "id": "dictado-casona-07-h6-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07/lote.json",
+      "cartas": [
+        {
+          "id": "h6",
+          "archivo": "web/revision/dictado-casona-07/h6-a.webp",
+          "sha256": "33a20341eabb77c2d98f832b98068546d30073f6be77e9f59c3e0cc521384492"
+        }
+      ],
+      "evidencia": "Furia, opción A de Dictado 07. Comentario del autor: «aprobada»."
+    },
+    {
+      "id": "retoques-dictado-casona-07-h4-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/retoques-dictado-casona-07/lote.json",
+      "cartas": [
+        {
+          "id": "h4",
+          "archivo": "web/revision/retoques-dictado-casona-07/h4-a.webp",
+          "sha256": "d2b53a696e2ce3b8b90f6d9ad4ad67644c01ca252dcaf80efe19fb57fd28261c"
+        }
+      ],
+      "evidencia": "Apagón, opción A. El autor dice «Excelente, queda aprobada» y pide una variante con textura e iluminación más cercanas al estilo del juego, manteniendo la pose y la acción del ánima."
+    },
+    {
+      "id": "dictado-casona-07-ronda-3-h0-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-3/lote.json",
+      "cartas": [
+        {
+          "id": "h0",
+          "archivo": "web/revision/dictado-casona-07-ronda-3/h0-a.webp",
+          "sha256": "324daa79cf59922bb1ae09a46b0a4f85bb8f75cf64b551a504bfdbd34a49b8c0"
+        }
+      ],
+      "evidencia": "Helada, opción A de la tercera ronda. Comentario del autor: «Aprobada»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-3-h4-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-3/lote.json",
+      "cartas": [
+        {
+          "id": "h4",
+          "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp",
+          "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f"
+        }
+      ],
+      "evidencia": "Apagón, opción A de la tercera ronda. Comentario del autor: «Aprobada»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-5-esc-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-5/lote.json",
+      "cartas": [
+        {
+          "id": "esc",
+          "archivo": "web/revision/dictado-casona-07-ronda-5/esc-a.webp",
+          "sha256": "e8c3eb8103335b6c4e063bf61c0fb7099e2af41aa936871303bde48766c51bee"
+        }
+      ],
+      "evidencia": "Esconderse, opción A de la quinta ronda. Comentario del autor: «Aprobada»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-9-escalofrio-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-9/lote.json",
+      "cartas": [
+        {
+          "id": "escalofrio",
+          "archivo": "web/revision/dictado-casona-07-ronda-9/escalofrio-a.webp",
+          "sha256": "7de9471977326f4c893bcfb160d74eac8e1bec5ea3e817f1900b51484110b4a7"
+        }
+      ],
+      "evidencia": "Escalofrío, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-9-h1-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-9/lote.json",
+      "cartas": [
+        {
+          "id": "h1",
+          "archivo": "web/revision/dictado-casona-07-ronda-9/h1-a.webp",
+          "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720"
+        }
+      ],
+      "evidencia": "Acecho, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
     }
   ]
 }
