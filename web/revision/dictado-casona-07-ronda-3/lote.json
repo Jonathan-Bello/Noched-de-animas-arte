@@ -1,0 +1,90 @@
+{
+  "lote": "dictado-casona-07-ronda-3",
+  "cartas": [
+    {
+      "id": "esc",
+      "nombre": "Esconderse",
+      "familia": "Reacciones",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07/esc-a.webp?v=5678f1ae11",
+        "sha256": "5678f1ae116fec261a73cfe00fd03c5b400a81a5c2e605604a224879fe859f22",
+        "etiqueta": "Versión conservada en la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-3/esc-a.webp?v=e44963314a",
+        "sha256": "e44963314ab44b7534c639ebfb7216ae55f04a0c83cf49383690f7f1148eb549",
+        "etiqueta": "Recámara principal con salida a la galería"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "familia": "Acciones del ánima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/retoques-dictado-casona-07/escalofrio-a.webp?v=945ab24450",
+        "sha256": "945ab244505fbd3e295547920b7f705dbcd8db5faa6918c873f9008ed81643ac",
+        "etiqueta": "Opción A de la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-3/escalofrio-a.webp?v=cea32a50c3",
+        "sha256": "cea32a50c3f2be60b60bd51205a12180c4adc33a0238808f9a0e2d1a4cb201bd",
+        "etiqueta": "Temblor en la nuca y ambos hombros"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h0",
+      "nombre": "Helada",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07/h0-a.webp?v=f3b8d3e3fa",
+        "sha256": "f3b8d3e3fa966e9698b0bb821631fb9e5e483c667d08a38d1ad0c1780a4a5d55",
+        "etiqueta": "Versión conservada en la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-3/h0-a.webp?v=324daa79cf",
+        "sha256": "324daa79cf59922bb1ae09a46b0a4f85bb8f75cf64b551a504bfdbd34a49b8c0",
+        "etiqueta": "Perfil recuperado a partir de Helada original"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/retoques-dictado-casona-07/h1-a.webp?v=f8882d3d76",
+        "sha256": "f8882d3d764984dcc660718d9faff5eda424c5d5f5da2fa428ed7b2f31c14e97",
+        "etiqueta": "Opción A de la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-3/h1-a.webp?v=e53c589656",
+        "sha256": "e53c589656b25b6e1d8c0421fe1253673383fa417e2a3d4b2c86b2cd4458d8ef",
+        "etiqueta": "Cinco montículos y pisadas iluminadas con UV"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h4",
+      "nombre": "Apagón",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/retoques-dictado-casona-07/h4-a.webp?v=d2b53a696e",
+        "sha256": "d2b53a696e2ce3b8b90f6d9ad4ad67644c01ca252dcaf80efe19fb57fd28261c",
+        "etiqueta": "Opción A de la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp?v=5d2fa5579a",
+        "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f",
+        "etiqueta": "Farolas mate y vidrio roto por el ánima"
+      },
+      "una_propuesta": true
+    }
+  ]
+}
