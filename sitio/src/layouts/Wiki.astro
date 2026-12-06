@@ -22,6 +22,14 @@ const { titulo, descripcion, actual } = Astro.props;
     <Cabecera actual={actual} />
     <main id="contenido" tabindex="-1"><slot /></main>
     <Pie />
+    <script>
+      for (const enlace of document.querySelectorAll<HTMLAnchorElement>("a[href]")) {
+        const destino = new URL(enlace.href, window.location.href);
+        if (!["https:", "http:"].includes(destino.protocol) || destino.origin === window.location.origin) continue;
+        enlace.target = "_blank";
+        enlace.relList.add("noopener", "noreferrer");
+      }
+    </script>
   </body>
 </html>
 
