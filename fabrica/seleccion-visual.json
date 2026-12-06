@@ -281,13 +281,13 @@
   {
    "id": "esc",
    "nombre": "Esconderse",
-   "lote": "dictado-casona-07",
-   "voto": "a",
+   "lote": "retoques-dictado-casona-07",
+   "voto": "original",
    "alcance": "preferencia_visual",
    "archivo": "web/revision/dictado-casona-07/esc-a.webp",
    "sha256": "5678f1ae116fec261a73cfe00fd03c5b400a81a5c2e605604a224879fe859f22",
    "registrado": "2026-12-05",
-   "nota": "Solo quita el segundo arco, y el arbol",
+   "porque": "Conservo la original, porque como tal el fondo no lo cambiaste, no se distingue qué es se tienes que definir bien qué es lo que está de fondo estructuralmente que tiene como está orientada la pose del armario y demás dentro del lo que sería la arquitectura de la imagen y de la casona, y como que no es como que es un pasillo que lleva una pared el fantasma como que no se entiende bien, sería modificar justamente el fondo ",
    "historial": [
     {
      "id": "esc",
@@ -319,6 +319,17 @@
      "registrado": "2026-11-28",
      "etapa": "guion",
      "guion": "Tomás se esconde bajo la mesa larga del comedor, tapado por el mantel bordado que llega al piso; solo asoman el ala de su sombrero y sus ojos muy abiertos. Su morral con los aparatos quedó encima de la mesa, fuera de su alcance. Junto al mantel pasan los pies descalzos y traslúcidos del ánima."
+    },
+    {
+     "id": "esc",
+     "nombre": "Esconderse",
+     "lote": "dictado-casona-07",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07/esc-a.webp",
+     "sha256": "5678f1ae116fec261a73cfe00fd03c5b400a81a5c2e605604a224879fe859f22",
+     "registrado": "2026-12-05",
+     "nota": "Solo quita el segundo arco, y el arbol"
     }
    ]
   },
@@ -582,13 +593,13 @@
   {
    "id": "escalofrio",
    "nombre": "Escalofrío",
-   "lote": "dictado-casona-07",
+   "lote": "retoques-dictado-casona-07",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07/escalofrio-a.webp",
-   "sha256": "7e6bd2325214be7b04395897ccbeb48bc1efebbc903486bd7b617f787094c4d0",
+   "archivo": "web/revision/retoques-dictado-casona-07/escalofrio-a.webp",
+   "sha256": "945ab244505fbd3e295547920b7f705dbcd8db5faa6918c873f9008ed81643ac",
    "registrado": "2026-12-05",
-   "nota": "La carta ya se ve muy amarillenta y el efecto de escalofrio no se entiende, mas que nada hay que efnatixar mas las lineas de temblor",
+   "nota": "\nEstá bien, sólo que darle más empastada justamente la onomatopeya de ahorita se ven muy chiquitas, dime primero sugerencias en un plan para ver cómo se puede prestar de mejor manera el escalofrío",
    "historial": [
     {
      "id": "escalofrio",
@@ -619,6 +630,17 @@
      "sha256": "6632969acc92390ea1c1358ec281ac86f1afb5a243677ed592823f4d0756fadb",
      "registrado": "2026-11-28",
      "nota": "Original es mejor"
+    },
+    {
+     "id": "escalofrio",
+     "nombre": "Escalofrío",
+     "lote": "dictado-casona-07",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07/escalofrio-a.webp",
+     "sha256": "7e6bd2325214be7b04395897ccbeb48bc1efebbc903486bd7b617f787094c4d0",
+     "registrado": "2026-12-05",
+     "nota": "La carta ya se ve muy amarillenta y el efecto de escalofrio no se entiende, mas que nada hay que efnatixar mas las lineas de temblor"
     }
    ]
   },
@@ -700,13 +722,13 @@
   {
    "id": "h0",
    "nombre": "Helada",
-   "lote": "dictado-casona-07",
-   "voto": "a",
+   "lote": "retoques-dictado-casona-07",
+   "voto": "original",
    "alcance": "preferencia_visual",
    "archivo": "web/revision/dictado-casona-07/h0-a.webp",
    "sha256": "f3b8d3e3fa966e9698b0bb821631fb9e5e483c667d08a38d1ad0c1780a4a5d55",
    "registrado": "2026-12-05",
-   "nota": "La cara de la persona la modificaste, solo hay que cambiarla, a la original y hacer mas blanca el tono de piel, ",
+   "porque": "El rostro de la variante que acabas de generar se ve deforme, se ve como doble intenta recuperar el rostro de la imagen original, que está dentro de las que actualmente están dentro del proyecto en las cartas",
    "historial": [
     {
      "id": "h0",
@@ -793,20 +815,30 @@
      "registrado": "2026-11-29",
      "porque": "Gracias a esto me iría más por la original ",
      "nota": "No te pedí que cambiaras el color. En la opción A."
+    },
+    {
+     "id": "h0",
+     "nombre": "Helada",
+     "lote": "dictado-casona-07",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07/h0-a.webp",
+     "sha256": "f3b8d3e3fa966e9698b0bb821631fb9e5e483c667d08a38d1ad0c1780a4a5d55",
+     "registrado": "2026-12-05",
+     "nota": "La cara de la persona la modificaste, solo hay que cambiarla, a la original y hacer mas blanca el tono de piel, "
     }
    ]
   },
   {
    "id": "h1",
    "nombre": "Acecho",
-   "lote": "dictado-casona-07",
-   "voto": "original",
+   "lote": "retoques-dictado-casona-07",
+   "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-05/h1-a.webp",
-   "sha256": "29381863844c1868aea751cdb1b570f8c706a7dacfba13f1b3ca93569323994e",
+   "archivo": "web/revision/retoques-dictado-casona-07/h1-a.webp",
+   "sha256": "f8882d3d764984dcc660718d9faff5eda424c5d5f5da2fa428ed7b2f31c14e97",
    "registrado": "2026-12-05",
-   "porque": "Las marcas de ceinza son vultos que algo los pisa, no huellas de ceniza con forma de pie.\nMe gutso la B a lo mejor justo hay que cambiar la perespectiva, la chica corriendo de fondo, y los pies siguiendola, quitando el anima , la chica correindo hacia el fondo",
-   "nota": "Las marcas de ceinza son vultos que algo los pisa, no huellas de ceniza con forma de pie.\nMe gutso la B a lo mejor justo hay que cambiar la perespectiva, la chica corriendo de fondo, y los pies siguiendola, quitando el anima , la chica correindo hacia el fondo",
+   "nota": "Solamente que pues no se nota, o sea están muy bien los montos de ceniza, pero no se nota que alguien pues los pisó y dejó la huella estaría bien a lo mejor dejar por ahí tirada la linterna V para que se note cómo inclusive brillan esos huecos con forma de pie, hechos encima de la ceniza, así como la propia carta de las evidencias, sólo que pues en más cantidad aquí solamente hay tres bultos a lo mejor pon otros dos, y que se note cómo sigue la solución persiguiendo a la persona ",
    "historial": [
     {
      "id": "h1",
@@ -826,6 +858,18 @@
      "archivo": "web/miniaturas/h02@2x.webp",
      "sha256": "9b49f828424f311da28aa06a5018ed707e0f5f093287b93e4fd56ccd2aec32e3",
      "registrado": "2026-11-25"
+    },
+    {
+     "id": "h1",
+     "nombre": "Acecho",
+     "lote": "dictado-casona-07",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-05/h1-a.webp",
+     "sha256": "29381863844c1868aea751cdb1b570f8c706a7dacfba13f1b3ca93569323994e",
+     "registrado": "2026-12-05",
+     "porque": "Las marcas de ceinza son vultos que algo los pisa, no huellas de ceniza con forma de pie.\nMe gutso la B a lo mejor justo hay que cambiar la perespectiva, la chica corriendo de fondo, y los pies siguiendola, quitando el anima , la chica correindo hacia el fondo",
+     "nota": "Las marcas de ceinza son vultos que algo los pisa, no huellas de ceniza con forma de pie.\nMe gutso la B a lo mejor justo hay que cambiar la perespectiva, la chica corriendo de fondo, y los pies siguiendola, quitando el anima , la chica correindo hacia el fondo"
     }
    ]
   },
@@ -864,13 +908,13 @@
   {
    "id": "h4",
    "nombre": "Apagón",
-   "lote": "dictado-casona-07",
-   "voto": "c",
-   "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07/h4-c.webp",
-   "sha256": "eda5584a1641fa7c68ba5907227eec4864204fd696aa8f7f63c6cc965e664668",
+   "lote": "retoques-dictado-casona-07",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-dictado-casona-07/h4-a.webp",
+   "sha256": "d2b53a696e2ce3b8b90f6d9ad4ad67644c01ca252dcaf80efe19fb57fd28261c",
    "registrado": "2026-12-05",
-   "nota": "Me gusta esta solo hay que enfatizar el que el anima rompe las farolas",
+   "nota": "Excelente, queda aprobada solamente que como que la textura de las internas se ve rara como que la iluminación no es así que se ve como que me dio realista y no hubo tanto con lo del propio estilo del juego ya nomás hazme otra versión, pero de ahí me gusta mucho la pose, como se ve que se ro aunque la que está rompiendo, pues supuestamente tiene que ver que pues está del fantasma ",
    "historial": [
     {
      "id": "h4",
@@ -915,6 +959,17 @@
      "registrado": "2026-11-28",
      "etapa": "guion",
      "guion": "Vista desde el patio: la casona entera se apaga de golpe, ventana por ventana, hasta quedar como una silueta negra contra el cielo morado. En la única ventana que aún brilla, el Padre Mateo alza su rosario mientras el foco que tiene encima estalla en chispas; la cruz no da luz."
+    },
+    {
+     "id": "h4",
+     "nombre": "Apagón",
+     "lote": "dictado-casona-07",
+     "voto": "c",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07/h4-c.webp",
+     "sha256": "eda5584a1641fa7c68ba5907227eec4864204fd696aa8f7f63c6cc965e664668",
+     "registrado": "2026-12-05",
+     "nota": "Me gusta esta solo hay que enfatizar el que el anima rompe las farolas"
     }
    ]
   },

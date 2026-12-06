@@ -250,6 +250,21 @@
         }
       ],
       "evidencia": "Furia, opción A de Dictado 07. Comentario del autor: «aprobada»."
+    },
+    {
+      "id": "retoques-dictado-casona-07-h4-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/retoques-dictado-casona-07/lote.json",
+      "cartas": [
+        {
+          "id": "h4",
+          "archivo": "web/revision/retoques-dictado-casona-07/h4-a.webp",
+          "sha256": "d2b53a696e2ce3b8b90f6d9ad4ad67644c01ca252dcaf80efe19fb57fd28261c"
+        }
+      ],
+      "evidencia": "Apagón, opción A. El autor dice «Excelente, queda aprobada» y pide una variante con textura e iluminación más cercanas al estilo del juego, manteniendo la pose y la acción del ánima."
     }
   ]
 }
