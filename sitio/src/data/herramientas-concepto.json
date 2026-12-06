@@ -1,80 +1,74 @@
 {
-  "estado": "propuestas_visuales",
-  "fecha": "2026-12-06",
   "fuente_inspiracion": "https://www.kineticgames.co.uk/news/phasmophobia-ascension",
-  "laminas": [
-    {
-      "archivo": "web/wiki/herramientas/concepto-kit.webp",
-      "titulo": "Modelos que ya se ven en el kit",
-      "orden": [
-        "Termómetro",
-        "Lámpara UV",
-        "Grabadora",
-        "Detector EMF"
-      ],
-      "nota": "Arriba, el instrumento dedicado. Abajo, la interpretación conceptual de su equivalente visible en el kit.",
-      "fuente_visual": "web/revision/dictado-casona-06/kit-a.webp"
-    },
-    {
-      "archivo": "web/wiki/herramientas/concepto-complementos.webp",
-      "titulo": "Propuestas para completar la familia",
-      "orden": [
-        "Cámara de movimiento",
-        "Espejo de mano",
-        "Sensor de gases"
-      ],
-      "nota": "Los formatos básicos de abajo son propuestas. La ilustración vigente del kit todavía no los muestra."
-    }
-  ],
   "fichas": [
     {
       "id": "t0",
-      "origen": "Instrumentos de lectura térmica portátiles.",
-      "lectura": "La pantalla hace visible la caída de temperatura. Mantener el cuerpo petróleo con empuñadura crema, pantalla y botones físicos.",
-      "kit": "Termómetro de líquido con tira de madera. Se lee la columna a ojo.",
-      "estado": "visible"
+      "origen": "El cuerpo color petróleo, la empuñadura crema y los botones físicos enmarcan una pantalla grande. La forma de pistola y el valor de −4 °C hacen que se entienda de un vistazo qué herramienta es y qué está midiendo.",
+      "nombre_kit": "Termómetro de líquido sobre madera",
+      "origen_kit": "Parte del termómetro de columna. Una tablilla graduada sostiene el tubo y protege sus extremos dentro del maletín. El color claro de la madera ayuda a leer la escala pequeña. La persona acerca el instrumento al punto frío y sigue el nivel del líquido. La lectura requiere esperar y mirar la escala de cerca, mientras que la pantalla del modelo dedicado presenta el valor directamente.",
+      "recorte_kit": [
+        79,
+        531,
+        85,
+        165
+      ]
     },
     {
       "id": "t1",
-      "origen": "Linternas portátiles de luz ultravioleta.",
-      "lectura": "El haz sale del centro de la lente y alcanza las pisadas en ceniza. Mantener el cuerpo cilíndrico y la lente frontal.",
-      "kit": "Barra UV. Da luz cercana y difusa para inspeccionar el suelo.",
-      "estado": "visible"
+      "origen": "La linterna portátil conserva el cuerpo cilíndrico y una lente redonda. El haz violeta sale de esa lente y cubre la superficie que se inspecciona. En las cartas con huellas, la misma luz revela los huecos de las pisadas en la ceniza.",
+      "nombre_kit": "Barra ultravioleta",
+      "origen_kit": "El kit cambia la carcasa de linterna por un tubo violeta corto con dos tapas. Se diseñó como una luz de inspección cercana que se puede acomodar en un compartimento estrecho. Conserva el violeta como señal común con la lámpara. Al prescindir de la lente frontal, ilumina una zona más cercana y dispersa, como el suelo junto a los pies.",
+      "recorte_kit": [
+        306,
+        533,
+        67,
+        160
+      ]
     },
     {
       "id": "t2",
-      "origen": "Grabadoras portátiles de casete.",
-      "lectura": "Busca susurros al reproducir la cinta. Mantener los dos carretes visibles, el altavoz y las teclas físicas.",
-      "kit": "Grabadora compacta de casete, con menos controles.",
-      "estado": "visible"
+      "origen": "El cuerpo rectangular en petróleo y crema toma la forma de un grabador portátil de casete. La cinta y sus dos carretes, las teclas y el altavoz son las referencias que deben repetirse cuando el modelo dedicado vuelva a aparecer en una escena.",
+      "nombre_kit": "Grabadora compacta de casete",
+      "origen_kit": "La grabadora del maletín mantiene el mismo soporte de grabación. Compacta las funciones en una carcasa oscura con ventanilla pequeña, teclas arriba y altavoz perforado al frente. Eso permite distinguir de inmediato qué parte guarda la cinta y por dónde se escucha. Su uso se plantea como registrar un tramo corto y volver a escucharlo, con controles de reproducción más sencillos.",
+      "recorte_kit": [
+        380,
+        526,
+        113,
+        166
+      ]
     },
     {
       "id": "t3",
-      "origen": "Cámaras compactas montadas en un soporte.",
-      "lectura": "Su lente apunta al objeto que se mueve. Mantener el cuerpo rectangular, el piloto rojo y el trípode legible.",
-      "kit": "Cámara de caja con disparador mecánico y soporte bajo.",
-      "estado": "propuesta"
+      "origen": "La forma de cámara compacta se entiende por el cuerpo rectangular, el objetivo que mira a la escena, el piloto rojo y el trípode. El soporte fija el encuadre y deja clara la dirección en la que la cámara está observando.",
+      "nombre_kit": "Cámara de caja con soporte bajo",
+      "origen_kit": "La propuesta parte de la silueta rectangular y del objetivo frontal de la carta. El modelo de campo reduciría el trípode a una base baja y plegable y conservaría un piloto pequeño. La investigadora encuadraría un solo objeto desde una mesa o el suelo. El soporte corto reduce la altura y el rango de encuadre que facilita el trípode dedicado.",
+      "recorte_kit": null
     },
     {
       "id": "t4",
-      "origen": "Medidores portátiles de campos electromagnéticos.",
-      "lectura": "Cotejar la reacción del aparato con las luces de los cuartos. Mantener los cinco indicadores del verde al rojo, el cuerpo petróleo y la rejilla.",
-      "kit": "Medidor de aguja de una sola escala, sin indicadores luminosos.",
-      "estado": "visible"
+      "origen": "El cuerpo petróleo y la escala de cinco luces del verde al rojo permiten representar una reacción en pasos. La hilera indica el cambio en el aparato y se puede leer en el mismo encuadre que la iluminación de la habitación.",
+      "nombre_kit": "Detector de aguja",
+      "origen_kit": "El diseño del maletín parte del medidor analógico de aguja. Una escala curva clara está protegida por una caja oscura, con un mando debajo. El investigador observa el movimiento de la aguja sobre una sola escala. La lectura pide mirar la carátula de frente, con menos visibilidad en la oscuridad que la hilera luminosa del instrumento dedicado.",
+      "recorte_kit": [
+        175,
+        535,
+        117,
+        156
+      ]
     },
     {
       "id": "t5",
-      "origen": "Espejos de tocador de mano y marcos calados.",
-      "lectura": "El reflejo revela las marcas. Mantener el óvalo, el mango y el calado, diferenciando vidrio y montura.",
-      "kit": "Espejo de bolsillo de latón, sin marco ornamental.",
-      "estado": "propuesta"
+      "origen": "El espejo de mano deriva del tocador. El vidrio ovalado, el marco crema calado y el mango son la silueta que identifica la herramienta. El mango permite variar el ángulo y el óvalo reserva espacio para que se lean las marcas del reflejo.",
+      "nombre_kit": "Espejo ovalado de bolsillo",
+      "origen_kit": "La propuesta conserva el óvalo y comprime el marco calado en un borde liso, con un agarre corto integrado. Se podría guardar plano y acercar con una mano a una zona pequeña. El reflejo sigue siendo la forma de buscar marcas, con menos superficie visible por intento que en el espejo de mano.",
+      "recorte_kit": null
     },
     {
       "id": "t6",
-      "origen": "Medidores portátiles con toma de muestreo.",
-      "lectura": "La entrada y la aguja muestran una sola acción. Mantener el cuerpo petróleo, la manguera y el indicador de aguja.",
-      "kit": "Pera manual con tubo indicador como recurso visual.",
-      "estado": "propuesta"
+      "origen": "El instrumento retoma la forma de un medidor portátil de muestreo. La manguera dirige la atención al punto que se examina y la aguja muestra el resultado. Mantener juntos la carcasa petróleo, la entrada y el dial ayuda a reconocerlo en otras cartas.",
+      "nombre_kit": "Muestreador manual con indicador",
+      "origen_kit": "La propuesta conserva la toma separada del cuerpo y reduce el conjunto a una pera manual y un indicador pequeño. La toma se llevaría cerca de un punto concreto y el indicador se consultaría allí mismo. Así se conserva el gesto de recoger y leer una muestra, con una lectura más puntual que la que sugiere la manguera del modelo dedicado.",
+      "recorte_kit": null
     }
   ]
 }
