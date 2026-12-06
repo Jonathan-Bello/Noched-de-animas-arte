@@ -9,14 +9,16 @@ Biblia de personajes para la segunda tirada. Antes de dibujar a alguien, adjunta
 
 ## Los cinco investigadores
 
+Inés y Rafael son los protagonistas visuales de las nuevas ilustraciones. Las hojas conceptuales del [archivo 3D](../catalogo/archivo-3d.json) sirven de referencia para el elenco investigador. Para afirmar que una figura aparece en una carta, consulta el [registro por versión de la edición 03](../catalogo/apariciones-edicion-03.json). Las asignaciones de la tabla orientan escenas futuras.
+
 Retratos de referencia en `web/mesa/arte/inv_<nombre>.webp` (vivo) e `inv_<nombre>_espiritu.webp` (espíritu).
 
-| Investigador | Rasgos fijos | Vestuario | Objetos propios | Cartas donde aparece |
+| Investigador | Rasgos fijos | Vestuario | Objetos propios | Referencias y asignaciones de continuidad |
 |---|---|---|---|---|
 | **Inés** | Mujer joven; cabello negro largo y ondulado, recogido en trenza; flor de cempasúchil en la oreja; aros dorados; cejas definidas | Blusa crema de manga corta con bordado floral guinda; falda y rebozo guinda | Farol de mano y diario de piel | Espejo de mano, Arrastrar, Ultraje espiritual, Presencia, Acecho, Cacería, Travesura, Lámpara UV (mano) |
 | **Rafael** | Hombre adulto; cabello oscuro ondulado; bigote y barba corta en masa angular | Camisa crema remangada; chaleco verde con bolsillos de tapa; paliacate rojo al cuello; pantalón café y cinturón | Detector EMF | Respirar hondo, Detector EMF, Interferencia |
 | **Tomás** | Hombre adulto, delgado; bigote; rostro alargado | Sombrero de ala de fieltro petróleo; sarape o poncho petróleo con greca crema; camisa crema y tirantes; morral de cuero | Libreta y lápiz | Bajo cero (su referencia), Esconderse, Termómetro, Helada, Susurros, Cacería, Travesura |
-| **Amalia** | Mujer mayor; cabello gris plateado largo en trenza; aretes; rostro firme | Rebozo crema con flores guinda; blusa clara; falda verde | Ramo de hierbas (ruda o pirul) y sahumerio de copal | Limpia con huevo, Kit de campo (mano), Tarot, Lamento, Olor a azufre, Sensor de gases |
+| **Amalia** | Mujer mayor; cabello gris plateado largo en trenza; aretes; rostro firme | Rebozo crema con flores guinda; blusa clara; falda verde | Ramo de hierbas (ruda o pirul) y sahumerio de copal | Limpia con huevo, Tarot (mano por verificar) |
 | **Padre Mateo** | Hombre de mediana edad; cabello castaño peinado hacia atrás; rostro alargado y sereno | Abrigo largo guinda; chaleco y camisa clara | Rosario de cuentas ámbar con cruz | Rosario, Grabadora |
 
 **Cómo se distinguen de un vistazo:** Inés es la flor naranja y el farol; Rafael, el chaleco verde y el paliacate rojo; Tomás, el sombrero y la libreta; Amalia, el cabello gris y las hierbas; Mateo, el abrigo guinda y el rosario.

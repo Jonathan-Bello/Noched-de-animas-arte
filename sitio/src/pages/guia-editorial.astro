@@ -3,11 +3,15 @@ import Wiki from "../layouts/Wiki.astro";
 import WikiIndice from "../components/WikiIndice.astro";
 import { wiki } from "../lib/wiki";
 import { url } from "../lib/url";
+import { tercera, oficial, recursoEdicion } from "../lib/ediciones";
+import referencias from "../data/referencias-arte.json";
+const porId = new Map(tercera.cartas.map(c => [c.id, c]));
 const secciones = [
   { id: "color", nombre: "Color y contraste" },
   { id: "tipo", nombre: "Tipografías y jerarquía" },
   { id: "navegacion", nombre: "Navegación y componentes" },
   { id: "cartas", nombre: "Anatomía de la carta" },
+  { id: "referencias-arte", nombre: "Referencias de arte por familia" },
   { id: "estados", nombre: "Estados del archivo" },
   { id: "iconos", nombre: "Íconos y referencias" },
 ];
@@ -79,6 +83,23 @@ const ilustracion = [
             <p><a href={url("sistema-de-diseno.html#cartas")}>Ver medidas y referencias vigentes</a></p>
           </div>
           <figure class="wiki-carta"><img src={url("web/miniaturas/id01.webp")} width="290" height="440" alt="Carta de identidad con título, ilustración central y leyenda inferior" loading="lazy" decoding="async" /><figcaption>Frente de carta · 58 × 88 mm</figcaption></figure>
+        </section>
+        <section class="wiki-bloque" id="referencias-arte">
+          <h2>Referencias de arte por familia</h2>
+          <p>Compara las cartas a 58 × 88 mm y ampliadas. A tamaño de juego deben leerse primero el objeto, el personaje o el efecto. En ampliación revisa el grano, los bordes, el apoyo físico y la continuidad del fondo.</p>
+          <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+            {referencias.map(r => {
+              const c = porId.get(r.id);
+              const src = r.referencia ? url(r.referencia) : c && recursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
+              return c && src && <article class="wiki-carta-con-texto">
+                <figure><a href={src}><img src={src} alt={c.nombre} width="160" height="243" loading="lazy" /></a></figure>
+                <div><h3>{r.familia} · {c.nombre}</h3><p>{r.criterio}</p><p class="wiki-meta">{r.fuente}</p></div>
+              </article>;
+            })}
+          </div>
+          <h3>Comparaciones de esta edición</h3>
+          <p>En La Mulata de Córdoba se cotejarán textura, sombras, densidad de detalle y espacio del título con las identidades de referencia. En las herramientas se comprobará la forma del instrumento entre su ficha propia y las escenas donde reaparece.</p>
+          <p><a href={url("herramientas.html")}>Guía de continuidad de herramientas</a> · <a href={url("personajes.html")}>Referencias del elenco</a></p>
         </section>
         <section class="wiki-bloque" id="estados">
           <h2>Estados del archivo</h2>

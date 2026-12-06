@@ -11,6 +11,7 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const secciones = [
   { id: "rasgos", nombre: "Rasgos fijos" },
+  ...(p.concepto ? [{ id: "concepto", nombre: "Arte conceptual" }] : []),
   { id: "cartas", nombre: "Cartas donde aparece" },
   { id: "espiritu", nombre: "Como espíritu" },
   ...(p.en3d ? [{ id: "videojuego", nombre: "En el videojuego 3D" }] : []),
@@ -22,6 +23,7 @@ const secciones = [
       <div>
         <p class="wiki-rotulo"><a href={url("personajes.html")}>Personajes</a> / Investigadores</p>
         <h1>{p.nombre}</h1>
+        {p.protagonista && <p class="wiki-meta">Protagonista visual</p>}
         <p class="wiki-entrada">{p.rasgos}.</p>
       </div>
       <figure class="wiki-retrato"><img src={url(p.retrato)} alt={`Retrato de referencia de ${p.nombre}`} decoding="async" fetchpriority="high" style={`view-transition-name: retrato-${p.id}`} /><figcaption>Retrato de referencia</figcaption></figure>
@@ -38,8 +40,22 @@ const secciones = [
           </dl>
           <p class="wiki-meta">Estos rasgos no cambian entre cartas. Fuente: biblia de personajes del taller de arte.</p>
         </section>
+        {p.concepto && <section class="wiki-bloque" id="concepto">
+          <h2>Arte conceptual</h2>
+          <figure>
+            <a href={url(p.concepto.vista)}><img src={url(p.concepto.vista)} alt={`Hoja conceptual de ${p.nombre} del archivo 3D`} width={p.concepto.ancho} height={p.concepto.alto} loading="lazy" class="w-full rounded-lg" /></a>
+            <figcaption class="wiki-meta">Hoja conceptual del videojuego 3D usada como referencia del investigador.</figcaption>
+          </figure>
+          <dl class="wiki-directorio">
+            <div><dt>Silueta</dt><dd>{p.concepto.silueta}</dd></div>
+            <div><dt>Rasgos visibles en la hoja</dt><dd>{p.concepto.rasgos}</dd></div>
+          </dl>
+          <p>Al llevarlo a una ilustración nueva, coteja esta hoja con los rasgos fijos de las cartas.</p>
+        </section>}
         <section class="wiki-bloque" id="cartas">
           <h2>Cartas donde aparece</h2>
+          <p class="wiki-meta">Apariciones verificadas en los frentes de la edición 03.</p>
+          {!p.apariciones.length && <p>Apariciones de esta revisión por verificar.</p>}
           <ul class="wiki-cartas">
             {p.apariciones.map((a) => (
               <li><Carta src={a.imagen ?? null} alt={a.nombre} ancho={140} pie={a.nota ? `${a.nombre} · ${a.nota}` : a.nombre} /></li>

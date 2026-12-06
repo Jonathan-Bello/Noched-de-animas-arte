@@ -77,6 +77,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
     <div class="mt-4 flex flex-wrap gap-4 text-sm">
       {ediciones.map(({ clave }) => <a data-edicion-enlace={clave} hidden={clave !== oficial} href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}>Descargar edición {clave} (ZIP)</a>)}
       <a href={url("ediciones.html")}>Historial de ediciones</a>
+      <a href={url("herramientas.html")}>Wiki de herramientas</a>
       <a href={url("revision.html")}>Comparar propuestas de ilustración</a>
     </div>
     <div id="categorias" class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Categorías">

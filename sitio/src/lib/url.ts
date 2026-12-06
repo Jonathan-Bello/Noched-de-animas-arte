@@ -32,6 +32,7 @@ export const TALLER = [
 ] as const;
 
 export const CONSULTA = [
+  { ruta: "herramientas.html", texto: "Herramientas" },
   { ruta: "iconos/cartas/sistema-vigente.html", texto: "Íconos de las cartas" },
   { ruta: "guia-editorial.html", texto: "Guía editorial" },
 ] as const;
