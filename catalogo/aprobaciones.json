@@ -265,6 +265,36 @@
         }
       ],
       "evidencia": "Apagón, opción A. El autor dice «Excelente, queda aprobada» y pide una variante con textura e iluminación más cercanas al estilo del juego, manteniendo la pose y la acción del ánima."
+    },
+    {
+      "id": "dictado-casona-07-ronda-3-h0-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-3/lote.json",
+      "cartas": [
+        {
+          "id": "h0",
+          "archivo": "web/revision/dictado-casona-07-ronda-3/h0-a.webp",
+          "sha256": "324daa79cf59922bb1ae09a46b0a4f85bb8f75cf64b551a504bfdbd34a49b8c0"
+        }
+      ],
+      "evidencia": "Helada, opción A de la tercera ronda. Comentario del autor: «Aprobada»."
+    },
+    {
+      "id": "dictado-casona-07-ronda-3-h4-frente",
+      "alcance": "carta terminada",
+      "estado": "aprobado",
+      "fecha": "2026-12-05",
+      "origen": "web/revision/dictado-casona-07-ronda-3/lote.json",
+      "cartas": [
+        {
+          "id": "h4",
+          "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp",
+          "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f"
+        }
+      ],
+      "evidencia": "Apagón, opción A de la tercera ronda. Comentario del autor: «Aprobada»."
     }
   ]
 }
