@@ -1,0 +1,27 @@
+{
+  "numero": 1,
+  "titulo": "Tanda original",
+  "animas": [
+    "La Llorona",
+    "Nahual",
+    "Ánima en pena",
+    "Demonio",
+    "Aparecido",
+    "Bruja",
+    "Chaneque",
+    "Yohualtepuztli",
+    "Cihuateteo",
+    "Tlahuelpuchi",
+    "Matlacíhuatl",
+    "Charro Negro",
+    "La Planchada",
+    "Xtabay"
+  ],
+  "catalogo": {
+    "archivo": "objetos/53/530d9688b4396eb8a9a4e8660c4ef2934ca9624154ba92523c2e456049f9f037.pdf",
+    "sha256": "530d9688b4396eb8a9a4e8660c4ef2934ca9624154ba92523c2e456049f9f037",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "paginas": 12,
+    "fecha_observada": "2026-11-10"
+  }
+}

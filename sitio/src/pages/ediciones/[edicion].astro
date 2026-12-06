@@ -1,0 +1,42 @@
+---
+import Base from "../../layouts/Base.astro";
+import Encabezado from "../../components/Encabezado.astro";
+import { url } from "../../lib/url";
+import segunda from "../../../../web/ediciones/02.json";
+import tercera from "../../../../web/ediciones/03.json";
+
+export function getStaticPaths() {
+  return [{params:{edicion:"02"}, props:{edicion:segunda}}, {params:{edicion:"03"}, props:{edicion:tercera}}];
+}
+const { edicion } = Astro.props;
+const clave = String(edicion.numero).padStart(2, "0");
+const recurso = (lado: string, id: string, archivo: string) =>
+  url(`web/ediciones/${clave}/recursos/${lado}/${id}${archivo.slice(archivo.lastIndexOf("."))}`);
+const provisional = edicion.cartas.filter(c => "estado" in c && c.estado === "provisional_conservado");
+const tipos = [...new Set(edicion.cartas.map(c => c.mazo))];
+---
+<Base titulo={`Edición ${clave} · ${edicion.titulo}`} descripcion="Frentes y reversos de esta edición de la baraja." actual="cartas">
+  <Encabezado titulo={`Edición ${clave} · ${edicion.titulo}`} entrada={`${edicion.totales.frentes} diseños de frente, ${edicion.totales.piezas} piezas físicas incluyendo cordura, y ${edicion.totales.reversos} diseños de reverso.`} />
+  <section class="contenedor seccion">
+    <div class="flex flex-wrap gap-4">
+      <a href={url("ediciones.html")}>Ver las tres ediciones</a>
+      <a href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}>Descargar ZIP para jugar</a>
+      <a href={url(`web/ediciones/${clave}.json`)}>Ver manifiesto</a>
+    </div>
+    {provisional.length > 0 && <p class="mt-4 text-tenue">Provisionales conservados en esta edición: {provisional.map(c => c.nombre).join(", ")}.</p>}
+    <p class="mt-4 text-sm text-tenue">Las identidades y los Espantos revelan información de juego.</p>
+    {tipos.map(mazo => <details class="mt-4 tarjeta"><summary class="capitalize">{mazo}</summary>
+      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
+        {edicion.cartas.filter(c => c.mazo === mazo).map(c => <li>
+          <a href={recurso("frentes",c.id,c.frente.archivo)}><img src={recurso("frentes",c.id,c.frente.archivo)} alt={c.nombre} loading="lazy" width="580" height="880" /></a>
+          <p class="mt-1 text-sm">{c.nombre} · ×{c.cantidad}</p>
+        </li>)}
+      </ul>
+    </details>)}
+    <details class="mt-4 tarjeta"><summary>Reversos</summary>
+      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
+        {edicion.reversos.map(r => <li><a href={recurso("reversos",r.id,r.arte.archivo)}><img src={recurso("reversos",r.id,r.arte.archivo)} alt={r.nombre} loading="lazy" width="580" height="880" /></a><p class="mt-1 text-sm">{r.nombre}</p></li>)}
+      </ul>
+    </details>
+  </section>
+</Base>

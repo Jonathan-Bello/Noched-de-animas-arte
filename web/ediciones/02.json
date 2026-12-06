@@ -1,0 +1,1983 @@
+{
+  "numero": 2,
+  "titulo": "Tanda anterior",
+  "commit_arte": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+  "juego": {
+    "repositorio": "Jonathan-Bello/NOCHE-DE-ANIMAS",
+    "commit": "a832d3ab1ede2c6559e41ab601fd10bb13b8cd8c"
+  },
+  "cartas": [
+    {
+      "id": "t0",
+      "nombre": "Termómetro",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Bajo cero; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Bajo cero",
+      "frente": {
+        "archivo": "web/mesa/cartas/t0.webp",
+        "sha256": "d6f6c1aef112e956e9b8d36c2feb1b7a3bc48a7b807d9f8e13c2b20ca45bcb5b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "t1",
+      "nombre": "Lámpara UV",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Huellas de ceniza; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Huellas de ceniza",
+      "frente": {
+        "archivo": "web/mesa/cartas/t1.webp",
+        "sha256": "0bc7645ccb77723314ecc0c692cc8e666e01a3ee16e442f44648899a59595a9c",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "t2",
+      "nombre": "Grabadora",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Susurros; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Susurros",
+      "frente": {
+        "archivo": "web/mesa/cartas/t2.webp",
+        "sha256": "1c015180d278e96257ef0a6245d1f789770e5af1f59dbe0ad24c8f21668ab51a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "t3",
+      "nombre": "Cámara de movimiento",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Objetos movidos; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Objetos movidos",
+      "frente": {
+        "archivo": "web/mesa/cartas/t3.webp",
+        "sha256": "032ff3eee007cc18a78906ae023cdb99db63116864dc41bd28a2217c841617f6",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "t4",
+      "nombre": "Detector EMF",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Luces parpadeantes; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Luces parpadeantes",
+      "frente": {
+        "archivo": "web/mesa/cartas/t4.webp",
+        "sha256": "89eda8320cdac8baa7979a38f93135f9dfc9772850b29548fc46304862a41f4b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "t5",
+      "nombre": "Espejo de mano",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Marcas en el espejo; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Marcas en el espejo",
+      "frente": {
+        "archivo": "web/mesa/cartas/t5.webp",
+        "sha256": "0852f10ecd29e8d0bc940f64658b586e1e10840c8036987d0670ddfc9d94e17a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "t6",
+      "nombre": "Sensor de gases",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Busca Olor a azufre; detecta con 4 o más. Cuesta 1 de cordura.",
+      "evidencia": "Olor a azufre",
+      "frente": {
+        "archivo": "web/mesa/cartas/t6.webp",
+        "sha256": "da9415b2c70da3149eacd984431832c899d1cc954ca3cb675902d8a9278d9930",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "kit",
+      "nombre": "Kit de campo",
+      "tipo": "herramienta",
+      "mazo": "investigadores",
+      "cantidad": 6,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Eliges la evidencia; detecta con 5 o 6. Cuesta 1 de cordura.",
+      "frente": {
+        "archivo": "web/mesa/cartas/kit.webp",
+        "sha256": "8d1bd813ac7810b516bf03c8beec98894f0e5594b81aed6e69fc8ea3aefb7b8e",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "te",
+      "nombre": "Té de tila",
+      "tipo": "apoyo",
+      "mazo": "investigadores",
+      "cantidad": 8,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Recuperas 2 de cordura.",
+      "frente": {
+        "archivo": "web/mesa/cartas/te.webp",
+        "sha256": "cdcd35a762f51d8f4321eb5df20049bd240663d0c6622a98a96d2043edcc4106",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "resp",
+      "nombre": "Respirar hondo",
+      "tipo": "apoyo",
+      "mazo": "investigadores",
+      "cantidad": 4,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Recuperas 1 de cordura y robas 1 carta.",
+      "frente": {
+        "archivo": "web/mesa/cartas/resp.webp",
+        "sha256": "9ce4c8e52fbd46be717a0f87261d27574efae5db86c805047214dceb138ca76b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ros",
+      "nombre": "Rosario",
+      "tipo": "reaccion",
+      "mazo": "investigadores",
+      "cantidad": 7,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Reacción: cancela una cacería contra ti.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ros.webp",
+        "sha256": "f106f55fa37cc1750fdc2315acbce1db3af445017adb84dd9d8ef41f36a2175f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "esc",
+      "nombre": "Esconderse",
+      "tipo": "reaccion",
+      "mazo": "investigadores",
+      "cantidad": 3,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Reacción: cancela una cacería; tu siguiente turno, sin herramientas.",
+      "frente": {
+        "archivo": "web/mesa/cartas/esc.webp",
+        "sha256": "d3e4339fe5e3d9dfea3264fbad1abe718366d7f1a967c13e152233eb0704eab5",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ult",
+      "nombre": "Ultraje espiritual",
+      "tipo": "reaccion",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Reacción: cancela una cacería; el ánima roba 1 carta.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ult.webp",
+        "sha256": "e5621c19107a6e3390671b4527a75179cd5020021e85c02f81e90e418443bc82",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ruda",
+      "nombre": "Ruda",
+      "tipo": "apoyo",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Hasta tu siguiente turno el ánima no puede elegirte ni cazarte.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ruda.webp",
+        "sha256": "b7af51c06285fabebc53d9c50c5d6db109b69cb5808940531b25ac79928ea164",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "copal",
+      "nombre": "Copal",
+      "tipo": "reaccion",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Reacción de cualquiera: cancela una carta del ánima o salva de un Espanto.",
+      "frente": {
+        "archivo": "web/mesa/cartas/copal.webp",
+        "sha256": "cd1152fe71378dfbf9596d2786be84f47d4524d9779b9fcdf896a8e4936c9a27",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "alba",
+      "nombre": "Alba",
+      "tipo": "marcador",
+      "mazo": "investigadores",
+      "cantidad": 1,
+      "reverso": "back01",
+      "expansion": "base",
+      "uso": "Va boca arriba debajo del mazo de investigadores: cuando solo queda ella, termina la noche.",
+      "frente": {
+        "archivo": "web/mesa/cartas/alba.webp",
+        "sha256": "29b14eedf1fdec5c5aa195358ba79198daf633c1016c8560afadeae7d4cb616b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "radio",
+      "nombre": "Radio",
+      "tipo": "objeto",
+      "mazo": "investigadores",
+      "cantidad": 2,
+      "reverso": "back01",
+      "expansion": "objetos",
+      "uso": "Pasa 1 carta de tu mano a otro investigador vivo.",
+      "frente": {
+        "archivo": "web/mesa/cartas/radio.webp",
+        "sha256": "0143332a51c043ec36fc8cd6d46b0bfa42c6f646eb8e467a478593cf74dbb4a1",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "tablilla",
+      "nombre": "Tablilla espiritista",
+      "tipo": "objeto",
+      "mazo": "investigadores",
+      "cantidad": 1,
+      "reverso": "back01",
+      "expansion": "objetos",
+      "uso": "Elige a un espíritu: desde ahora puede hablar con normalidad.",
+      "frente": {
+        "archivo": "web/mesa/cartas/tablilla.webp",
+        "sha256": "5778779be020bdb249bba7db4ffb88a5dada1ce6ea40176fa4400d2273b3ad72",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "mano",
+      "nombre": "Mano del mono",
+      "tipo": "objeto",
+      "mazo": "investigadores",
+      "cantidad": 1,
+      "reverso": "back01",
+      "expansion": "objetos",
+      "uso": "Solo si hay un muerto. Tira el dado: con 1–3 mueres tú; con 4–6 revive el compañero que elijas, con 5 de cordura.",
+      "frente": {
+        "archivo": "web/mesa/cartas/mano.webp",
+        "sha256": "fa7b154e8cb47da15e60fc4a819b4ad62dda659115e8dcc7ccc94b87f66ac4e7",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "limpia",
+      "nombre": "Limpia con huevo",
+      "tipo": "objeto",
+      "mazo": "investigadores",
+      "cantidad": 1,
+      "reverso": "back01",
+      "expansion": "objetos",
+      "uso": "Quita la Muñeca y el Pentagrama; cada vivo recupera 2 de cordura.",
+      "frente": {
+        "archivo": "web/mesa/cartas/limpia.webp",
+        "sha256": "e0ec95be06f47191c7d3cc3bb6c6c0c404091cf51933882cc62c23f171992324",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "espejo_plata",
+      "nombre": "Espejo de plata",
+      "tipo": "objeto",
+      "mazo": "investigadores",
+      "cantidad": 1,
+      "reverso": "back01",
+      "expansion": "objetos",
+      "uso": "Mira en secreto la mano del ánima.",
+      "frente": {
+        "archivo": "web/mesa/cartas/espejo_plata.webp",
+        "sha256": "98cdcf81d0653622e996a64d84884a57e677e116e8919a8a92bdc81f571f7d30",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "tarot",
+      "nombre": "Tarot",
+      "tipo": "objeto",
+      "mazo": "investigadores",
+      "cantidad": 1,
+      "reverso": "back01",
+      "expansion": "objetos",
+      "uso": "Tira el dado: con 5 o 6, el ánima dice una evidencia que no tiene.",
+      "frente": {
+        "archivo": "web/mesa/cartas/tarot.webp",
+        "sha256": "38d47d617d967ea527b371b8bb6ae21968ebd51e2d28cc40f5d0f0123864ec2a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 5,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Todos pierden 1 de cordura.",
+      "frente": {
+        "archivo": "web/mesa/cartas/escalofrio.webp",
+        "sha256": "e51bcbbf9eb011673606d739a3a8cac375be14c604d32508d84b26c06e11f1b5",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "portazo",
+      "nombre": "Portazo",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 3,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Cada investigador descarta 1 carta al azar.",
+      "frente": {
+        "archivo": "web/mesa/cartas/portazo.webp",
+        "sha256": "133ac23d59174f3a47462c317d51075908a2bd649f8d14629bf5e7c3114d48f5",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "travesura",
+      "nombre": "Travesura",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Todos cambian su mano completa.",
+      "frente": {
+        "archivo": "web/mesa/cartas/travesura.webp",
+        "sha256": "97b56afb549a1a20e1ee2cd2305d72cc132d80527f97b610b76d9159d0c30262",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "manifestacion",
+      "nombre": "Manifestación",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 3,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Elige a uno: pierde 2 de cordura.",
+      "frente": {
+        "archivo": "web/mesa/cartas/manifestacion.webp",
+        "sha256": "e691c2a5c99fffdee22ff69df554ae4ba9758590e3b99776bdc6ec8503ffc57e",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "posesion",
+      "nombre": "Posesión demoníaca",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Elige a uno: cambia su mano completa.",
+      "frente": {
+        "archivo": "web/mesa/cartas/posesion.webp",
+        "sha256": "a77f9850b743ffe099d7a36fd278c20916e7072711916f8142f748b3d64f118c",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "interferencia",
+      "nombre": "Interferencia",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 3,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Reacción: una herramienta falla.",
+      "frente": {
+        "archivo": "web/mesa/cartas/interferencia.webp",
+        "sha256": "1a5c2d0bfcd718a0557f907aa9ade85b215c13da4dc5a81e86932af8b3717360",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "presencia",
+      "nombre": "Presencia",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 2,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Robas 2 cartas.",
+      "frente": {
+        "archivo": "web/mesa/cartas/presencia.webp",
+        "sha256": "7db909a1a9b58008433940dca9a99dc08ebe4d062a9ac57845eb80388ba08c0d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "caceria",
+      "nombre": "Cacería",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 4,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Caza a uno con 4 o menos de cordura (en Duelo, 3 o menos).",
+      "frente": {
+        "archivo": "web/mesa/cartas/caceria.webp",
+        "sha256": "98651e32f4b1a5269e0f5ea7049b1887227ac8f4f84284606e602abd95b552cd",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "caceria_total",
+      "nombre": "Cacería total",
+      "tipo": "anima",
+      "mazo": "anima",
+      "cantidad": 2,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Caza a todos con 4 o menos (en Duelo, 3 o menos).",
+      "frente": {
+        "archivo": "web/mesa/cartas/caceria_total.webp",
+        "sha256": "9800751953a32550a1845c270f6a98ca49b66871460b2a46c1bb807919fed6ee",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h0",
+      "nombre": "Helada",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Bajo cero. Caza a uno con 4 o menos; Esconderse no sirve.",
+      "evidencia": "Bajo cero",
+      "frente": {
+        "archivo": "web/mesa/cartas/h0.webp",
+        "sha256": "c1c9f9daef51449758fe2c85bca5a8cedd9c33835bde78cf5c15a346dfcfc12c",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Huellas de ceniza. Elige a cualquiera: con 4 o menos lo caza; con 5 o más pierde 2 de cordura.",
+      "evidencia": "Huellas de ceniza",
+      "frente": {
+        "archivo": "web/mesa/cartas/h1.webp",
+        "sha256": "0211fd55b175cc4c3adbc0ed8c0cbb11e91da05522403a9aff055b98688a16be",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h2",
+      "nombre": "Lamento",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Susurros. Todos pierden 2 de cordura.",
+      "evidencia": "Susurros",
+      "frente": {
+        "archivo": "web/mesa/cartas/h2.webp",
+        "sha256": "2e2484dee0fe30c114bd2640384c2633f27749f17096ec0e687e49e8fbb856d6",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h3",
+      "nombre": "Lluvia de objetos",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Objetos movidos. Cada uno descarta 2 cartas al azar.",
+      "evidencia": "Objetos movidos",
+      "frente": {
+        "archivo": "web/mesa/cartas/h3.webp",
+        "sha256": "f51eeb4b80b79e55bd61e6df7838ec8f038dae6d8c5487f5d5ebbbb7253b93e7",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h4",
+      "nombre": "Apagón",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Luces parpadeantes. Caza a uno con 4 o menos; el Rosario no sirve.",
+      "evidencia": "Luces parpadeantes",
+      "frente": {
+        "archivo": "web/mesa/cartas/h4.webp",
+        "sha256": "90562860874971485701c7db328c8dd9406cd8d3fff28f902ef28745a721a5c6",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h5",
+      "nombre": "Arrastrar",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Marcas en el espejo. El de menos cordura pierde 3.",
+      "evidencia": "Marcas en el espejo",
+      "frente": {
+        "archivo": "web/mesa/cartas/h5.webp",
+        "sha256": "aabcc709ce37a3700b82481c8492a745620a3b3b9f04a12bdaca4d7c9be82bc3",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "h6",
+      "nombre": "Furia",
+      "tipo": "habilidad",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "base",
+      "uso": "Deja una pista de Olor a azufre. Caza a uno con 6 o menos.",
+      "evidencia": "Olor a azufre",
+      "frente": {
+        "archivo": "web/mesa/cartas/h6.webp",
+        "sha256": "ff15c9512d75b9b30d62fa0da18fbc7a7822c9ff4169f45fc477301436464159",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "muneca",
+      "nombre": "Muñeca de la isla",
+      "tipo": "objeto",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "objetos",
+      "uso": "Frente a un investigador: pierde 1 de cordura al inicio de cada turno suyo.",
+      "frente": {
+        "archivo": "web/mesa/cartas/muneca.webp",
+        "sha256": "da32de46e6611e2eb70d9db7861fc910cc5c168161d5f5506a141053264d9e87",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "espejo_obsidiana",
+      "nombre": "Espejo de obsidiana",
+      "tipo": "objeto",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "objetos",
+      "uso": "Mira en secreto la mano de un investigador.",
+      "frente": {
+        "archivo": "web/mesa/cartas/espejo_obsidiana.webp",
+        "sha256": "240bc2a818e2fd9c2f7d0ff360c12622dbd9a8dfa5c1c9c9a53e567863b82e71",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "pentagrama",
+      "nombre": "Pentagrama",
+      "tipo": "objeto",
+      "mazo": "anima",
+      "cantidad": 1,
+      "reverso": "back02",
+      "expansion": "objetos",
+      "uso": "Durante tus 2 siguientes turnos nadie puede usar Copal.",
+      "frente": {
+        "archivo": "web/mesa/cartas/pentagrama.webp",
+        "sha256": "1bb450446859ecfd9058608a7ae8368f157d0314f29f351c44b7b2c07824273b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_llorona",
+      "nombre": "La Llorona",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Susurros, Marcas en el espejo.",
+      "evidencias": [
+        "Bajo cero",
+        "Susurros",
+        "Marcas en el espejo"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_llorona.webp",
+        "sha256": "115f7c4d8d6b4e94bf8ec56409c55c25bae3f5caa23a71855f5fa8de5410d60a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_llorona",
+      "nombre": "Llanto eterno",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Todos pierden 3 de cordura; después, cacería a todos con 4 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_llorona.webp",
+        "sha256": "19f7001dd6339c1fdb4ed665f8c1f107b914eb1f0cf673b05e2835b78839920a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_nahual",
+      "nombre": "Nahual",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Huellas de ceniza, Objetos movidos, Olor a azufre.",
+      "evidencias": [
+        "Huellas de ceniza",
+        "Objetos movidos",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_nahual.webp",
+        "sha256": "bfdc9fb12ed22590598eb38809418499004fd55a1320972ce398e84ed9a9e34c",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_nahual",
+      "nombre": "La bestia",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 6 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_nahual.webp",
+        "sha256": "e41d004e9ec84b1f371dd54d7c8161afa0c91a6a51c42a7e85534e55fe966be8",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_anima",
+      "nombre": "Ánima en pena",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Huellas de ceniza, Susurros, Luces parpadeantes.",
+      "evidencias": [
+        "Huellas de ceniza",
+        "Susurros",
+        "Luces parpadeantes"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_anima.webp",
+        "sha256": "277d25475dc5f27a06d55787f581757d0e9b951eed7b13b5529ac458aeaa2317",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_anima",
+      "nombre": "Penitencia",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cada investigador descarta un Rosario; quien no tenga, pierde 3 de cordura; después, cacería a todos con 4 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_anima.webp",
+        "sha256": "c9d6aeaa66e8d1570874915e466cc81d3c2955c661d4b4e6b586217817a9e004",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_demonio",
+      "nombre": "Demonio",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Susurros, Luces parpadeantes, Olor a azufre.",
+      "evidencias": [
+        "Susurros",
+        "Luces parpadeantes",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_demonio.webp",
+        "sha256": "0977dc4556c12d8e7bc19c8197f5963e71850f58fdd03ef2f36baefff6c7e3b1",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_demonio",
+      "nombre": "Infierno",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 5 o menos; el Copal no salva a nadie",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_demonio.webp",
+        "sha256": "f1778d8068d42fd32daa25e28b0a1cc73c91167d396ebcaac37c28838858a81a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_aparecido",
+      "nombre": "Aparecido",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Objetos movidos, Luces parpadeantes.",
+      "evidencias": [
+        "Bajo cero",
+        "Objetos movidos",
+        "Luces parpadeantes"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_aparecido.webp",
+        "sha256": "01bcb7652de0d831eac4698756fe6dd92eb35830747f30207144c02152c19976",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_aparecido",
+      "nombre": "Aparición final",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 4 o menos; solo sirve el Rosario",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_aparecido.webp",
+        "sha256": "238f7a64dd3a92b112460e4d21be091042eb9448d5f3f68875a25e9e70641831",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_bruja",
+      "nombre": "Bruja",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Objetos movidos, Marcas en el espejo, Olor a azufre.",
+      "evidencias": [
+        "Objetos movidos",
+        "Marcas en el espejo",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_bruja.webp",
+        "sha256": "671d4e3f0ff0d5812676b96111babd4c0799d0deb7bc0778bdf70d14b25e81ed",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_bruja",
+      "nombre": "Aquelarre",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "El ánima elige a un investigador: pierde 4 de cordura; después, cacería a todos con 5 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_bruja.webp",
+        "sha256": "63d5b44b88b9bc4b82996f794345949601cea4ef139aab8077480d9b34793da4",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_chaneque",
+      "nombre": "Chaneque",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Huellas de ceniza, Susurros, Objetos movidos.",
+      "evidencias": [
+        "Huellas de ceniza",
+        "Susurros",
+        "Objetos movidos"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_chaneque.webp",
+        "sha256": "c69a0fc55270c1148eb4446efd99cf9ad491bd9d46a81646d3a5a5e39d985fe3",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_chaneque",
+      "nombre": "Juego del monte",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cada investigador se queda con una sola carta al azar; después, cacería a todos con 4 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_chaneque.webp",
+        "sha256": "5e321cd6a02d84cd84590f59fddf6d736ad1671fd37d551fb6238191a726b158",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_yohualtepuztli",
+      "nombre": "Yohualtepuztli",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Objetos movidos, Olor a azufre.",
+      "evidencias": [
+        "Bajo cero",
+        "Objetos movidos",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_yohualtepuztli.webp",
+        "sha256": "dcaa528148858d22becc08159b957e7d4139becb092bdbeac59e49cc277c177b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_yohualtepuztli",
+      "nombre": "Hacha nocturna",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 5 o menos; ni Esconderse ni Ruda sirven. Si alguien lo enfrenta con un Ultraje espiritual, le arranca el corazón y el Espanto se detiene para todos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_yohualtepuztli.webp",
+        "sha256": "a885e86e4d4f02b26c38d5df3f3053cb59933bb81ba9ccb6091efe6b26d06f7f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_cihuateteo",
+      "nombre": "Cihuateteo",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Huellas de ceniza, Luces parpadeantes.",
+      "evidencias": [
+        "Bajo cero",
+        "Huellas de ceniza",
+        "Luces parpadeantes"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_cihuateteo.webp",
+        "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_cihuateteo",
+      "nombre": "Encrucijada",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Dos cacerías seguidas a todos con 3 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_cihuateteo.webp",
+        "sha256": "2e2d9bdbc463b9fab143eaed4a1ebb7bdc1de7c3525e8bf1cc291e7fd0b21761",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "nombre": "Tlahuelpuchi",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Luces parpadeantes, Marcas en el espejo, Olor a azufre.",
+      "evidencias": [
+        "Luces parpadeantes",
+        "Marcas en el espejo",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_tlahuelpuchi.webp",
+        "sha256": "3c3b8927cd36a27f560daa8829dbf94838057c420e8cf70c28c5791491eb5ee0",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_tlahuelpuchi",
+      "nombre": "Vuelo de sangre",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Caza al de menos cordura y salta al siguiente más débil, a todos los que tengan 5 o menos; solo lo detienen la Ruda o el Copal",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_tlahuelpuchi.webp",
+        "sha256": "127b1bdea61b74cfa3edf4ee788fbdefcbe654dbebd321751d9c578724497cf7",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_matlacihuatl",
+      "nombre": "Matlacíhuatl",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Huellas de ceniza, Marcas en el espejo.",
+      "evidencias": [
+        "Bajo cero",
+        "Huellas de ceniza",
+        "Marcas en el espejo"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_matlacihuatl.webp",
+        "sha256": "33d2590a69e58367016b03f1e384aa367c8a3c95dc0cbef8c5c8a357d0aba567",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_matlacihuatl",
+      "nombre": "La red",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 4 o menos; el Rosario no sirve",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_matlacihuatl.webp",
+        "sha256": "48fc6c56277e9979dfa1e08ca818ad58d38845e03dcfdc25b54e741bc47884c0",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_charro",
+      "nombre": "Charro Negro",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Huellas de ceniza, Olor a azufre.",
+      "evidencias": [
+        "Bajo cero",
+        "Huellas de ceniza",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_charro.webp",
+        "sha256": "7f440e6253a299aaab665c69843cfa9373903a82525d4cc6c281ba4b28c95838",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_charro",
+      "nombre": "Trato con el diablo",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Todos descartan 1 carta al azar; después, cacería a todos con 4 o menos; el Ultraje no sirve",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_charro.webp",
+        "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_planchada",
+      "nombre": "La Planchada",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Objetos movidos, Luces parpadeantes, Marcas en el espejo.",
+      "evidencias": [
+        "Objetos movidos",
+        "Luces parpadeantes",
+        "Marcas en el espejo"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_planchada.webp",
+        "sha256": "be5fb21b892732b98f9ab1b773e71f524ace70d89e336425029f6ac81e76f5a0",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_planchada",
+      "nombre": "Ronda nocturna",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 5 o menos; Esconderse no sirve",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_planchada.webp",
+        "sha256": "49ca4a617f175fe23f1d407c40f5577f4cc4c0c8546c3fecd8e33e9d64fb2d37",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_xtabay",
+      "nombre": "Xtabay",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Huellas de ceniza, Susurros, Marcas en el espejo.",
+      "evidencias": [
+        "Huellas de ceniza",
+        "Susurros",
+        "Marcas en el espejo"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_xtabay.webp",
+        "sha256": "ea22ff7c448553d8563bd0ff139cc15122388c8ef7798958098aedfc929e2a2d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_xtabay",
+      "nombre": "Canto de la ceiba",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cada investigador pierde 1 de cordura por cada investigador vivo; después, cacería a todos con 4 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_xtabay.webp",
+        "sha256": "0465bc610539802b6b363b921b41209ab11e2358ac2f676ec9d11ddde8f3fb7e",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_malaire",
+      "nombre": "El Mal Aire",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Luces parpadeantes, Marcas en el espejo.",
+      "evidencias": [
+        "Bajo cero",
+        "Luces parpadeantes",
+        "Marcas en el espejo"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_malaire.webp",
+        "sha256": "9c0ca08a4bb1205fa645bf1450d3d31d9b4dfcbec9473fab677600ac4629f2d7",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_malaire",
+      "nombre": "Soplo del mal viento",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 3 o menos; solo salvan el Rosario, la Ruda y el Copal",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_malaire.webp",
+        "sha256": "9f56303fec71515097a36f1a0c9c520f9b425cc6e1a453b1f591ee8bb13e2e47",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_guardian",
+      "nombre": "El Guardián del Entierro",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Susurros, Objetos movidos.",
+      "evidencias": [
+        "Bajo cero",
+        "Susurros",
+        "Objetos movidos"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_guardian.webp",
+        "sha256": "c84f7952ed315e599653ea82ccd670637375e9522cbf92c46008abe431de6f39",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_guardian",
+      "nombre": "Maldición del entierro",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cada investigador elige: devuelve el oro (descarta 2 cartas) o se lo queda y será cazado sin importar su cordura; después, cacería a todos con 5 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_guardian.webp",
+        "sha256": "b01d35ec90e1ff4a886460a13769df7f35f4e5f1d83edf14e9d16afd58f80cde",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_cucuy",
+      "nombre": "El Cucuy",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Huellas de ceniza, Objetos movidos, Marcas en el espejo.",
+      "evidencias": [
+        "Huellas de ceniza",
+        "Objetos movidos",
+        "Marcas en el espejo"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_cucuy.webp",
+        "sha256": "f501c8f6d4514a46b686128fcf3e55dc80a63be8424213668fc3132806b6fc47",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_cucuy",
+      "nombre": "Desde la penumbra",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cacería a todos con 3 o menos; el de más cordura entre ellos es cazado dos veces (si hay empate, el ánima elige)",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_cucuy.webp",
+        "sha256": "53e5a060ec5eff94d6758d1509f62dc1f5ee46fece9c801d16cc52de9e1d1752",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_cadejo",
+      "nombre": "El Cadejo Negro",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Huellas de ceniza, Luces parpadeantes, Olor a azufre.",
+      "evidencias": [
+        "Huellas de ceniza",
+        "Luces parpadeantes",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_cadejo.webp",
+        "sha256": "f7e58bfd6b6b8832cc7f07492cd3b0161b56b94fc5fbe34d66bfd49323fb2e51",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_cadejo",
+      "nombre": "Arrastre de cadenas",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Encadena al de menos cordura con el de más cordura; cacería a todos con 4 o menos; si uno muere, el otro también. En Duelo: sin cadenas, cacería con 5 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_cadejo.webp",
+        "sha256": "9a7721d8d22e6db5fbe0eaac45abd9e1e0994375b7d7df8e41d7f94f5baa4b56",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_chocarrero",
+      "nombre": "El Espíritu Chocarrero",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Susurros, Objetos movidos, Luces parpadeantes.",
+      "evidencias": [
+        "Susurros",
+        "Objetos movidos",
+        "Luces parpadeantes"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_chocarrero.webp",
+        "sha256": "2e6e1682949faf9a643f4cdd585e7d19f50441e9322e12f8e82ae4e7351a7f09",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_chocarrero",
+      "nombre": "Tornado de objetos",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cada investigador pierde 1 de cordura por cada carta en su mano; después, cacería a todos con 5 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_chocarrero.webp",
+        "sha256": "17b37b418e826adc17956c83c780b286e5d2c4fa9947fb7d0b601bd36e42560e",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_mulata",
+      "nombre": "La Mulata de Córdoba",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Susurros, Marcas en el espejo, Olor a azufre.",
+      "evidencias": [
+        "Susurros",
+        "Marcas en el espejo",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_mulata.webp",
+        "sha256": "62092714b338c1aadbf8bcb3d9954954b13a88071ae554250a977d61683dcd63",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_mulata",
+      "nombre": "El barco en la pared",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "Cada investigador pasa su mano a la izquierda; después, cacería a todos con 5 o menos. En Duelo: cambia su mano por los últimos descartes y cacería con 4 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_mulata.webp",
+        "sha256": "b2ce31ac7c9c4d3cff512715290ce313328145c2042f3644e648aa2ec86e2c33",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "id_uaychivo",
+      "nombre": "El Uay Chivo",
+      "tipo": "identidad",
+      "mazo": "identidades",
+      "cantidad": 1,
+      "reverso": "back03",
+      "expansion": "base",
+      "uso": "Ánima secreta. Deja Bajo cero, Susurros, Olor a azufre.",
+      "evidencias": [
+        "Bajo cero",
+        "Susurros",
+        "Olor a azufre"
+      ],
+      "frente": {
+        "archivo": "web/mesa/cartas/id_uaychivo.webp",
+        "sha256": "0ff7a64440803838d7652924577e3c82f7e15381307a3c85e7efec1910993630",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "es_uaychivo",
+      "nombre": "Mirada de cabra",
+      "tipo": "espanto",
+      "mazo": "espantos",
+      "cantidad": 1,
+      "reverso": "back04",
+      "expansion": "base",
+      "uso": "El ánima elige a un investigador: solo podrá defenderse con el Rosario (otros pueden salvarlo con Copal); después, cacería a todos con 4 o menos",
+      "frente": {
+        "archivo": "web/mesa/cartas/es_uaychivo.webp",
+        "sha256": "bf8555d0db418e8f47eb5bdabe9f624bf3aae6f604cfd3a2fc8d3ee67e73a933",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev0",
+      "nombre": "Bajo cero",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Termómetro. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev0.webp",
+        "sha256": "91ef99fb99a455a25efa40779ea4bb6bc57714a421fb129fba41c88a55dabe4f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev1",
+      "nombre": "Huellas de ceniza",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Lámpara UV. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev1.webp",
+        "sha256": "ed47e439542b35b51393fb853f6cab8af4767dd7c2bb7575267183afb1e8e8ea",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev2",
+      "nombre": "Susurros",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Grabadora. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev2.webp",
+        "sha256": "b47c3691efde35836e8fce07ce504dd417f9abcc5f659fc9c5fbf44476225e19",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev3",
+      "nombre": "Objetos movidos",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Cámara de movimiento. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev3.webp",
+        "sha256": "fd58a143c0264d6adb3bde6a213ae60ba39978abd0df9862e3b2e21d644a5d62",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev4",
+      "nombre": "Luces parpadeantes",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Detector EMF. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev4.webp",
+        "sha256": "25e597f4fa57d9d08d1a6b994d8980fbc5b0a96051b1e0415b7a7c799ec41f9b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev5",
+      "nombre": "Marcas en el espejo",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Espejo de mano. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev5.webp",
+        "sha256": "fba54be27340867c5930ce7dd82a2e71d1961e310e5134d6d4e8449d2cd393c2",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "ev6",
+      "nombre": "Olor a azufre",
+      "tipo": "evidencia",
+      "mazo": "evidencias",
+      "cantidad": 1,
+      "reverso": "back05",
+      "expansion": "base",
+      "uso": "La busca: Sensor de gases. El ánima la entrega cuando se confirma.",
+      "frente": {
+        "archivo": "web/mesa/cartas/ev6.webp",
+        "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_vigia",
+      "nombre": "El vigía",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Cuando una carta o habilidad del ánima te haga descartar al azar, eliges tú qué cartas descartas; si te hace cambiar toda la mano, conservas 1.",
+      "id_motor": "vigia",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_vigia.webp",
+        "sha256": "513729633ab83968d9941afc045f03a110c778e4c0c2afc636478c7a70a8931a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_improvisador",
+      "nombre": "El improvisador",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Al improvisar con 2 cartas detectas con 4 o más, como una herramienta. También puedes improvisar con 1 sola carta: detectas con 5 o 6.",
+      "id_motor": "improvisador",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_improvisador.webp",
+        "sha256": "57f53614d19441d606c865fa4a49f2a832a1211f9acc61279a9e43f58d5dcb97",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_tecnico",
+      "nombre": "El técnico",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Cuando una herramienta tuya da «Nada», puedes repetir el dado pagando 1 de cordura. Una repetición por herramienta, en cada herramienta que uses. También bajo el vaso.",
+      "id_motor": "tecnico",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_tecnico.webp",
+        "sha256": "3b1cb4072c74cdd899cf195bfe98d481e36d4b13851849595cc396bd3e3e5849",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_detective",
+      "nombre": "El detective",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Una vez por partida, cuando confirmes una evidencia, pregunta en voz alta por otra y el ánima responde si la tiene. En Sálvese quien pueda, solo responde si sacas 4 o más. Es una pista: no cuenta para acusar.",
+      "id_motor": "detective",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_detective.webp",
+        "sha256": "12de4678cb63bb74eb05ba550361f115f9eb7a94c26133504673e93b8508007d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_curandero",
+      "nombre": "El curandero",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Tu Té de tila cura 3 y puedes dárselo a otro investigador.",
+      "id_motor": "curandera",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_curandero.webp",
+        "sha256": "5ab1c99185dd5e5c65a5e6ff64f399e9d2ea83c3828d7424e075ebdb74d9d81f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_devota",
+      "nombre": "La devota",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Tu Rosario puede salvar a otro investigador cazado, o cancelar como Copal una carta del ánima que no sea un Espanto.",
+      "id_motor": "padre",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_devota.webp",
+        "sha256": "c6f8756a8a531386fae6b5616263c9516528b693e3130e7affe14b47a224b489",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_sensitivo",
+      "nombre": "El sensitivo",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "La primera vez que el ánima revele una habilidad, sabes si es la verdadera o la falsa. Es una pista: no cuenta para acusar.",
+      "id_motor": "sensitiva",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_sensitivo.webp",
+        "sha256": "56d9450306bff9d7b0e22a8b23a1828926bd364760ab3c05cf0fc684893deeb9",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_guardaespaldas",
+      "nombre": "El guardaespaldas",
+      "tipo": "rol",
+      "mazo": "roles",
+      "cantidad": 1,
+      "reverso": "rol_reverso",
+      "expansion": "testigos",
+      "uso": "Una vez por partida, cuando cazan a alguien sin defensa, eliges: te pones frente a otro (pierdes 2 de cordura y la cacería se detiene) o, si te cazan a ti, aguantas el golpe y te quedas sin cordura. Necesitas 2 o más.",
+      "id_motor": "guardaespaldas",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_guardaespaldas.webp",
+        "sha256": "bc5db92c0860b28c4f1565b3ef76c2090e914da2b43aa67836d6eced0d06b9fc",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_velar",
+      "nombre": "Velar",
+      "tipo": "espiritu",
+      "mazo": "espiritus",
+      "cantidad": 4,
+      "reverso": "espiritu_reverso",
+      "expansion": "testigos",
+      "uso": "Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado.",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_velar.webp",
+        "sha256": "09267fc7ae7f4cbe1a954c63e11d5a8b7ba73151b140fa38ffc428aa9b063899",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_manifestar",
+      "nombre": "Manifestar",
+      "tipo": "espiritu",
+      "mazo": "espiritus",
+      "cantidad": 4,
+      "reverso": "espiritu_reverso",
+      "expansion": "testigos",
+      "uso": "Carta de espíritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta.",
+      "frente": {
+        "archivo": "web/mesa/cartas/rol_manifestar.webp",
+        "sha256": "e1986f19717568512766998e84333988cf0309ec479a7776fcf68aa940042b27",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q1",
+      "nombre": "Consulta de íconos 1",
+      "tipo": "consulta",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "Q1B",
+      "expansion": "base",
+      "uso": "Carta de consulta de íconos (dos caras).",
+      "frente": {
+        "archivo": "web/mesa/cartas/Q1.webp",
+        "sha256": "5f610114754f87576a0c2d8f978cc8f6fc44baff8070bdcbef56fa25e1843d85",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q2",
+      "nombre": "Consulta de íconos 2",
+      "tipo": "consulta",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "Q2B",
+      "expansion": "base",
+      "uso": "Carta de consulta de íconos (dos caras).",
+      "frente": {
+        "archivo": "web/mesa/cartas/Q2.webp",
+        "sha256": "f6f6a7394e5ed733d51f6448b8e6f8c646614de46da384f31c3d8ff7c15e9919",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q3",
+      "nombre": "Consulta de íconos 3",
+      "tipo": "consulta",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "Q3B",
+      "expansion": "base",
+      "uso": "Carta de consulta de íconos (dos caras).",
+      "frente": {
+        "archivo": "web/mesa/cartas/Q3.webp",
+        "sha256": "e8ea7ff9afcf3e3a0c966e9cad6bed315317d560b329413c377e66dc5a741407",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q4",
+      "nombre": "Consulta de íconos 4",
+      "tipo": "consulta",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "Q4B",
+      "expansion": "base",
+      "uso": "Carta de consulta de íconos (dos caras).",
+      "frente": {
+        "archivo": "web/mesa/cartas/Q4.webp",
+        "sha256": "5f5c82eb99c9844590953504dafe10da801cdc45930120b01e68d7472bc648b7",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q5",
+      "nombre": "Consulta de íconos 5",
+      "tipo": "consulta",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "Q5B",
+      "expansion": "base",
+      "uso": "Carta de consulta de íconos (dos caras).",
+      "frente": {
+        "archivo": "web/mesa/cartas/Q5.webp",
+        "sha256": "0e643ea69df18d9157eaad7aef491926efe27d83b518c157bdf54ef6a9e5ef4b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R01",
+      "nombre": "Reglas 1: Tu turno",
+      "tipo": "reglas",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "R01B",
+      "expansion": "base",
+      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "frente": {
+        "archivo": "web/mesa/cartas/R01.webp",
+        "sha256": "02cc1a23d23e05fb7b272fadd96a677422b78abf5f66501a72f93cb558e60af1",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R02",
+      "nombre": "Reglas 2: Investigar",
+      "tipo": "reglas",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "R02B",
+      "expansion": "base",
+      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "frente": {
+        "archivo": "web/mesa/cartas/R02.webp",
+        "sha256": "9ee91a9a293c6e2bcd45e4a6241b5762a7bd7bd7823a7a92602770abe8a1f8b2",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R03",
+      "nombre": "Reglas 3: Peligro",
+      "tipo": "reglas",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "R03B",
+      "expansion": "base",
+      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "frente": {
+        "archivo": "web/mesa/cartas/R03.webp",
+        "sha256": "5611f313c7bfc9c92dd5c760b30691a42356600c9c49bad10f2aafb6410a697f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R04",
+      "nombre": "Reglas 4: El ánima",
+      "tipo": "reglas",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "R04B",
+      "expansion": "base",
+      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "frente": {
+        "archivo": "web/mesa/cartas/R04.webp",
+        "sha256": "3e5cbfd8be403dc342abe94cd2497ab2121f407b39d1a3df6141938dbf8708ee",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R05",
+      "nombre": "El espíritu",
+      "tipo": "reglas",
+      "mazo": "consulta",
+      "cantidad": 1,
+      "reverso": "R05B",
+      "expansion": "base",
+      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "frente": {
+        "archivo": "web/mesa/cartas/R05.webp",
+        "sha256": "9f667326e7eca10a83f3f5cbf6678681b939d586c4f588df511c1676ee234a23",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "cordura",
+      "nombre": "Tarjeta de cordura",
+      "tipo": "componente",
+      "mazo": "componentes",
+      "cantidad": 4,
+      "reverso": "Q1B",
+      "expansion": "base",
+      "uso": "Escala de 10 a 0 con un clip, una por investigador.",
+      "frente": {
+        "archivo": "web/plantillas/tarjeta-cordura.svg",
+        "sha256": "424033f8ee95ebde00e213721576b7f9a43eddd2ffeae655814e0658ed6f22f0",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    }
+  ],
+  "reversos": [
+    {
+      "id": "back01",
+      "nombre": "Investigadores",
+      "arte": {
+        "archivo": "web/mesa/cartas/back01.webp",
+        "sha256": "c309e3af6ad53ce0dbea10b4c7c58fd8f5077ef026cf1d9c4e4feb06a488464f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "back02",
+      "nombre": "Ánima",
+      "arte": {
+        "archivo": "web/mesa/cartas/back02.webp",
+        "sha256": "7dce6238d01a99baff9b029d217e90edd9bcf42887ce03bc5c2eb4bf0710d302",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "back03",
+      "nombre": "Identidades",
+      "arte": {
+        "archivo": "web/mesa/cartas/back03.webp",
+        "sha256": "3f00bb648f9e9a573d424ef0649acd1391769c7a2b06c2b605bc9e6e080de0f5",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "back04",
+      "nombre": "Espantos",
+      "arte": {
+        "archivo": "web/mesa/cartas/back04.webp",
+        "sha256": "fb969c1a379b628a2c711b6eb5c8cc8d4caeaa766108d01d0f54b4505a1f69c1",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "back05",
+      "nombre": "Evidencias",
+      "arte": {
+        "archivo": "web/mesa/cartas/back05.webp",
+        "sha256": "4d6ad21123988c70a56132116d31aa0d94ec2b5182a6f0da44b70acd4aba2deb",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_reverso",
+      "nombre": "Roles",
+      "arte": {
+        "archivo": "web/mesa/cartas/rol_reverso.webp",
+        "sha256": "e93670ac088114e0ccb4400e1927666e5e610c65076f008accfc4267c4044ed2",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "rol_reverso_gris",
+      "nombre": "Rol usado (alternativo)",
+      "arte": {
+        "archivo": "web/mesa/cartas/rol_reverso_gris.webp",
+        "sha256": "8232f1949ebc66243115237a7e777550412fd7c291127f3968d6684fb5a39dcb",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "espiritu_reverso",
+      "nombre": "Espíritus",
+      "arte": {
+        "archivo": "web/mesa/cartas/espiritu_reverso.webp",
+        "sha256": "0b268ff01ef6d9d97b5041287207d73cceb8718aa4f659ce1ad4a208eaa32761",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q1B",
+      "nombre": "Consulta 1 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/Q1B.webp",
+        "sha256": "6544a0f3ace65e63c67a0996b9e185ec612e477b8a729449e3fb501ff4edd095",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q2B",
+      "nombre": "Consulta 2 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/Q2B.webp",
+        "sha256": "2064d32e38994c1533145454340b08845e3f4562aba3c71510627a5fa92e28b6",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q3B",
+      "nombre": "Consulta 3 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/Q3B.webp",
+        "sha256": "2db565e83c3cc6049138f4d6037425904942d74af0f0a3cb53e8a8b83abc4a24",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q4B",
+      "nombre": "Consulta 4 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/Q4B.webp",
+        "sha256": "ae3b565a6e34cac3cfb51e620af1edba1817d01273035589bbae3e8167878d46",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "Q5B",
+      "nombre": "Consulta 5 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/Q5B.webp",
+        "sha256": "a4e9809fc0aa45bf0cf5cd854813d007130f50d0eded322490f1d37f1b3093c4",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R01B",
+      "nombre": "Reglas 1 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/R01B.webp",
+        "sha256": "0403c2718b6fdaf07dbd91ed7fcdd2efb0cbc32735f2b45b9ebbe939d40632d8",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R02B",
+      "nombre": "Reglas 2 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/R02B.webp",
+        "sha256": "c3e8381076edf40d5758b326ea8284f129ba9eee9afa5e4acd57bbc92adc6a56",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R03B",
+      "nombre": "Reglas 3 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/R03B.webp",
+        "sha256": "51d4dc8c8762ec117554047cd9a4f26242e461278eb8def5b8648ce8ff3bc14d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R04B",
+      "nombre": "Reglas 4 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/R04B.webp",
+        "sha256": "ed02ca678d43da52e71c948e6489260ae610793b48883d81bd8f118a70a15e4a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    },
+    {
+      "id": "R05B",
+      "nombre": "Reglas 5 (reverso)",
+      "arte": {
+        "archivo": "web/mesa/cartas/R05B.webp",
+        "sha256": "2266b741ea161dd71b89c6ee2856d981c22c714ce9bcb9c9c5f72c4f7b45da37",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+      }
+    }
+  ],
+  "reglamento": {
+    "archivo": "web/mesa/reglamento.html",
+    "sha256": "df7e0fbe2ffc8e1b3c56104f818e34ae6da8ab40e8e4c2b04a88367b2f12b505",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+  },
+  "totales": {
+    "frentes": 111,
+    "piezas": 169,
+    "animas": 21,
+    "reversos": 18
+  },
+  "estilos_reglamento": {
+    "archivo": "web/mesa/consulta.css",
+    "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+  }
+}

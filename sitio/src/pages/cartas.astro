@@ -33,6 +33,7 @@ const FILTROS = [...TIPOS.filter((t) => fichas.some((f) => f.tipo === t.id)).map
 ---
 <Base titulo="Cartas" descripcion="Todas las cartas de Noche de Ánimas: qué hacen, copias, reverso y estado del arte." actual="cartas">
   <Encabezado antetitulo="El mazo completo" titulo="Cartas" entrada="Abre una carta para ver qué hace, cuántas copias hay, su reverso y su estado." />
+  <div class="contenedor mt-4"><a href={url("ediciones.html")}>Ver ediciones y descargar la baraja</a></div>
 
   <section class="contenedor seccion">
     <p class="mb-5"><a class="boton" href={url("revision.html")}>Comparar propuestas de ilustración</a></p>

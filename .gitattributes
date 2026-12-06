@@ -14,3 +14,6 @@ web/mesa/** -filter -diff -merge -text
 
 # Referencias públicas 3D: originales y vistas accesibles sin Git LFS.
 web/3d/** -filter -diff -merge -text
+
+# Frentes montados y congelados de las ediciones descargables.
+web/ediciones/[0-9][0-9]/frentes/*.webp -filter -diff -merge -text
