@@ -23,3 +23,11 @@ La página de [ediciones](https://jonathan-bello.github.io/Noched-de-animas-arte
 Se recuperaron 42 frentes a partir de los votos de Dictado 02 a 06, Fondos de la casona, Estilo 03, Ajustes y la revisión del Termómetro. El [manifiesto de la edición oficial](web/ediciones/03.json) registra el lote, la opción y el SHA-256 de cada elección recuperada. Las aprobaciones expresas constan en el [catálogo de aprobaciones](catalogo/aprobaciones.json).
 
 El Guardián del Entierro es la identidad aprobada de Continuidad 01. Ronda nocturna y Maldición del entierro conservan sus frentes de mesa y quedan señaladas mientras se identifica el archivo de la revisión elegida de cada Espanto. Interferencia conserva la versión que el autor ratificó en la edición oficial.
+
+### 6 de diciembre de 2026 · Primera tirada y revisión de la edición 03
+
+El archivo de imprenta `Noche_de_Animas_Imprenta_Margenes_Corregidos.pdf` conserva 128 cartas físicas en 79 diseños de frente y 10 fichas de consulta. Contiene 14 identidades y sus Espantos, sin roles. El catálogo web presenta sus páginas y las compara con la edición 03. El PDF del catálogo visual previo sigue disponible como pieza histórica independiente.
+
+En la página 185 del PDF de imprenta, el Espanto del Ánima en pena se titula **Cadenas**. En la edición 02, el catálogo del juego ya le asigna el nombre **Penitencia** al ID `es_anima`. El [cambio de la demo del 15 de noviembre](https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit/44e7c4d2ed288a16f6b0369abc7598a79ce39678) renombró el Espanto y cambió el frente y el arte de su final. La [actualización al reglamento v5](https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit/15574c781d7f08cfe392556b2c320dc3bd8fda3c) modificó después su efecto en el motor.
+
+El autor mantiene en revisión la edición 03. La ficha de la Mulata de Córdoba incorpora la opción A de Retoques 04. El manifiesto registra los retoques pendientes y enlaza las variantes que se pudieron recuperar.

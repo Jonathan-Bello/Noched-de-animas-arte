@@ -516,7 +516,10 @@
         "sha256": "7de9471977326f4c893bcfb160d74eac8e1bec5ea3e817f1900b51484110b4a7",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "revision": {
+        "nota": "Bajar el contraste y la saturación del fondo para integrarlo a la baraja. Conservar a Inés, el vestido y las líneas azuladas de temblor."
+      }
     },
     {
       "id": "portazo",
@@ -620,7 +623,18 @@
         "sha256": "1a5c2d0bfcd718a0557f907aa9ade85b215c13da4dc5a81e86932af8b3717360",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Conservar la mano espectral y el efecto sobre los aparatos. Quitar el papel picado de los arcos y dar un apoyo visible a las velas.",
+        "opciones": [
+          {
+            "lote": "dictado-casona-02",
+            "opcion": "a",
+            "archivo": "web/revision/dictado-casona-02/interferencia-a.webp",
+            "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d"
+          }
+        ]
+      }
     },
     {
       "id": "presencia",
@@ -1022,7 +1036,10 @@
         "sha256": "c9d6aeaa66e8d1570874915e466cc81d3c2955c661d4b4e6b586217817a9e004",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Rehacer el fondo para ubicar la escena y diferenciar su motivo de las cadenas del Cadejo Negro. En la primera tirada este Espanto se llamaba Cadenas."
+      }
     },
     {
       "id": "id_demonio",
@@ -1043,7 +1060,10 @@
         "sha256": "0977dc4556c12d8e7bc19c8197f5963e71850f58fdd03ef2f36baefff6c7e3b1",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Corregir el fondo del sótano. Quitar la vela que atraviesa un peldaño y el recorte que sobresale del primer escalón."
+      }
     },
     {
       "id": "es_demonio",
@@ -1247,7 +1267,24 @@
         "sha256": "a885e86e4d4f02b26c38d5df3f3053cb59933bb81ba9ccb6091efe6b26d06f7f",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Cotejar las versiones recuperadas de Hacha nocturna.",
+        "opciones": [
+          {
+            "lote": "continuidad-01",
+            "opcion": "a",
+            "archivo": "web/revision/continuidad-01/es_yohualtepuztli-a.webp",
+            "sha256": "0185607ff0c888d2afc75ba38f88e41a63fe0b2729c29f7c69cbd9c5c2dd8097"
+          },
+          {
+            "lote": "continuidad-01",
+            "opcion": "b",
+            "archivo": "web/revision/continuidad-01/es_yohualtepuztli-b.webp",
+            "sha256": "3a2b3b21f03984954cfe58d4f1551245f507d9f8a46cc419140c948591c1faba"
+          }
+        ]
+      }
     },
     {
       "id": "id_cihuateteo",
@@ -1268,7 +1305,24 @@
         "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Cotejar la corrección previa sin perder la composición del cruce de caminos.",
+        "opciones": [
+          {
+            "lote": "estilo-03",
+            "opcion": "a",
+            "archivo": "web/revision/estilo-03/id_cihuateteo-a.webp",
+            "sha256": "70df09c33577be321abd7b6134cb8bffa5278dbf44a5931287ce1b5b5c19e75b"
+          },
+          {
+            "lote": "estilo-03",
+            "opcion": "b",
+            "archivo": "web/revision/estilo-03/id_cihuateteo-b.webp",
+            "sha256": "a56c297e0d0a5541344093e41dee055e21004a00be5127d0cea5a8d23858a348"
+          }
+        ]
+      }
     },
     {
       "id": "es_cihuateteo",
@@ -1305,7 +1359,24 @@
         "sha256": "3c3b8927cd36a27f560daa8829dbf94838057c420e8cf70c28c5791491eb5ee0",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Cotejar la corrección del papel picado del horno y del borde superior e inferior.",
+        "opciones": [
+          {
+            "lote": "continuidad-01",
+            "opcion": "a",
+            "archivo": "web/revision/continuidad-01/id_tlahuelpuchi-a.webp",
+            "sha256": "fee798b73e468a99f2cb4c8409d919c003ff0b29eed038acf912411506e80daf"
+          },
+          {
+            "lote": "continuidad-01",
+            "opcion": "b",
+            "archivo": "web/revision/ajustes-estilo-03/id_tlahuelpuchi-a.webp",
+            "sha256": "7e2c22d2caba1654cd4fb3cc965f107ecc191a68353913a26c6f5855d18aafbd"
+          }
+        ]
+      }
     },
     {
       "id": "es_tlahuelpuchi",
@@ -1385,7 +1456,10 @@
         "sha256": "7f440e6253a299aaab665c69843cfa9373903a82525d4cc6c281ba4b28c95838",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Conservar la pose del charro y su caballo. Corregir el fondo, el suelo y el papel picado debajo del caballo. Buscar la versión previa de esa corrección."
+      }
     },
     {
       "id": "es_charro",
@@ -1401,7 +1475,10 @@
         "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Buscar el frente corregido de Trato con el diablo y revisar el escenario del Espanto."
+      }
     },
     {
       "id": "id_planchada",
@@ -1439,7 +1516,10 @@
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
       "estado": "frente_por_confirmar",
-      "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa corrección."
+      "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa corrección.",
+      "revision": {
+        "nota": "Rehacer el fondo de Ronda nocturna. Mantener la ambientación de sala hospitalaria, retirar los pacientes de las primeras camas y usar una cama vacía."
+      }
     },
     {
       "id": "id_xtabay",
@@ -1668,7 +1748,10 @@
         "sha256": "2e6e1682949faf9a643f4cdd585e7d19f50441e9322e12f8e82ae4e7351a7f09",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Mantener al espíritu y hacer legible la cocina B04 detrás de él, con muros y vanos coherentes con el plano."
+      }
     },
     {
       "id": "es_chocarrero",
@@ -1701,11 +1784,21 @@
         "Olor a azufre"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_mulata.webp",
-        "sha256": "62092714b338c1aadbf8bcb3d9954954b13a88071ae554250a977d61683dcd63",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_mulata.webp",
+        "sha256": "6335fa6e0fea0c4db9e64a927955d7b2f018e11936696f6b6a91c2ebd691dfb0"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_elegida_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-04/id_mulata-a.webp",
+        "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777",
+        "commit": "26a735a746e7405973ae448c21d5ad97a4778034"
+      },
+      "seleccion": {
+        "lote": "retoques-04",
+        "opcion": "a",
+        "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777",
+        "evidencia": "Comentario del autor en Retoques 04: «Me encantó la nueva propuesta»."
+      }
     },
     {
       "id": "es_mulata",
@@ -1758,7 +1851,24 @@
         "sha256": "bf8555d0db418e8f47eb5bdabe9f624bf3aae6f604cfd3a2fc8d3ee67e73a933",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Cotejar la versión anterior de Mirada de cabra.",
+        "opciones": [
+          {
+            "lote": "continuidad-01",
+            "opcion": "a",
+            "archivo": "web/revision/continuidad-01/es_uaychivo-a.webp",
+            "sha256": "a5040c2549818647e54667267efb2fc5cc455bb09a4d05a0302b4173077645b6"
+          },
+          {
+            "lote": "continuidad-01",
+            "opcion": "b",
+            "archivo": "web/revision/continuidad-01/es_uaychivo-b.webp",
+            "sha256": "5932a974534315c0bf74e374aeda158f113feef991540556178f1582acdce330"
+          }
+        ]
+      }
     },
     {
       "id": "ev0",
@@ -1858,7 +1968,24 @@
         "sha256": "25e597f4fa57d9d08d1a6b994d8980fbc5b0a96051b1e0415b7a7c799ec41f9b",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_de_mesa_conservado",
+      "revision": {
+        "nota": "Hacer legible la habitación y el apoyo de los focos. Quitar el papel picado incongruente y moderar el amarillo de la luz.",
+        "opciones": [
+          {
+            "lote": "continuidad-01",
+            "opcion": "a",
+            "archivo": "web/revision/continuidad-01/ev4-a.webp",
+            "sha256": "33b583a9bf8bf2cf75c14c4ce4729c845eedb7b1539cd9eca83a11cd15e662ac"
+          },
+          {
+            "lote": "continuidad-01",
+            "opcion": "b",
+            "archivo": "web/revision/continuidad-01/ev4-b.webp",
+            "sha256": "365a41317ff7d0255065672dc705497c2d5d433ceaebbc06f339a6bfa18fb07c"
+          }
+        ]
+      }
     },
     {
       "id": "ev5",
@@ -2419,5 +2546,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 2
+  "revision_arte": 3,
+  "estado_editorial": "en_revision",
+  "referencia_por_identificar": "Duende del archivo"
 }

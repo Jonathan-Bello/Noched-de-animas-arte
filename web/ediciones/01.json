@@ -23,5 +23,1560 @@
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
     "paginas": 12,
     "fecha_observada": "2026-11-10"
-  }
+  },
+  "impresion": {
+    "nombre": "Noche_de_Animas_Imprenta_Margenes_Corregidos.pdf",
+    "archivo": "objetos/1c/1c7a27293ed80e1cec962dfd65a45a74b837fe3a652c6b2cd82625371a4d5d4b.pdf",
+    "sha256": "1c7a27293ed80e1cec962dfd65a45a74b837fe3a652c6b2cd82625371a4d5d4b",
+    "paginas": 266,
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "frentes": 79,
+    "consultas": 10,
+    "cartas_fisicas": 128,
+    "roles": 0
+  },
+  "cartas": [
+    {
+      "id": "t0",
+      "nombre": "Termómetro",
+      "tipo": "herramienta",
+      "pagina": 1,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 0,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "t1",
+      "nombre": "Lámpara UV",
+      "tipo": "herramienta",
+      "pagina": 5,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 1,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "t2",
+      "nombre": "Grabadora",
+      "tipo": "herramienta",
+      "pagina": 9,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 2,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "t3",
+      "nombre": "Cámara de movimiento",
+      "tipo": "herramienta",
+      "pagina": 13,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 3,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "t4",
+      "nombre": "Detector EMF",
+      "tipo": "herramienta",
+      "pagina": 17,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 0,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "t5",
+      "nombre": "Espejo de mano",
+      "tipo": "herramienta",
+      "pagina": 21,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 1,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "t6",
+      "nombre": "Sensor de gases",
+      "tipo": "herramienta",
+      "pagina": 25,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 2,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "kit",
+      "nombre": "Kit de campo",
+      "tipo": "herramienta",
+      "pagina": 29,
+      "copias": 6,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 3,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "te",
+      "nombre": "Té de tila",
+      "tipo": "apoyo",
+      "pagina": 41,
+      "copias": 8,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 0,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "resp",
+      "nombre": "Respirar hondo",
+      "tipo": "apoyo",
+      "pagina": 57,
+      "copias": 4,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 1,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ros",
+      "nombre": "Rosario",
+      "tipo": "reaccion",
+      "pagina": 65,
+      "copias": 7,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 2,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "esc",
+      "nombre": "Esconderse",
+      "tipo": "reaccion",
+      "pagina": 79,
+      "copias": 3,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 3,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ruda",
+      "nombre": "Ruda",
+      "tipo": "apoyo",
+      "pagina": 85,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 0,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "copal",
+      "nombre": "Copal",
+      "tipo": "reaccion",
+      "pagina": 89,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 1,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ult",
+      "nombre": "Ultraje espiritual",
+      "tipo": "reaccion",
+      "pagina": 93,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 2,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "tipo": "anima",
+      "pagina": 97,
+      "copias": 5,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-01.webp",
+        "columna": 3,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "portazo",
+      "nombre": "Portazo",
+      "tipo": "anima",
+      "pagina": 107,
+      "copias": 3,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 0,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "travesura",
+      "nombre": "Travesura",
+      "tipo": "anima",
+      "pagina": 113,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 1,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "manifestacion",
+      "nombre": "Manifestación",
+      "tipo": "anima",
+      "pagina": 115,
+      "copias": 3,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 2,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "posesion",
+      "nombre": "Posesión demoníaca",
+      "tipo": "anima",
+      "pagina": 121,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 3,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "interferencia",
+      "nombre": "Interferencia",
+      "tipo": "anima",
+      "pagina": 123,
+      "copias": 3,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 0,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "presencia",
+      "nombre": "Presencia",
+      "tipo": "anima",
+      "pagina": 129,
+      "copias": 2,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 1,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "caceria",
+      "nombre": "Cacería",
+      "tipo": "anima",
+      "pagina": 133,
+      "copias": 4,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 2,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "caceria_total",
+      "nombre": "Cacería total",
+      "tipo": "anima",
+      "pagina": 141,
+      "copias": 2,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 3,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev0",
+      "nombre": "Bajo cero",
+      "tipo": "evidencia",
+      "pagina": 145,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 0,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev1",
+      "nombre": "Huellas de ceniza",
+      "tipo": "evidencia",
+      "pagina": 147,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 1,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev2",
+      "nombre": "Susurros",
+      "tipo": "evidencia",
+      "pagina": 149,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 2,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev3",
+      "nombre": "Objetos movidos",
+      "tipo": "evidencia",
+      "pagina": 151,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 3,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h0",
+      "nombre": "Helada",
+      "tipo": "habilidad",
+      "pagina": 153,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 0,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "tipo": "habilidad",
+      "pagina": 155,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 1,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h2",
+      "nombre": "Lamento",
+      "tipo": "habilidad",
+      "pagina": 157,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 2,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h3",
+      "nombre": "Lluvia de objetos",
+      "tipo": "habilidad",
+      "pagina": 159,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-02.webp",
+        "columna": 3,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev4",
+      "nombre": "Luces parpadeantes",
+      "tipo": "evidencia",
+      "pagina": 161,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 0,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev5",
+      "nombre": "Marcas en el espejo",
+      "tipo": "evidencia",
+      "pagina": 163,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 1,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "ev6",
+      "nombre": "Olor a azufre",
+      "tipo": "evidencia",
+      "pagina": 165,
+      "copias": 1,
+      "reverso": 146,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 2,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h4",
+      "nombre": "Apagón",
+      "tipo": "habilidad",
+      "pagina": 167,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 3,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h5",
+      "nombre": "Arrastrar",
+      "tipo": "habilidad",
+      "pagina": 169,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 0,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "h6",
+      "nombre": "Furia",
+      "tipo": "habilidad",
+      "pagina": 171,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 1,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "id_llorona",
+      "nombre": "La Llorona",
+      "tipo": "identidad",
+      "pagina": 173,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 2,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_nahual",
+      "nombre": "Nahual",
+      "tipo": "identidad",
+      "pagina": 175,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 3,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_anima",
+      "nombre": "Ánima en pena",
+      "tipo": "identidad",
+      "pagina": 177,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 0,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_demonio",
+      "nombre": "Demonio",
+      "tipo": "identidad",
+      "pagina": 179,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 1,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_llorona",
+      "nombre": "Llanto eterno",
+      "tipo": "espanto",
+      "pagina": 181,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 2,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_nahual",
+      "nombre": "La bestia",
+      "tipo": "espanto",
+      "pagina": 183,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 3,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_anima",
+      "nombre": "Cadenas",
+      "tipo": "espanto",
+      "pagina": 185,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 0,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_demonio",
+      "nombre": "Infierno",
+      "tipo": "espanto",
+      "pagina": 187,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 1,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_aparecido",
+      "nombre": "Aparecido",
+      "tipo": "identidad",
+      "pagina": 189,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 2,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_bruja",
+      "nombre": "Bruja",
+      "tipo": "identidad",
+      "pagina": 191,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-03.webp",
+        "columna": 3,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_chaneque",
+      "nombre": "Chaneque",
+      "tipo": "identidad",
+      "pagina": 193,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 0,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_yohualtepuztli",
+      "nombre": "Yohualtepuztli",
+      "tipo": "identidad",
+      "pagina": 195,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 1,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_aparecido",
+      "nombre": "Aparición final",
+      "tipo": "espanto",
+      "pagina": 197,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 2,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_bruja",
+      "nombre": "Aquelarre",
+      "tipo": "espanto",
+      "pagina": 199,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 3,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_chaneque",
+      "nombre": "Juego del monte",
+      "tipo": "espanto",
+      "pagina": 201,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 0,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_yohualtepuztli",
+      "nombre": "Hacha nocturna",
+      "tipo": "espanto",
+      "pagina": 203,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 1,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_cihuateteo",
+      "nombre": "Cihuateteo",
+      "tipo": "identidad",
+      "pagina": 205,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 2,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "nombre": "Tlahuelpuchi",
+      "tipo": "identidad",
+      "pagina": 207,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 3,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_matlacihuatl",
+      "nombre": "Matlacíhuatl",
+      "tipo": "identidad",
+      "pagina": 209,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 0,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_cihuateteo",
+      "nombre": "Encrucijada",
+      "tipo": "espanto",
+      "pagina": 211,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 1,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_tlahuelpuchi",
+      "nombre": "Vuelo de sangre",
+      "tipo": "espanto",
+      "pagina": 213,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 2,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_matlacihuatl",
+      "nombre": "La red",
+      "tipo": "espanto",
+      "pagina": 215,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 3,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_charro",
+      "nombre": "Charro Negro",
+      "tipo": "identidad",
+      "pagina": 217,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 0,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_planchada",
+      "nombre": "La Planchada",
+      "tipo": "identidad",
+      "pagina": 219,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 1,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "id_xtabay",
+      "nombre": "Xtabay",
+      "tipo": "identidad",
+      "pagina": 221,
+      "copias": 1,
+      "reverso": 174,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 2,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_charro",
+      "nombre": "Trato con el diablo",
+      "tipo": "espanto",
+      "pagina": 223,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-04.webp",
+        "columna": 3,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_planchada",
+      "nombre": "Ronda nocturna",
+      "tipo": "espanto",
+      "pagina": 225,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 0,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "es_xtabay",
+      "nombre": "Canto de la ceiba",
+      "tipo": "espanto",
+      "pagina": 227,
+      "copias": 1,
+      "reverso": 182,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 1,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 3
+      }
+    },
+    {
+      "id": "radio",
+      "nombre": "Radio",
+      "tipo": "objeto",
+      "pagina": 229,
+      "copias": 2,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 2,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "tablilla",
+      "nombre": "Ouija",
+      "tipo": "objeto",
+      "pagina": 233,
+      "copias": 1,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 3,
+        "fila": 0
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "mano",
+      "nombre": "Mano del mono",
+      "tipo": "objeto",
+      "pagina": 235,
+      "copias": 1,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 0,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "limpia",
+      "nombre": "Limpia con huevo",
+      "tipo": "objeto",
+      "pagina": 237,
+      "copias": 1,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 1,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "espejo_plata",
+      "nombre": "Espejo de plata",
+      "tipo": "objeto",
+      "pagina": 239,
+      "copias": 1,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 2,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "tarot",
+      "nombre": "Tarot",
+      "tipo": "objeto",
+      "pagina": 241,
+      "copias": 1,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 3,
+        "fila": 1
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "muneca",
+      "nombre": "Muñeca de la isla",
+      "tipo": "objeto",
+      "pagina": 243,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 0,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "espejo_obsidiana",
+      "nombre": "Espejo de obsidiana",
+      "tipo": "objeto",
+      "pagina": 245,
+      "copias": 1,
+      "reverso": 98,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 1,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 2
+      }
+    },
+    {
+      "id": "alba",
+      "nombre": "Alba",
+      "tipo": "marcador",
+      "pagina": 247,
+      "copias": 1,
+      "reverso": 2,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 2,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 2
+      }
+    },
+    {
+      "id": "R01",
+      "nombre": "Tu turno",
+      "tipo": "reglas",
+      "pagina": 249,
+      "copias": 1,
+      "reverso": 250,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 3,
+        "fila": 2
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 3
+      }
+    },
+    {
+      "id": "R02",
+      "nombre": "Investigar",
+      "tipo": "reglas",
+      "pagina": 251,
+      "copias": 1,
+      "reverso": 252,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 0,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 3
+      }
+    },
+    {
+      "id": "R03",
+      "nombre": "Peligro",
+      "tipo": "reglas",
+      "pagina": 253,
+      "copias": 1,
+      "reverso": 254,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 1,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-07.webp",
+        "columna": 0,
+        "fila": 0
+      }
+    },
+    {
+      "id": "R04",
+      "nombre": "El ánima",
+      "tipo": "reglas",
+      "pagina": 255,
+      "copias": 1,
+      "reverso": 256,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 2,
+        "fila": 3
+      },
+      "vista_reverso": {
+        "archivo": "web/ediciones/01/vistas/pliego-07.webp",
+        "columna": 1,
+        "fila": 0
+      }
+    },
+    {
+      "id": "consulta-01-257",
+      "nombre": "Evidencias I",
+      "tipo": "consulta",
+      "pagina": 257,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-05.webp",
+        "columna": 3,
+        "fila": 3
+      }
+    },
+    {
+      "id": "consulta-01-258",
+      "nombre": "Evidencias II",
+      "tipo": "consulta",
+      "pagina": 258,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 0
+      }
+    },
+    {
+      "id": "consulta-01-259",
+      "nombre": "Peligros",
+      "tipo": "consulta",
+      "pagina": 259,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 0
+      }
+    },
+    {
+      "id": "consulta-01-260",
+      "nombre": "Protecciones I",
+      "tipo": "consulta",
+      "pagina": 260,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 0
+      }
+    },
+    {
+      "id": "consulta-01-261",
+      "nombre": "Protecciones II",
+      "tipo": "consulta",
+      "pagina": 261,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 0
+      }
+    },
+    {
+      "id": "consulta-01-262",
+      "nombre": "Cordura y cartas",
+      "tipo": "consulta",
+      "pagina": 262,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 1
+      }
+    },
+    {
+      "id": "consulta-01-263",
+      "nombre": "Cartas y objetivos",
+      "tipo": "consulta",
+      "pagina": 263,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 1,
+        "fila": 1
+      }
+    },
+    {
+      "id": "consulta-01-264",
+      "nombre": "Objetivos y dado",
+      "tipo": "consulta",
+      "pagina": 264,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 2,
+        "fila": 1
+      }
+    },
+    {
+      "id": "consulta-01-265",
+      "nombre": "Investigación",
+      "tipo": "consulta",
+      "pagina": 265,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 3,
+        "fila": 1
+      }
+    },
+    {
+      "id": "consulta-01-266",
+      "nombre": "Ritmo de la noche",
+      "tipo": "consulta",
+      "pagina": 266,
+      "copias": 1,
+      "vista": {
+        "archivo": "web/ediciones/01/vistas/pliego-06.webp",
+        "columna": 0,
+        "fila": 2
+      }
+    }
+  ]
 }
