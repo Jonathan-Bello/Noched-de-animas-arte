@@ -272,17 +272,17 @@
         "fuente": "https://libraetd.lib.virginia.edu/downloads/2b88qc97p?filename=1_Wise_Daniel_2020_PHD.pdf#page=80"
       },
       "uso_visual": {
-        "titulo": "Inés registra nivel 4 durante el parpadeo de los apliques",
-        "descripcion": "Los cuatro primeros indicadores están encendidos y el quinto permanece oscuro. La lectura y el parpadeo se registran juntos como parte de una misma observación.",
+        "titulo": "Inés lee el nivel 4 del EMF mientras parpadea el aplique",
+        "descripcion": "Sostiene el medidor con una mano, con el visor inclinado hacia su mirada y el extremo sensor dirigido al pasillo. Se encienden los primeros cuatro diodos. El quinto, rojo, permanece apagado.",
         "ilustracion": {
-          "archivo": "web/wiki/herramientas/uso/usos-r02.png",
+          "archivo": "web/wiki/herramientas/uso/emf-agarre-r03.webp",
           "ancho": 1254,
           "alto": 1254,
           "recorte": [
-            10,
-            632,
-            612,
-            612
+            0,
+            0,
+            1254,
+            1254
           ]
         }
       }
