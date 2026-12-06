@@ -46,6 +46,21 @@
         "tradicion": "En relatos de casas embrujadas, un frío repentino se interpreta como señal de una presencia. Quienes investigan suelen registrar dónde y cuándo aparece para revisar corrientes de aire, ventilación o paredes frías. La carta traduce ese relato a la evidencia Bajo cero.",
         "titulo": "Temperatura en experiencias de casas embrujadas",
         "fuente": "https://cpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/b/160/files/2017/04/haunttempprimer-1ml070k.pdf"
+      },
+      "uso_visual": {
+        "titulo": "Inés toma la temperatura de una pared",
+        "descripcion": "Sujeta el termómetro por la empuñadura y apunta al mismo tramo de pared al comparar lecturas. Para comparar la temperatura del aire, la referencia es un termómetro ambiental.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/uso-a.png",
+          "ancho": 1254,
+          "alto": 1254,
+          "recorte": [
+            8,
+            8,
+            612,
+            612
+          ]
+        }
       }
     },
     {
@@ -81,6 +96,21 @@
         "tradicion": "La idea de que una aparición deje una marca que solo se revela bajo cierta luz pertenece al folclore visual del género. En Noche de Ánimas la lámpara revela el interior de las pisadas impresas en la ceniza. Esa fluorescencia es una regla de ficción del juego.",
         "titulo": "Manual de examen de huellas latentes",
         "fuente": "https://www.dea.gov/sites/default/files/2020-05/2020%20Latent%20Print%20Examination%20Manual%20DEA.pdf#page=146"
+      },
+      "uso_visual": {
+        "titulo": "Inés examina una huella de ceniza con la lámpara UV",
+        "descripcion": "Sostiene la linterna por el cuerpo y dirige la lente hacia la huella. El haz sigue el eje de la lente e ilumina el interior de la hendidura. En la ficción la huella fluoresce.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/uso-a.png",
+          "ancho": 1254,
+          "alto": 1254,
+          "recorte": [
+            634,
+            8,
+            612,
+            612
+          ]
+        }
       }
     },
     {
@@ -121,6 +151,21 @@
         "tradicion": "Algunas personas buscan un fenómeno de voz electrónica, o EVP, y atribuyen palabras que aparecen al reproducir la cinta a una voz del otro lado. Un estudio explora cómo las expectativas influyen en oír palabras en sonidos ambiguos. El juego toma esa idea para Susurros.",
         "titulo": "Estudio sobre pareidolia auditiva y EVP",
         "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473424/"
+      },
+      "uso_visual": {
+        "titulo": "Inés inicia una grabación de ambiente",
+        "descripcion": "Apoya la grabadora en una superficie estable, deja libre el micrófono y pulsa la tecla de grabación. La toma conserva el sonido del lugar y las preguntas de la sesión.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/uso-a.png",
+          "ancho": 1254,
+          "alto": 1254,
+          "recorte": [
+            8,
+            634,
+            612,
+            612
+          ]
+        }
       }
     },
     {
@@ -168,6 +213,21 @@
         "tradicion": "En la investigación paranormal se usa con la esperanza de captar un movimiento cuando el cuarto parece vacío. Las cámaras sensibles a infrarrojo también alimentan la idea de que algo podría quedar registrado fuera de lo que ve el ojo. El juego se concentra en la mecedora que se mueve.",
         "titulo": "Estudio sobre prácticas de investigación paranormal",
         "fuente": "https://libraetd.lib.virginia.edu/downloads/2b88qc97p?filename=1_Wise_Daniel_2020_PHD.pdf#page=70"
+      },
+      "uso_visual": {
+        "titulo": "Inés encuadra la mecedora con la cámara de movimiento",
+        "descripcion": "Ajusta el cabezal del trípode desde atrás y deja el objetivo apuntado a la mecedora. Tener un encuadre fijo permite revisar si el mueble cambió de posición.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/correccion.png",
+          "ancho": 1774,
+          "alto": 887,
+          "recorte": [
+            10,
+            8,
+            868,
+            868
+          ]
+        }
       }
     },
     {
@@ -203,6 +263,21 @@
         "tradicion": "Algunos grupos atribuyen cambios repentinos a una presencia que interactúa con la electricidad. La carta convierte esa creencia en una conexión con las Luces parpadeantes. Una lectura aislada puede tener un origen eléctrico cotidiano.",
         "titulo": "Estudio sobre el uso de medidores EMF en investigaciones",
         "fuente": "https://libraetd.lib.virginia.edu/downloads/2b88qc97p?filename=1_Wise_Daniel_2020_PHD.pdf#page=80"
+      },
+      "uso_visual": {
+        "titulo": "Inés consulta las luces del detector EMF",
+        "descripcion": "Toma el detector por la parte baja para que la escala quede visible. Puede comparar la lectura cerca de la luminaria con la que obtuvo en otro punto del cuarto.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/uso-b.png",
+          "ancho": 1254,
+          "alto": 1254,
+          "recorte": [
+            8,
+            8,
+            612,
+            612
+          ]
+        }
       }
     },
     {
@@ -248,6 +323,21 @@
         "tradicion": "En prácticas de adivinación se ha mirado fijamente una superficie reflectante esperando ver figuras o recibir mensajes. El espejo de obsidiana asociado a John Dee es un ejemplo histórico. La carta traslada esa tradición al espejo de mano que devuelve una cara ajena.",
         "titulo": "Espejo de obsidiana asociado a John Dee · British Museum",
         "fuente": "https://artsandculture.google.com/asset/dr-dee-s-mirror/AQFN97GL18mFyw?hl=en"
+      },
+      "uso_visual": {
+        "titulo": "Inés mira debajo de una mesa con el espejo",
+        "descripcion": "Sujeta el mango, ajusta el ángulo del óvalo y mira el reflejo del espacio bajo la mesa. El marco queda fuera de las zonas que necesita ver.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/uso-b.png",
+          "ancho": 1254,
+          "alto": 1254,
+          "recorte": [
+            634,
+            8,
+            612,
+            612
+          ]
+        }
       }
     },
     {
@@ -288,7 +378,61 @@
         "tradicion": "La asociación entre azufre, fuego infernal y cercanía del demonio aparece en el folclore europeo cristiano. Noche de Ánimas la convierte en la evidencia Olor a azufre. El aparato real mide una condición del ambiente.",
         "titulo": "Azufre y folclore del olor · Odeuropa",
         "fuente": "https://encyclopedia.odeuropa.eu/items/show/20"
+      },
+      "uso_visual": {
+        "titulo": "Inés consulta el sensor con una sola sonda",
+        "descripcion": "Apoya el medidor y sostiene la sonda por el mango. La manguera conecta la sonda con la carcasa, donde se consulta la aguja.",
+        "ilustracion": {
+          "archivo": "web/wiki/herramientas/uso/correccion.png",
+          "ancho": 1774,
+          "alto": 887,
+          "recorte": [
+            897,
+            8,
+            868,
+            868
+          ]
+        }
       }
     }
-  ]
+  ],
+  "kit_propuesto": {
+    "archivo": "web/wiki/herramientas/uso/kit.png",
+    "ancho": 1086,
+    "alto": 1448,
+    "alt": "Maletín guinda abierto con las siete herramientas básicas y un frasco de ceniza",
+    "bandejas": [
+      [
+        "Bandeja superior",
+        "Termómetro de líquido, detector EMF de aguja, barra UV y grabadora compacta de casete."
+      ],
+      [
+        "Bandeja inferior",
+        "Cámara con base baja, espejo oval de bolsillo, muestreador manual y frasco de ceniza."
+      ]
+    ]
+  },
+  "ceniza": {
+    "nombre": "Ceniza",
+    "uso_visual": {
+      "titulo": "Inés prepara la franja de ceniza para registrar una pisada",
+      "descripcion": "En el juego, Inés prepara una franja gris mate. El paso hunde y desplaza la ceniza. La lámpara UV permite examinar el interior de la hendidura.",
+      "ilustracion": {
+        "archivo": "web/wiki/herramientas/uso/uso-b.png",
+        "ancho": 1254,
+        "alto": 1254,
+        "recorte": [
+          634,
+          634,
+          612,
+          612
+        ]
+      }
+    },
+    "autor": "Inés",
+    "tipo": "Material auxiliar de la lámpara UV.",
+    "aparato": "Frasco con tapa y ceniza gris mate. La silueta de la pisada se forma por la hendidura en el material, con un reborde irregular. Bajo UV, la escena reserva el violeta para el interior iluminado.",
+    "real": "Una pisada puede formar relieve al hundir y desplazar un material suelto. La luz UV se usa en algunos exámenes para revelar materiales que fluorescen. El brillo dentro de la pisada es la interpretación de Noche de Ánimas.",
+    "fuente": "https://www.dea.gov/sites/default/files/2025-02/508_LOM%207700%20-%20Examination%20of%20Latent%20Print%20Evidence.pdf#page=113"
+  }
 }
