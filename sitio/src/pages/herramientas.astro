@@ -3,7 +3,7 @@ import Wiki from "../layouts/Wiki.astro";
 import WikiIndice from "../components/WikiIndice.astro";
 import Carta from "../components/Carta.astro";
 import conceptos from "../data/herramientas-concepto.json";
-import { oficial, recursoEdicion, tercera } from "../lib/ediciones";
+import { oficial, rutaRecursoEdicion, tercera } from "../lib/ediciones";
 import { url } from "../lib/url";
 
 const porId = new Map(tercera.cartas.map(c => [c.id, c]));
@@ -11,11 +11,19 @@ const kit = porId.get("kit")!;
 const fichas = conceptos.fichas.map(f => {
   const carta = porId.get(f.id);
   if (!carta || carta.tipo !== "herramienta") throw new Error(`Herramienta desconocida: ${f.id}`);
-  return { ...f, carta };
+  const recorte = f.recorte_kit;
+  if (!recorte) return { ...f, carta, detalle: null };
+
+  const [x, y, ancho, alto] = recorte;
+  const detalle = {
+    contenedor: `aspect-ratio:${ancho}/${alto}`,
+    imagen: `width:${580 / ancho * 100}%;left:${-x / ancho * 100}%;top:${-y / alto * 100}%`,
+  };
+  return { ...f, carta, detalle };
 });
-const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", nombre: "Arte conceptual" },
+const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", nombre: "Referencias de diseño" },
   ...fichas.map(f => ({ id: f.id, nombre: f.carta.nombre }))];
-const frente = (c: typeof kit) => recursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
+const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
 ---
 <Wiki titulo="Herramientas" descripcion="Diseño y función de las herramientas de Noche de Ánimas, con sus equivalentes del kit de campo." actual="cartas">
   <div class="wiki-ancho">
@@ -30,7 +38,9 @@ const frente = (c: typeof kit) => recursoEdicion(oficial, "frentes", c.id, c.fre
         <section class="wiki-bloque" id="kit">
           <h2>{kit.nombre}</h2>
           <div class="wiki-carta-con-texto">
-            <Carta src={frente(kit)} alt={kit.nombre} ancho={160} />
+            <a href={url(frente(kit))} class="inline-block w-fit self-start" aria-label="Ver carta completa del Kit de campo">
+              <Carta src={frente(kit)} alt={kit.nombre} ancho={190} />
+            </a>
             <div>
               <p>{kit.uso}</p>
               <p>El kit reúne versiones sencillas que los investigadores llevan en un mismo maletín. Un instrumento dedicado busca su propia evidencia y tiene un umbral de detección más bajo.</p>
@@ -39,26 +49,52 @@ const frente = (c: typeof kit) => recursoEdicion(oficial, "frentes", c.id, c.fre
           </div>
         </section>
         <section class="wiki-bloque" id="arte-conceptual">
-          <h2>Arte conceptual</h2>
-          {conceptos.laminas.map(l => <figure class="my-6">
-            <h3>{l.titulo}</h3>
-            <a href={url(l.archivo)}><img src={url(l.archivo)} alt={`Comparativa de ${l.orden.join(", ")} de izquierda a derecha. Modelos dedicados arriba y básicos abajo.`} width="1536" height="1024" loading="lazy" class="w-full rounded-lg" /></a>
-            <figcaption class="wiki-meta">{l.orden.join(" · ")}. {l.nota}</figcaption>
-          </figure>)}
+          <h2>Referencias de diseño</h2>
+          <p>Cada ficha usa el frente de la edición 03. Abre la carta para verla a tamaño completo. Los detalles del termómetro, la lámpara UV, la grabadora y el detector EMF salen directamente de la ilustración del <a href="#kit">Kit de campo</a>, elegida en <a href={url(kit.frente.archivo)}>Dictado Casona 06</a>.</p>
+          <p>Los modelos básicos para cámara, espejo y sensor de gases están en propuesta de diseño.</p>
         </section>
         {fichas.map(f => <section class="wiki-bloque" id={f.id}>
           <h2>{f.carta.nombre}</h2>
           <div class="wiki-carta-con-texto">
-            <Carta src={frente(f.carta)} alt={f.carta.nombre} ancho={160} />
-            <dl class="wiki-directorio">
-              <div><dt>Origen de diseño</dt><dd>{f.origen}</dd></div>
-              <div><dt>En juego</dt><dd>{f.carta.uso}</dd></div>
-              <div><dt>Continuidad visual</dt><dd>{f.lectura}</dd></div>
-              <div><dt>{f.estado === "visible" ? "Visible en el kit" : "Propuesta de versión básica"}</dt><dd>{f.kit}</dd></div>
-            </dl>
+            <a href={url(frente(f.carta))} class="inline-block w-fit self-start" aria-label={`Ver carta completa de ${f.carta.nombre}`}>
+              <Carta src={frente(f.carta)} alt={f.carta.nombre} ancho={190} />
+            </a>
+            <div>
+              <dl class="wiki-directorio">
+                <div><dt>Origen del instrumento de la carta</dt><dd>{f.origen}</dd></div>
+                <div><dt>En juego</dt><dd>{f.carta.uso}</dd></div>
+              </dl>
+              <h3 class="mt-5">{f.nombre_kit}</h3>
+              {f.detalle ? <figure class="equipo-kit">
+                <div class="equipo-kit-recorte" style={f.detalle.contenedor}>
+                  <img src={url(frente(kit))} alt={f.nombre_kit} width="580" height="880" loading="lazy"
+                    style={f.detalle.imagen} />
+                </div>
+                <figcaption class="wiki-meta">Detalle del Kit de campo</figcaption>
+              </figure> : <p class="wiki-meta">Propuesta de versión básica</p>}
+              <p>{f.origen_kit}</p>
+            </div>
           </div>
         </section>)}
       </div>
     </div>
   </div>
 </Wiki>
+
+<style>
+  .equipo-kit {
+    width: fit-content;
+    margin: 0.75rem 0;
+  }
+  .equipo-kit-recorte {
+    position: relative;
+    overflow: hidden;
+    width: 7rem;
+    border-radius: 0.375rem;
+  }
+  .equipo-kit-recorte img {
+    position: absolute;
+    max-width: none;
+    height: auto;
+  }
+</style>

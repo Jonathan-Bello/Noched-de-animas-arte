@@ -31,5 +31,10 @@ export const esReedicion = (carta: { id: string; frente: { sha256: string } }) =
   return anterior !== undefined && anterior !== carta.frente.sha256;
 };
 
-export const recursoEdicion = (clave: string, lado: "frentes" | "reversos", id: string, archivo: string) =>
-  url(`web/ediciones/${clave}/recursos/${lado}/${id}${archivo.slice(archivo.lastIndexOf("."))}`);
+type LadoEdicion = "frentes" | "reversos";
+
+export const rutaRecursoEdicion = (clave: string, lado: LadoEdicion, id: string, archivo: string) =>
+  `web/ediciones/${clave}/recursos/${lado}/${id}${archivo.slice(archivo.lastIndexOf("."))}`;
+
+export const recursoEdicion = (clave: string, lado: LadoEdicion, id: string, archivo: string) =>
+  url(rutaRecursoEdicion(clave, lado, id, archivo));

@@ -7,7 +7,7 @@ import rolesAprobados from "../../../catalogo/ilustraciones_roles_aprobadas.json
 import archivo3d from "../../../catalogo/archivo-3d.json";
 import { cartas } from "./datos";
 import aparicionesRegistradas from "../../../catalogo/apariciones-edicion-03.json";
-import { oficial, recursoEdicion, tercera } from "./ediciones";
+import { oficial, rutaRecursoEdicion, tercera } from "./ediciones";
 
 const REPO = join(process.cwd(), "..");
 const biblia = readFileSync(join(REPO, "fabrica/PERSONAJES.md"), "utf8");
@@ -35,7 +35,7 @@ const apariciones = (id: InvestigadorId): Aparicion[] =>
     const carta = frentes.get(a.id);
     if (!carta) throw new Error(`Aparición con carta desconocida: ${id} / ${a.id}`);
     if (carta.frente.sha256 !== a.sha256) return [];
-    return [{ nombre: carta.nombre, nota: a.nota, imagen: recursoEdicion(oficial, "frentes", carta.id, carta.frente.archivo) }];
+    return [{ nombre: carta.nombre, nota: a.nota, imagen: rutaRecursoEdicion(oficial, "frentes", carta.id, carta.frente.archivo) }];
   });
 
 const ficha3d = (id: string) => archivo3d.personajes.find((p) => p.id === id);
