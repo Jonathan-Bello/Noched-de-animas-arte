@@ -2,28 +2,23 @@
 import Wiki from "../layouts/Wiki.astro";
 import WikiIndice from "../components/WikiIndice.astro";
 import Carta from "../components/Carta.astro";
+import DetalleHerramienta from "../components/DetalleHerramienta.astro";
 import conceptos from "../data/herramientas-concepto.json";
 import { oficial, rutaRecursoEdicion, tercera } from "../lib/ediciones";
 import { url } from "../lib/url";
 
 const porId = new Map(tercera.cartas.map(c => [c.id, c]));
 const kit = porId.get("kit")!;
+const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
 const fichas = conceptos.fichas.map(f => {
   const carta = porId.get(f.id);
   if (!carta || carta.tipo !== "herramienta") throw new Error(`Herramienta desconocida: ${f.id}`);
-  const recorte = f.recorte_kit;
-  if (!recorte) return { ...f, carta, detalle: null };
-
-  const [x, y, ancho, alto] = recorte;
-  const detalle = {
-    contenedor: `aspect-ratio:${ancho}/${alto}`,
-    imagen: `width:${580 / ancho * 100}%;left:${-x / ancho * 100}%;top:${-y / alto * 100}%`,
-  };
-  return { ...f, carta, detalle };
+  const basica = f.propuesta ?? { archivo: frente(kit), ancho: 580, alto: 880, recorte: f.recorte_kit };
+  if (!basica.recorte) throw new Error(`Falta la referencia básica de ${f.id}`);
+  return { ...f, carta, basica: { ...basica, recorte: basica.recorte } };
 });
 const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", nombre: "Referencias de diseño" },
   ...fichas.map(f => ({ id: f.id, nombre: f.carta.nombre }))];
-const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
 ---
 <Wiki titulo="Herramientas" descripcion="Diseño y función de las herramientas de Noche de Ánimas, con sus equivalentes del kit de campo." actual="cartas">
   <div class="wiki-ancho">
@@ -51,7 +46,7 @@ const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c
         <section class="wiki-bloque" id="arte-conceptual">
           <h2>Referencias de diseño</h2>
           <p>Cada ficha usa el frente de la edición 03. Abre la carta para verla a tamaño completo. Los detalles del termómetro, la lámpara UV, la grabadora y el detector EMF salen directamente de la ilustración del <a href="#kit">Kit de campo</a>, elegida en <a href={url(kit.frente.archivo)}>Dictado Casona 06</a>.</p>
-          <p>Los modelos básicos para cámara, espejo y sensor de gases están en propuesta de diseño.</p>
+          <p>Compara las formas y los controles que deben repetirse al volver a ilustrar un aparato. Cada ficha indica qué rasgo aporta el objeto real. Las propuestas básicas de cámara, espejo y sensor de gases están pendientes de aprobación.</p>
         </section>
         {fichas.map(f => <section class="wiki-bloque" id={f.id}>
           <h2>{f.carta.nombre}</h2>
@@ -64,15 +59,32 @@ const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c
                 <div><dt>Origen del instrumento de la carta</dt><dd>{f.origen}</dd></div>
                 <div><dt>En juego</dt><dd>{f.carta.uso}</dd></div>
               </dl>
-              <h3 class="mt-5">{f.nombre_kit}</h3>
-              {f.detalle ? <figure class="equipo-kit">
-                <div class="equipo-kit-recorte" style={f.detalle.contenedor}>
-                  <img src={url(frente(kit))} alt={f.nombre_kit} width="580" height="880" loading="lazy"
-                    style={f.detalle.imagen} />
-                </div>
-                <figcaption class="wiki-meta">Detalle del Kit de campo</figcaption>
-              </figure> : <p class="wiki-meta">Propuesta de versión básica</p>}
-              <p>{f.origen_kit}</p>
+              <h3 class="mt-5">Comparativa de diseño</h3>
+              <div class="equipo-comparativa">
+                <DetalleHerramienta archivo={frente(f.carta)} ancho={580} alto={880} recorte={f.recorte_dedicado}
+                  titulo={f.carta.nombre} pie="Detalle del frente vigente" />
+                <DetalleHerramienta {...f.basica} titulo={f.nombre_kit}
+                  pie={f.propuesta ? "Propuesta de versión básica" : "Detalle del Kit de campo"} />
+              </div>
+              <dl class="wiki-directorio">
+                <div><dt>Origen del modelo básico</dt><dd>{f.origen_kit}</dd></div>
+                <div><dt>Continuidad entre cartas</dt><dd>{f.continuidad}</dd></div>
+              </dl>
+              <h3 class="mt-5">Referencias reales</h3>
+              <ul class="equipo-referencias">
+                {f.referencias.map(r => <li>
+                  {r.imagen && <a href={r.fuente} tabindex="-1" aria-hidden="true">
+                    <img src={r.imagen.url} alt="" loading="lazy" decoding="async" />
+                  </a>}
+                  <div>
+                    <a href={r.fuente}>{r.titulo}</a>
+                    <p>{r.rasgo}</p>
+                    {r.imagen && <p class="wiki-meta">
+                      {r.imagen.credito} · {r.imagen.url_licencia ? <a href={r.imagen.url_licencia}>{r.imagen.licencia}</a> : r.imagen.licencia}
+                    </p>}
+                  </div>
+                </li>)}
+              </ul>
             </div>
           </div>
         </section>)}
@@ -105,19 +117,32 @@ const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c
       justify-self: center;
     }
   }
-  .equipo-kit {
-    width: fit-content;
-    margin: 0.75rem 0;
+  .equipo-comparativa {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0.75rem 0 1.25rem;
   }
-  .equipo-kit-recorte {
-    position: relative;
-    overflow: hidden;
-    width: 7rem;
-    border-radius: 0.375rem;
+  .equipo-referencias {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
   }
-  .equipo-kit-recorte img {
-    position: absolute;
-    max-width: none;
-    height: auto;
+  .equipo-referencias li {
+    display: flex;
+    align-items: start;
+    gap: 0.85rem;
+    padding-block: 0.65rem;
+    border-top: 1px solid var(--color-linea);
+  }
+  .equipo-referencias img {
+    width: clamp(4rem, 13vw, 7rem);
+    height: 6rem;
+    object-fit: contain;
+    border-radius: 0.25rem;
+    background: var(--color-fondo);
+  }
+  .equipo-referencias p {
+    margin-block: 0.25rem 0;
   }
 </style>
