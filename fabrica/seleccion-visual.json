@@ -626,13 +626,13 @@
   {
    "id": "escalofrio",
    "nombre": "Escalofrío",
-   "lote": "dictado-casona-07-ronda-6",
+   "lote": "dictado-casona-07-ronda-7",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-6/escalofrio-a.webp",
-   "sha256": "1284a9732736f7c73b2119463f58b74189f2b22783ae4e4bcc68192d5dad0038",
+   "archivo": "web/revision/dictado-casona-07-ronda-7/escalofrio-a.webp",
+   "sha256": "6db93ca5839da34cb3e4390a3f91c427d314385b47f9602c756d00edd38df376",
    "registrado": "2026-12-05",
-   "nota": "El fondo y el color de cabello se pierde un poco.",
+   "nota": "A ver en los pliegues del vestido, ya te pasaste ya le agregaste demasiados son tres solo máximo dos y en la pared, pues agregaste como un difuminado alrededor de la cabeza que no se ve bien.",
    "historial": [
     {
      "id": "escalofrio",
@@ -718,6 +718,17 @@
      "sha256": "36133c71b3e57a7a2b17b9f6ca2ddb897aecf9273c790208a74affeaa6aacf72",
      "registrado": "2026-12-05",
      "nota": "Ok creo que me gusta. Más  pero como las líneas son blancas, no se entiende bien: hazlas medio azuladas y revisa las reglas de color para que sea acorde a una fórmula matemática de color y sea más agradable a la vista y se parezca más. El vestido por lo general igual es blanco con detalles guinda. Revisa las cartas de cacería por ejemplo para que sea acorde a los colores de esa carta "
+    },
+    {
+     "id": "escalofrio",
+     "nombre": "Escalofrío",
+     "lote": "dictado-casona-07-ronda-6",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-6/escalofrio-a.webp",
+     "sha256": "1284a9732736f7c73b2119463f58b74189f2b22783ae4e4bcc68192d5dad0038",
+     "registrado": "2026-12-05",
+     "nota": "El fondo y el color de cabello se pierde un poco."
     }
    ]
   },
@@ -920,13 +931,13 @@
   {
    "id": "h1",
    "nombre": "Acecho",
-   "lote": "dictado-casona-07-ronda-6",
+   "lote": "dictado-casona-07-ronda-7",
    "voto": "a",
    "alcance": "preferencia_visual",
-   "archivo": "web/revision/dictado-casona-07-ronda-6/h1-a.webp",
-   "sha256": "ffe997eaa960063d3e11f5b7a055c1594d95186335b6d2e86ab973954433b4ed",
+   "archivo": "web/revision/dictado-casona-07-ronda-7/h1-a.webp",
+   "sha256": "ae46ae3bba175e11c261b78ed9b216b85383c5c9aa8dcf1ce206a8ff162c5a2d",
    "registrado": "2026-12-05",
-   "nota": "Tiene más sentido esta opción  pero haz que sean más grande  y los. Montones de ceniza deben verse como en la siguiente imagen: https://i.ytimg.com/vi/amZN3azwu9Y/sddefault.jpg\n\nSon morones en línea gruesa de ceniza y no deben llegar hasta donde está la investigadora, para que se vea que no ha alcanzado aún a la cazadora y lo anda persiguiendo. Y que brillen las dos primeras pisadas. E intercala las pisadas con pie izquierdo y derecho",
+   "nota": "Me quedo con estas solamente en la parte de donde están que están los cuartos que quitaste y lo que se mueva como que el cuarto del niño \nCréame solamente ahorita se veía recuperé ese fondo anterior, donde se veía el cuarto del niño veo justo donde va a ser donde van las chicas, pues esas paredes donde hay más cuartos no tiene que ver como que en un pasillo infinito sino que es la intercepción de una esquina y como está también no es carta que utilicen los investigadores se tienen que utilizar la versión simplificada del personaje de Inés",
    "historial": [
     {
      "id": "h1",
@@ -1002,6 +1013,17 @@
      "sha256": "9ef0de3b08ab4accbd55ac3dfe13732235f370e4693b9a3f545a604f8ab443b2",
      "registrado": "2026-12-05",
      "nota": "Solo de que ahora se ve mucho detalle hazlo más mate. Y haz que el haz venga detalle fuera de la pantalla. Así se dará a entender que es una linterna tirada dame 4 opciones y haz más grande a la pero da corriendo así que  solo haz como que está más cerca esto será una carta y ser debe entender "
+    },
+    {
+     "id": "h1",
+     "nombre": "Acecho",
+     "lote": "dictado-casona-07-ronda-6",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/dictado-casona-07-ronda-6/h1-a.webp",
+     "sha256": "ffe997eaa960063d3e11f5b7a055c1594d95186335b6d2e86ab973954433b4ed",
+     "registrado": "2026-12-05",
+     "nota": "Tiene más sentido esta opción  pero haz que sean más grande  y los. Montones de ceniza deben verse como en la siguiente imagen: https://i.ytimg.com/vi/amZN3azwu9Y/sddefault.jpg\n\nSon morones en línea gruesa de ceniza y no deben llegar hasta donde está la investigadora, para que se vea que no ha alcanzado aún a la cazadora y lo anda persiguiendo. Y que brillen las dos primeras pisadas. E intercala las pisadas con pie izquierdo y derecho"
     }
    ]
   },
