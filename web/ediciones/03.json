@@ -1107,13 +1107,20 @@
         "Luces parpadeantes"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_aparecido.webp",
-        "sha256": "01bcb7652de0d831eac4698756fe6dd92eb35830747f30207144c02152c19976",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_aparecido.webp",
+        "sha256": "fc9215ba99cbb09acd52db36fc76df8c04069551d26aaa54b1a934662417ccc8"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Retirar el papel picado debajo del cinturón y conservar la escena. La aprobación localizada corresponde al Espanto Aparición final, una ficha distinta. Falta localizar el retoque de la identidad."
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoque-aparecido-01/id_aparecido-a.webp",
+        "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
+        "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
+      },
+      "seleccion": {
+        "lote": "retoque-aparecido-01",
+        "opcion": "a",
+        "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
+        "evidencia": "Apruebo la modificación A"
       }
     },
     {
@@ -1255,27 +1262,20 @@
         "Olor a azufre"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_yohualtepuztli.webp",
-        "sha256": "dcaa528148858d22becc08159b957e7d4139becb092bdbeac59e49cc277c177b",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_yohualtepuztli.webp",
+        "sha256": "6a88cbc58d0c2c8086d82da921d94a3e89a51ab02eca7b335234ab6342e4c2fc"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Retirar el papel picado de la identidad de Yohualtepuztli. Revisar también el cielo, las rocas y la continuidad del camino de piedra.",
-        "opciones": [
-          {
-            "lote": "continuidad-01",
-            "opcion": "a",
-            "archivo": "web/revision/continuidad-01/id_yohualtepuztli-a.webp",
-            "sha256": "e7faca6e6148edad92691c3f2ff929d41621dbdb25287b44cb499d795a11a444"
-          },
-          {
-            "lote": "continuidad-01",
-            "opcion": "b",
-            "archivo": "web/revision/ajustes-estilo-03/id_yohualtepuztli-a.webp",
-            "sha256": "68facb0f8f327df71e6c1019236b43ae92d66939bc8cdeb0793c24ac9aa0ac59"
-          }
-        ]
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-locales-01/id_yohualtepuztli-a.webp",
+        "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547",
+        "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
+      },
+      "seleccion": {
+        "lote": "retoques-locales-01",
+        "opcion": "a",
+        "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547",
+        "evidencia": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026."
       }
     },
     {
@@ -1288,27 +1288,20 @@
       "expansion": "base",
       "uso": "Cacería a todos con 5 o menos; ni Esconderse ni Ruda sirven. Si alguien lo enfrenta con un Ultraje espiritual, le arranca el corazón y el Espanto se detiene para todos",
       "frente": {
-        "archivo": "web/mesa/cartas/es_yohualtepuztli.webp",
-        "sha256": "a885e86e4d4f02b26c38d5df3f3053cb59933bb81ba9ccb6091efe6b26d06f7f",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
+        "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Revisar y limpiar el papel picado en Hacha nocturna. Cotejar las opciones recuperadas de Continuidad 01.",
-        "opciones": [
-          {
-            "lote": "continuidad-01",
-            "opcion": "a",
-            "archivo": "web/revision/continuidad-01/es_yohualtepuztli-a.webp",
-            "sha256": "0185607ff0c888d2afc75ba38f88e41a63fe0b2729c29f7c69cbd9c5c2dd8097"
-          },
-          {
-            "lote": "continuidad-01",
-            "opcion": "b",
-            "archivo": "web/revision/continuidad-01/es_yohualtepuztli-b.webp",
-            "sha256": "3a2b3b21f03984954cfe58d4f1551245f507d9f8a46cc419140c948591c1faba"
-          }
-        ]
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+        "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087",
+        "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
+      },
+      "seleccion": {
+        "lote": "retoques-locales-01",
+        "opcion": "a",
+        "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087",
+        "evidencia": "El autor aprobó la variante A de Hacha nocturna el 7 de diciembre de 2026."
       }
     },
     {
@@ -1434,13 +1427,20 @@
         "Marcas en el espejo"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_matlacihuatl.webp",
-        "sha256": "33d2590a69e58367016b03f1e384aa367c8a3c95dc0cbef8c5c8a357d0aba567",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/id_matlacihuatl.webp",
+        "sha256": "16a8f0ea0f5a370387149eace9b45fca40f8460e888ba1eb60de7cb415e0b8a5"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Retirar el papel picado de las rocas de Matlacíhuatl, ánima 11. Conservar la composición."
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-locales-01/id_matlacihuatl-a.webp",
+        "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312",
+        "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
+      },
+      "seleccion": {
+        "lote": "retoques-locales-01",
+        "opcion": "a",
+        "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312",
+        "evidencia": "El autor aprobó la variante A de Matlacíhuatl el 7 de diciembre de 2026."
       }
     },
     {
@@ -1545,14 +1545,21 @@
       "expansion": "base",
       "uso": "Cacería a todos con 5 o menos; Esconderse no sirve",
       "frente": {
-        "archivo": "web/mesa/cartas/es_planchada.webp",
-        "sha256": "49ca4a617f175fe23f1d407c40f5577f4cc4c0c8546c3fecd8e33e9d64fb2d37",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/es_planchada.webp",
+        "sha256": "390a9beefdcecb57418e81b8a9d94abad880a2e030bb9551d89b0a19c826b830"
       },
-      "estado": "frente_por_confirmar",
+      "estado": "ilustracion_aprobada_montada",
       "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa corrección.",
-      "revision": {
-        "nota": "Recuperar la versión en que se retiraron los dos primeros pacientes incompletos. Las copias cotejadas aún muestran a los dos. Conservar la ambientación hospitalaria y resolver las camas delanteras vacías si hace falta retocar."
+      "ilustracion": {
+        "archivo": "web/revision/ronda-nocturna-03/es_planchada-a.webp",
+        "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b",
+        "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
+      },
+      "seleccion": {
+        "lote": "ronda-nocturna-03",
+        "opcion": "a",
+        "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b",
+        "evidencia": "Queda aprobada. subela al repo."
       }
     },
     {
@@ -1901,27 +1908,20 @@
       "expansion": "base",
       "uso": "El ánima elige a un investigador: solo podrá defenderse con el Rosario (otros pueden salvarlo con Copal); después, cacería a todos con 4 o menos",
       "frente": {
-        "archivo": "web/mesa/cartas/es_uaychivo.webp",
-        "sha256": "bf8555d0db418e8f47eb5bdabe9f624bf3aae6f604cfd3a2fc8d3ee67e73a933",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/es_uaychivo.webp",
+        "sha256": "8ba515693572c0ccf7ec3204f6b21b2dc64b2c9196bc454edbb0a78e981a3ba4"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Cotejar la versión anterior de Mirada de cabra.",
-        "opciones": [
-          {
-            "lote": "continuidad-01",
-            "opcion": "a",
-            "archivo": "web/revision/continuidad-01/es_uaychivo-a.webp",
-            "sha256": "a5040c2549818647e54667267efb2fc5cc455bb09a4d05a0302b4173077645b6"
-          },
-          {
-            "lote": "continuidad-01",
-            "opcion": "b",
-            "archivo": "web/revision/continuidad-01/es_uaychivo-b.webp",
-            "sha256": "5932a974534315c0bf74e374aeda158f113feef991540556178f1582acdce330"
-          }
-        ]
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
+        "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492",
+        "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
+      },
+      "seleccion": {
+        "lote": "retoques-locales-02",
+        "opcion": "a",
+        "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492",
+        "evidencia": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026."
       }
     },
     {
@@ -2600,7 +2600,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 5,
+  "revision_arte": 6,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }
