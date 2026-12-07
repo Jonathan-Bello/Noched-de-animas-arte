@@ -715,6 +715,21 @@
         }
       ],
       "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
+    },
+    {
+      "id": "retoque-aparecido-01-id_aparecido-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/retoque-aparecido-01/lote.json",
+      "objetos": [
+        {
+          "id": "id_aparecido",
+          "archivo": "web/revision/retoque-aparecido-01/id_aparecido-a.webp",
+          "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c"
+        }
+      ],
+      "evidencia": "Apruebo la modificación A"
     }
   ]
 }

@@ -2384,6 +2384,17 @@
    "sha256": "33a20341eabb77c2d98f832b98068546d30073f6be77e9f59c3e0cc521384492",
    "registrado": "2026-12-05",
    "nota": "aprobada"
+  },
+  {
+   "id": "id_aparecido",
+   "nombre": "Aparecido",
+   "lote": "retoque-aparecido-01",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoque-aparecido-01/id_aparecido-a.webp",
+   "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
+   "registrado": "2026-12-06",
+   "nota": "Apruebo la modificación A"
   }
  ]
 }
