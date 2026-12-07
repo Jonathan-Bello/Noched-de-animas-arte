@@ -133,7 +133,8 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
         </li>;
       })}
       {fichas.map(f => {
-        const seleccion = f.clave === oficial ? "Arte de la edición 03" : "Arte de la edición 02";
+        const frenteOficial = f.clave === oficial && ["frente_aprobado", "ilustracion_aprobada_montada"].includes(f.estado);
+        const seleccion = frenteOficial ? "Frente oficial · Tanda 03" : `Arte de la edición ${f.clave}`;
         const categoria = filtros.find(t => t.id === f.tipo)?.nombre ?? f.tipo;
         return <li hidden={f.clave !== oficial} data-edicion={f.clave} data-tipo={f.tipo} data-estado={f.revision ? "revision_abierta" : f.estado} data-reedicion={f.reedicion ? "si" : undefined}
           data-texto={normalizar(`${f.nombre} ${f.id} ${f.tipo} ${categoria}`)}>
@@ -145,6 +146,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
             {f.revision && <span class="block text-xs text-tenue">Retoque pendiente</span>}
             {!f.revision && f.estado === "frente_por_confirmar" && <span class="block text-xs text-tenue">Versión por confirmar</span>}
           </button>
+          {f.tipo !== "reverso" && <a class="mt-1 inline-block text-xs text-tenue underline underline-offset-4" href={rutaHistorial(f.id)} aria-label={`Historial de ${f.nombre}`}>Historial</a>}
           <template>
             <div class="grid gap-5 sm:grid-cols-[220px_1fr]">
               <div class="grid grid-cols-2 gap-3 sm:grid-cols-1">

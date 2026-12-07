@@ -27,6 +27,7 @@ const { primera, ediciones, variantes } = historialCarta(Astro.params.id!);
       {ediciones.map(edicion => <li class="tarjeta">
         <a href={edicion.archivo}><img src={edicion.archivo} alt={`${edicion.nombre}, edición ${edicion.clave}`} width="232" height="352" loading="lazy" class="w-full rounded-md" /></a>
         <p class="mt-2 text-sm">Edición {edicion.clave} · {edicion.nombre}</p>
+        {edicion.frenteOficial && <p class="mt-1 text-xs text-oro">Frente oficial de la tanda 03</p>}
       </li>)}
     </ul>
 
