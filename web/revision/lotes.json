@@ -3,6 +3,11 @@
  "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
  "lotes": [
   {
+   "lote": "ronda-nocturna-03",
+   "titulo": "Ronda nocturna · La Planchada al pie de la cama",
+   "ruta": "web/revision/ronda-nocturna-03/lote.json"
+  },
+  {
    "lote": "ronda-nocturna-02",
    "titulo": "Ronda nocturna · Jeringa y puerta arqueada",
    "ruta": "web/revision/ronda-nocturna-02/lote.json"
