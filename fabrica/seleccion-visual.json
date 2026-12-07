@@ -1853,13 +1853,24 @@
   {
    "id": "es_uaychivo",
    "nombre": "Mirada de cabra",
-   "lote": "comparativa-01",
-   "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/s21@2x.webp",
-   "sha256": "b80dd76872140eed6f2b0bc73e8a1c205de3c949be15c944d7f8a6067eeea4b1",
-   "registrado": "2026-11-25",
+   "lote": "retoques-locales-02",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
+   "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492",
+   "registrado": "2026-12-07",
+   "nota": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026.",
    "historial": [
+    {
+     "id": "es_uaychivo",
+     "nombre": "Mirada de cabra",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/s21@2x.webp",
+     "sha256": "b80dd76872140eed6f2b0bc73e8a1c205de3c949be15c944d7f8a6067eeea4b1",
+     "registrado": "2026-11-25"
+    },
     {
      "id": "es_uaychivo",
      "nombre": "Mirada de cabra",

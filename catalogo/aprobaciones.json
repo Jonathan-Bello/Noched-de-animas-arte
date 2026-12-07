@@ -775,6 +775,21 @@
         }
       ],
       "evidencia": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026."
+    },
+    {
+      "id": "retoques-locales-02-es_uaychivo-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-02/lote.json",
+      "objetos": [
+        {
+          "id": "es_uaychivo",
+          "archivo": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
+          "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492"
+        }
+      ],
+      "evidencia": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026."
     }
   ]
 }
