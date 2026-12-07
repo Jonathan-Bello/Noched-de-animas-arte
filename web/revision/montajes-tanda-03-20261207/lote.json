@@ -1,0 +1,119 @@
+{
+ "lote": "montajes-tanda-03-20261207",
+ "cartas": [
+  {
+   "id": "id_aparecido",
+   "nombre": "Aparecido",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/mesa/cartas/id_aparecido.webp",
+    "sha256": "01bcb7652de0d831eac4698756fe6dd92eb35830747f30207144c02152c19976",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "etiqueta": "Frente anterior de la tanda 03"
+   },
+   "a": {
+    "archivo": "web/ediciones/03/frentes/id_aparecido.webp",
+    "sha256": "fc9215ba99cbb09acd52db36fc76df8c04069551d26aaa54b1a934662417ccc8",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
+    "etiqueta": "Frente oficial de la tanda 03"
+   }
+  },
+  {
+   "id": "id_yohualtepuztli",
+   "nombre": "Yohualtepuztli",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/mesa/cartas/id_yohualtepuztli.webp",
+    "sha256": "dcaa528148858d22becc08159b957e7d4139becb092bdbeac59e49cc277c177b",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "etiqueta": "Frente anterior de la tanda 03"
+   },
+   "a": {
+    "archivo": "web/ediciones/03/frentes/id_yohualtepuztli.webp",
+    "sha256": "6a88cbc58d0c2c8086d82da921d94a3e89a51ab02eca7b335234ab6342e4c2fc",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
+    "etiqueta": "Frente oficial de la tanda 03"
+   }
+  },
+  {
+   "id": "es_yohualtepuztli",
+   "nombre": "Hacha nocturna",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/mesa/cartas/es_yohualtepuztli.webp",
+    "sha256": "a885e86e4d4f02b26c38d5df3f3053cb59933bb81ba9ccb6091efe6b26d06f7f",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "etiqueta": "Frente anterior de la tanda 03"
+   },
+   "a": {
+    "archivo": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
+    "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
+    "etiqueta": "Frente oficial de la tanda 03"
+   }
+  },
+  {
+   "id": "id_matlacihuatl",
+   "nombre": "Matlacíhuatl",
+   "familia": "Identidades de las ánimas",
+   "reverso": "back03",
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/mesa/cartas/id_matlacihuatl.webp",
+    "sha256": "33d2590a69e58367016b03f1e384aa367c8a3c95dc0cbef8c5c8a357d0aba567",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "etiqueta": "Frente anterior de la tanda 03"
+   },
+   "a": {
+    "archivo": "web/ediciones/03/frentes/id_matlacihuatl.webp",
+    "sha256": "16a8f0ea0f5a370387149eace9b45fca40f8460e888ba1eb60de7cb415e0b8a5",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
+    "etiqueta": "Frente oficial de la tanda 03"
+   }
+  },
+  {
+   "id": "es_planchada",
+   "nombre": "Ronda nocturna",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/mesa/cartas/es_planchada.webp",
+    "sha256": "49ca4a617f175fe23f1d407c40f5577f4cc4c0c8546c3fecd8e33e9d64fb2d37",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "etiqueta": "Frente anterior de la tanda 03"
+   },
+   "a": {
+    "archivo": "web/ediciones/03/frentes/es_planchada.webp",
+    "sha256": "390a9beefdcecb57418e81b8a9d94abad880a2e030bb9551d89b0a19c826b830",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
+    "etiqueta": "Frente oficial de la tanda 03"
+   }
+  },
+  {
+   "id": "es_uaychivo",
+   "nombre": "Mirada de cabra",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/mesa/cartas/es_uaychivo.webp",
+    "sha256": "bf8555d0db418e8f47eb5bdabe9f624bf3aae6f604cfd3a2fc8d3ee67e73a933",
+    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+    "etiqueta": "Frente anterior de la tanda 03"
+   },
+   "a": {
+    "archivo": "web/ediciones/03/frentes/es_uaychivo.webp",
+    "sha256": "8ba515693572c0ccf7ec3204f6b21b2dc64b2c9196bc454edbb0a78e981a3ba4",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
+    "etiqueta": "Frente oficial de la tanda 03"
+   }
+  }
+ ]
+}

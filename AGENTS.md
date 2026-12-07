@@ -6,6 +6,7 @@ Usar catalogo/canon.cartas.json como fuente de arte final, con sus hashes. Nunca
 Las propuestas, alternativas, rechazos y pendientes permanecen en historial/ y catalogo/inventario.json. No promoverlos sin evidencia del usuario.
 Las ocho ilustraciones de roles aprobadas se identifican en catalogo/ilustraciones_roles_aprobadas.json. Pentagrama pendiente. Consultar PENDIENTES.md.
 Fotografías personales se conservan únicamente en la carpeta local original y no deben publicarse. Las referencias de identidad se documentan con ilustraciones.
+Cuando Jonathan apruebe explícitamente una variante de una carta de la tanda 03, registrar la aprobación por SHA-256, conservar la variante y el frente anterior en el historial, y actualizar el frente oficial en web/ediciones/03.json en el mismo cambio. Si se aprobó una ilustración sin marco, montar el arte sobre el frente conservando título, iconos y leyenda, y comprobar el resultado a 58 × 88 mm. Comprobar el historial, el frente de la web y el paquete imprimible antes de darlo por publicado.
 No cambiar reglas, IDs o cantidades al actualizar arte. El role_id de Devota sigue siendo padre por compatibilidad.
 Nuevas instrucciones del usuario prevalecen sobre metadatos históricos.
 
