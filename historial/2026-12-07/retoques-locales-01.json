@@ -1,0 +1,51 @@
+{
+  "lote": "retoques-locales-01",
+  "fecha": "2026-12-07",
+  "cartas": [
+    {
+      "id": "id_matlacihuatl",
+      "nombre": "Matlacíhuatl",
+      "opcion": "a",
+      "archivo": "web/revision/retoques-locales-01/id_matlacihuatl-a.webp",
+      "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312",
+      "estado": "aprobada",
+      "alcance": "ilustración sin marco"
+    },
+    {
+      "id": "es_yohualtepuztli",
+      "nombre": "Hacha nocturna",
+      "opcion": "a",
+      "archivo": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+      "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087",
+      "estado": "aprobada",
+      "alcance": "ilustración sin marco"
+    },
+    {
+      "id": "id_yohualtepuztli",
+      "nombre": "Yohualtepuztli",
+      "opcion": "a",
+      "archivo": "web/revision/retoques-locales-01/id_yohualtepuztli-a.webp",
+      "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547",
+      "estado": "aprobada",
+      "alcance": "ilustración sin marco"
+    },
+    {
+      "id": "es_uaychivo",
+      "nombre": "Mirada de cabra",
+      "opcion": "a",
+      "archivo": "web/revision/retoques-locales-01/es_uaychivo-a.webp",
+      "sha256": "e68653f5c2ad8b3ce10453fb69a6302544d19be8b645f57c48fab61779cb07ce",
+      "estado": "referencia_historica",
+      "nota": "Conservar el primer plano de un solo ojo para futuras referencias. El retoque vigente parte del arte original con los dos ojos."
+    },
+    {
+      "id": "es_planchada",
+      "nombre": "Ronda nocturna",
+      "opcion": "a",
+      "archivo": "web/revision/retoques-locales-01/es_planchada-a.webp",
+      "sha256": "8f536825f865e81ea4f307741af7f7c44d5df3f03abbcbc424d7c28576e13a76",
+      "estado": "requiere_rediseño",
+      "nota": "La reconstrucción de las camas se conserva como prueba. La composición se replantea a partir de la leyenda."
+    }
+  ]
+}

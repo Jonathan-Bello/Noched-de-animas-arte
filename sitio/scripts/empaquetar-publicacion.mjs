@@ -34,6 +34,7 @@ if (astroCompleto) {
     "guia-editorial.html",
     "herramientas.html",
     "cartas.html",
+    "cartas",
     "retoques-arte.html",
     "ediciones.html",
     "ediciones",

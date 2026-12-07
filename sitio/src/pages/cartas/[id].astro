@@ -1,0 +1,55 @@
+---
+import Base from "../../layouts/Base.astro";
+import Encabezado from "../../components/Encabezado.astro";
+import { posicionVista } from "../../lib/ediciones";
+import { cartasConHistorial, historialCarta } from "../../lib/historial-cartas";
+import { url } from "../../lib/url";
+
+export function getStaticPaths() {
+  return [...cartasConHistorial].map(([id, nombre]) => ({ params: { id }, props: { nombre } }));
+}
+
+const { nombre } = Astro.props;
+const { primera, ediciones, variantes } = historialCarta(Astro.params.id!);
+---
+<Base titulo={`Historial · ${nombre}`} descripcion={`Ediciones y variantes de ${nombre} en Noche de Ánimas.`} actual="cartas">
+  <Encabezado titulo={nombre} entrada="Historial de ilustración" />
+  <section class="contenedor seccion">
+    <a href={url("cartas.html")} class="underline underline-offset-4">Volver a Cartas</a>
+    <h2 class="mt-6">Ediciones de la baraja</h2>
+    <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+      {primera && <li class="tarjeta">
+        <a href={primera.archivo} aria-label={`Ampliar ${primera.nombre} en la edición 01`}>
+          <span class="vista-impresa block w-full rounded-md" style={posicionVista(primera.vista)} aria-hidden="true"></span>
+        </a>
+        <p class="mt-2 text-sm">Edición 01 · {primera.nombre}</p>
+      </li>}
+      {ediciones.map(edicion => <li class="tarjeta">
+        <a href={edicion.archivo}><img src={edicion.archivo} alt={`${edicion.nombre}, edición ${edicion.clave}`} width="232" height="352" loading="lazy" class="w-full rounded-md" /></a>
+        <p class="mt-2 text-sm">Edición {edicion.clave} · {edicion.nombre}</p>
+      </li>)}
+    </ul>
+
+    <h2 class="mt-8">Pruebas y retoques</h2>
+    {variantes.length ? <ol class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+      {variantes.map(variante => <li class="tarjeta">
+        <a href={variante.archivo}>
+          <img src={variante.archivo} alt={`${nombre} · ${variante.nombre} · ${variante.lote}`} width="232" height="352" loading="lazy" decoding="async" class="aspect-[58/88] w-full rounded-md object-contain" />
+        </a>
+        <p class="mt-2 text-sm text-oro">{variante.estado}</p>
+        <p class="text-sm">{variante.nombre}</p>
+        <p class="break-words text-xs text-tenue">
+          <a href={url(`revision.html?lote=${encodeURIComponent(variante.lote)}`)}>{variante.lote}</a>
+          {variante.fecha && <> · <time datetime={variante.fecha}>{variante.fecha}</time></>}
+        </p>
+        {variante.nota && <p class="mt-2 text-xs text-tenue">{variante.nota}</p>}
+        {variante.hoja && <a class="mt-2 block text-xs underline" href={variante.hoja}>Ver comparación</a>}
+        {variante.maestro && <a class="mt-2 block text-xs underline" href={variante.maestro}>Abrir arte en resolución completa</a>}
+      </li>)}
+    </ol> : <p class="mt-3 text-sm text-tenue">Esta carta todavía no tiene propuestas registradas.</p>}
+  </section>
+</Base>
+
+<style>
+  .vista-impresa { aspect-ratio: 232 / 352; background-size: 400% 400%; background-repeat: no-repeat; }
+</style>

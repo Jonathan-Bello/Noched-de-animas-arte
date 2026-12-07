@@ -4,6 +4,7 @@ import Encabezado from "../components/Encabezado.astro";
 import { TIPOS } from "../lib/datos";
 import { catalogoOriginal, esReedicion, estadosEdicion, oficial, primera, posicionVista, recursoEdicion, segunda, tercera, tituloEdicionActual } from "../lib/ediciones";
 import { url } from "../lib/url";
+import { rutaHistorial } from "../lib/historial-cartas";
 
 const ediciones = [
   { clave: oficial, titulo: tituloEdicionActual, datos: tercera },
@@ -104,7 +105,8 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
             <span class="mt-2 block font-titulo text-sm text-crema group-hover:text-oro">{c.nombre}</span>
           </button>
           <template>
-            <h2 id="detalle-titulo" class="mt-1 mb-4">{c.nombre}</h2>
+            <h2 id="detalle-titulo" class="mt-1 mb-2">{c.nombre}</h2>
+            <a class="mb-4 inline-block text-sm underline underline-offset-4" href={rutaHistorial(c.id)}>Ver historial de esta carta</a>
             <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
               <figure>
                 <a href={pdf(c.pagina)} aria-label={`Ampliar ${c.nombre} en el PDF de imprenta`}>
@@ -152,6 +154,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
               <div class="min-w-0">
                 <p class="antetitulo">{seleccion}{f.reedicion && " · Reedición"}</p>
                 <h2 id="detalle-titulo" class="mt-1">{f.nombre}</h2>
+                {f.tipo !== "reverso" && <a class="mt-2 inline-block text-sm underline underline-offset-4" href={rutaHistorial(f.id)}>Ver historial de esta carta</a>}
                 {f.estado && !f.revision && <p class="mt-2 text-sm text-tenue">{estadosEdicion[f.estado]}</p>}
                 {f.revision && <div class="mt-2 text-sm text-tenue">
                   <p>{f.revision.nota}</p>

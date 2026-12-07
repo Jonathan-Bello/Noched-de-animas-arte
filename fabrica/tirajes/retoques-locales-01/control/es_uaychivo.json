@@ -1,0 +1,116 @@
+{
+  "id": "es_uaychivo",
+  "nombre": "Mirada de cabra",
+  "familia": "Espantos",
+  "lectura_clave": "La mirada que elige a su presa.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id21@2x.webp",
+      "sha256": "48dd1d9f5aba3b8a6db5ccd65c9655d553400472acfa03ed6480bee31482291a",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s21@2x.webp",
+      "sha256": "b80dd76872140eed6f2b0bc73e8a1c205de3c949be15c944d7f8a6067eeea4b1",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-locales-01/hojas/es_uaychivo-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Redondea la pupila horizontal y estrecha suavemente su centro.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s01@2x.webp"
+      ],
+      "imagen_sha256": "d02aad9297940c9ec2c0af471d69c96cab3f3b2d2185921b704df80e2abaf1ee",
+      "lectura_ciega": "Un solo ojo de cabra muestra una reja y un rosario en el reflejo.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Comparación visual a 58 × 88 mm y ampliada. Retoque compuesto con máscara sobre la base identificada.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se conserva el encuadre y se limitan los cambios a las zonas marcadas.",
+        "textura_comparada": "Se cotejaron el grano de papel y las sombras con los píxeles vecinos y las anclas de la familia.",
+        "construccion": "Redondea la pupila horizontal y estrecha suavemente su centro."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Reja con rosario y vela en el reflejo del ojo.",
+        "evidencia": "Base exacta identificada por ruta y SHA-256.",
+        "encuadre": "Encuadre y posición de la base.",
+        "anclas": "Reja con rosario y vela en el reflejo del ojo.",
+        "paleta_y_luz": "Color y luces de la base, con el retoque integrado en los tonos vecinos.",
+        "profundidad": "Se conserva la lectura de planos.",
+        "revision": "Cotejo ampliado y a tamaño de carta."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "web/revision/continuidad-01/es_uaychivo-a.webp",
+          "sha256": "a5040c2549818647e54667267efb2fc5cc455bb09a4d05a0302b4173077645b6"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-locales-01/control/mascaras/es_uaychivo.png",
+          "sha256": "49d2a8359afdc517a36f4e1a8ba2c472f42f80ae621bc5990ef1f87edf6957a7"
+        }
+      }
+    }
+  }
+}

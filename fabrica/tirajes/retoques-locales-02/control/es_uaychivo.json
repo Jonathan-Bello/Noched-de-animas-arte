@@ -1,0 +1,116 @@
+{
+  "id": "es_uaychivo",
+  "nombre": "Mirada de cabra",
+  "familia": "Espantos",
+  "lectura_clave": "La mirada que elige a su presa.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id21@2x.webp",
+      "sha256": "48dd1d9f5aba3b8a6db5ccd65c9655d553400472acfa03ed6480bee31482291a",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s21@2x.webp",
+      "sha256": "b80dd76872140eed6f2b0bc73e8a1c205de3c949be15c944d7f8a6067eeea4b1",
+      "funciones": [
+        "versión preferida por el autor"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-locales-02/hojas/es_uaychivo-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Redondear ambas pupilas horizontales con una ligera cintura. Mantener exactamente la ilustración original de dos ojos.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s01@2x.webp"
+      ],
+      "imagen_sha256": "be8954aef7f34f72a15bd8a514cd2226b4e76539116770a3661b15ca96c7e5e5",
+      "lectura_ciega": "Dos ojos de cabra miran de frente desde el pelaje carmín con pupilas horizontales redondeadas.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se conserva todo el encuadre original.",
+        "textura_comparada": "El grano de las esquinas retocadas coincide visualmente con el iris vecino.",
+        "construccion": "Dos pupilas continuas, de extremos redondeados y ligera cintura."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Primer plano frontal del Uay Chivo.",
+        "evidencia": "Máster de s21 identificado por SHA-256.",
+        "encuadre": "Frontal con ambos ojos.",
+        "anclas": "Cuernos, pelaje carmín y los dos ojos.",
+        "paleta_y_luz": "Carmín y negro, crema cálido en los iris.",
+        "profundidad": "Se mantienen los planos del pelaje.",
+        "revision": "Se cotejó en ampliación y a tamaño de carta."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "objetos/b9/b9679d6a1e78c5d88cddc4b03ae77fdb4b570107cac02091a02cbff01ea4ee90.png",
+          "sha256": "b9679d6a1e78c5d88cddc4b03ae77fdb4b570107cac02091a02cbff01ea4ee90"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-locales-02/control/mascaras/es_uaychivo.png",
+          "sha256": "f88c06505f99a85873dcce32aa6b53ce7c6907247389822c71d82e98e16a523f"
+        }
+      }
+    }
+  }
+}

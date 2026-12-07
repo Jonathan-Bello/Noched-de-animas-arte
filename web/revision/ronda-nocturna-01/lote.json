@@ -1,0 +1,30 @@
+{
+ "lote": "ronda-nocturna-01",
+ "cartas": [
+  {
+   "id": "es_planchada",
+   "nombre": "Ronda nocturna",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/ronda-nocturna-01/es_planchada-a.webp?v=b0fca73cea",
+    "sha256": "b0fca73ceae0fcf6314c1e20377f7f020f6c752f8875ebc9bd2894066121472a",
+    "etiqueta": "La visita desde la cama",
+    "hoja": "web/revision/ronda-nocturna-01/hojas/es_planchada-58x88.webp",
+    "maestro": "web/revision/ronda-nocturna-01/archivo/arte-a.webp"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/s13@2x.webp",
+    "sha256": "839005690eab0fe4e7e01a57b5546a9f5ce1690641a0cb5685833f78869a0464"
+   },
+   "estudios": [
+    {
+     "archivo": "web/revision/ronda-nocturna-01/archivo/estudio-encuadre.webp",
+     "sha256": "387747548017ed38c40c3cc712a46c801cfe12e56d027bf2b6f01543320b4b13",
+     "etiqueta": "Primera prueba de encuadre"
+    }
+   ]
+  }
+ ]
+}
