@@ -849,6 +849,21 @@
       ],
       "evidencia": "«Apruebo el charo negro y el mal aire».",
       "leyenda": "El aire pasó. El cempasúchil amaneció negro."
+    },
+    {
+      "id": "ronda-nocturna-03-es_planchada-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/ronda-nocturna-03/lote.json",
+      "objetos": [
+        {
+          "id": "es_planchada",
+          "archivo": "web/revision/ronda-nocturna-03/es_planchada-a.webp",
+          "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b"
+        }
+      ],
+      "evidencia": "Queda aprobada. subela al repo."
     }
   ]
 }

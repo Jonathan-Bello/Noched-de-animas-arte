@@ -2439,6 +2439,17 @@
    "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
    "registrado": "2026-12-06",
    "nota": "Apruebo la modificación A"
+  },
+  {
+   "id": "es_planchada",
+   "nombre": "Ronda nocturna",
+   "lote": "ronda-nocturna-03",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/ronda-nocturna-03/es_planchada-a.webp",
+   "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b",
+   "registrado": "2026-12-07",
+   "nota": "Queda aprobada. subela al repo."
   }
  ]
 }
