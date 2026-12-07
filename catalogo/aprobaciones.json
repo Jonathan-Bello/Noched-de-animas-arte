@@ -730,6 +730,51 @@
         }
       ],
       "evidencia": "Apruebo la modificación A"
+    },
+    {
+      "id": "retoques-locales-01-id_matlacihuatl-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-01/lote.json",
+      "objetos": [
+        {
+          "id": "id_matlacihuatl",
+          "archivo": "web/revision/retoques-locales-01/id_matlacihuatl-a.webp",
+          "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312"
+        }
+      ],
+      "evidencia": "El autor aprobó la variante A de Matlacíhuatl el 7 de diciembre de 2026."
+    },
+    {
+      "id": "retoques-locales-01-es_yohualtepuztli-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-01/lote.json",
+      "objetos": [
+        {
+          "id": "es_yohualtepuztli",
+          "archivo": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+          "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
+        }
+      ],
+      "evidencia": "El autor aprobó la variante A de Hacha nocturna el 7 de diciembre de 2026."
+    },
+    {
+      "id": "retoques-locales-01-id_yohualtepuztli-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-01/lote.json",
+      "objetos": [
+        {
+          "id": "id_yohualtepuztli",
+          "archivo": "web/revision/retoques-locales-01/id_yohualtepuztli-a.webp",
+          "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547"
+        }
+      ],
+      "evidencia": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026."
     }
   ]
 }
