@@ -191,6 +191,11 @@
    "lote": "frentes-01",
    "titulo": "Lote anterior · 66 frentes",
    "ruta": "catalogo/revision-lote-01.json"
+  },
+  {
+   "lote": "aprobaciones-edicion-03-20261207",
+   "titulo": "Edición 03 · tres frentes aprobados",
+   "ruta": "web/revision/aprobaciones-edicion-03-20261207/lote.json"
   }
  ]
 }
