@@ -1261,13 +1261,24 @@
   {
    "id": "id_yohualtepuztli",
    "nombre": "Yohualtepuztli",
-   "lote": "comparativa-01",
-   "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/id08@2x.webp",
-   "sha256": "ea4ec79a54b91d72de0d14587c236d2fdce19ded6010483be168e8a12ae17ffd",
-   "registrado": "2026-11-25",
+   "lote": "retoques-locales-01",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-locales-01/id_yohualtepuztli-a.webp",
+   "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547",
+   "registrado": "2026-12-07",
+   "nota": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026.",
    "historial": [
+    {
+     "id": "id_yohualtepuztli",
+     "nombre": "Yohualtepuztli",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/id08@2x.webp",
+     "sha256": "ea4ec79a54b91d72de0d14587c236d2fdce19ded6010483be168e8a12ae17ffd",
+     "registrado": "2026-11-25"
+    },
     {
      "id": "id_yohualtepuztli",
      "nombre": "Yohualtepuztli",
@@ -1324,13 +1335,24 @@
   {
    "id": "id_matlacihuatl",
    "nombre": "Matlacíhuatl",
-   "lote": "comparativa-01",
-   "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/id11@2x.webp",
-   "sha256": "d50987b715675878ae43fc32f63ebbcacc90274ffa6192892f87d04a6a35b369",
-   "registrado": "2026-11-25",
+   "lote": "retoques-locales-01",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-locales-01/id_matlacihuatl-a.webp",
+   "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312",
+   "registrado": "2026-12-07",
+   "nota": "El autor aprobó la variante A de Matlacíhuatl el 7 de diciembre de 2026.",
    "historial": [
+    {
+     "id": "id_matlacihuatl",
+     "nombre": "Matlacíhuatl",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/id11@2x.webp",
+     "sha256": "d50987b715675878ae43fc32f63ebbcacc90274ffa6192892f87d04a6a35b369",
+     "registrado": "2026-11-25"
+    },
     {
      "id": "id_matlacihuatl",
      "nombre": "Matlacíhuatl",
@@ -1608,13 +1630,24 @@
   {
    "id": "es_yohualtepuztli",
    "nombre": "Hacha nocturna",
-   "lote": "comparativa-01",
-   "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/s08@2x.webp",
-   "sha256": "017bfebde501fa721e741906c0fd125e7cc0847e35feca4baf5b594f7dd23b9f",
-   "registrado": "2026-11-25",
+   "lote": "retoques-locales-01",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+   "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087",
+   "registrado": "2026-12-07",
+   "nota": "El autor aprobó la variante A de Hacha nocturna el 7 de diciembre de 2026.",
    "historial": [
+    {
+     "id": "es_yohualtepuztli",
+     "nombre": "Hacha nocturna",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/s08@2x.webp",
+     "sha256": "017bfebde501fa721e741906c0fd125e7cc0847e35feca4baf5b594f7dd23b9f",
+     "registrado": "2026-11-25"
+    },
     {
      "id": "es_yohualtepuztli",
      "nombre": "Hacha nocturna",
@@ -1820,13 +1853,24 @@
   {
    "id": "es_uaychivo",
    "nombre": "Mirada de cabra",
-   "lote": "comparativa-01",
-   "voto": "original",
-   "alcance": "preferencia_visual",
-   "archivo": "web/miniaturas/s21@2x.webp",
-   "sha256": "b80dd76872140eed6f2b0bc73e8a1c205de3c949be15c944d7f8a6067eeea4b1",
-   "registrado": "2026-11-25",
+   "lote": "retoques-locales-02",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
+   "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492",
+   "registrado": "2026-12-07",
+   "nota": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026.",
    "historial": [
+    {
+     "id": "es_uaychivo",
+     "nombre": "Mirada de cabra",
+     "lote": "comparativa-01",
+     "voto": "original",
+     "alcance": "preferencia_visual",
+     "archivo": "web/miniaturas/s21@2x.webp",
+     "sha256": "b80dd76872140eed6f2b0bc73e8a1c205de3c949be15c944d7f8a6067eeea4b1",
+     "registrado": "2026-11-25"
+    },
     {
      "id": "es_uaychivo",
      "nombre": "Mirada de cabra",
@@ -2384,6 +2428,17 @@
    "sha256": "33a20341eabb77c2d98f832b98068546d30073f6be77e9f59c3e0cc521384492",
    "registrado": "2026-12-05",
    "nota": "aprobada"
+  },
+  {
+   "id": "id_aparecido",
+   "nombre": "Aparecido",
+   "lote": "retoque-aparecido-01",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/revision/retoque-aparecido-01/id_aparecido-a.webp",
+   "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
+   "registrado": "2026-12-06",
+   "nota": "Apruebo la modificación A"
   }
  ]
 }

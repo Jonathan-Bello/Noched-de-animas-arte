@@ -1,0 +1,109 @@
+{
+  "id": "es_planchada",
+  "nombre": "Ronda nocturna",
+  "familia": "Espantos",
+  "lectura_clave": "La ronda en todas las camas.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id13@2x.webp",
+      "sha256": "c32b9a257333cdf907f804448298cb031b34c018d6b0e0e95602f70cf38212bb",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/retoques-locales-01/hojas/es_planchada-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Retira ambos pacientes delanteros y reconstruye dos camas vacías con cobijas y almohadas.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s01@2x.webp"
+      ],
+      "imagen_sha256": "026283391387dbd9c3b55d835261f13fd12286c24e137dc4206f639f752ca749",
+      "lectura_ciega": "Una enfermera espectral recorre una sala carmín. Las dos primeras camas se ven vacías.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Comparación visual a 58 × 88 mm y ampliada. Retoque compuesto con máscara sobre la base identificada.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se conserva el encuadre y se limitan los cambios a las zonas marcadas.",
+        "textura_comparada": "Se cotejaron el grano de papel y las sombras con los píxeles vecinos y las anclas de la familia.",
+        "construccion": "Retira ambos pacientes delanteros y reconstruye dos camas vacías con cobijas y almohadas."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Sala hospitalaria con arcos, lámparas y camas en perspectiva.",
+        "evidencia": "Base exacta identificada por ruta y SHA-256.",
+        "encuadre": "Encuadre y posición de la base.",
+        "anclas": "Sala hospitalaria con arcos, lámparas y camas en perspectiva.",
+        "paleta_y_luz": "Color y luces de la base, con el retoque integrado en los tonos vecinos.",
+        "profundidad": "Se conserva la lectura de planos.",
+        "revision": "Cotejo ampliado y a tamaño de carta."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "objetos/d1/d18d25f3e1224d86472023a5d4b16bcd5620415cd5ba8f74e64e94761f5a5b9f.png",
+          "sha256": "d18d25f3e1224d86472023a5d4b16bcd5620415cd5ba8f74e64e94761f5a5b9f"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/retoques-locales-01/control/mascaras/es_planchada.png",
+          "sha256": "d6f12313e2fd8f0ee8ef0e802bedad85f5d9befd4f35a3e40a2db8bc49ffb8ad"
+        }
+      }
+    }
+  }
+}

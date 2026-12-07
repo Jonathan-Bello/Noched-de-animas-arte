@@ -1,0 +1,100 @@
+{
+  "id": "es_planchada",
+  "nombre": "Ronda nocturna",
+  "familia": "Espantos",
+  "lectura_clave": "La ronda en todas las camas.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id13@2x.webp",
+      "sha256": "c32b9a257333cdf907f804448298cb031b34c018d6b0e0e95602f70cf38212bb",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/ronda-nocturna-01/hojas/es_planchada-58x88.webp",
+  "modo": "propuesta",
+  "variantes": {
+    "a": {
+      "guion": "Desde una cama, la enfermera mira al paciente mientras acerca una mano al vaso de medicina. Tras ella quedan dos camas metálicas vacías.",
+      "adjuntadas": [
+        "web/miniaturas/id13@2x.webp",
+        "web/miniaturas/s01@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/i06@2x.webp"
+      ],
+      "imagen_sha256": "bb7dbb7e83ae34d7b8fb508c84120a6f1312928207711c0089befc637d6f3df5",
+      "lectura_ciega": "Una enfermera fantasmal se acerca a la cama del espectador. El vaso está en la mesita y se ven otras dos camas al fondo.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "Se revisó el perfil de las camas y se ajustó el espacio de la cofia bajo la franja del título.",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "El arco y el piso siguen hasta los bordes; el foco queda dentro de la zona visible al montar.",
+        "textura_comparada": "El vestido y el hospital muestran grano de papel, capas y sombras de contacto.",
+        "construccion": "Dos camas metálicas separadas, mesa con vaso apoyado y perspectiva desde la cama del espectador."
+      },
+      "fondo": {
+        "tipo": "evocacion",
+        "espacio": "Sala nocturna de hospital antiguo.",
+        "evidencia": "Composición basada en el planteamiento de Ronda nocturna y los relatos citados.",
+        "encuadre": "Desde la almohada, con la cofia dentro de la franja útil.",
+        "anclas": "Arcos, ventana, mosaico y camas de metal.",
+        "paleta_y_luz": "Carmín, guinda y negro con crema cálido en el uniforme.",
+        "profundidad": "Barandal cercano, enfermera y mesita al medio, camas y vano al fondo.",
+        "revision": "Cotejado con el frente de mesa y a 58 × 88 mm."
+      }
+    }
+  }
+}

@@ -715,6 +715,81 @@
         }
       ],
       "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
+    },
+    {
+      "id": "retoque-aparecido-01-id_aparecido-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/retoque-aparecido-01/lote.json",
+      "objetos": [
+        {
+          "id": "id_aparecido",
+          "archivo": "web/revision/retoque-aparecido-01/id_aparecido-a.webp",
+          "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c"
+        }
+      ],
+      "evidencia": "Apruebo la modificación A"
+    },
+    {
+      "id": "retoques-locales-01-id_matlacihuatl-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-01/lote.json",
+      "objetos": [
+        {
+          "id": "id_matlacihuatl",
+          "archivo": "web/revision/retoques-locales-01/id_matlacihuatl-a.webp",
+          "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312"
+        }
+      ],
+      "evidencia": "El autor aprobó la variante A de Matlacíhuatl el 7 de diciembre de 2026."
+    },
+    {
+      "id": "retoques-locales-01-es_yohualtepuztli-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-01/lote.json",
+      "objetos": [
+        {
+          "id": "es_yohualtepuztli",
+          "archivo": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+          "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
+        }
+      ],
+      "evidencia": "El autor aprobó la variante A de Hacha nocturna el 7 de diciembre de 2026."
+    },
+    {
+      "id": "retoques-locales-01-id_yohualtepuztli-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-01/lote.json",
+      "objetos": [
+        {
+          "id": "id_yohualtepuztli",
+          "archivo": "web/revision/retoques-locales-01/id_yohualtepuztli-a.webp",
+          "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547"
+        }
+      ],
+      "evidencia": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026."
+    },
+    {
+      "id": "retoques-locales-02-es_uaychivo-a",
+      "estado": "aprobado",
+      "alcance": "ilustración sin marco",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/retoques-locales-02/lote.json",
+      "objetos": [
+        {
+          "id": "es_uaychivo",
+          "archivo": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
+          "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492"
+        }
+      ],
+      "evidencia": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026."
     }
   ]
 }
