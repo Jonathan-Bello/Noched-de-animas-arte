@@ -1,0 +1,109 @@
+{
+  "id": "es_planchada",
+  "nombre": "Ronda nocturna",
+  "familia": "Espantos",
+  "lectura_clave": "La ronda en todas las camas.",
+  "referencias_disponibles": [
+    {
+      "ruta": "web/miniaturas/id13@2x.webp",
+      "sha256": "c32b9a257333cdf907f804448298cb031b34c018d6b0e0e95602f70cf38212bb",
+      "funciones": [
+        "identidad del ánima"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s01@2x.webp",
+      "sha256": "ebe91b50e6650169486afb92f8ca70e615a01ae5af4f1567752964b6d62a5510",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s02@2x.webp",
+      "sha256": "00cdfdf58598ae3b9d9bc6de67f771661847a9f6b9642b72908b8dd97800a8c4",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/s03@2x.webp",
+      "sha256": "31392a88d2923b1f8d67ee5bc7c64c4f5e43285be0a20adfc715a1cd9fff1bff",
+      "funciones": [
+        "acabado de la familia"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/a03@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/id01@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    },
+    {
+      "ruta": "web/miniaturas/i06@2x.webp",
+      "sha256": null,
+      "funciones": [
+        "punto de estilo"
+      ]
+    }
+  ],
+  "hoja_58x88": "web/revision/ronda-nocturna-02/hojas/es_planchada-58x88.webp",
+  "modo": "retoque",
+  "variantes": {
+    "a": {
+      "guion": "Dar a La Planchada una jeringa con aguja descubierta dirigida hacia la cama del espectador y redondear la hoja de la puerta para que corresponda al arco del vano.",
+      "adjuntadas": [
+        "web/miniaturas/a03@2x.webp",
+        "web/miniaturas/id01@2x.webp",
+        "web/miniaturas/i06@2x.webp",
+        "web/miniaturas/s01@2x.webp"
+      ],
+      "imagen_sha256": "1e79ba32e2a5d5fb7b5e17f2446d352fee4551b01c4ceedeeb4ea51af8337b42",
+      "lectura_ciega": "Una enfermera fantasmal, junto a la cama del espectador, sostiene una jeringa descubierta. Tras ella se ve una puerta abierta de arco.",
+      "acabado": "encaja",
+      "limites": {
+        "capas_con_volumen": true,
+        "textura": true,
+        "detalle_objetos": true,
+        "fondo": true,
+        "cantidad": true,
+        "adorno_calado": true,
+        "luz": true
+      },
+      "observaciones": "",
+      "qa": true,
+      "revision_arte": {
+        "lienzo_completo": "Se conserva la sala y el encuadre de la base.",
+        "textura_comparada": "Los retoques se integran con el grano original del vidrio, la madera y el piso.",
+        "construccion": "Jeringa sujeta por la mano libre. Hoja abierta de remate curvo y vano arco compatibles."
+      },
+      "fondo": {
+        "tipo": "base_elegida",
+        "espacio": "Sala nocturna de hospital antiguo.",
+        "evidencia": "Propuesta anterior identificada por SHA-256.",
+        "encuadre": "A la altura de la cama.",
+        "anclas": "Puerta y vano en arco, lámpara y camas metálicas.",
+        "paleta_y_luz": "Carmín y negro con crema cálido.",
+        "profundidad": "Barandal cercano, enfermera y mesita al medio y camas al fondo.",
+        "revision": "Cotejo a 58 × 88 mm y verificación de ambas zonas."
+      },
+      "retoque": {
+        "base": {
+          "ruta": "web/revision/ronda-nocturna-01/archivo/arte-a.webp",
+          "sha256": "75c652444abf1e7294d1ce661a0f186b372ca534a79bc2299b4bd1c5a596bc3f"
+        },
+        "mascara": {
+          "ruta": "fabrica/tirajes/ronda-nocturna-02/control/mascaras/es_planchada.png",
+          "sha256": "8ae90f22c8796ff68398ccf4daee25b776bc679f56e52240e2ed302a9dc4b998"
+        }
+      }
+    }
+  }
+}

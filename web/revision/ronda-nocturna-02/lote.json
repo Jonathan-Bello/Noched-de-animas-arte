@@ -1,0 +1,35 @@
+{
+ "lote": "ronda-nocturna-02",
+ "cartas": [
+  {
+   "id": "es_planchada",
+   "nombre": "Ronda nocturna",
+   "familia": "Espantos",
+   "reverso": "back04",
+   "a": {
+    "archivo": "web/revision/ronda-nocturna-02/es_planchada-a.webp?v=d23edd0b48",
+    "sha256": "d23edd0b486d0a14632a6cd1c47fb946252384095b1006a8654aa8bd1d260a83",
+    "etiqueta": "Jeringa y puerta arqueada",
+    "maestro": "web/revision/ronda-nocturna-02/archivo/arte-a.webp",
+    "hoja": "web/revision/ronda-nocturna-02/hojas/es_planchada-58x88.webp"
+   },
+   "una_propuesta": true,
+   "original": {
+    "archivo": "web/miniaturas/s13@2x.webp",
+    "sha256": "839005690eab0fe4e7e01a57b5546a9f5ce1690641a0cb5685833f78869a0464"
+   },
+   "estudios": [
+    {
+     "archivo": "web/revision/ronda-nocturna-02/archivo/estudio-puerta.webp",
+     "sha256": "ecb80a9be4dfb5e3b3f014784999f731c448236fa3fdcdbeecbbd3349118681c",
+     "etiqueta": "Estudio del arco de la puerta"
+    },
+    {
+     "archivo": "web/revision/ronda-nocturna-02/archivo/estudio-jeringa.webp",
+     "sha256": "49ea7b2d7476dd56118cb7d6846f6bd868dedb7916b01b8c9776172c9290cc05",
+     "etiqueta": "Estudio de la jeringa"
+    }
+   ]
+  }
+ ]
+}
