@@ -874,11 +874,12 @@
       "objetos": [
         {
           "id": "id_aparecido",
-          "archivo": "web/ediciones/03/frentes/id_aparecido-0772c63d0a.webp",
-          "sha256": "fdd7a26ce460552e593355b15874ae6406c36d65a58f4e3dcf129de003dfe1be",
+          "archivo": "web/ediciones/03/frentes/id_aparecido.webp",
+          "sha256": "fc9215ba99cbb09acd52db36fc76df8c04069551d26aaa54b1a934662417ccc8",
           "ilustracion": {
             "archivo": "web/revision/retoque-aparecido-01/id_aparecido-a.webp",
-            "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c"
+            "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
+            "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
           }
         }
       ],
@@ -893,11 +894,12 @@
       "objetos": [
         {
           "id": "id_yohualtepuztli",
-          "archivo": "web/ediciones/03/frentes/id_yohualtepuztli-bfc78b0ed4.webp",
-          "sha256": "d137d304aba0cdce3a8c184985b427dad5a2de6757de1876d48a7a2d1f549b85",
+          "archivo": "web/ediciones/03/frentes/id_yohualtepuztli.webp",
+          "sha256": "6a88cbc58d0c2c8086d82da921d94a3e89a51ab02eca7b335234ab6342e4c2fc",
           "ilustracion": {
             "archivo": "web/revision/retoques-locales-01/id_yohualtepuztli-a.webp",
-            "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547"
+            "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547",
+            "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
           }
         }
       ],
@@ -912,11 +914,12 @@
       "objetos": [
         {
           "id": "es_yohualtepuztli",
-          "archivo": "web/ediciones/03/frentes/es_yohualtepuztli-6746fe489d.webp",
-          "sha256": "06f1890dd1bd4eaf45b2164597130810a58eba54dade642104c0bd05dac63d48",
+          "archivo": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
+          "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe",
           "ilustracion": {
             "archivo": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
-            "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
+            "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087",
+            "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
           }
         }
       ],
@@ -931,11 +934,12 @@
       "objetos": [
         {
           "id": "id_matlacihuatl",
-          "archivo": "web/ediciones/03/frentes/id_matlacihuatl-ff94fcae2f.webp",
-          "sha256": "f848428c64495649a63226110db8afb078986834dfb0d7d4b133732f0309153e",
+          "archivo": "web/ediciones/03/frentes/id_matlacihuatl.webp",
+          "sha256": "16a8f0ea0f5a370387149eace9b45fca40f8460e888ba1eb60de7cb415e0b8a5",
           "ilustracion": {
             "archivo": "web/revision/retoques-locales-01/id_matlacihuatl-a.webp",
-            "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312"
+            "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312",
+            "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
           }
         }
       ],
@@ -950,11 +954,12 @@
       "objetos": [
         {
           "id": "es_planchada",
-          "archivo": "web/ediciones/03/frentes/es_planchada-eee9d5e0d9.webp",
-          "sha256": "6d4a86595b610e6b0b4447abd59232bf69916387f8a792cefbb82298d6a113f4",
+          "archivo": "web/ediciones/03/frentes/es_planchada.webp",
+          "sha256": "390a9beefdcecb57418e81b8a9d94abad880a2e030bb9551d89b0a19c826b830",
           "ilustracion": {
             "archivo": "web/revision/ronda-nocturna-03/es_planchada-a.webp",
-            "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b"
+            "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b",
+            "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
           }
         }
       ],
@@ -969,11 +974,12 @@
       "objetos": [
         {
           "id": "es_uaychivo",
-          "archivo": "web/ediciones/03/frentes/es_uaychivo-05b2a8b755.webp",
-          "sha256": "78c34fa9de90c647fe81eb097bb028e7adf08b62dacff424f78dc8bb3e25b14c",
+          "archivo": "web/ediciones/03/frentes/es_uaychivo.webp",
+          "sha256": "8ba515693572c0ccf7ec3204f6b21b2dc64b2c9196bc454edbb0a78e981a3ba4",
           "ilustracion": {
             "archivo": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
-            "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492"
+            "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492",
+            "commit": "9668a2b47933b92a166b8a8bde1a48030d5dac98"
           }
         }
       ],

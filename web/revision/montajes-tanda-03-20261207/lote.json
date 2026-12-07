@@ -14,8 +14,9 @@
     "etiqueta": "Frente anterior de la tanda 03"
    },
    "a": {
-    "archivo": "web/ediciones/03/frentes/id_aparecido-0772c63d0a.webp",
-    "sha256": "fdd7a26ce460552e593355b15874ae6406c36d65a58f4e3dcf129de003dfe1be",
+    "archivo": "web/ediciones/03/frentes/id_aparecido.webp",
+    "sha256": "fc9215ba99cbb09acd52db36fc76df8c04069551d26aaa54b1a934662417ccc8",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
     "etiqueta": "Frente oficial de la tanda 03"
    }
   },
@@ -32,8 +33,9 @@
     "etiqueta": "Frente anterior de la tanda 03"
    },
    "a": {
-    "archivo": "web/ediciones/03/frentes/id_yohualtepuztli-bfc78b0ed4.webp",
-    "sha256": "d137d304aba0cdce3a8c184985b427dad5a2de6757de1876d48a7a2d1f549b85",
+    "archivo": "web/ediciones/03/frentes/id_yohualtepuztli.webp",
+    "sha256": "6a88cbc58d0c2c8086d82da921d94a3e89a51ab02eca7b335234ab6342e4c2fc",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
     "etiqueta": "Frente oficial de la tanda 03"
    }
   },
@@ -50,8 +52,9 @@
     "etiqueta": "Frente anterior de la tanda 03"
    },
    "a": {
-    "archivo": "web/ediciones/03/frentes/es_yohualtepuztli-6746fe489d.webp",
-    "sha256": "06f1890dd1bd4eaf45b2164597130810a58eba54dade642104c0bd05dac63d48",
+    "archivo": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
+    "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
     "etiqueta": "Frente oficial de la tanda 03"
    }
   },
@@ -68,8 +71,9 @@
     "etiqueta": "Frente anterior de la tanda 03"
    },
    "a": {
-    "archivo": "web/ediciones/03/frentes/id_matlacihuatl-ff94fcae2f.webp",
-    "sha256": "f848428c64495649a63226110db8afb078986834dfb0d7d4b133732f0309153e",
+    "archivo": "web/ediciones/03/frentes/id_matlacihuatl.webp",
+    "sha256": "16a8f0ea0f5a370387149eace9b45fca40f8460e888ba1eb60de7cb415e0b8a5",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
     "etiqueta": "Frente oficial de la tanda 03"
    }
   },
@@ -86,8 +90,9 @@
     "etiqueta": "Frente anterior de la tanda 03"
    },
    "a": {
-    "archivo": "web/ediciones/03/frentes/es_planchada-eee9d5e0d9.webp",
-    "sha256": "6d4a86595b610e6b0b4447abd59232bf69916387f8a792cefbb82298d6a113f4",
+    "archivo": "web/ediciones/03/frentes/es_planchada.webp",
+    "sha256": "390a9beefdcecb57418e81b8a9d94abad880a2e030bb9551d89b0a19c826b830",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
     "etiqueta": "Frente oficial de la tanda 03"
    }
   },
@@ -104,8 +109,9 @@
     "etiqueta": "Frente anterior de la tanda 03"
    },
    "a": {
-    "archivo": "web/ediciones/03/frentes/es_uaychivo-05b2a8b755.webp",
-    "sha256": "78c34fa9de90c647fe81eb097bb028e7adf08b62dacff424f78dc8bb3e25b14c",
+    "archivo": "web/ediciones/03/frentes/es_uaychivo.webp",
+    "sha256": "8ba515693572c0ccf7ec3204f6b21b2dc64b2c9196bc454edbb0a78e981a3ba4",
+    "commit": "e53007a9719a3a1be05437d8b2ea6845e39a22c5",
     "etiqueta": "Frente oficial de la tanda 03"
    }
   }
