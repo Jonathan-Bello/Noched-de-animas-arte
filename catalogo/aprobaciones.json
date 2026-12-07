@@ -715,6 +715,65 @@
         }
       ],
       "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
+    },
+    {
+      "id": "aprobaciones-edicion-03-20261207-es_anima",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-07",
+      "origen": "web/revision/aprobaciones-edicion-03-20261207/lote.json",
+      "objetos": [
+        {
+          "id": "es_anima",
+          "archivo": "web/ediciones/03/frentes/es_anima.webp",
+          "sha256": "88ea1625ad72c7092549f18020e71e41e59b88f49c7d03c714c4785b532910a0",
+          "ilustracion": {
+            "archivo": "web/revision/aprobaciones-edicion-03-20261207/es_anima-arte.webp",
+            "sha256": "2e3c8cda3682bc00e24d04bfdd9487ba08eeeebbb488e7448f59b30a09265772"
+          }
+        }
+      ],
+      "evidencia": "«Ok se queda y aprobada».",
+      "leyenda": "Le debía un rezo. Ella rezó con mi voz."
+    },
+    {
+      "id": "aprobaciones-edicion-03-20261207-id_charro",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/aprobaciones-edicion-03-20261207/lote.json",
+      "objetos": [
+        {
+          "id": "id_charro",
+          "archivo": "web/ediciones/03/frentes/id_charro.webp",
+          "sha256": "cea6fcb65fc9112306a99aadc72d87060e4453a2f95f60e049ac73083a70d95d",
+          "ilustracion": {
+            "archivo": "web/revision/aprobaciones-edicion-03-20261207/id_charro-arte.webp",
+            "sha256": "a9c447a96359763a65af6db0fd7603db264b2dcfabdde9524463920e06978733"
+          }
+        }
+      ],
+      "evidencia": "«Apruebo el charo negro y el mal aire»."
+    },
+    {
+      "id": "aprobaciones-edicion-03-20261207-id_malaire",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-06",
+      "origen": "web/revision/aprobaciones-edicion-03-20261207/lote.json",
+      "objetos": [
+        {
+          "id": "id_malaire",
+          "archivo": "web/ediciones/03/frentes/id_malaire.webp",
+          "sha256": "2f6a19f92c0199455b0b84538b63acaf5e4dce02cc5ff46ba157ad6d5e9757c7",
+          "ilustracion": {
+            "archivo": "web/revision/aprobaciones-edicion-03-20261207/id_malaire-arte.webp",
+            "sha256": "fe12a0bf1e24faee888e5ae0145f51a079f2f3075a3bdce193e7631e8439667b"
+          }
+        }
+      ],
+      "evidencia": "«Apruebo el charo negro y el mal aire».",
+      "leyenda": "El aire pasó. El cempasúchil amaneció negro."
     }
   ]
 }
