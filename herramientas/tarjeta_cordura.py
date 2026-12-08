@@ -55,7 +55,7 @@ def tarjeta(nombre: str | None = None, retrato: Path | None = None) -> str:
                           f'<text x="{ESC_X + 11.3}" y="{y + PASO * .8:.3f}" fill="{TINTA}" font-size="1.45" text-anchor="middle" font-family="DejaVu Sans Condensed, sans-serif">con 4</text>')
     y4 = TOP + 6 * PASO
     # ícono de cacería junto a la franja de peligro
-    icono = (f'<g transform="translate({ESC_X + 9.6} {y4 + 1.2}) scale(.24)"><path d="{ICONO_PATH}" fill="{CREMA}" fill-rule="evenodd"/></g>')
+    icono = (f'<g transform="translate({ESC_X + 9.6} {y4 + .2}) scale(.24)"><path d="{ICONO_PATH}" fill="{CREMA}" fill-rule="evenodd"/></g>')
     titulo = "Cordura" + (f" · {nombre}" if nombre else "")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="64mm" height="94mm" viewBox="0 0 64 94">
 <title>Tarjeta de cordura{(" de " + nombre) if nombre else ""}</title>
