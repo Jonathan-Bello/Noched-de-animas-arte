@@ -3,8 +3,8 @@
     {
       "id": "rol_guardaespaldas",
       "tipo": "Revisión de personaje protegido",
-      "accion": "Cotejar la opción A con El Detective protegido detrás del Guardaespaldas.",
-      "comprobacion": "El sombrero y el poncho lo identifican. Se conservan el Guardaespaldas, el ánima y la escena vigente."
+      "accion": "Cotejar la opción B, en la que el Guardaespaldas se interpone para cubrir al Curandero.",
+      "comprobacion": "El Curandero se reconoce por los lentes, la camisa guinda y el rebozo petróleo. Permanece agachado detrás del Guardaespaldas y lejos del ánima."
     }
   ],
   "validacion": [
