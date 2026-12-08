@@ -2450,6 +2450,160 @@
    "sha256": "eee9d5e0d9aa295ebf57f7c58314bf349f07717c8846b91c3bb24b03ba29ef3b",
    "registrado": "2026-12-07",
    "nota": "Queda aprobada. subela al repo."
+  },
+  {
+   "id": "escalofrio",
+   "nombre": "Escalofrío",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/escalofrio-a.webp",
+   "sha256": "815ed802bfb85df7adc4a4cb92a6558a418f23226e7705b760b724b974c364cc",
+   "registrado": "2026-12-08",
+   "nota": "Me gusto el nuevo color de fondo, solo haz que sea el fondo un color concreto quitar ese desrgadao al rededor de la cabeza,-"
+  },
+  {
+   "id": "limpia",
+   "nombre": "Limpia con huevo",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/limpia-a.webp",
+   "sha256": "2eb69ba6b7791f58129bdaba9e297f71e63b3f7cbac135d2999e9c78428c06e7",
+   "registrado": "2026-12-08",
+   "nota": "Me gusta la nueva versión, solo que tengo un tema se ve muy amarillento los tonos de la carta, y el rostro de amelia se ve muy detallado,  hay que simplificarlo, el tono predominante de la carta es el verde, pero como le agregas una capa de amarillento, se ve mal. \nHaz que este tipo de tonalidades se prohiba para las cartas, por ejemplo en si no es el tono correcto de piel de los personajes"
+  },
+  {
+   "id": "h1",
+   "nombre": "Acecho",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/h1-a.webp",
+   "sha256": "dd09b3eddfd2b9874a56933a81f35f9b9f4f2ed0b8cf638ebb3ee38c534850d3",
+   "registrado": "2026-12-08",
+   "nota": "Ame esta ueva version de ver la ceniza.\nSeguro abra que revisar las demas cartas donde sale, por ejemplo la de la linterna uv"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit de campo",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/kit-a.webp",
+   "sha256": "a28040700c3b964ca25850276c01b37fcd164550fa7087c33d78d532727c2713",
+   "registrado": "2026-12-08",
+   "nota": "Me gusta mucho como quedo, pero.... se ve muy amarillento y detesto esa tonalidad, se ve muy de IA. Si una imagen tiene preominacion de colores amarillos, hay que revisarlo. \nPero la compoiscion de la carta se queda aso, esta muy bien."
+  },
+  {
+   "id": "es_planchada",
+   "nombre": "Ronda nocturna",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/es_planchada-a.webp",
+   "sha256": "c4d0ecd42e91c69d22b8b8de1245d87b2727878c8ea0321deb196e3650de49c4",
+   "registrado": "2026-12-08",
+   "nota": "Me quedo con esta, pero modificaste el fondo y volviste a poner en el fondo, la puerta rectangular con marco circular,  sino quita la puerta ara mas facilidad"
+  },
+  {
+   "id": "es_anima",
+   "nombre": "Penitencia",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03/es_anima-a.webp",
+   "sha256": "42beb8267d5bdf9aec22ff968bfcebed4fb012eaf0c60a4d53373e44dcd75fcc",
+   "registrado": "2026-12-08",
+   "nota": "Aprobada"
+  },
+  {
+   "id": "id_malaire",
+   "nombre": "El Mal Aire",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03/id_malaire-a.webp",
+   "sha256": "1fd477262a3ea4f1a9209604b742db3d53ba12a027326956a89df1b6431d2af3",
+   "registrado": "2026-12-08",
+   "nota": "Aprobada"
+  },
+  {
+   "id": "id_demonio",
+   "nombre": "Demonio",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03/id_demonio-a.webp",
+   "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad",
+   "registrado": "2026-12-08",
+   "nota": "Aprobada"
+  },
+  {
+   "id": "id_cihuateteo",
+   "nombre": "Cihuateteo",
+   "lote": "retoques-tanda-03",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/mesa/cartas/id_cihuateteo.webp",
+   "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
+   "registrado": "2026-12-08",
+   "nota": "Me gust mas la compoisicion de la originnal, se queda aprobada, me gustan mas loc colores."
+  },
+  {
+   "id": "id_tlahuelpuchi",
+   "nombre": "Tlahuelpuchi",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/id_tlahuelpuchi-a.webp",
+   "sha256": "ed69c4baa47b4000ef5a7ccde7aacd89ae89382fc552650397e6bfd2be990cf0",
+   "registrado": "2026-12-08",
+   "nota": "A ver se ve mal, las flores de abajo estan dobles, y partodas,  el horno de atras se corta, y tiene un vela flotanto,  las vigas de arriba se ven partidas y mal, no se ve acorde a como seria la forma correcta del teco, la crorecion que hiciste del papel picado, parece que la borraste con borrador,  se ve todo difuminado. Y Se me ocurrio que debes de rehacer el fondo conservando el cocpetio, no modifiques al ave, solo quiero"
+  },
+  {
+   "id": "es_charro",
+   "nombre": "Trato con el diablo",
+   "lote": "retoques-tanda-03",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/mesa/cartas/es_charro.webp",
+   "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+   "registrado": "2026-12-08",
+   "nota": "me quedo con esta y la aprubo."
+  },
+  {
+   "id": "id_chocarrero",
+   "nombre": "El Espíritu Chocarrero",
+   "lote": "retoques-tanda-03",
+   "voto": "original",
+   "alcance": "preferencia_visual",
+   "archivo": "web/mesa/cartas/id_chocarrero.webp",
+   "sha256": "2e6e1682949faf9a643f4cdd585e7d19f50441e9322e12f8e82ae4e7351a7f09",
+   "registrado": "2026-12-08",
+   "nota": "Me gusto el fondo de la A, pero la orignal tine mas objetos y se ve mejor la paleta de colores del fondo."
+  },
+  {
+   "id": "es_guardian",
+   "nombre": "Maldición del entierro",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03/es_guardian-a.webp",
+   "sha256": "2a7c256d0ace0730cf7478e271c14079cf4e7c72dd4d382f6f08238a9fe5de14",
+   "registrado": "2026-12-08",
+   "nota": "aprobada, solo la tierra se ve muy detallada"
+  },
+  {
+   "id": "ev4",
+   "nombre": "Luces parpadeantes",
+   "lote": "retoques-tanda-03",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03/ev4-a.webp",
+   "sha256": "635d889f4413246ddd4e27a0b92ac6bba97ec697d18106c93bd9ee2035ac6473",
+   "registrado": "2026-12-08",
+   "nota": "Me gusta mas auque seria mejor que fueran faroles"
   }
  ]
 }

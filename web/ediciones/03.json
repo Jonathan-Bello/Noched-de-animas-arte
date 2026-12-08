@@ -1034,19 +1034,21 @@
       "expansion": "base",
       "uso": "Cada investigador descarta un Rosario; quien no tenga, pierde 3 de cordura; después, cacería a todos con 4 o menos",
       "frente": {
-        "archivo": "web/ediciones/03/frentes/es_anima.webp",
-        "sha256": "88ea1625ad72c7092549f18020e71e41e59b88f49c7d03c714c4785b532910a0"
+        "archivo": "web/revision/retoques-tanda-03/es_anima-a.webp",
+        "sha256": "42beb8267d5bdf9aec22ff968bfcebed4fb012eaf0c60a4d53373e44dcd75fcc",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
       },
       "estado": "frente_aprobado",
-      "ilustracion": {
-        "archivo": "web/revision/aprobaciones-edicion-03-20261207/es_anima-arte.webp",
-        "sha256": "2e3c8cda3682bc00e24d04bfdd9487ba08eeeebbb488e7448f59b30a09265772"
-      },
       "seleccion": {
-        "lote": "aprobaciones-edicion-03-20261207",
+        "lote": "retoques-tanda-03",
         "opcion": "a",
-        "sha256": "88ea1625ad72c7092549f18020e71e41e59b88f49c7d03c714c4785b532910a0",
-        "evidencia": "«Ok se queda y aprobada»."
+        "sha256": "42beb8267d5bdf9aec22ff968bfcebed4fb012eaf0c60a4d53373e44dcd75fcc",
+        "evidencia": "Aprobada"
+      },
+      "ilustracion": {
+        "archivo": "web/revision/retoques-tanda-03/arte/es_anima-a.webp",
+        "sha256": "0f3320123817e34051c322cecb4a1bf299fa3a4178bffbb189f6bab63afb4a21",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
       }
     },
     {
@@ -1064,13 +1066,16 @@
         "Olor a azufre"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_demonio.webp",
-        "sha256": "0977dc4556c12d8e7bc19c8197f5963e71850f58fdd03ef2f36baefff6c7e3b1",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/retoques-tanda-03/id_demonio-a.webp",
+        "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Conservar la composición. Retirar la vela de la escalera y el papel picado que sobresale del primer escalón."
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "retoques-tanda-03",
+        "opcion": "a",
+        "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad",
+        "evidencia": "Aprobada"
       }
     },
     {
@@ -1326,23 +1331,12 @@
         "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Cotejar la corrección previa sin perder la composición del cruce de caminos.",
-        "opciones": [
-          {
-            "lote": "estilo-03",
-            "opcion": "a",
-            "archivo": "web/revision/estilo-03/id_cihuateteo-a.webp",
-            "sha256": "70df09c33577be321abd7b6134cb8bffa5278dbf44a5931287ce1b5b5c19e75b"
-          },
-          {
-            "lote": "estilo-03",
-            "opcion": "b",
-            "archivo": "web/revision/estilo-03/id_cihuateteo-b.webp",
-            "sha256": "a56c297e0d0a5541344093e41dee055e21004a00be5127d0cea5a8d23858a348"
-          }
-        ]
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "retoques-tanda-03",
+        "opcion": "original",
+        "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
+        "evidencia": "Me gust mas la compoisicion de la originnal, se queda aprobada, me gustan mas loc colores."
       }
     },
     {
@@ -1512,9 +1506,12 @@
         "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Corregir únicamente el fondo. Conservar la pose, los personajes y la acción del trato."
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "retoques-tanda-03",
+        "opcion": "original",
+        "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+        "evidencia": "me quedo con esta y la aprubo."
       }
     },
     {
@@ -1623,19 +1620,21 @@
         "Marcas en el espejo"
       ],
       "frente": {
-        "archivo": "web/ediciones/03/frentes/id_malaire.webp",
-        "sha256": "2f6a19f92c0199455b0b84538b63acaf5e4dce02cc5ff46ba157ad6d5e9757c7"
+        "archivo": "web/revision/retoques-tanda-03/id_malaire-a.webp",
+        "sha256": "1fd477262a3ea4f1a9209604b742db3d53ba12a027326956a89df1b6431d2af3",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
       },
       "estado": "frente_aprobado",
       "seleccion": {
-        "lote": "aprobaciones-edicion-03-20261207",
+        "lote": "retoques-tanda-03",
         "opcion": "a",
-        "sha256": "2f6a19f92c0199455b0b84538b63acaf5e4dce02cc5ff46ba157ad6d5e9757c7",
-        "evidencia": "«Apruebo el charo negro y el mal aire»."
+        "sha256": "1fd477262a3ea4f1a9209604b742db3d53ba12a027326956a89df1b6431d2af3",
+        "evidencia": "Aprobada"
       },
       "ilustracion": {
-        "archivo": "web/revision/aprobaciones-edicion-03-20261207/id_malaire-arte.webp",
-        "sha256": "fe12a0bf1e24faee888e5ae0145f51a079f2f3075a3bdce193e7631e8439667b"
+        "archivo": "web/revision/retoques-tanda-03/arte/id_malaire-a.webp",
+        "sha256": "420cd4b29915b30728fa30c83f8591b41649ee86c7fb0ea20f5a4d411aa0a906",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
       }
     },
     {
@@ -1695,28 +1694,25 @@
       "expansion": "base",
       "uso": "Cada investigador elige: devuelve el oro (descarta 2 cartas) o se lo queda y será cazado sin importar su cordura; después, cacería a todos con 5 o menos",
       "frente": {
-        "archivo": "web/mesa/cartas/es_guardian.webp",
-        "sha256": "b01d35ec90e1ff4a886460a13769df7f35f4e5f1d83edf14e9d16afd58f80cde",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/retoques-tanda-03/es_guardian-a.webp",
+        "sha256": "2a7c256d0ace0730cf7478e271c14079cf4e7c72dd4d382f6f08238a9fe5de14",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
       },
-      "estado": "frente_por_confirmar",
+      "estado": "frente_aprobado",
       "nota": "Hay una selección de guion. Falta identificar la ilustración terminada que quedó aprobada para este Espanto.",
+      "seleccion": {
+        "lote": "retoques-tanda-03",
+        "opcion": "a",
+        "sha256": "2a7c256d0ace0730cf7478e271c14079cf4e7c72dd4d382f6f08238a9fe5de14",
+        "evidencia": "aprobada, solo la tierra se ve muy detallada"
+      },
+      "ilustracion": {
+        "archivo": "web/revision/retoques-tanda-03/arte/es_guardian-a.webp",
+        "sha256": "7e76244618077119b6a149a69e0b31cdbbfc8dc7e554555721c6ee61cdb80d0a",
+        "commit": "6f7dadbd015ade863a9b755752418757812f9465"
+      },
       "revision": {
-        "nota": "Actualizar el Espanto para que respete la apariencia y los rasgos del Guardián del Entierro rediseñado. Usar la identidad aprobada de Continuidad 01, opción A, como referencia de personaje.",
-        "opciones": [
-          {
-            "lote": "continuidad-01",
-            "opcion": "a",
-            "archivo": "web/revision/continuidad-01/es_guardian-a.webp",
-            "sha256": "80322fe0a0309b2e91297f88f5511e90bd0b44b1bcac77b296e16f4093647dd9"
-          },
-          {
-            "lote": "continuidad-01",
-            "opcion": "b",
-            "archivo": "web/revision/continuidad-01/es_guardian-b.webp",
-            "sha256": "0e16c874c752904d6745a70a029cf1ae242305e8acc7129de8774b2608e7ffd6"
-          }
-        ]
+        "nota": "El frente A está aprobado. Simplificar la textura de la tierra en una variante posterior."
       }
     },
     {
@@ -2603,7 +2599,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 6,
+  "revision_arte": 7,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }

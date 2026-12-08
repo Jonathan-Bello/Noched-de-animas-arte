@@ -40,6 +40,6 @@ El acabado combina moteado fino de tinta, tonos medios dentro de cada capa y som
 ## Párrafo para el prompt (pegar tal cual en cada encargo)
 
 ```text
-Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena.
+Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Prohibir el velo amarillo generalizado que altere la paleta, los blancos o los tonos de piel establecidos. Revisar toda imagen con predominio amarillo antes de publicar. El oro, la luz ámbar de una fuente visible y el cempasúchil pueden aparecer como acentos localizados.
 Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto.
 ```
