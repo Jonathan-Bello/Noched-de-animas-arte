@@ -1,0 +1,314 @@
+{
+  "lote": "retoques-tanda-03",
+  "cartas": [
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "familia": "Acciones del ánima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-9/escalofrio-a.webp",
+        "sha256": "7de9471977326f4c893bcfb160d74eac8e1bec5ea3e817f1900b51484110b4a7",
+        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/escalofrio-a.webp?v=815ed802bf",
+        "sha256": "815ed802bfb85df7adc4a4cb92a6558a418f23226e7705b760b724b974c364cc",
+        "etiqueta": "Muro de la ronda 7 en azul grisáceo",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/escalofrio-a.webp",
+          "sha256": "dd7a5468e6ec69a1a307cf9230f724fd34173810ddc004cb15cc1c51c584aeae"
+        }
+      },
+      "b": {
+        "archivo": "web/revision/retoques-tanda-03/escalofrio-b.webp?v=ef58f7d54d",
+        "sha256": "ef58f7d54dc142ac1e8cdc1d4af81d802cfb2970320bd6ef72a3f08f42e257ea",
+        "etiqueta": "Pasillo original con fondo frío",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/escalofrio-b.webp",
+          "sha256": "f67bfc1486ff58e019739a9fb53d953999872c757c078fde030b4bce2ba25fc8"
+        }
+      }
+    },
+    {
+      "id": "limpia",
+      "nombre": "Limpia con huevo",
+      "familia": "Objetos",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-04/limpia-b.webp",
+        "sha256": "5487c94b54b21eb32109958d365b02eac105b801975c80573f0a801354936a31",
+        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/limpia-a.webp?v=2eb69ba6b7",
+        "sha256": "2eb69ba6b7791f58129bdaba9e297f71e63b3f7cbac135d2999e9c78428c06e7",
+        "etiqueta": "Rasgos y canas de Amalia",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/limpia-a.webp",
+          "sha256": "9904fd6a6f3bcdcc9f98972fb9c28ab9b437783b9150ea3047ae4c43e8a2e481"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "familia": "Habilidades",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-9/h1-a.webp",
+        "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720",
+        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/h1-a.webp?v=dd09b3eddf",
+        "sha256": "dd09b3eddfd2b9874a56933a81f35f9b9f4f2ed0b8cf638ebb3ee38c534850d3",
+        "etiqueta": "Ceniza agrupada y cinco pisadas"
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "kit",
+      "nombre": "Kit de campo",
+      "familia": "Herramientas",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-06/kit-a.webp",
+        "sha256": "98d5812a00f83ec6d1db5594f9d219c6e23efba13f203bf0abed59c8a9c409f4",
+        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/kit-a.webp?v=a28040700c",
+        "sha256": "a28040700c3b964ca25850276c01b37fcd164550fa7087c33d78d532727c2713",
+        "etiqueta": "Herramientas con más volumen",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/kit-a.webp",
+          "sha256": "01aa312e8c2ead0c1438461cbdcee0aa00a50a6a4ebcf6db99bd1d6b86b5e5ba"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "es_planchada",
+      "nombre": "Ronda nocturna",
+      "familia": "Espantos",
+      "reverso": "back04",
+      "original": {
+        "archivo": "web/ediciones/03/frentes/es_planchada.webp",
+        "sha256": "390a9beefdcecb57418e81b8a9d94abad880a2e030bb9551d89b0a19c826b830",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/es_planchada-a.webp?v=c4d0ecd42e",
+        "sha256": "c4d0ecd42e91c69d22b8b8de1245d87b2727878c8ea0321deb196e3650de49c4",
+        "etiqueta": "Pliegues y hospital simplificados",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/es_planchada-a.webp",
+          "sha256": "a6a850f33425339a87ff36046637568842e51d2477e8828075be17f968603a8c"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "es_anima",
+      "nombre": "Penitencia",
+      "familia": "Espantos",
+      "reverso": "back04",
+      "original": {
+        "archivo": "web/ediciones/03/frentes/es_anima.webp",
+        "sha256": "88ea1625ad72c7092549f18020e71e41e59b88f49c7d03c714c4785b532910a0",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/es_anima-a.webp?v=42beb8267d",
+        "sha256": "42beb8267d5bdf9aec22ff968bfcebed4fb012eaf0c60a4d53373e44dcd75fcc",
+        "etiqueta": "Ataque frontal con formas y luces más claras",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/es_anima-a.webp",
+          "sha256": "0f3320123817e34051c322cecb4a1bf299fa3a4178bffbb189f6bab63afb4a21"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_malaire",
+      "nombre": "El Mal Aire",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/ediciones/03/frentes/id_malaire.webp",
+        "sha256": "2f6a19f92c0199455b0b84538b63acaf5e4dce02cc5ff46ba157ad6d5e9757c7",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/id_malaire-a.webp?v=1fd477262a",
+        "sha256": "1fd477262a3ea4f1a9209604b742db3d53ba12a027326956a89df1b6431d2af3",
+        "etiqueta": "Fondo con texturas agrupadas",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/id_malaire-a.webp",
+          "sha256": "420cd4b29915b30728fa30c83f8591b41649ee86c7fb0ea20f5a4d411aa0a906"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_demonio",
+      "nombre": "Demonio",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/mesa/cartas/id_demonio.webp",
+        "sha256": "0977dc4556c12d8e7bc19c8197f5963e71850f58fdd03ef2f36baefff6c7e3b1",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/id_demonio-a.webp?v=d823ed7f9a",
+        "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad",
+        "etiqueta": "Escalera limpia y continua",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/id_demonio-a.webp",
+          "sha256": "c2d4c3a13c55d8db4bf5100cefc2ac33eb7bfaa8cd93a3e2d9f948a8c6a07867"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_cihuateteo",
+      "nombre": "Cihuateteo",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/mesa/cartas/id_cihuateteo.webp",
+        "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/id_cihuateteo-a.webp?v=a87defbd3f",
+        "sha256": "a87defbd3fec092222ad910a8cab850d478b2b8699c22837c8e4c6861a9a5c8a",
+        "etiqueta": "Encrucijada con salidas continuas",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/id_cihuateteo-a.webp",
+          "sha256": "b4ad6dfc7a3769deb0be18194108450a5884259a260f3081bf317f8fa49ff86c"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "nombre": "Tlahuelpuchi",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/mesa/cartas/id_tlahuelpuchi.webp",
+        "sha256": "3c3b8927cd36a27f560daa8829dbf94838057c420e8cf70c28c5791491eb5ee0",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/id_tlahuelpuchi-a.webp?v=ed69c4baa4",
+        "sha256": "ed69c4baa47b4000ef5a7ccde7aacd89ae89382fc552650397e6bfd2be990cf0",
+        "etiqueta": "Techo despejado de papel picado",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/id_tlahuelpuchi-a.webp",
+          "sha256": "b428bf12164e91f32c4793ae63d86feacf484bf79b8f2857e80c026b0d8438ac"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "es_charro",
+      "nombre": "Trato con el diablo",
+      "familia": "Espantos",
+      "reverso": "back04",
+      "original": {
+        "archivo": "web/mesa/cartas/es_charro.webp",
+        "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/es_charro-a.webp?v=2199d8c70b",
+        "sha256": "2199d8c70b562083d8483ad5b76da76ae2b994e78526c2f58438a41612ed80d4",
+        "etiqueta": "Trato en el zaguán de la casona",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/es_charro-a.webp",
+          "sha256": "a09cc32e4f070af0c5f8539ba853bdde50febdb0217a69f949582ad6f00c19d1"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_chocarrero",
+      "nombre": "El Espíritu Chocarrero",
+      "familia": "Identidades de las ánimas",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/mesa/cartas/id_chocarrero.webp",
+        "sha256": "2e6e1682949faf9a643f4cdd585e7d19f50441e9322e12f8e82ae4e7351a7f09",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/id_chocarrero-a.webp?v=706c5103a1",
+        "sha256": "706c5103a1b6e5208ab30c88e8656caeb0e4cb7cd2150f38401d9b3918e8f3d3",
+        "etiqueta": "Cocina con fogón y fregadero",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/id_chocarrero-a.webp",
+          "sha256": "b8e0227d4f61332835aaa915123b762a472a2199008602ea86b677ec31c82836"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "es_guardian",
+      "nombre": "Maldición del entierro",
+      "familia": "Espantos",
+      "reverso": "back04",
+      "original": {
+        "archivo": "web/mesa/cartas/es_guardian.webp",
+        "sha256": "b01d35ec90e1ff4a886460a13769df7f35f4e5f1d83edf14e9d16afd58f80cde",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/es_guardian-a.webp?v=2a7c256d0a",
+        "sha256": "2a7c256d0ace0730cf7478e271c14079cf4e7c72dd4d382f6f08238a9fe5de14",
+        "etiqueta": "El Guardián reclama el oro",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/es_guardian-a.webp",
+          "sha256": "7e76244618077119b6a149a69e0b31cdbbfc8dc7e554555721c6ee61cdb80d0a"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "ev4",
+      "nombre": "Luces parpadeantes",
+      "familia": "Evidencias",
+      "reverso": "back05",
+      "original": {
+        "archivo": "web/mesa/cartas/ev4.webp",
+        "sha256": "25e597f4fa57d9d08d1a6b994d8980fbc5b0a96051b1e0415b7a7c799ec41f9b",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/retoques-tanda-03/ev4-a.webp?v=635d889f44",
+        "sha256": "635d889f4413246ddd4e27a0b92ac6bba97ec697d18106c93bd9ee2035ac6473",
+        "etiqueta": "Apliques instalados con luces alternadas",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/ev4-a.webp",
+          "sha256": "54fe4a4dfcac65a562050b5068a06ecb2e9b4058a15bfde536d24dbc69257281"
+        }
+      },
+      "una_propuesta": true
+    }
+  ]
+}
