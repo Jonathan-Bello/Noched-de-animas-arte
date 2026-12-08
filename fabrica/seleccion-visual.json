@@ -2934,6 +2934,17 @@
    "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
    "registrado": "2026-12-08",
    "nota": "Me quedo con el velar nuevo."
+  },
+  {
+   "id": "rol_guardaespaldas",
+   "nombre": "El guardaespaldas",
+   "lote": "guardaespaldas-tanda-03",
+   "voto": "b",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp",
+   "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+   "registrado": "2026-12-08",
+   "nota": "lo apruebo, ahora si creo que ya esta la siguiente tirada."
   }
  ]
 }

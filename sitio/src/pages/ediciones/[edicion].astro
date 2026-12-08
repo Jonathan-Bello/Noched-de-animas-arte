@@ -20,6 +20,7 @@ const tipos = [...new Set(edicion.cartas.map(c => c.mazo))];
     <div class="flex flex-wrap gap-4">
       <a href={url(`cartas.html?edicion=${clave}`)}>Buscar en esta edición</a>
       <a href={url("ediciones.html")}>Ver las tres ediciones</a>
+      {clave === oficial && <a href={url("web/ediciones/noche-de-animas-edicion-03-tabloide.pdf")}>Abrir PDF imprimible en tabloide</a>}
       <a href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}>Descargar ZIP para jugar</a>
       <a href={url(`web/ediciones/${clave}.json`)}>Ver manifiesto</a>
     </div>
@@ -30,6 +31,7 @@ const tipos = [...new Set(edicion.cartas.map(c => c.mazo))];
         {edicion.cartas.filter(c => c.mazo === mazo).map(c => <li>
           <a href={recurso("frentes",c.id,c.frente.archivo)}><img src={recurso("frentes",c.id,c.frente.archivo)} alt={c.nombre} loading="lazy" width="580" height="880" /></a>
           <p class="mt-1 text-sm">{c.nombre} · ×{c.cantidad}</p>
+          {clave === oficial && c.tipo !== "consulta" && c.tipo !== "componente" && <a class="text-sm" href={url(`web/ediciones/${clave}/recursos/arte/${c.id}.webp`)} aria-label={`Arte de ${c.nombre} sin marco`}>Ver arte solo</a>}
           {clave === oficial && <p class="text-xs text-oro">Arte de la edición 03{esReedicion(c) && " · Reedición"}</p>}
         </li>)}
       </ul>

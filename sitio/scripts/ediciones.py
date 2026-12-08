@@ -7,6 +7,7 @@ from urllib.parse import quote
 from urllib.request import urlopen
 from zipfile import ZIP_DEFLATED, ZipFile
 import json
+from tirada import generar_arte, generar_tabloides
 
 REPO = Path(__file__).resolve().parents[2]
 PUBLICO = REPO / "sitio/public/web/ediciones"
@@ -86,6 +87,9 @@ def publicar(numero):
             zip_.writestr(nombre, datos)
         zip_.write(source, "manifiesto.json")
         zip_.writestr("imprimir.html", plancha(edicion))
+    if numero == 3:
+        generar_arte(edicion, raiz, bytes_verificados, nombre_recurso)
+        generar_tabloides(edicion, raiz, nombre_recurso, PUBLICO / "noche-de-animas-edicion-03-tabloide.pdf")
     print(f"Edición {numero:02}: {len(activos)} recursos verificados")
 
 if __name__ == "__main__":

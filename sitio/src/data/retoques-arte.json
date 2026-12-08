@@ -1,12 +1,5 @@
 {
-  "arte": [
-    {
-      "id": "rol_guardaespaldas",
-      "tipo": "Revisión de personaje protegido",
-      "accion": "Cotejar la opción A con El Detective protegido detrás del Guardaespaldas.",
-      "comprobacion": "El sombrero y el poncho lo identifican. Se conservan el Guardaespaldas, el ánima y la escena vigente."
-    }
-  ],
+  "arte": [],
   "validacion": [
     {
       "id": "cordura",

@@ -21,7 +21,15 @@
           "sha256": "db967c6ac13da678b7d93a01547164b4023e2b231ae7e6a514f7256f2ff57294"
         }
       },
-      "una_propuesta": true
+      "b": {
+        "archivo": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp?v=79af289867",
+        "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+        "etiqueta": "El Guardaespaldas cubre al Curandero",
+        "ilustracion": {
+          "archivo": "web/revision/guardaespaldas-tanda-03/arte/rol_guardaespaldas-b.webp",
+          "sha256": "436d0971a4d1e97c059e13250cac4f694bd390d607a90838696626b6c55ea2a5"
+        }
+      }
     }
   ]
 }

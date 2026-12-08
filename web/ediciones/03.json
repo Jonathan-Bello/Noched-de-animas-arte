@@ -2110,7 +2110,12 @@
         "sha256": "63645dde67ec1c6b7f0b99817be08f1ef8165ef6d9cbe5f050b5d85258f4afc8",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/vigia.webp",
+        "sha256": "6537e66070e25d7e06c9b40eaedc7b57e1a3cf9c18ef1cceaed60f34d89c2bf2",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_improvisador",
@@ -2127,7 +2132,12 @@
         "sha256": "4eb3ae45e348188054bc26fdad963f6c9a1a5bb5b6107fefef2817f36146f188",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/improvisador.webp",
+        "sha256": "42ce9a6097108d834a0beca194ec6dd483b2da1b3a6774d77f64789c8edbbf04",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_tecnico",
@@ -2144,7 +2154,12 @@
         "sha256": "b8a89469b1a4fefa169f830f0093348c28d0bc065476055eb659fbfa48d90cbc",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/tecnico.webp",
+        "sha256": "ffabb0483b05a7a738d8ae768b46569d33cd3758061719f2482eee758ea28642",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_detective",
@@ -2161,7 +2176,12 @@
         "sha256": "87adf031d2d1e0678739704baa6c9be97f2152a7ea4d3fe2943cc66f00161c0d",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/detective.webp",
+        "sha256": "32952d82d1cd356bd932f74bba8ccdec09a3dc0904632ff68248136a68c4b40b",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_curandero",
@@ -2178,7 +2198,12 @@
         "sha256": "5a1f389bb86a3f665699b620065eb7fe694b39b6b69e88f51571f31ec298a1e8",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/curandero.webp",
+        "sha256": "059c488044ee278f83f5e6be92e979885a0cd9b08e25219905443d1d0c0a0afa",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_devota",
@@ -2195,7 +2220,12 @@
         "sha256": "bfefbe59ab6408939e1a84cd2a5a03c0313bf04bca23d0081fb753785ddb1924",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/devota.webp",
+        "sha256": "851d41687613014acf5b5d0189008068a224ee701b5ee63d1dd7ed8e4130c414",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_sensitivo",
@@ -2212,7 +2242,12 @@
         "sha256": "7aeca65c7d7c6d1c95b75ff9270bb63b8f8ba9eb5c460f7ce549c38e11fddf31",
         "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/miniaturas/roles-aprobados/sensitivo.webp",
+        "sha256": "1bed9ea9bf752d5fe94d457acdccb4c119c6c9b02edb4fe84bcb9317af20dde0",
+        "commit": "298ecd3ebd8d1b0a6162efcd289e22597c234ecf"
+      }
     },
     {
       "id": "rol_guardaespaldas",
@@ -2225,11 +2260,22 @@
       "uso": "Una vez por partida, cuando cazan a alguien sin defensa, eliges: te pones frente a otro (pierdes 2 de cordura y la cacería se detiene) o, si te cazan a ti, aguantas el golpe y te quedas sin cordura. Necesitas 2 o más.",
       "id_motor": "guardaespaldas",
       "frente": {
-        "archivo": "web/revision/montaje-01/rol_guardaespaldas-a.webp",
-        "sha256": "330fef976b197036196315b9f8db11630ddabac9b4b0492d3fe06f1f3f5c093b",
-        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
+        "archivo": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp",
+        "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+        "commit": "c6fc3e41d5424cdc8be8375d944fe94efd20c7f8"
       },
-      "estado": "frente_aprobado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/revision/guardaespaldas-tanda-03/arte/rol_guardaespaldas-b.webp",
+        "sha256": "436d0971a4d1e97c059e13250cac4f694bd390d607a90838696626b6c55ea2a5",
+        "commit": "c6fc3e41d5424cdc8be8375d944fe94efd20c7f8"
+      },
+      "seleccion": {
+        "lote": "guardaespaldas-tanda-03",
+        "opcion": "b",
+        "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+        "evidencia": "lo apruebo, ahora si creo que ya esta la siguiente tirada."
+      }
     },
     {
       "id": "rol_velar",
@@ -2631,7 +2677,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 11,
+  "revision_arte": 12,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }
