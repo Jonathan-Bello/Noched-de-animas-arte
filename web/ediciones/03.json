@@ -1969,14 +1969,21 @@
       "expansion": "base",
       "uso": "La busca: Lámpara UV. El ánima la entrega cuando se confirma.",
       "frente": {
-        "archivo": "web/ediciones/03/frentes/ev1.webp",
-        "sha256": "26c974a47cecb66c509daaf10b0fc1dd180c104709d184ac21be089d0114ffdb"
+        "archivo": "web/revision/retoques-tanda-03-ronda-2/ev1-c.webp",
+        "sha256": "1742f5cda215b611acfadb84d250b397a3c1a1126fe5eabf44015e73c2958bb2",
+        "commit": "efbb59ab914c04bda5971078b4f8ac59f18d4a82"
       },
-      "estado": "ilustracion_aprobada_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
-        "archivo": "web/revision/retoques-03/ev1-a.webp",
-        "sha256": "71315e1a091b9484c4e43944caa8b14da4cc73ee75e3c890ab975a4153754dee",
-        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
+        "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/ev1-c.webp",
+        "sha256": "adcd723897888aa1f6bfb481cd77feb0096423e69403f0c54655fba12760e025",
+        "commit": "efbb59ab914c04bda5971078b4f8ac59f18d4a82"
+      },
+      "seleccion": {
+        "lote": "retoques-tanda-03-ronda-2",
+        "opcion": "c",
+        "sha256": "1742f5cda215b611acfadb84d250b397a3c1a1126fe5eabf44015e73c2958bb2",
+        "evidencia": "apruebo, actualiza todas las correciones agregandolo a la tanda 03"
       }
     },
     {
@@ -2607,7 +2614,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 8,
+  "revision_arte": 9,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }

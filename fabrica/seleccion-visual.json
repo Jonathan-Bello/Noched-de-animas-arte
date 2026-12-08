@@ -2703,6 +2703,17 @@
    "sha256": "5f5d4fdb81d5117c6a43906c8c619db567c985e4b03df1636e7dbf60b9bde82d",
    "registrado": "2026-12-08",
    "nota": "La propuesta A queda como base. Falta que brillen las huellas."
+  },
+  {
+   "id": "ev1",
+   "nombre": "Huellas de ceniza",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "c",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/ev1-c.webp",
+   "sha256": "1742f5cda215b611acfadb84d250b397a3c1a1126fe5eabf44015e73c2958bb2",
+   "registrado": "2026-12-08",
+   "nota": "apruebo, actualiza todas las correciones agregandolo a la tanda 03"
   }
  ]
 }
