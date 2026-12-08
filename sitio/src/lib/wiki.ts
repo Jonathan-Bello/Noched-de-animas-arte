@@ -9,7 +9,7 @@ export const wiki = {
   inicio: "index.html",
   personaje: "personajes.html",
   anima: "animas.html",
-  diseno: "guia-editorial.html",
+  diseno: "sistema-de-diseno.html",
 } as const;
 
 export const alex = archivo.personajes.filter((persona) => persona.persona === "alex");

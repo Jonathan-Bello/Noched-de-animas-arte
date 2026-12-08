@@ -21,7 +21,7 @@
 }
 
 /* Tokens del sitio. Los colores de interfaz vienen del sitio anterior (archivo.css);
-   la paleta de ilustración, de sistema-de-diseno.html (medida sobre las cartas). */
+   la paleta de ilustración, medida sobre las cartas (ver src/pages/sistema-de-diseno.astro). */
 @theme {
   --font-titulo: "Titulo Carta", "DejaVu Serif Condensed", Georgia, serif;
   --font-leyenda: "Leyenda Carta", "Liberation Serif", Georgia, serif;

@@ -32,6 +32,7 @@ if (astroCompleto) {
     "animas",
     "bestiario/la-llorona.html",
     "guia-editorial.html",
+    "sistema-de-diseno.html",
     "herramientas.html",
     "cartas.html",
     "cartas",

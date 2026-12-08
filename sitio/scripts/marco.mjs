@@ -8,7 +8,6 @@ const SECCION = {
   "juego.html": "juego",
   "cartas.html": "cartas",
   "personajes.html": "personajes",
-  "sistema-de-diseno.html": "diseno",
   "iconos/galeria.html": "diseno",
   "iconos/cartas/sistema-vigente.html": "diseno",
 };

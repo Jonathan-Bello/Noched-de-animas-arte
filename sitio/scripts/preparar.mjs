@@ -13,7 +13,7 @@ const PUBLIC = join(SITIO, "public");
 
 // Páginas que todavía no se migran a Astro: se sirven igual que antes.
 export const HEREDADAS = [
-  "sistema-de-diseno.html", "aprobados.html", "galeria.html",
+  "aprobados.html", "galeria.html",
   "iconos/galeria.html", "iconos/cartas/sistema-vigente.html", "iconos/cartas/sistema-original.html",
 ];
 const COPIAR = [

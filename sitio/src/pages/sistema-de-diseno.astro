@@ -1,0 +1,275 @@
+---
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import Wiki from "../layouts/Wiki.astro";
+import WikiIndice from "../components/WikiIndice.astro";
+import { url, REPOSITORIO } from "../lib/url";
+import { tercera, oficial, recursoEdicion } from "../lib/ediciones";
+import { limites, composiciones, parrafoEstilo, anclas, enLinea } from "../lib/diseno";
+import referencias from "../data/referencias-arte.json";
+
+const porId = new Map(tercera.cartas.map(c => [c.id, c]));
+const SKILLS = `${REPOSITORIO}/blob/main/.agents/skills/fabrica-cartas-animas`;
+const icono = (nombre: string) => readFileSync(join(process.cwd(), "..", "iconos/cartas/svg", `${nombre}.svg`), "utf8");
+
+const secciones = [
+  { id: "flujo", nombre: "De la idea a la carta" },
+  { id: "estilo", nombre: "Punto de estilo" },
+  { id: "paleta", nombre: "Paleta del mazo" },
+  { id: "familias", nombre: "Composición por familia" },
+  { id: "referencias", nombre: "Referencias por familia" },
+  { id: "acabado", nombre: "Sí y no del acabado" },
+  { id: "carta", nombre: "Anatomía y medidas" },
+  { id: "texto", nombre: "Tipografía y redacción" },
+  { id: "iconos", nombre: "Íconos" },
+  { id: "interfaz", nombre: "Interfaz del sitio" },
+];
+
+const pasos = [
+  ["Diseñar la carta", "disenar-carta-animas", "Mecánica, nombre, texto corto, leyenda, IDs y la escena que se pide al arte. Nada entra al canon sin aprobación de Jonathan."],
+  ["Ilustrar la escena", "fabrica-cartas-animas", "Guion, referencias aprobadas de la misma familia y el punto de estilo. Claude escribe el encargo; la imagen la pinta el generador."],
+  ["Revisar y votar", "fabrica-cartas-animas", "Lectura ciega a 58 × 88 mm y ampliada, comprobaciones automáticas y comparador web para el voto del autor."],
+  ["Aprobar y montar", "disenar-carta-animas", "La aprobación se registra con sus palabras. Después se monta la carta: marco, título, íconos y leyenda."],
+];
+
+const tintas = [
+  ["Petróleo", "#2A5055", "ID01", "Atmósfera nocturna y marcos fríos"],
+  ["Crema", "#F1DBAC", "I14", "Luz, papel y velos"],
+  ["Cempasúchil", "#EE7129", "I14", "Flores y acentos"],
+  ["Ámbar", "#D8954B", "I09", "La luz cálida de una vela"],
+  ["Guinda", "#712236", "S13", "Ornamento, textiles y Espantos"],
+  ["Morado", "#5E3C53", "A09", "Tejidos y sombras"],
+];
+
+const sinoAcabado = [
+  ["e06", "Marcas en el espejo", "La huella y el cristal se describen con planos de tinta y tonos intermedios. El estudio anterior se acercaba al cristal fotográfico."],
+  ["o05", "Espejo de plata", "El canto conserva volumen. La revisión reduce el brillo cromado y el detalle de joyería."],
+  ["e05", "Luces parpadeantes", "La luz marca el recorrido de la mirada. La guía pide reducir la erosión y el microdetalle de techo y piso."],
+  ["id20", "La Mulata de Córdoba", "La translucidez conserva expresión, anatomía y pliegues; una superficie plana perdería esos rasgos."],
+  ["o01", "Radio", "Los controles se leen por espesor y sombra. La revisión conserva el volumen sin biseles realistas."],
+];
+
+const medidas = [
+  ["Frente con sangrado", "64 × 94 mm · 756 × 1110 px"],
+  ["Corte", "58 × 88 mm · 685 × 1039 px"],
+  ["Zona segura", "52 × 82 mm · 614 × 969 px"],
+  ["Sangrado y margen interior", "3 mm por lado · unos 35 px"],
+  ["Título / escena / leyenda", "103 / 834 / 103 px"],
+];
+
+const reversos = [
+  ["back01", "Investigadores", "Puerta dorada"],
+  ["back02", "Ánima", "Vela morada"],
+  ["back03", "Identidades", "Calavera dorada"],
+  ["back04", "Espantos", "Calavera roja"],
+  ["back05", "Evidencias", "Lupa"],
+];
+
+const franjas = [
+  ["Herramienta", "#031A32"], ["Apoyo", "#0B3D30"], ["Reacción", "#1A396A"], ["Objeto maldito", "#5E4915"],
+  ["Carta del ánima", "#0C0521"], ["Habilidad", "#0E062B"], ["Identidad", "#382605"], ["Espanto", "#580017"],
+  ["Evidencia", "#024746"], ["Reglas y consulta", "#653808"],
+];
+
+const pictogramas = [
+  ["Evidencia", "#DCEDE9", "#0F4A4A", "bajo-cero"],
+  ["Peligro", "#F3D9DC", "#7A1322", "caceria"],
+  ["Protección", "#DCE2F3", "#22305C", "protegido"],
+  ["Cartas y cordura", "#F0E4CB", "#5E4312", "pierdes-cordura"],
+  ["Objetivos y momentos", "#E6DCF2", "#3A2550", "ronda"],
+];
+
+const interfaz = [
+  ["Noche", "#171117", "Fondo general"],
+  ["Superficie", "#231922", "Paneles y menús"],
+  ["Crema", "#F7E6C7", "Texto principal"],
+  ["Tenue", "#C3AA93", "Metadatos"],
+  ["Oro", "#EAB870", "Enlaces, acciones y foco"],
+];
+---
+<Wiki titulo="Sistema de diseño" descripcion="Cómo se ve, se ilustra y se escribe una carta de Noche de Ánimas: estilo, paleta, composición por familia, medidas e íconos." actual="diseno">
+  <div class="wiki-ancho">
+    <header class="wiki-entrada-ficha wiki-diseno-portada">
+      <div>
+        <p class="wiki-rotulo">Guía del mazo</p>
+        <h1>Sistema de diseño</h1>
+        <p class="wiki-entrada">Papel recortado, tinta y luz de veladora. Esta guía reúne lo que debe cumplir cada carta y lo que exigen las dos skills que las producen.</p>
+      </div>
+      <ul class="wiki-diseno-anclas" aria-label="Cartas que marcan el punto de estilo">
+        {anclas.map((a, i) => <li style={`--giro:${(i - 1) * 5}deg`}><img src={url(a.ruta)} width="290" height="440" alt={`${a.nombre}, carta del punto de estilo`} /></li>)}
+      </ul>
+    </header>
+    <div class="wiki-articulo">
+      <WikiIndice secciones={secciones} />
+      <div class="wiki-texto">
+
+        <section class="wiki-bloque" id="flujo">
+          <h2>De la idea a la carta</h2>
+          <p>Cada carta pasa por dos skills. La primera decide qué es la carta; la segunda produce su ilustración. Las reglas de esta página se leen de esas skills al publicar el sitio, así que no pueden contradecirse.</p>
+          <ol class="wiki-pasos">
+            {pasos.map(([titulo, skill, texto]) => <li><strong>{titulo}</strong><span class="wiki-etiqueta">{skill}</span><p>{texto}</p></li>)}
+          </ol>
+        </section>
+
+        <section class="wiki-bloque" id="estilo">
+          <h2>Punto de estilo</h2>
+          <p>El estilo se ancla en imágenes, no en adjetivos. Jonathan marcó como «en el punto» <strong>Travesura</strong>, <strong>La Llorona</strong> y <strong>Espejo de mano</strong>. Todo encargo de ilustración las adjunta, sea de la familia que sea.</p>
+          <p>Cada límite se revisa en las dos direcciones: una imagen puede fallar por demasiado realista o por demasiado plana.</p>
+          <div class="wiki-tabla-desplazable">
+            <table class="wiki-tabla">
+              <thead><tr><th scope="col">Límite</th><th scope="col">En el punto</th><th scope="col">Demasiado realista</th><th scope="col">Demasiado plano</th></tr></thead>
+              <tbody>{limites.map(([limite, punto, realista, plano]) => <tr>
+                <th scope="row" set:html={enLinea(limite)} /><td class="wiki-si" set:html={enLinea(punto)} /><td set:html={enLinea(realista)} /><td set:html={enLinea(plano)} />
+              </tr>)}</tbody>
+            </table>
+          </div>
+          <details class="wiki-desplegable">
+            <summary>Párrafo de estilo que se pega en cada encargo</summary>
+            <pre>{parrafoEstilo}</pre>
+          </details>
+          <p class="wiki-meta">Fuente: <a href={`${SKILLS}/referencias/estilo-simple.md`}>referencias/estilo-simple.md</a> de la skill fabrica-cartas-animas.</p>
+        </section>
+
+        <section class="wiki-bloque" id="paleta">
+          <h2>Paleta del mazo</h2>
+          <p>Seis tintas y una sola luz cálida por escena. Una familia de color domina la carta y las demás aparecen como acentos: no es un arcoíris de objetos.</p>
+          <ul class="wiki-paleta">{tintas.map(([nombre, hex, carta, uso]) => <li>
+            <span class="wiki-muestra-color" style={`background:${hex}`} aria-hidden="true"></span>
+            <strong>{nombre}</strong><span class="wiki-meta">{uso}</span><code>{hex} · {carta}</code>
+          </li>)}</ul>
+          <p class="wiki-meta">Muestras medidas en sRGB sobre la carta indicada. El magenta <code>#B12149</code> de Espejo de mano es una variante del guinda.</p>
+
+          <div class="wiki-carta-con-texto wiki-espantos-paleta">
+            <div>
+              <h3>Espantos: monocromo carmín</h3>
+              <p>Rojo carmín, guinda y negro dominan. Crema, oro y ámbar entran solo como luz: fuego, velas, ojos u ornamento. <strong>Sin petróleo, azul ni verde</strong>, aunque la identidad de esa ánima los use.</p>
+              <p class="wiki-meta">Medido en los Espantos aprobados: el carmín ocupa la mediana del 75 % de la imagen y los tonos fríos el 0 %. Excepción aprobada: Juego del monte, en selva verde. <code>scripts/paleta_familia.py</code> lo comprueba antes de publicar.</p>
+            </div>
+            <div class="wiki-abanico">{["s01", "s13", "s02"].map(id => <img src={url(`web/miniaturas/${id}.webp`)} width="290" height="440" alt="" loading="lazy" />)}</div>
+          </div>
+          <h3>Identidades</h3>
+          <p>Cada identidad tiene su propia paleta, registrada en <code>fabrica/PERSONAJES.md</code>. No se impone un promedio: la ficha de cada <a href={url("animas.html")}>ánima</a> muestra la suya.</p>
+          <h3>Sin velo amarillo</h3>
+          <p>Un tinte amarillo general altera blancos, pieles y la paleta de la carta. El oro, el ámbar de una fuente visible y el cempasúchil sí valen como acentos localizados.</p>
+        </section>
+
+        <section class="wiki-bloque" id="familias">
+          <h2>Composición por familia</h2>
+          <p>Jonathan votó el encuadre de cada tipo de carta en el lote estilo-01. Estas elecciones mandan cuando chocan con fichas o guiones anteriores.</p>
+          <div class="wiki-tabla-desplazable">
+            <table class="wiki-tabla">
+              <thead><tr><th scope="col">Familia</th><th scope="col">Composición elegida</th><th scope="col">Lo que dijo Jonathan</th></tr></thead>
+              <tbody>{composiciones.map(([familia, composicion, dijo]) => <tr>
+                <th scope="row" set:html={enLinea(familia)} /><td set:html={enLinea(composicion)} /><td class="wiki-cita" set:html={enLinea(dijo)} />
+              </tr>)}</tbody>
+            </table>
+          </div>
+          <h3>Reglas para todas las familias</h3>
+          <dl class="wiki-directorio">
+            <div><dt>Solo el ánima</dt><dd>En Identidades y Espantos no aparece nadie más: ni investigadores, ni sus manos, ni testigos. La consecuencia del Espanto se cuenta con el entorno. Se permite lo que pertenece a la leyenda, como el caballo del Charro Negro o la ceiba de Xtabay.</dd></div>
+            <div><dt>Sin naipes</dt><dd>Robar, descartar o revelar la mano se traduce a un hecho de la casa: papeles que vuelan, objetos movidos, una puerta. Excepciones: los tres espejos, que revelan la mano del ánima, y el Tarot.</dd></div>
+            <div><dt>Propuestas nuevas, no réplicas</dt><dd>Cada variante cambia el lugar, el instante o el sujeto. El original ya compite en el selector como «Conservar original».</dd></div>
+            <div><dt>El objeto protagoniza</dt><dd>En herramientas, objetos, apoyos y evidencias, un investigador entra como mucho como una mano identificable por su manga.</dd></div>
+          </dl>
+          <p class="wiki-meta">Fuente: <a href={`${SKILLS}/referencias/familias.md`}>referencias/familias.md</a>.</p>
+        </section>
+
+        <section class="wiki-bloque" id="referencias">
+          <h2>Referencias por familia</h2>
+          <p>Como referencia de acabado se usan cartas aprobadas <strong>de la misma familia</strong>, nunca un bloque común para todo un lote. A tamaño de juego deben leerse primero el objeto, el personaje o el efecto; en ampliación se revisan el grano, los bordes y la continuidad del fondo.</p>
+          <div class="wiki-referencias">
+            {referencias.map(r => {
+              const c = porId.get(r.id);
+              const src = r.referencia ? url(r.referencia) : c && recursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
+              return c && src && <article>
+                <a href={src}><img src={src} alt={c.nombre} width="160" height="243" loading="lazy" /></a>
+                <div><p class="wiki-rotulo">{r.familia}</p><h3>{c.nombre}</h3><p>{r.criterio}</p><p class="wiki-meta">{r.fuente}</p></div>
+              </article>;
+            })}
+          </div>
+          <p><a href={url("herramientas.html")}>Continuidad de herramientas</a> · <a href={url("personajes.html")}>Referencias del elenco</a></p>
+        </section>
+
+        <section class="wiki-bloque" id="acabado">
+          <h2>Sí y no del acabado</h2>
+          <p>Cinco frentes aprobados junto al estudio anterior. Las observaciones vienen de los perfiles de rediseño de la guía artística.</p>
+          <div class="wiki-sino">
+            {sinoAcabado.map(([id, nombre, nota]) => <article>
+              <h3>{nombre}</h3>
+              <div class="wiki-sino-par">
+                <figure><img src={url(`web/miniaturas/${id}.webp`)} width="290" height="440" alt={`${nombre}, frente aprobado`} loading="lazy" /><figcaption class="wiki-si">Sí · aprobado</figcaption></figure>
+                <figure><img src={url(`web/plantillas/${id}-historico.webp`)} width="290" height="440" alt={`${nombre}, estudio anterior`} loading="lazy" /><figcaption class="wiki-no">No · estudio anterior</figcaption></figure>
+              </div>
+              <p>{nota}</p>
+            </article>)}
+          </div>
+        </section>
+
+        <section class="wiki-bloque" id="carta">
+          <h2>Anatomía y medidas</h2>
+          <div class="wiki-carta-con-texto">
+            <div>
+              <p>El encabezado reúne el emblema de familia y el título. El marco ornamental contiene la escena. El panel inferior toca el marco, deja aire a los lados, redondea sus esquinas superiores y lleva solo la leyenda.</p>
+              <dl class="wiki-directorio">{medidas.map(([dt, dd]) => <div><dt>{dt}</dt><dd>{dd}</dd></div>)}</dl>
+              <p class="wiki-meta">A 300 ppp. Proporciones medidas en Espejo de obsidiana (O08); las ediciones nuevas ajustan sus paneles dentro de la zona segura.</p>
+              <p><a href={url("web/plantillas/carta-base.svg")} download>Plantilla SVG en capas</a> · <a href={url("web/plantillas/carta-base.png")} download>Plantilla PNG</a></p>
+            </div>
+            <figure class="wiki-carta"><img src={url("web/plantillas/carta-base.svg")} width="290" height="440" alt="Diagrama del frente con sangrado, corte, zona segura y tres bandas" /><figcaption>El perímetro blanco marca el corte; la línea discontinua, la zona segura.</figcaption></figure>
+          </div>
+          <h3>Entrega de ilustración</h3>
+          <p>PNG vertical 2:3 de al menos 1024 × 1536 px, <strong>sin marco, título, ícono ni leyenda</strong>. El escenario continúa hasta los cuatro bordes y baja de contraste cerca de ellos. Manos, rostro y elementos narrativos quedan dentro del corte. Nombre de archivo: <code>&lt;id-del-juego&gt;__v&lt;n&gt;.png</code>.</p>
+          <h3>Franjas de título</h3>
+          <p>Color dominante del encabezado de una carta aprobada de cada tipo.</p>
+          <ul class="wiki-paleta wiki-paleta-compacta">{franjas.map(([tipo, hex]) => <li>
+            <span class="wiki-muestra-color" style={`background:${hex}`} aria-hidden="true"></span><strong>{tipo}</strong><code>{hex}</code>
+          </li>)}</ul>
+          <h3>Reversos</h3>
+          <ul class="wiki-reversos">{reversos.map(([id, mazo, motivo]) => <li>
+            <img src={url(`web/miniaturas/${id}.webp`)} width="290" height="440" alt={`Reverso de ${mazo}: ${motivo}`} loading="lazy" /><strong>{mazo}</strong><span class="wiki-meta">{motivo}</span>
+          </li>)}</ul>
+        </section>
+
+        <section class="wiki-bloque" id="texto">
+          <h2>Tipografía y redacción</h2>
+          <div class="wiki-muestrario">
+            <p class="wiki-muestra-titulo">Espejo de obsidiana</p>
+            <p class="wiki-meta">DejaVu Serif Condensed Bold · nombre de carta, 12.6–13 pt · <a href="https://dejavu-fonts.github.io/License.html">licencia</a></p>
+            <p class="wiki-muestra-leyenda">Mi reflejo tiró primero.</p>
+            <p class="wiki-meta">Liberation Serif Italic · leyenda, 6.8–7 pt · <a href="https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE">SIL OFL 1.1</a></p>
+          </div>
+          <dl class="wiki-directorio">
+            <div><dt>Nombre</dt><dd>De una a tres palabras en español, con artículo solo si la leyenda lo lleva («La Planchada»). Identidades: «NN · Nombre».</dd></div>
+            <div><dt>Texto corto</dt><dd>Una frase, en segunda persona o imperativo, con cifras en número: «Todos pierden 3 de cordura».</dd></div>
+            <div><dt>Leyenda</dt><dd>Primera persona o testigo, en pasado, sensorial y concreta; no explica la regla. Máximo 60 caracteres, dos líneas a 7 pt.</dd></div>
+          </dl>
+          <p class="wiki-meta">Fuente: skill disenar-carta-animas, sección «Redacción».</p>
+        </section>
+
+        <section class="wiki-bloque" id="iconos">
+          <h2>Íconos</h2>
+          <p>El emblema identifica la familia; el pictograma comunica una acción o una evidencia. La retícula es de 24 × 24, con trazos y huecos de al menos 1,8 unidades, y cada símbolo se comprueba a 5 mm.</p>
+          <ul class="wiki-pictogramas">{pictogramas.map(([funcion, fondo, tinta, ejemplo]) => <li style={`background:${fondo};color:${tinta}`}>
+            <span set:html={icono(ejemplo)} aria-hidden="true" /><strong>{funcion}</strong><code>{fondo} / {tinta}</code>
+          </li>)}</ul>
+          <p class="wiki-meta">Pares de fondo y tinta del sistema original. La ilustración conserva su propia paleta.</p>
+          <p><a href={url("iconos/cartas/sistema-vigente.html")}>Abrir el vocabulario completo de íconos</a></p>
+        </section>
+
+        <section class="wiki-bloque" id="interfaz">
+          <h2>Interfaz del sitio</h2>
+          <p>La interfaz da espacio a las ilustraciones: fondo de noche, texto crema y oro para lo que se puede tocar. Texto normal con contraste de 4.5:1 o más.</p>
+          <ul class="wiki-paleta wiki-paleta-compacta">{interfaz.map(([nombre, hex, uso]) => <li>
+            <span class="wiki-muestra-color" style={`background:${hex}`} aria-hidden="true"></span><strong>{nombre}</strong><span class="wiki-meta">{uso}</span><code>{hex}</code>
+          </li>)}</ul>
+          <dl class="wiki-directorio">
+            <div><dt>Tipos de letra</dt><dd>Serif condensada para títulos, serif para entradas y leyendas, sans del sistema para consulta y controles.</dd></div>
+            <div><dt>Menú único</dt><dd>El juego, Cartas, Personajes, Ánimas y Sistema de diseño. El Videojuego 3D va aparte porque deriva de las cartas. El taller y la consulta viven en el pie.</dd></div>
+            <div><dt>Índice contextual</dt><dd>«En esta página», fijo al costado en escritorio y plegable en móvil.</dd></div>
+            <div><dt>Movimiento</dt><dd>Transiciones suaves entre páginas; se apagan si el sistema pide reducir movimiento.</dd></div>
+            <div><dt>Estados del arte</dt><dd>Siempre con texto: concepto, hoja histórica, identidad aprobada o modelo integrado.</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </div>
+</Wiki>
