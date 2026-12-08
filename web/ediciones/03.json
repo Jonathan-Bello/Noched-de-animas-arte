@@ -1818,13 +1818,21 @@
         "Luces parpadeantes"
       ],
       "frente": {
-        "archivo": "web/mesa/cartas/id_chocarrero.webp",
-        "sha256": "2e6e1682949faf9a643f4cdd585e7d19f50441e9322e12f8e82ae4e7351a7f09",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/retoques-tanda-03/id_chocarrero-b.webp",
+        "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
+        "commit": "c88d3479ddb5d9b2980566a95201a307b841b520"
       },
-      "estado": "frente_de_mesa_conservado",
-      "revision": {
-        "nota": "Mantener al espíritu y hacer legible la cocina B04 detrás de él, con muros y vanos coherentes con el plano."
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/revision/retoques-tanda-03/arte/id_chocarrero-b.webp",
+        "sha256": "baad9a517083b1f478cb665b0a158882ea19f9245c9826374f6e9dc31c94cbcb",
+        "commit": "c88d3479ddb5d9b2980566a95201a307b841b520"
+      },
+      "seleccion": {
+        "lote": "retoques-tanda-03",
+        "opcion": "b",
+        "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
+        "evidencia": "apruebo este nuevo espiritu chocarrero."
       }
     },
     {
@@ -2427,11 +2435,10 @@
       "uso": "Escala de 10 a 0 con un clip, una por investigador.",
       "frente": {
         "archivo": "web/plantillas/tarjeta-cordura.svg",
-        "sha256": "424033f8ee95ebde00e213721576b7f9a43eddd2ffeae655814e0658ed6f22f0",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "sha256": "2fd661de895acb4371301efa6f3f44505c1080e953ce2f363f9d936e5baa4321"
       },
       "estado": "provisional_conservado",
-      "nota": "Plantilla de cordura con clip"
+      "nota": "Contraste confirmado por el autor. Icono de Cacería elevado 1 mm junto al 4. Pendiente de comprobar el clip en una tarjeta física."
     }
   ],
   "reversos": [
@@ -2614,7 +2621,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 9,
+  "revision_arte": 10,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }

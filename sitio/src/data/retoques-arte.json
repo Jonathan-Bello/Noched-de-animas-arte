@@ -1,24 +1,18 @@
 {
   "arte": [
     {
-      "id": "id_chocarrero",
-      "tipo": "Retoque de fondo",
-      "accion": "Cotejar la opción B, que integra la cocina de la propuesta con la paleta morada del frente vigente.",
-      "comprobacion": "El espíritu, las dos sillas, los tres platos y los demás objetos mantienen su composición original."
+      "id": "rol_velar",
+      "tipo": "Revisión de retoque",
+      "accion": "Comparar Alex espectro v10 con la opción A, que incorpora a La Devota como personaje protegido.",
+      "comprobacion": "Se conserva Alex, el ánima, el fondo y el efecto protector de la escena original."
     }
   ],
   "validacion": [
     {
-      "id": "rol_velar",
-      "tipo": "Cotejo de versión provisional",
-      "accion": "Comparar el frente de mesa con la alternativa de Alex espectro v10. Confirmar cuál corresponde al efecto de Velar antes de sustituir el frente.",
-      "comprobacion": "Identificar la variante por archivo y conservar el poder de la carta."
-    },
-    {
       "id": "cordura",
       "tipo": "Cotejo de plantilla provisional",
-      "accion": "Revisar el contraste de números y probar el recorrido del clip sobre la plantilla impresa.",
-      "comprobacion": "El clip no cubre los valores vecinos y la escala completa se lee con luz de mesa."
+      "accion": "Probar el recorrido del clip sobre la plantilla impresa. El contraste está confirmado y el icono de Cacería se elevó 1 mm junto al 4.",
+      "comprobacion": "El clip se desplaza por toda la escala sin cubrir los números vecinos."
     }
   ]
 }

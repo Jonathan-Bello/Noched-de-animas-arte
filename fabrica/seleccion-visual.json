@@ -2714,6 +2714,17 @@
    "sha256": "1742f5cda215b611acfadb84d250b397a3c1a1126fe5eabf44015e73c2958bb2",
    "registrado": "2026-12-08",
    "nota": "apruebo, actualiza todas las correciones agregandolo a la tanda 03"
+  },
+  {
+   "id": "id_chocarrero",
+   "nombre": "El Espíritu Chocarrero",
+   "lote": "retoques-tanda-03",
+   "voto": "b",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03/id_chocarrero-b.webp",
+   "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
+   "registrado": "2026-12-08",
+   "nota": "apruebo este nuevo espiritu chocarrero."
   }
  ]
 }

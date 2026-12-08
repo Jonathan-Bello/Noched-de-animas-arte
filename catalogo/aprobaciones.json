@@ -1269,6 +1269,27 @@
         }
       ],
       "evidencia": "apruebo, actualiza todas las correciones agregandolo a la tanda 03"
+    },
+    {
+      "id": "retoques-tanda-03-id_chocarrero-b",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03/lote.json",
+      "objetos": [
+        {
+          "id": "id_chocarrero",
+          "archivo": "web/revision/retoques-tanda-03/id_chocarrero-b.webp",
+          "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
+          "commit": "c88d3479ddb5d9b2980566a95201a307b841b520",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03/arte/id_chocarrero-b.webp",
+            "sha256": "baad9a517083b1f478cb665b0a158882ea19f9245c9826374f6e9dc31c94cbcb",
+            "commit": "c88d3479ddb5d9b2980566a95201a307b841b520"
+          }
+        }
+      ],
+      "evidencia": "apruebo este nuevo espiritu chocarrero."
     }
   ]
 }
