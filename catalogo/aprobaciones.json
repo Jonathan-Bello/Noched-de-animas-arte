@@ -1420,6 +1420,27 @@
         }
       ],
       "evidencia": "Me quedo con el velar nuevo."
+    },
+    {
+      "id": "guardaespaldas-tanda-03-rol_guardaespaldas-b",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/guardaespaldas-tanda-03/lote.json",
+      "objetos": [
+        {
+          "id": "rol_guardaespaldas",
+          "archivo": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp",
+          "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+          "commit": "c6fc3e41d5424cdc8be8375d944fe94efd20c7f8",
+          "ilustracion": {
+            "archivo": "web/revision/guardaespaldas-tanda-03/arte/rol_guardaespaldas-b.webp",
+            "sha256": "436d0971a4d1e97c059e13250cac4f694bd390d607a90838696626b6c55ea2a5",
+            "commit": "c6fc3e41d5424cdc8be8375d944fe94efd20c7f8"
+          }
+        }
+      ],
+      "evidencia": "lo apruebo, ahora si creo que ya esta la siguiente tirada."
     }
   ]
 }

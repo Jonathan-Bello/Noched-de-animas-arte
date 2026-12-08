@@ -6,6 +6,7 @@ El sitio del archivo de arte. Se compila con Astro 5 y Tailwind CSS 4 y se publi
 
 ```bash
 cd sitio
+python -m pip install -r requirements.txt
 npm install
 npm run dev      # copia los archivos públicos y abre el servidor en http://localhost:4321/Noched-de-animas-arte/
 npm run build    # genera sitio/dist
@@ -45,6 +46,10 @@ Estas páginas aún son el HTML anterior y se copian tal cual: `sistema-de-disen
 ## Portada y fichas de la wiki
 
 La portada en `/Noched-de-animas-arte/index.html` enlaza con las fichas de Alex y La Llorona y con la guía editorial. Las rutas anteriores de personajes y del sistema de diseño siguen disponibles.
+
+## Imprimir y consultar el arte de la Edición 03
+
+El comando de compilación genera el PDF de tabloides por reverso y las ilustraciones individuales desde el manifiesto de la Edición 03. En la página de la edición, «Ver arte solo» abre la ilustración independiente o el recorte del área ilustrada del frente. El índice `web/ediciones/03/arte.json` conserva el archivo de origen y los hashes.
 
 ## Publicar
 
