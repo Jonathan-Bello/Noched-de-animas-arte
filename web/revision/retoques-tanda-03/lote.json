@@ -264,7 +264,15 @@
           "sha256": "b8e0227d4f61332835aaa915123b762a472a2199008602ea86b677ec31c82836"
         }
       },
-      "una_propuesta": true
+      "b": {
+        "archivo": "web/revision/retoques-tanda-03/id_chocarrero-b.webp?v=2992cc7f26",
+        "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
+        "etiqueta": "Cocina morada con el espíritu, platos y sillas del original",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03/arte/id_chocarrero-b.webp",
+          "sha256": "baad9a517083b1f478cb665b0a158882ea19f9245c9826374f6e9dc31c94cbcb"
+        }
+      }
     },
     {
       "id": "es_guardian",

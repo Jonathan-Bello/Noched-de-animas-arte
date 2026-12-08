@@ -1,5 +1,12 @@
 {
-  "arte": [],
+  "arte": [
+    {
+      "id": "id_chocarrero",
+      "tipo": "Retoque de fondo",
+      "accion": "Cotejar la opción B, que integra la cocina de la propuesta con la paleta morada del frente vigente.",
+      "comprobacion": "El espíritu, las dos sillas, los tres platos y los demás objetos mantienen su composición original."
+    }
+  ],
   "validacion": [
     {
       "id": "rol_velar",
