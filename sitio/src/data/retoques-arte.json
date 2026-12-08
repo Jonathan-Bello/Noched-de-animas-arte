@@ -1,58 +1,10 @@
 {
   "arte": [
     {
-      "id": "escalofrio",
-      "tipo": "Retoque localizado",
-      "accion": "Usar A y unificar en un color concreto el muro alrededor de la cabeza.",
-      "comprobacion": "Conservar el nuevo azul grisáceo, el grano de papel y la silueta. Quitar el halo y el degradado."
-    },
-    {
-      "id": "limpia",
-      "tipo": "Color y rostro",
-      "accion": "Sobre A quitar la dominante amarilla y simplificar el rostro de Amalia.",
-      "comprobacion": "El verde domina, la piel coincide con Amalia y su expresión se resuelve con formas simples. Se conservan huevo, gesto y rebozo."
-    },
-    {
-      "id": "kit",
-      "tipo": "Ajuste de color",
-      "accion": "Conservar íntegra la composición de A y retirar la dominante amarilla.",
-      "comprobacion": "Se mantienen ubicación, volumen y legibilidad de las herramientas. Revisar los neutros y conservar solo los acentos cálidos intencionales."
-    },
-    {
-      "id": "es_planchada",
-      "tipo": "Retoque de fondo",
-      "accion": "Conservar la figura de A. Quitar la puerta del fondo y reconstruir el muro en su lugar.",
-      "comprobacion": "Conservar la cercanía a la cama, la mirada, la jeringa y el carmín."
-    },
-    {
-      "id": "id_tlahuelpuchi",
-      "tipo": "Reconstrucción de fondo",
-      "accion": "Rehacer el fondo de la propuesta conservando el concepto y el ave intacta. Reconstruir techo, vigas, horno y primer plano.",
-      "comprobacion": "Vigas y horno continuos, vela con apoyo o ausente y flores sin duplicaciones ni cortes. El techo queda sin papel picado y con bordes definidos."
-    },
-    {
-      "id": "es_guardian",
-      "tipo": "Retoque de textura",
-      "accion": "Simplificar solo la tierra del frente A aprobado.",
-      "comprobacion": "Conservar al Guardián, el oro, el encuadre y el carmín. Agrupar la tierra en formas y sombras más grandes."
-    },
-    {
-      "id": "ev4",
-      "tipo": "Ajuste de iluminación",
-      "accion": "Tomar A como base y sustituir las fuentes visibles por faroles de época.",
-      "comprobacion": "Faroles con soporte visible y luces encendidas y apagadas en dos planos."
-    },
-    {
-      "id": "t1",
-      "tipo": "Cotejo de textura",
-      "accion": "Revisar la ceniza en el frente de Lámpara UV y tomar Acecho A como referencia.",
-      "comprobacion": "Si hay ceniza, comparar grano, agrupación y legibilidad antes de proponer un retoque."
-    },
-    {
       "id": "ev1",
-      "tipo": "Cotejo de textura",
-      "accion": "Revisar Huellas de ceniza y las demás apariciones de este material con Acecho A como referencia.",
-      "comprobacion": "La textura se lee como ceniza agrupada y mantiene el contorno de las huellas y su iluminación."
+      "tipo": "Cotejo de brillo",
+      "accion": "Revisar la opción B con brillo violeta dentro de las tres huellas.",
+      "comprobacion": "Se conservan forma, posición, textura de ceniza y perspectiva."
     }
   ],
   "validacion": [

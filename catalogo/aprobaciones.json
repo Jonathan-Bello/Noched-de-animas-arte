@@ -1080,6 +1080,174 @@
         }
       ],
       "evidencia": "aprobada, solo la tierra se ve muy detallada"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-escalofrio-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "escalofrio",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/escalofrio-a.webp",
+          "sha256": "46e8db031de0b328676c3319ed20b1e07e19a9bd100d4e80b22118cd32a359ad",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/escalofrio-a.webp",
+            "sha256": "530ed73f4f3e6e4eaccb4c34da7abbbc863d5addbe46bb82ff549cd76c64eeeb",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-limpia-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "limpia",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/limpia-a.webp",
+          "sha256": "1651cadecf43d179b7ff1cfaa566a50c98d2b7d1f5fc916cd3ce744a27d22697",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/limpia-a.webp",
+            "sha256": "7357ccdcdaa270f3e81bf5c5ab84d3758d3cfcea8712555ff67aab9f9193f4a7",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-kit-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "kit",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/kit-a.webp",
+          "sha256": "e7e250479a46344ee32559b66ded18a071f0428744f7b5e8e28e59d4c3872f30",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/kit-a.webp",
+            "sha256": "e1cc574020b628df0db780007a11f7994492664cb8c779ef321de8fb34aa6f30",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-es_planchada-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "es_planchada",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/es_planchada-a.webp",
+          "sha256": "548c468d83c2d2897cd31b72b06b34bc8e0a93ed637e019057ff75417178ef26",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/es_planchada-a.webp",
+            "sha256": "244dda81aab8adfe80f2faf3c0bb0082555d75769c9b3eeac82016f5f4c57e10",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-id_tlahuelpuchi-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "id_tlahuelpuchi",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/id_tlahuelpuchi-a.webp",
+          "sha256": "b5cd78393078120ffa47d7785bfa1339cb4f4c64823406331543477917660330",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/id_tlahuelpuchi-a.webp",
+            "sha256": "794857e808db8ecc7a1ff045421a3b107a3487e766658c515ea2731e03a490b1",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-es_guardian-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "es_guardian",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/es_guardian-a.webp",
+          "sha256": "923a344b8d205601feb1f755469ccfa8c449e7eb08b03e9c5d5993ffe0767045",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/es_guardian-a.webp",
+            "sha256": "65aa9c28388f20f07075ad696fad8c30aa8f58b6b43015480c05fce929becd6d",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-ev4-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "ev4",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/ev4-a.webp",
+          "sha256": "5545fd0cad9b69bb04ddd905aa142376f20849c8cca4bc4997a39b1742eab3dd",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/ev4-a.webp",
+            "sha256": "5b9e14944c50d526dde29c7cf8d906e0d0c48b9507eaf53b148b55cbd1799819",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
+    },
+    {
+      "id": "retoques-tanda-03-ronda-2-t1-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "web/revision/retoques-tanda-03-ronda-2/lote.json",
+      "objetos": [
+        {
+          "id": "t1",
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/t1-a.webp",
+          "sha256": "5c93feadf6bfbc91891c801b2347e3183bc51d14931726bb67afe8c0c643ab96",
+          "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+          "ilustracion": {
+            "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/t1-a.webp",
+            "sha256": "44f4750d463eacb4aeb92af6ad5476264831b09e6a62f088f6c6e5fa51b09fdb",
+            "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
+          }
+        }
+      ],
+      "evidencia": "apruebo todas, solo en huellas de ceniza falta que briellen"
     }
   ]
 }

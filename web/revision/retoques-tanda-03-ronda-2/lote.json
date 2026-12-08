@@ -188,7 +188,15 @@
           "sha256": "8785665a738d105f047bd081cd452c611fd8b395dd48fce3b9cda14a60b862d0"
         }
       },
-      "una_propuesta": true
+      "b": {
+        "archivo": "web/revision/retoques-tanda-03-ronda-2/ev1-b.webp?v=d9e58010bc",
+        "sha256": "d9e58010bc610bbbe81ae0c7bf0e3c519eaf1aee38e404ed0dc279a94854d8d1",
+        "etiqueta": "Tres huellas con brillo violeta",
+        "ilustracion": {
+          "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/ev1-b.webp",
+          "sha256": "68cae4ee9dfdd84c7591d5cba2ab1cb5ac039b2153dfb6743f6224a9b144b7d1"
+        }
+      }
     }
   ]
 }

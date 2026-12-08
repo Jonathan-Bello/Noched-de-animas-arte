@@ -2604,6 +2604,105 @@
    "sha256": "635d889f4413246ddd4e27a0b92ac6bba97ec697d18106c93bd9ee2035ac6473",
    "registrado": "2026-12-08",
    "nota": "Me gusta mas auque seria mejor que fueran faroles"
+  },
+  {
+   "id": "escalofrio",
+   "nombre": "Escalofrío",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/escalofrio-a.webp",
+   "sha256": "46e8db031de0b328676c3319ed20b1e07e19a9bd100d4e80b22118cd32a359ad",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "limpia",
+   "nombre": "Limpia con huevo",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/limpia-a.webp",
+   "sha256": "1651cadecf43d179b7ff1cfaa566a50c98d2b7d1f5fc916cd3ce744a27d22697",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit de campo",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/kit-a.webp",
+   "sha256": "e7e250479a46344ee32559b66ded18a071f0428744f7b5e8e28e59d4c3872f30",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "es_planchada",
+   "nombre": "Ronda nocturna",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/es_planchada-a.webp",
+   "sha256": "548c468d83c2d2897cd31b72b06b34bc8e0a93ed637e019057ff75417178ef26",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "id_tlahuelpuchi",
+   "nombre": "Tlahuelpuchi",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/id_tlahuelpuchi-a.webp",
+   "sha256": "b5cd78393078120ffa47d7785bfa1339cb4f4c64823406331543477917660330",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "es_guardian",
+   "nombre": "Maldición del entierro",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/es_guardian-a.webp",
+   "sha256": "923a344b8d205601feb1f755469ccfa8c449e7eb08b03e9c5d5993ffe0767045",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "ev4",
+   "nombre": "Luces parpadeantes",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/ev4-a.webp",
+   "sha256": "5545fd0cad9b69bb04ddd905aa142376f20849c8cca4bc4997a39b1742eab3dd",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "t1",
+   "nombre": "Lámpara UV",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/t1-a.webp",
+   "sha256": "5c93feadf6bfbc91891c801b2347e3183bc51d14931726bb67afe8c0c643ab96",
+   "registrado": "2026-12-08",
+   "nota": "apruebo todas, solo en huellas de ceniza falta que briellen"
+  },
+  {
+   "id": "ev1",
+   "nombre": "Huellas de ceniza",
+   "lote": "retoques-tanda-03-ronda-2",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/retoques-tanda-03-ronda-2/ev1-a.webp",
+   "sha256": "5f5d4fdb81d5117c6a43906c8c619db567c985e4b03df1636e7dbf60b9bde82d",
+   "registrado": "2026-12-08",
+   "nota": "La propuesta A queda como base. Falta que brillen las huellas."
   }
  ]
 }
