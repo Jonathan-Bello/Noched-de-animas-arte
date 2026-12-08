@@ -2725,6 +2725,215 @@
    "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
    "registrado": "2026-12-08",
    "nota": "apruebo este nuevo espiritu chocarrero."
+  },
+  {
+   "id": "t4",
+   "nombre": "Detector EMF",
+   "lote": "dictado-casona-02",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/t4.webp",
+   "sha256": "909961a32c9b12f2e97e74fa4b330c56bb1717fadb4c72b9b951390f53a46249",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "t5",
+   "nombre": "Espejo de mano",
+   "lote": "dictado-casona-02",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/t5.webp",
+   "sha256": "cfefe2e05a98a85ffad882422b7b59342b98a2ff2fa4e91ba82ad32f4f8d340d",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "t6",
+   "nombre": "Sensor de gases",
+   "lote": "dictado-casona-02",
+   "voto": "b",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/t6.webp",
+   "sha256": "e1ee2c0d11e351948b9b026c93e99e778a9db5bcf7a63198c5df97f8ae21eb4e",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "te",
+   "nombre": "Té de tila",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/i09@2x.webp",
+   "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "resp",
+   "nombre": "Respirar hondo",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/resp.webp",
+   "sha256": "17dd54f5f9c9acb25736401f9130b1cf2d0b86583650a853301b7aa7cfa5523d",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "copal",
+   "nombre": "Copal",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/i14@2x.webp",
+   "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "tablilla",
+   "nombre": "Tablilla espiritista",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/tablilla.webp",
+   "sha256": "f2454573701b54eadd743583e25d8bee2f50205c09c15a228748367a31f6fc7d",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "travesura",
+   "nombre": "Travesura",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/a03@2x.webp",
+   "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "presencia",
+   "nombre": "Presencia",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/a07@2x.webp",
+   "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "caceria",
+   "nombre": "Cacería",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/a08@2x.webp",
+   "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "caceria_total",
+   "nombre": "Cacería total",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/a09@2x.webp",
+   "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "h2",
+   "nombre": "Lamento",
+   "lote": "dictado-casona-02",
+   "voto": "b",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/h2.webp",
+   "sha256": "6b28338f0f1efe07be73bf98dcc60527c436140a3fa53ddaebcf704c63c615d5",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "h3",
+   "nombre": "Lluvia de objetos",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/h04@2x.webp",
+   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "muneca",
+   "nombre": "Muñeca de la isla",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/o07@2x.webp",
+   "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "id_anima",
+   "nombre": "Ánima en pena",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/id_anima.webp",
+   "sha256": "aa569897deb9273f6e03fdc18d664e2ed82fd2f6c4b9ad8305182944c89d2655",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "id_chaneque",
+   "nombre": "Chaneque",
+   "lote": "ajustes-estilo-03",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/id_chaneque.webp",
+   "sha256": "41277985fc8898e6a512f610710a270ddb4af1ef639600b7a4ec18ea6481a9f6",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "es_matlacihuatl",
+   "nombre": "La red",
+   "lote": "dictado-casona-02",
+   "voto": "original",
+   "alcance": "frente_aprobado",
+   "archivo": "web/miniaturas/s11@2x.webp",
+   "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "id_mulata",
+   "nombre": "La Mulata de Córdoba",
+   "lote": "retoques-04",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/ediciones/03/frentes/id_mulata.webp",
+   "sha256": "6335fa6e0fea0c4db9e64a927955d7b2f018e11936696f6b6a91c2ebd691dfb0",
+   "registrado": "2026-12-08",
+   "nota": "Todas esas que me dijiste pendientes, estan confimadas."
+  },
+  {
+   "id": "rol_velar",
+   "nombre": "Velar",
+   "lote": "velar-tanda-03",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/velar-tanda-03/rol_velar-a.webp",
+   "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
+   "registrado": "2026-12-08",
+   "nota": "Me quedo con el velar nuevo."
   }
  ]
 }

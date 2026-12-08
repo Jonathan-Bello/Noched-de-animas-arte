@@ -1,10 +1,10 @@
 {
   "arte": [
     {
-      "id": "rol_velar",
-      "tipo": "Revisión de retoque",
-      "accion": "Comparar Alex espectro v10 con la opción A, que incorpora a La Devota como personaje protegido.",
-      "comprobacion": "Se conserva Alex, el ánima, el fondo y el efecto protector de la escena original."
+      "id": "rol_guardaespaldas",
+      "tipo": "Revisión de personaje protegido",
+      "accion": "Cotejar la opción A con El Detective protegido detrás del Guardaespaldas.",
+      "comprobacion": "El sombrero y el poncho lo identifican. Se conservan el Guardaespaldas, el ánima y la escena vigente."
     }
   ],
   "validacion": [
