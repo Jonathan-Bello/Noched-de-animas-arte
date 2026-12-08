@@ -1,12 +1,5 @@
 {
-  "arte": [
-    {
-      "id": "ev1",
-      "tipo": "Cotejo de brillo",
-      "accion": "Revisar la opción C, con luz violeta difusa dentro de las huellas.",
-      "comprobacion": "El brillo conserva el acabado de ceniza mate y se integra al polvo sin un contorno luminoso."
-    }
-  ],
+  "arte": [],
   "validacion": [
     {
       "id": "rol_velar",
