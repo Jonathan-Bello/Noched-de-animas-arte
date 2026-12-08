@@ -1,0 +1,15 @@
+# Edición 03 · segunda ronda de retoques
+
+Bases elegidas y propuestas para revisar.
+
+| Carta | Base | Propuesta | Arte |
+| --- | --- | --- | --- |
+| Escalofrío | [Versión de partida](../../web/revision/retoques-tanda-03/escalofrio-a.webp) | [Muro azul grisáceo uniforme](../../web/revision/retoques-tanda-03-ronda-2/escalofrio-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/escalofrio-a.webp) |
+| Limpia con huevo | [Versión de partida](../../web/revision/retoques-tanda-03/limpia-a.webp) | [Verdes dominantes y rostro de Amalia simplificado](../../web/revision/retoques-tanda-03-ronda-2/limpia-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/limpia-a.webp) |
+| Kit de campo | [Versión de partida](../../web/revision/retoques-tanda-03/kit-a.webp) | [Paleta corregida sobre el maletín elegido](../../web/revision/retoques-tanda-03-ronda-2/kit-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/kit-a.webp) |
+| Ronda nocturna | [Versión de partida](../../web/revision/retoques-tanda-03/es_planchada-a.webp) | [Muro continuo en lugar de la puerta](../../web/revision/retoques-tanda-03-ronda-2/es_planchada-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/es_planchada-a.webp) · [Generación inicial](../../web/revision/retoques-tanda-03-ronda-2/arte-generado/es_planchada-a.webp) |
+| Tlahuelpuchi | [Versión de partida](../../web/revision/retoques-tanda-03/id_tlahuelpuchi-a.webp) | [Fondo reconstruido con el ave conservada](../../web/revision/retoques-tanda-03-ronda-2/id_tlahuelpuchi-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/id_tlahuelpuchi-a.webp) · [Generación inicial](../../web/revision/retoques-tanda-03-ronda-2/arte-generado/id_tlahuelpuchi-a.webp) |
+| Maldición del entierro | [Versión de partida](../../web/revision/retoques-tanda-03/es_guardian-a.webp) | [Formas más amplias en la tierra](../../web/revision/retoques-tanda-03-ronda-2/es_guardian-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/es_guardian-a.webp) · [Generación inicial](../../web/revision/retoques-tanda-03-ronda-2/arte-generado/es_guardian-a.webp) |
+| Luces parpadeantes | [Versión de partida](../../web/revision/retoques-tanda-03/ev4-a.webp) | [Faroles encendidos y apagados](../../web/revision/retoques-tanda-03-ronda-2/ev4-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/ev4-a.webp) |
+| Lámpara UV | [Versión de partida](../../web/ediciones/03/frentes/t1.webp) | [Ceniza agrupada bajo el haz UV](../../web/revision/retoques-tanda-03-ronda-2/t1-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/t1-a.webp) · [Generación inicial](../../web/revision/retoques-tanda-03-ronda-2/arte-generado/t1-a.webp) |
+| Huellas de ceniza | [Versión de partida](../../web/ediciones/03/frentes/ev1.webp) | [Ceniza suave en las tres huellas](../../web/revision/retoques-tanda-03-ronda-2/ev1-a.webp) | [Ilustración](../../web/revision/retoques-tanda-03-ronda-2/arte/ev1-a.webp) · [Generación inicial](../../web/revision/retoques-tanda-03-ronda-2/arte-generado/ev1-a.webp) |
