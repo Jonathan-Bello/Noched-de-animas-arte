@@ -9,6 +9,7 @@ const destino = url("sistema-de-diseno.html");
     <meta http-equiv="refresh" content={`0; url=${destino}`} />
     <link rel="canonical" href={destino} />
     <title>Sistema de diseño · Noche de Ánimas</title>
+    <script is:inline define:vars={{ destino }}>location.replace(destino + location.hash);</script>
   </head>
   <body><p>La guía editorial ahora es parte del <a href={destino}>Sistema de diseño</a>.</p></body>
 </html>

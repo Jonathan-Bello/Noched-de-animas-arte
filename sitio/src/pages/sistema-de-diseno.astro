@@ -130,7 +130,7 @@ const interfaz = [
           <p class="wiki-meta">Fuente: <a href={`${SKILLS}/referencias/estilo-simple.md`}>referencias/estilo-simple.md</a> de la skill fabrica-cartas-animas.</p>
         </section>
 
-        <section class="wiki-bloque" id="paleta">
+        <section class="wiki-bloque" id="paleta"><span id="color" class="wiki-ancla" aria-hidden="true"></span>
           <h2>Paleta del mazo</h2>
           <p>Seis tintas y una sola luz cálida por escena. Una familia de color domina la carta y las demás aparecen como acentos: no es un arcoíris de objetos.</p>
           <ul class="wiki-paleta">{tintas.map(([nombre, hex, carta, uso]) => <li>
@@ -174,7 +174,7 @@ const interfaz = [
           <p class="wiki-meta">Fuente: <a href={`${SKILLS}/referencias/familias.md`}>referencias/familias.md</a>.</p>
         </section>
 
-        <section class="wiki-bloque" id="referencias">
+        <section class="wiki-bloque" id="referencias"><span id="seleccion" class="wiki-ancla" aria-hidden="true"></span><span id="referencias-arte" class="wiki-ancla" aria-hidden="true"></span>
           <h2>Referencias por familia</h2>
           <p>Como referencia de acabado se usan cartas aprobadas <strong>de la misma familia</strong>, nunca un bloque común para todo un lote. A tamaño de juego deben leerse primero el objeto, el personaje o el efecto; en ampliación se revisan el grano, los bordes y la continuidad del fondo.</p>
           <div class="wiki-referencias">
@@ -205,7 +205,7 @@ const interfaz = [
           </div>
         </section>
 
-        <section class="wiki-bloque" id="carta">
+        <section class="wiki-bloque" id="carta"><span id="cartas" class="wiki-ancla" aria-hidden="true"></span>
           <h2>Anatomía y medidas</h2>
           <div class="wiki-carta-con-texto">
             <div>
@@ -229,7 +229,7 @@ const interfaz = [
           </li>)}</ul>
         </section>
 
-        <section class="wiki-bloque" id="texto">
+        <section class="wiki-bloque" id="texto"><span id="tipo" class="wiki-ancla" aria-hidden="true"></span>
           <h2>Tipografía y redacción</h2>
           <div class="wiki-muestrario">
             <p class="wiki-muestra-titulo">Espejo de obsidiana</p>
@@ -255,7 +255,7 @@ const interfaz = [
           <p><a href={url("iconos/cartas/sistema-vigente.html")}>Abrir el vocabulario completo de íconos</a></p>
         </section>
 
-        <section class="wiki-bloque" id="interfaz">
+        <section class="wiki-bloque" id="interfaz"><span id="navegacion" class="wiki-ancla" aria-hidden="true"></span><span id="estados" class="wiki-ancla" aria-hidden="true"></span>
           <h2>Interfaz del sitio</h2>
           <p>La interfaz da espacio a las ilustraciones: fondo de noche, texto crema y oro para lo que se puede tocar. Texto normal con contraste de 4.5:1 o más.</p>
           <ul class="wiki-paleta wiki-paleta-compacta">{interfaz.map(([nombre, hex, uso]) => <li>

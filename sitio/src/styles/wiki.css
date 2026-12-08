@@ -273,3 +273,4 @@
   .wiki-diseno-anclas li { width: 6.5rem; }
 }
 .wiki-bloque > h3 { margin-top: 2.25rem; }
+.wiki-ancla { display: block; scroll-margin-top: 5rem; }
