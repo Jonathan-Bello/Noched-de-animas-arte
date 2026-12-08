@@ -124,7 +124,7 @@
         "archivo": "web/ediciones/03/frentes/t4.webp",
         "sha256": "909961a32c9b12f2e97e74fa4b330c56bb1717fadb4c72b9b951390f53a46249"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/dictado-casona-02/t4-a.webp",
         "sha256": "e9b90f2bc15dbe4b48c701f6c184fd31285b72ffc89326b1ae783cf13c158534",
@@ -134,7 +134,7 @@
         "lote": "dictado-casona-02",
         "opcion": "a",
         "sha256": "e9b90f2bc15dbe4b48c701f6c184fd31285b72ffc89326b1ae783cf13c158534",
-        "evidencia": "Me gusta más el tamaño"
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -151,7 +151,7 @@
         "archivo": "web/ediciones/03/frentes/t5.webp",
         "sha256": "cfefe2e05a98a85ffad882422b7b59342b98a2ff2fa4e91ba82ad32f4f8d340d"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/dictado-casona-02/t5-a.webp",
         "sha256": "4201a23bf56ed176a72cd074ee67144461b839504a09d2e9770517217a06b207",
@@ -161,7 +161,7 @@
         "lote": "dictado-casona-02",
         "opcion": "a",
         "sha256": "4201a23bf56ed176a72cd074ee67144461b839504a09d2e9770517217a06b207",
-        "evidencia": "Me gusta más el fondo"
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -178,7 +178,7 @@
         "archivo": "web/ediciones/03/frentes/t6.webp",
         "sha256": "e1ee2c0d11e351948b9b026c93e99e778a9db5bcf7a63198c5df97f8ae21eb4e"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/dictado-casona-02/t6-b.webp",
         "sha256": "519893e644c5caea67ce0f817fb008894ac51a99cacb3be0c7eae6eea7851fd5",
@@ -188,7 +188,7 @@
         "lote": "dictado-casona-02",
         "opcion": "b",
         "sha256": "519893e644c5caea67ce0f817fb008894ac51a99cacb3be0c7eae6eea7851fd5",
-        "evidencia": "Es mejor le da más énfasis al  olor y el fondo es entendible pero sutil"
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -232,12 +232,12 @@
         "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -253,7 +253,7 @@
         "archivo": "web/ediciones/03/frentes/resp.webp",
         "sha256": "17dd54f5f9c9acb25736401f9130b1cf2d0b86583650a853301b7aa7cfa5523d"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/fondos-casona-01/resp-b.webp",
         "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
@@ -263,7 +263,7 @@
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -356,12 +356,12 @@
         "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
-        "evidencia": "El original es mejor. Se siente más místico"
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -415,7 +415,7 @@
         "archivo": "web/ediciones/03/frentes/tablilla.webp",
         "sha256": "f2454573701b54eadd743583e25d8bee2f50205c09c15a228748367a31f6fc7d"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/retoques-06/tablilla-a.webp",
         "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
@@ -425,7 +425,7 @@
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -582,12 +582,12 @@
         "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024",
-        "evidencia": "El fondo es muy detallado de las otras. No funcionan porque le quitan énfasis al arte"
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -674,12 +674,12 @@
         "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -696,12 +696,12 @@
         "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -718,12 +718,12 @@
         "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "bbd5825ab27a1294c556bb831e5779422eab83f39c036068b485ac031b212bc8",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -774,7 +774,7 @@
         "archivo": "web/ediciones/03/frentes/h2.webp",
         "sha256": "6b28338f0f1efe07be73bf98dcc60527c436140a3fa53ddaebcf704c63c615d5"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/dictado-casona-02/h2-b.webp",
         "sha256": "bcdc63075b8731cb1338b956bedfd5c3b0b456b57153ccc82b4054b62aa3c4dc",
@@ -784,7 +784,7 @@
         "lote": "dictado-casona-02",
         "opcion": "b",
         "sha256": "bcdc63075b8731cb1338b956bedfd5c3b0b456b57153ccc82b4054b62aa3c4dc",
-        "evidencia": "Me agrada como quedó."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -802,12 +802,12 @@
         "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -885,12 +885,12 @@
         "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -1033,7 +1033,7 @@
         "archivo": "web/ediciones/03/frentes/id_anima.webp",
         "sha256": "aa569897deb9273f6e03fdc18d664e2ed82fd2f6c4b9ad8305182944c89d2655"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/fondos-casona-01/id_anima-a.webp",
         "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
@@ -1043,7 +1043,7 @@
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "ba27eaf483e76e3d10ca30f0be6c66de57a5901eb0e7cc91172871a905790109",
-        "evidencia": "Se queda me gusta"
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -1242,7 +1242,7 @@
         "archivo": "web/ediciones/03/frentes/id_chaneque.webp",
         "sha256": "41277985fc8898e6a512f610710a270ddb4af1ef639600b7a4ec18ea6481a9f6"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/ajustes-estilo-03/id_chaneque-a.webp",
         "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
@@ -1252,7 +1252,7 @@
         "lote": "ajustes-estilo-03",
         "opcion": "a",
         "sha256": "346c7b0cdb3894f4a41fb48360a4fcc540a25ee5f5cc36a17221cdd6cdcb7bf3",
-        "evidencia": "Versión recuperada para el autor en la revisión del Guardián y el Chaneque."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -1470,12 +1470,12 @@
         "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
         "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
       },
-      "estado": "frente_elegido",
+      "estado": "frente_aprobado",
       "seleccion": {
         "lote": "dictado-casona-02",
         "opcion": "original",
         "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
-        "evidencia": "Versión conservada en el voto del autor."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -1869,7 +1869,7 @@
         "archivo": "web/ediciones/03/frentes/id_mulata.webp",
         "sha256": "6335fa6e0fea0c4db9e64a927955d7b2f018e11936696f6b6a91c2ebd691dfb0"
       },
-      "estado": "ilustracion_elegida_montada",
+      "estado": "frente_aprobado",
       "ilustracion": {
         "archivo": "web/revision/retoques-04/id_mulata-a.webp",
         "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777",
@@ -1879,7 +1879,7 @@
         "lote": "retoques-04",
         "opcion": "a",
         "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777",
-        "evidencia": "Comentario del autor en Retoques 04: «Me encantó la nueva propuesta»."
+        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
       }
     },
     {
@@ -2241,12 +2241,22 @@
       "expansion": "testigos",
       "uso": "Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado.",
       "frente": {
-        "archivo": "web/mesa/cartas/rol_velar.webp",
-        "sha256": "09267fc7ae7f4cbe1a954c63e11d5a8b7ba73151b140fa38ffc428aa9b063899",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/velar-tanda-03/rol_velar-a.webp",
+        "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
+        "commit": "9adeba1246b55d5614c50f81ca09206f7c8c69cd"
       },
-      "estado": "provisional_conservado",
-      "nota": "Frente de mesa conservado"
+      "estado": "frente_aprobado",
+      "ilustracion": {
+        "archivo": "web/revision/velar-tanda-03/arte/rol_velar-a.webp",
+        "sha256": "421632466d7ffbfc50cafca8d6b2624f1889ab46bad5ec871ce53947ded3faea",
+        "commit": "9adeba1246b55d5614c50f81ca09206f7c8c69cd"
+      },
+      "seleccion": {
+        "lote": "velar-tanda-03",
+        "opcion": "a",
+        "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
+        "evidencia": "Me quedo con el velar nuevo."
+      }
     },
     {
       "id": "rol_manifestar",
@@ -2621,7 +2631,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 10,
+  "revision_arte": 11,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }
