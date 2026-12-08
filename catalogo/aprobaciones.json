@@ -984,6 +984,102 @@
         }
       ],
       "evidencia": "Frente montado a partir de la ilustración aprobada en retoques-locales-02-es_uaychivo-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+    },
+    {
+      "id": "retoques-tanda-03-es_anima-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/retoques-tanda-03/seleccion.json",
+      "objetos": [
+        {
+          "id": "es_anima",
+          "archivo": "web/revision/retoques-tanda-03/es_anima-a.webp",
+          "sha256": "42beb8267d5bdf9aec22ff968bfcebed4fb012eaf0c60a4d53373e44dcd75fcc",
+          "commit": "6f7dadbd015ade863a9b755752418757812f9465"
+        }
+      ],
+      "evidencia": "Aprobada"
+    },
+    {
+      "id": "retoques-tanda-03-id_malaire-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/retoques-tanda-03/seleccion.json",
+      "objetos": [
+        {
+          "id": "id_malaire",
+          "archivo": "web/revision/retoques-tanda-03/id_malaire-a.webp",
+          "sha256": "1fd477262a3ea4f1a9209604b742db3d53ba12a027326956a89df1b6431d2af3",
+          "commit": "6f7dadbd015ade863a9b755752418757812f9465"
+        }
+      ],
+      "evidencia": "Aprobada"
+    },
+    {
+      "id": "retoques-tanda-03-id_demonio-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/retoques-tanda-03/seleccion.json",
+      "objetos": [
+        {
+          "id": "id_demonio",
+          "archivo": "web/revision/retoques-tanda-03/id_demonio-a.webp",
+          "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad",
+          "commit": "6f7dadbd015ade863a9b755752418757812f9465"
+        }
+      ],
+      "evidencia": "Aprobada"
+    },
+    {
+      "id": "retoques-tanda-03-id_cihuateteo-original",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/retoques-tanda-03/seleccion.json",
+      "objetos": [
+        {
+          "id": "id_cihuateteo",
+          "archivo": "web/mesa/cartas/id_cihuateteo.webp",
+          "sha256": "315ae6b3bd28b10c0b2c0dd41a302fc0e10e9724f1e75c74141788719766de6a",
+          "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        }
+      ],
+      "evidencia": "Me gust mas la compoisicion de la originnal, se queda aprobada, me gustan mas loc colores."
+    },
+    {
+      "id": "retoques-tanda-03-es_charro-original",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/retoques-tanda-03/seleccion.json",
+      "objetos": [
+        {
+          "id": "es_charro",
+          "archivo": "web/mesa/cartas/es_charro.webp",
+          "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+          "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        }
+      ],
+      "evidencia": "me quedo con esta y la aprubo."
+    },
+    {
+      "id": "retoques-tanda-03-es_guardian-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/retoques-tanda-03/seleccion.json",
+      "objetos": [
+        {
+          "id": "es_guardian",
+          "archivo": "web/revision/retoques-tanda-03/es_guardian-a.webp",
+          "sha256": "2a7c256d0ace0730cf7478e271c14079cf4e7c72dd4d382f6f08238a9fe5de14",
+          "commit": "6f7dadbd015ade863a9b755752418757812f9465"
+        }
+      ],
+      "evidencia": "aprobada, solo la tierra se ve muy detallada"
     }
   ]
 }

@@ -3,86 +3,56 @@
     {
       "id": "escalofrio",
       "tipo": "Retoque localizado",
-      "accion": "Partir de la composición original indicada y cambiar el fondo púrpura a un tono frío más discreto en un espacio reconocible de la casona.",
-      "comprobacion": "Inés, su vestido, las líneas azuladas de temblor y la mano fantasmal se distinguen a tamaño de juego. El arte sigue pendiente de aprobación."
+      "accion": "Usar A y unificar en un color concreto el muro alrededor de la cabeza.",
+      "comprobacion": "Conservar el nuevo azul grisáceo, el grano de papel y la silueta. Quitar el halo y el degradado."
     },
     {
       "id": "limpia",
-      "tipo": "Retoque localizado",
-      "accion": "Trabajar sobre el frente vigente de la edición 03 y cotejar a la mujer con el retrato de Amalia. Ajustar su identidad facial si hace falta.",
-      "comprobacion": "El gesto, el huevo, el rebozo, las canas y la composición se conservan. El arte sigue pendiente de aprobación."
-    },
-    {
-      "id": "h1",
-      "tipo": "Retoque de textura",
-      "accion": "Agrupar los puntos de ceniza en manchas de pocos tonos con grano fino. Usar Acecho como prueba para las demás cartas donde aparezca ceniza.",
-      "comprobacion": "Conservar las cinco pisadas, su sentido, su alineación y su luz. La pista de ceniza debe leerse a tamaño de juego."
+      "tipo": "Color y rostro",
+      "accion": "Sobre A quitar la dominante amarilla y simplificar el rostro de Amalia.",
+      "comprobacion": "El verde domina, la piel coincide con Amalia y su expresión se resuelve con formas simples. Se conservan huevo, gesto y rebozo."
     },
     {
       "id": "kit",
-      "tipo": "Ajuste de acabado",
-      "accion": "Dar más definición a las herramientas del kit con planos intermedios, sombras de contacto y textura selectiva del papel. Recuperar riqueza en el fondo de casona donde la pida la escena.",
-      "comprobacion": "Se reconocen los objetos principales de un vistazo y se conserva el punto focal del kit."
+      "tipo": "Ajuste de color",
+      "accion": "Conservar íntegra la composición de A y retirar la dominante amarilla.",
+      "comprobacion": "Se mantienen ubicación, volumen y legibilidad de las herramientas. Revisar los neutros y conservar solo los acentos cálidos intencionales."
     },
     {
       "id": "es_planchada",
-      "tipo": "Ajuste de acabado",
-      "accion": "Reducir los pliegues y el grano del uniforme, las camas y el hospital. Agrupar sombras para dar fuerza a la figura.",
-      "comprobacion": "Se conservan la piel pálida, la mirada seria, la cercanía a la cama, la jeringa levantada y la puerta rectangular dentro del marco redondo. Se mantiene la gama carmín."
-    },
-    {
-      "id": "es_anima",
-      "tipo": "Ajuste de acabado",
-      "accion": "Simplificar pliegues y texturas de la capilla, la ropa y las velas sobre el frente que muestra el ataque frontal.",
-      "comprobacion": "Se leen la furia, las marcas de llanto y el ataque de frente. Las luces siguen destacando dentro del carmín."
-    },
-    {
-      "id": "id_malaire",
-      "tipo": "Ajuste de acabado",
-      "accion": "Agrupar las formas del fondo y reducir la textura fina en la identidad aprobada de El Mal Aire.",
-      "comprobacion": "La silueta, la acción y el encuadre de la versión aprobada siguen siendo reconocibles. El fondo conserva profundidad."
-    },
-    {
-      "id": "id_demonio",
-      "tipo": "Retoque localizado",
-      "accion": "Borrar la vela de la escalera y el papel picado que sobresale del primer escalón. Reconstruir el canto y sus sombras.",
-      "comprobacion": "Se mantiene la composición. Los escalones y el fondo quedan continuos y limpios."
-    },
-    {
-      "id": "id_cihuateteo",
-      "tipo": "Recuperación o retoque",
-      "accion": "Recuperar la corrección previa y cotejar el cruce de caminos. Si falta un archivo verificable, reparar solo bordes o vanos que interrumpan el cruce en la base vigente.",
-      "comprobacion": "La encrucijada se lee entera y las salidas quedan en perspectiva sin modificar la pose."
+      "tipo": "Retoque de fondo",
+      "accion": "Conservar la figura de A. Quitar la puerta del fondo y reconstruir el muro en su lugar.",
+      "comprobacion": "Conservar la cercanía a la cama, la mirada, la jeringa y el carmín."
     },
     {
       "id": "id_tlahuelpuchi",
-      "tipo": "Recuperación o retoque",
-      "accion": "Cotejar las variantes previas. Retirar el papel picado de la franja superior del arte seleccionado para el retoque y continuar el fondo en esa zona.",
-      "comprobacion": "Conservar la identidad y el foco. El borde superior queda limpio y sin repeticiones de textura."
-    },
-    {
-      "id": "es_charro",
-      "tipo": "Retoque de fondo",
-      "accion": "Redibujar el entorno que queda detrás del trato como un lugar concreto. Hacer coincidir suelo y sombras con el punto en que ocurre la acción.",
-      "comprobacion": "Mantener la pose y la acción del trato. La escena conserva la paleta carmín."
-    },
-    {
-      "id": "id_chocarrero",
-      "tipo": "Retoque de fondo",
-      "accion": "Reconstruir el fondo como cocina B04. Usar el fogón y el fregadero como señales del lugar, sujeto a lo que quepa en el encuadre del plano.",
-      "comprobacion": "El espíritu sigue siendo el foco. Muros, vanos y apoyos quedan unidos en una sola perspectiva."
+      "tipo": "Reconstrucción de fondo",
+      "accion": "Rehacer el fondo de la propuesta conservando el concepto y el ave intacta. Reconstruir techo, vigas, horno y primer plano.",
+      "comprobacion": "Vigas y horno continuos, vela con apoyo o ausente y flores sin duplicaciones ni cortes. El techo queda sin papel picado y con bordes definidos."
     },
     {
       "id": "es_guardian",
-      "tipo": "Rediseño de Espanto",
-      "accion": "Actualizar Maldición del entierro con el rostro, la silueta y el vestuario del Guardián de Continuidad 01 A. Centrar la acción en el oro que el guardián reclama.",
-      "comprobacion": "El mismo personaje se reconoce al compararlo con la identidad y el Espanto conserva el carmín y su escena de tesoro custodiado."
+      "tipo": "Retoque de textura",
+      "accion": "Simplificar solo la tierra del frente A aprobado.",
+      "comprobacion": "Conservar al Guardián, el oro, el encuadre y el carmín. Agrupar la tierra en formas y sombras más grandes."
     },
     {
       "id": "ev4",
-      "tipo": "Rediseño de evidencia",
-      "accion": "Elegir una habitación identificable de la casona. Instalar los apliques o focos en sus soportes y mostrar ritmos opuestos de encendido en dos planos.",
-      "comprobacion": "El parpadeo se lee con el título tapado. Cada fuente de luz tiene apoyo y sus sombras corresponden a su estado."
+      "tipo": "Ajuste de iluminación",
+      "accion": "Tomar A como base y sustituir las fuentes visibles por faroles de época.",
+      "comprobacion": "Faroles con soporte visible y luces encendidas y apagadas en dos planos."
+    },
+    {
+      "id": "t1",
+      "tipo": "Cotejo de textura",
+      "accion": "Revisar la ceniza en el frente de Lámpara UV y tomar Acecho A como referencia.",
+      "comprobacion": "Si hay ceniza, comparar grano, agrupación y legibilidad antes de proponer un retoque."
+    },
+    {
+      "id": "ev1",
+      "tipo": "Cotejo de textura",
+      "accion": "Revisar Huellas de ceniza y las demás apariciones de este material con Acecho A como referencia.",
+      "comprobacion": "La textura se lee como ceniza agrupada y mantiene el contorno de las huellas y su iluminación."
     }
   ],
   "validacion": [
