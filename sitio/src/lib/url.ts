@@ -34,7 +34,6 @@ export const TALLER = [
 export const CONSULTA = [
   { ruta: "herramientas.html", texto: "Herramientas" },
   { ruta: "iconos/cartas/sistema-vigente.html", texto: "Íconos de las cartas" },
-  { ruta: "guia-editorial.html", texto: "Guía editorial" },
 ] as const;
 
 export type Seccion = (typeof NAVEGACION)[number]["seccion"] | typeof VIDEOJUEGO_3D.seccion | "inicio" | "taller";

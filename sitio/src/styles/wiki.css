@@ -215,3 +215,62 @@
 .wiki-fuentes li > span { color: var(--color-tenue); font-size: .9rem; }
 .wiki-etiqueta { justify-self: start; padding: .1rem .5rem; border: 1px solid var(--color-linea); border-radius: 999px; font-size: .72rem !important; text-transform: uppercase; letter-spacing: .08em; }
 .wiki-vecinos { display: flex; justify-content: space-between; gap: 1rem; padding-block: 2rem; border-top: 1px solid var(--color-linea); }
+
+/* ── Sistema de diseño ─────────────────────────────────────────────── */
+.wiki-diseno-portada { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center; }
+.wiki-diseno-anclas { display: flex; list-style: none; margin: 0; padding: 0; }
+.wiki-diseno-anclas li { width: 8.5rem; margin-inline-start: -2rem; transform: rotate(var(--giro)); }
+.wiki-diseno-anclas li:first-child { margin-inline-start: 0; }
+.wiki-diseno-anclas img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1rem 2.4rem #100a10c0; }
+.wiki-pasos { counter-reset: paso; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.wiki-pasos li { counter-increment: paso; padding: 1rem; background: var(--color-superficie); border-top: 3px solid var(--color-cempasuchil); }
+.wiki-pasos li::before { content: counter(paso, decimal-leading-zero); display: block; color: var(--color-oro); font: 700 .8rem/1 ui-monospace, monospace; margin-bottom: .5rem; }
+.wiki-pasos strong { display: block; margin-bottom: .35rem; }
+.wiki-pasos p { margin: .5rem 0 0; color: var(--color-tenue); font-size: .9rem; }
+.wiki-tabla-desplazable { overflow-x: auto; margin-block: 1.25rem; }
+.wiki-tabla { width: 100%; min-width: 40rem; border-collapse: collapse; font-size: .9rem; }
+.wiki-tabla th, .wiki-tabla td { padding: .7rem .8rem; text-align: start; vertical-align: top; border-bottom: 1px solid var(--color-linea); }
+.wiki-tabla thead th { color: var(--color-oro); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.wiki-tabla tbody th { color: var(--color-crema); font-weight: 700; }
+.wiki-tabla td { color: var(--color-tenue); }
+.wiki-tabla td.wiki-si { color: var(--color-crema); background: #7fbf8f12; }
+.wiki-cita { font-style: italic; }
+.wiki-desplegable { margin-block: 1rem; padding: .8rem 1rem; background: var(--color-superficie); }
+.wiki-desplegable summary { cursor: pointer; color: var(--color-oro); }
+.wiki-desplegable pre { white-space: pre-wrap; font-size: .85rem; color: var(--color-crema); margin: .8rem 0 0; }
+.wiki-paleta code, .wiki-pictogramas code { font-size: .75rem; color: var(--color-tenue); }
+.wiki-paleta .wiki-meta { margin: .1rem 0 .2rem; font-size: .78rem; }
+.wiki-paleta-compacta { grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); }
+.wiki-paleta-compacta .wiki-muestra-color { height: 1.8rem; }
+.wiki-espantos-paleta { margin-block: 2rem; padding: 1.25rem; background: linear-gradient(120deg, #58001733, transparent); border-inline-start: 3px solid #b12149; }
+.wiki-abanico { display: flex; }
+.wiki-abanico img { width: 6rem; height: auto; border-radius: 5px; box-shadow: 0 .6rem 1.4rem #100a10c0; }
+.wiki-abanico img + img { margin-inline-start: -2.5rem; }
+.wiki-referencias { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.25rem; margin-block: 1.25rem; }
+.wiki-referencias article { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; align-items: start; }
+.wiki-referencias img { width: 100%; height: auto; border-radius: 5px; }
+.wiki-referencias h3 { margin: .2rem 0 .4rem; font-size: 1.1rem; }
+.wiki-referencias p { margin: 0 0 .4rem; font-size: .88rem; }
+.wiki-sino { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; }
+.wiki-sino article { padding: 1rem; background: var(--color-superficie); }
+.wiki-sino h3 { margin: 0 0 .75rem; font-size: 1.1rem; }
+.wiki-sino-par { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.wiki-sino-par figure { margin: 0; }
+.wiki-sino-par img { width: 100%; height: auto; border-radius: 4px; }
+.wiki-sino-par figcaption { margin-top: .35rem; font-size: .75rem; font-weight: 700; }
+.wiki-sino p { margin: .75rem 0 0; font-size: .88rem; color: var(--color-tenue); }
+.wiki-si { color: #7fbf8f; }
+.wiki-no { color: #e0707a; }
+.wiki-reversos { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.wiki-reversos img { display: block; width: 100%; height: auto; border-radius: 5px; margin-bottom: .4rem; }
+.wiki-reversos li { display: flex; flex-direction: column; font-size: .88rem; }
+.wiki-pictogramas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .75rem; list-style: none; padding: 0; }
+.wiki-pictogramas li { display: flex; flex-direction: column; gap: .3rem; padding: .9rem; border-radius: 6px; }
+.wiki-pictogramas span svg { width: 2.4rem; height: 2.4rem; }
+.wiki-pictogramas code { color: inherit; opacity: .8; }
+@media (max-width: 760px) {
+  .wiki-diseno-portada { grid-template-columns: minmax(0, 1fr); }
+  .wiki-diseno-anclas li { width: 6.5rem; }
+}
+.wiki-bloque > h3 { margin-top: 2.25rem; }
+.wiki-ancla { display: block; scroll-margin-top: 5rem; }
