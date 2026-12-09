@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "lote": "revision-tanda-03-impresion",
+  "total": 15,
+  "completo": true,
+  "elecciones": [
+    {
+      "id": "ev4",
+      "opcion": "a",
+      "sha256": "ad9a904612f8b4186317cf97cfac1522a1776b0474ce0e1ad536487a448c71c5"
+    },
+    {
+      "id": "ev6",
+      "opcion": "original",
+      "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
+      "porque": "la opcion A, le pusiste doble visagra, basate en la puerta de portazo"
+    },
+    {
+      "id": "id_chocarrero",
+      "opcion": "a",
+      "sha256": "495a72fa8b9507d62095a6cc780e27ccc1e88d5e1d7a4a2b60c802305225daca",
+      "nota": "le quitaste laas lineas fantasmales cerca de las sillas, "
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "opcion": "a",
+      "sha256": "0e76bdc291657830ff82f51ccb323dc1997b15728b3694b7c2af34a646c6ebb2",
+      "nota": "no no, regresa la paltea de colores anterior de ave, queria que la sombra q genera del suelo se viera como un fantasma, como si se reflejara su verdadreea identidad"
+    },
+    {
+      "id": "pentagrama",
+      "opcion": "a",
+      "sha256": "001346ff2748a5190ed2ce3149539022de4e71d5fe86000c784d980c30324cd8",
+      "nota": "aprobada"
+    },
+    {
+      "id": "h4",
+      "opcion": "original",
+      "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f",
+      "porque": "Hiciste lo contrario, la opcion A parece q se ilumina gracias al fantasma, se debe ver: un fantasma en la oscuridad de fondo, y que se vea como cada farola que rompe hace que la oscuridad desde donde esta se vaya apoderando de la escena, y actualemnte parece que el fantasama es parte de la parde en lugar de estar parado en la oscuridad al final del pasillo rompiendo todo. "
+    },
+    {
+      "id": "h1",
+      "opcion": "original",
+      "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720",
+      "porque": "habias hecho una mejor en el chat de la comparto, y esa se queda, aqui le dejaste el pasillo infinot en la A"
+    },
+    {
+      "id": "h2",
+      "opcion": "a",
+      "sha256": "5084414937bc0c6c3a4144d9f7694e19ba4b03223dee43494f60e3f3943b611d",
+      "nota": "aprobada"
+    },
+    {
+      "id": "escalofrio",
+      "opcion": "a",
+      "sha256": "619d74f1250e5e7acd991b27810f6a10bf92085e443cd85044c2368c4646d144",
+      "nota": "mucho mejor "
+    },
+    {
+      "id": "esc",
+      "opcion": "a",
+      "sha256": "c09a07239ddbea03df2243b1da58b94dcde1528599163992912c8cd26d701c0d",
+      "nota": "se queda esta"
+    },
+    {
+      "id": "R01",
+      "opcion": "a",
+      "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95"
+    },
+    {
+      "id": "R02",
+      "opcion": "original",
+      "sha256": "9ee91a9a293c6e2bcd45e4a6241b5762a7bd7bd7823a7a92602770abe8a1f8b2",
+      "nota": "queria una propuesta nueva acorde a la carta no un rediseño"
+    },
+    {
+      "id": "R03",
+      "opcion": "a",
+      "sha256": "bd3fd2b54000c0c90456720f16d5183b983b49dcb2d63bec2f8a1558877f9562",
+      "nota": "conserva el arte, este es mas detallado en resolucion para imprimr iugal en la crta de caceria, pero, yo queria otra propuesta"
+    },
+    {
+      "id": "R04",
+      "opcion": "original",
+      "sha256": "3e5cbfd8be403dc342abe94cd2497ab2121f407b39d1a3df6141938dbf8708ee"
+    },
+    {
+      "id": "R05",
+      "opcion": "original",
+      "sha256": "9f667326e7eca10a83f3f5cbf6678681b939d586c4f588df511c1676ee234a23"
+    }
+  ],
+  "notas": []
+}

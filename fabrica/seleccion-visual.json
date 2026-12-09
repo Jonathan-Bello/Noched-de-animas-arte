@@ -2945,6 +2945,171 @@
    "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
    "registrado": "2026-12-08",
    "nota": "lo apruebo, ahora si creo que ya esta la siguiente tirada."
+  },
+  {
+   "id": "ev4",
+   "nombre": "Luces parpadeantes",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/revision-tanda-03-impresion/ev4-a.webp",
+   "sha256": "ad9a904612f8b4186317cf97cfac1522a1776b0474ce0e1ad536487a448c71c5",
+   "registrado": "2026-12-08",
+   "nota": null
+  },
+  {
+   "id": "ev6",
+   "nombre": "Olor a azufre",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "original",
+   "alcance": "vigente_con_retoque_pendiente",
+   "archivo": "web/mesa/cartas/ev6.webp",
+   "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
+   "registrado": "2026-12-08",
+   "nota": "la opcion A, le pusiste doble visagra, basate en la puerta de portazo"
+  },
+  {
+   "id": "id_chocarrero",
+   "nombre": "El Espíritu Chocarrero",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "base_de_retoque",
+   "archivo": "web/revision/revision-tanda-03-impresion/id_chocarrero-a.webp",
+   "sha256": "495a72fa8b9507d62095a6cc780e27ccc1e88d5e1d7a4a2b60c802305225daca",
+   "registrado": "2026-12-08",
+   "nota": "le quitaste laas lineas fantasmales cerca de las sillas, "
+  },
+  {
+   "id": "id_tlahuelpuchi",
+   "nombre": "Tlahuelpuchi",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "base_de_retoque",
+   "archivo": "web/revision/revision-tanda-03-impresion/id_tlahuelpuchi-a.webp",
+   "sha256": "0e76bdc291657830ff82f51ccb323dc1997b15728b3694b7c2af34a646c6ebb2",
+   "registrado": "2026-12-08",
+   "nota": "no no, regresa la paltea de colores anterior de ave, queria que la sombra q genera del suelo se viera como un fantasma, como si se reflejara su verdadreea identidad"
+  },
+  {
+   "id": "pentagrama",
+   "nombre": "Pentagrama",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/revision-tanda-03-impresion/pentagrama-a.webp",
+   "sha256": "001346ff2748a5190ed2ce3149539022de4e71d5fe86000c784d980c30324cd8",
+   "registrado": "2026-12-08",
+   "nota": "aprobada"
+  },
+  {
+   "id": "h4",
+   "nombre": "Apagón",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "original",
+   "alcance": "vigente_con_retoque_pendiente",
+   "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp",
+   "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f",
+   "registrado": "2026-12-08",
+   "nota": "Hiciste lo contrario, la opcion A parece q se ilumina gracias al fantasma, se debe ver: un fantasma en la oscuridad de fondo, y que se vea como cada farola que rompe hace que la oscuridad desde donde esta se vaya apoderando de la escena, y actualemnte parece que el fantasama es parte de la parde en lugar de estar parado en la oscuridad al final del pasillo rompiendo todo. "
+  },
+  {
+   "id": "h1",
+   "nombre": "Acecho",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "original",
+   "alcance": "frente_aprobado_desde_adjunto",
+   "archivo": "web/revision/dictado-casona-07-ronda-9/h1-a.webp",
+   "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720",
+   "registrado": "2026-12-08",
+   "nota": "habias hecho una mejor en el chat de la comparto, y esa se queda, aqui le dejaste el pasillo infinot en la A"
+  },
+  {
+   "id": "h2",
+   "nombre": "Lamento",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/revision-tanda-03-impresion/h2-a.webp",
+   "sha256": "5084414937bc0c6c3a4144d9f7694e19ba4b03223dee43494f60e3f3943b611d",
+   "registrado": "2026-12-08",
+   "nota": "aprobada"
+  },
+  {
+   "id": "escalofrio",
+   "nombre": "Escalofrío",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/revision-tanda-03-impresion/escalofrio-a.webp",
+   "sha256": "619d74f1250e5e7acd991b27810f6a10bf92085e443cd85044c2368c4646d144",
+   "registrado": "2026-12-08",
+   "nota": "mucho mejor "
+  },
+  {
+   "id": "esc",
+   "nombre": "Esconderse",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/revision-tanda-03-impresion/esc-a.webp",
+   "sha256": "c09a07239ddbea03df2243b1da58b94dcde1528599163992912c8cd26d701c0d",
+   "registrado": "2026-12-08",
+   "nota": "se queda esta"
+  },
+  {
+   "id": "R01",
+   "nombre": "Reglas 1: Tu turno",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "preferencia_visual",
+   "archivo": "web/revision/revision-tanda-03-impresion/R01-a.webp",
+   "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
+   "registrado": "2026-12-08",
+   "nota": null
+  },
+  {
+   "id": "R02",
+   "nombre": "Reglas 2: Investigar",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "original",
+   "alcance": "vigente_con_escena_nueva_pendiente",
+   "archivo": "web/mesa/cartas/R02.webp",
+   "sha256": "9ee91a9a293c6e2bcd45e4a6241b5762a7bd7bd7823a7a92602770abe8a1f8b2",
+   "registrado": "2026-12-08",
+   "nota": "queria una propuesta nueva acorde a la carta no un rediseño"
+  },
+  {
+   "id": "R03",
+   "nombre": "Reglas 3: Peligro",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "a",
+   "alcance": "frente_conservado_para_impresion",
+   "archivo": "web/revision/revision-tanda-03-impresion/R03-a.webp",
+   "sha256": "bd3fd2b54000c0c90456720f16d5183b983b49dcb2d63bec2f8a1558877f9562",
+   "registrado": "2026-12-08",
+   "nota": "conserva el arte, este es mas detallado en resolucion para imprimr iugal en la crta de caceria, pero, yo queria otra propuesta"
+  },
+  {
+   "id": "R04",
+   "nombre": "Reglas 4: El ánima",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "original",
+   "alcance": "preferencia_visual",
+   "archivo": "web/mesa/cartas/R04.webp",
+   "sha256": "3e5cbfd8be403dc342abe94cd2497ab2121f407b39d1a3df6141938dbf8708ee",
+   "registrado": "2026-12-08",
+   "nota": null
+  },
+  {
+   "id": "R05",
+   "nombre": "El espíritu",
+   "lote": "revision-tanda-03-impresion",
+   "voto": "original",
+   "alcance": "preferencia_visual",
+   "archivo": "web/mesa/cartas/R05.webp",
+   "sha256": "9f667326e7eca10a83f3f5cbf6678681b939d586c4f588df511c1676ee234a23",
+   "registrado": "2026-12-08",
+   "nota": null
   }
  ]
 }
