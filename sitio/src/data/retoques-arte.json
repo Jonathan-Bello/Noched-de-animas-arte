@@ -1,94 +1,46 @@
 {
   "arte": [
     {
-      "id": "ev4",
-      "tipo": "Revisión de arte",
-      "accion": "Quitar el papel picado, simplificar el corredor y hacer legible el parpadeo con faroles encendidos y apagados.",
-      "comprobacion": "El indicio se reconoce a tamaño de carta."
-    },
-    {
       "id": "ev6",
-      "tipo": "Revisión de arte",
-      "accion": "Hacer coincidir la forma de la puerta con el marco arqueado.",
-      "comprobacion": "Hojas, arco, jambas y umbral forman un solo vano."
+      "tipo": "Retoque de carpintería",
+      "accion": "Conservar el humo de azufre. Ajustar la puerta con Portazo como referencia.",
+      "comprobacion": "La hoja y su marco se alinean. La manija queda del lado opuesto al eje."
     },
     {
       "id": "id_chocarrero",
-      "tipo": "Revisión de arte",
-      "accion": "Retirar la planta que sobresale de la esquina superior y definir el fondo detrás de las sillas voladoras.",
-      "comprobacion": "Los muebles y muros tienen bordes definidos. Se conservan la figura, las sillas y los platos."
+      "tipo": "Retoque localizado",
+      "accion": "Recuperar las líneas de movimiento en las dos sillas voladoras sobre la opción A.",
+      "comprobacion": "Mantener las sillas, platos y paleta morada del fondo elegido."
     },
     {
       "id": "id_tlahuelpuchi",
-      "tipo": "Revisión de arte",
-      "accion": "Elevar el techo, separar y rehacer el borde de la ventana y mostrar el guajolote como una aparición translúcida.",
-      "comprobacion": "Se distingue la franja de muro encima de la ventana y se reconoce el ave fantasmal."
-    },
-    {
-      "id": "pentagrama",
-      "tipo": "Revisión de arte",
-      "accion": "Simplificar materia y detalle de las líneas con el acabado mate usado para la ceniza.",
-      "comprobacion": "La estrella, las velas y la forma de la marca siguen legibles."
+      "tipo": "Retoque de color y sombra",
+      "accion": "Recuperar los tonos del guajolote. Proyectar su identidad espectral en el piso.",
+      "comprobacion": "La sombra se lee como una mujer sobre las losetas y la ventana conserva al guajolote."
     },
     {
       "id": "h4",
-      "tipo": "Revisión de arte",
-      "accion": "Mostrar cómo la oscuridad retrocede y deja ver el corredor.",
-      "comprobacion": "Se percibe la transición de sombra a luz."
-    },
-    {
-      "id": "h1",
-      "tipo": "Revisión de arte",
-      "accion": "Añadir una puerta abierta o un vano frente a Inés para que se entienda que entra a una habitación.",
-      "comprobacion": "El cambio se limita al hueco de la puerta. Inés, el corredor y las huellas se cotejan con el original."
-    },
-    {
-      "id": "h2",
-      "tipo": "Revisión de arte",
-      "accion": "Quitar la boca gigante del fondo y el arco que está encima.",
-      "comprobacion": "Se conservan el casete, la grabadora y los demás elementos."
-    },
-    {
-      "id": "escalofrio",
-      "tipo": "Revisión de arte",
-      "accion": "Comparar la paleta vigente con un estudio más frío y desaturado.",
-      "comprobacion": "El azul de las líneas y la mano se lee junto a los demás efectos del mazo."
-    },
-    {
-      "id": "esc",
-      "tipo": "Revisión de arte",
-      "accion": "Reducir la dominante amarilla de la escena.",
-      "comprobacion": "Crema neutro en luces y piel. Ámbar localizado cerca del farol."
-    },
-    {
-      "id": "R01",
-      "tipo": "Rediseño de ilustración informativa",
-      "accion": "Preparar una ilustración independiente para Tu turno, con composición completa.",
-      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+      "tipo": "Rediseño de la acción",
+      "accion": "Situar al fantasma de pie en el fondo y mostrar cómo se apagan los faroles sucesivos.",
+      "comprobacion": "Farol encendido cerca del espectador, faroles rotos hacia el fondo y una silueta separada del muro."
     },
     {
       "id": "R02",
       "tipo": "Rediseño de ilustración informativa",
-      "accion": "Preparar una ilustración independiente para Investigar, con composición completa.",
-      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+      "accion": "Mostrar una investigación con un termómetro junto al indicio.",
+      "comprobacion": "La acción se entiende por el instrumento, la escarcha y la mirada del personaje."
     },
     {
       "id": "R03",
       "tipo": "Rediseño de ilustración informativa",
-      "accion": "Preparar una ilustración independiente para Peligro, con composición completa.",
-      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+      "accion": "Comparar una escena distinta de peligro. La opción elegida de la ronda anterior permanece en el PDF.",
+      "comprobacion": "El ánima y la reacción de defensa se leen a tamaño de carta."
     },
     {
-      "id": "R04",
-      "tipo": "Rediseño de ilustración informativa",
-      "accion": "Preparar una ilustración independiente para El ánima, con composición completa.",
-      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
-    },
-    {
-      "id": "R05",
-      "tipo": "Rediseño de ilustración informativa",
-      "accion": "Preparar una ilustración independiente para El espíritu, con composición completa.",
-      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+      "id": "caceria",
+      "tipo": "Montaje de prueba",
+      "accion": "Probar el mismo arte de Peligro en Cacería para cotejarlo en impresión.",
+      "comprobacion": "Mantener el marco, icono y texto de Cacería."
     }
   ],
   "validacion": [

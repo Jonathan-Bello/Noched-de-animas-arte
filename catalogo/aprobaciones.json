@@ -1441,6 +1441,130 @@
         }
       ],
       "evidencia": "lo apruebo, ahora si creo que ya esta la siguiente tirada."
+    },
+    {
+      "id": "revision-tanda-03-impresion-pentagrama-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion/seleccion.json",
+      "objetos": [
+        {
+          "id": "pentagrama",
+          "archivo": "web/revision/revision-tanda-03-impresion/pentagrama-a.webp",
+          "sha256": "001346ff2748a5190ed2ce3149539022de4e71d5fe86000c784d980c30324cd8",
+          "commit": "47746b5a5a62afd45a486fb355fac287a246956d",
+          "ilustracion": {
+            "archivo": "web/revision/revision-tanda-03-impresion/arte/pentagrama-a.webp",
+            "sha256": "c75a6206fb79685ea03942fbf773e10cb43b2582e08d9251781675b4bf9eab50",
+            "commit": "47746b5a5a62afd45a486fb355fac287a246956d"
+          }
+        }
+      ],
+      "evidencia": "aprobada"
+    },
+    {
+      "id": "revision-tanda-03-impresion-h1-adjunto",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion/seleccion.json",
+      "objetos": [
+        {
+          "id": "h1",
+          "archivo": "web/ediciones/03/frentes/h1.webp",
+          "sha256": "5e900467c5fdfaadbf420c58743aab967a0c4682a8430b3c915a177f29a831db",
+          "ilustracion": {
+            "archivo": "web/ediciones/03/arte/h1-entrada-cuarto.webp",
+            "sha256": "2e56ba4422b1359929ef3c937c1a94cbb9ee5abc208e023fd42a180724bfde0f"
+          }
+        }
+      ],
+      "evidencia": "El autor adjunta la ilustración de Acecho con el cuarto al frente y confirma «esa se queda»."
+    },
+    {
+      "id": "revision-tanda-03-impresion-h2-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion/seleccion.json",
+      "objetos": [
+        {
+          "id": "h2",
+          "archivo": "web/revision/revision-tanda-03-impresion/h2-a.webp",
+          "sha256": "5084414937bc0c6c3a4144d9f7694e19ba4b03223dee43494f60e3f3943b611d",
+          "commit": "47746b5a5a62afd45a486fb355fac287a246956d",
+          "ilustracion": {
+            "archivo": "web/revision/revision-tanda-03-impresion/arte/h2-a.webp",
+            "sha256": "7663c0bf7af618ebda35834f4c69b6a683764df069ab053d3a695dba2bc2972b",
+            "commit": "47746b5a5a62afd45a486fb355fac287a246956d"
+          }
+        }
+      ],
+      "evidencia": "aprobada"
+    },
+    {
+      "id": "revision-tanda-03-impresion-escalofrio-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion/seleccion.json",
+      "objetos": [
+        {
+          "id": "escalofrio",
+          "archivo": "web/revision/revision-tanda-03-impresion/escalofrio-a.webp",
+          "sha256": "619d74f1250e5e7acd991b27810f6a10bf92085e443cd85044c2368c4646d144",
+          "commit": "47746b5a5a62afd45a486fb355fac287a246956d",
+          "ilustracion": {
+            "archivo": "web/revision/revision-tanda-03-impresion/arte/escalofrio-a.webp",
+            "sha256": "4980966b0a95663c21a5c734ad795e486840dc57ce1417fecce13f5effd2bcaa",
+            "commit": "47746b5a5a62afd45a486fb355fac287a246956d"
+          }
+        }
+      ],
+      "evidencia": "mucho mejor "
+    },
+    {
+      "id": "revision-tanda-03-impresion-esc-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion/seleccion.json",
+      "objetos": [
+        {
+          "id": "esc",
+          "archivo": "web/revision/revision-tanda-03-impresion/esc-a.webp",
+          "sha256": "c09a07239ddbea03df2243b1da58b94dcde1528599163992912c8cd26d701c0d",
+          "commit": "47746b5a5a62afd45a486fb355fac287a246956d",
+          "ilustracion": {
+            "archivo": "web/revision/revision-tanda-03-impresion/arte/esc-a.webp",
+            "sha256": "cc85c0bbf068bfff312ba8bdbe535c29d0ccb41811ba56d31b69b24237820ebc",
+            "commit": "47746b5a5a62afd45a486fb355fac287a246956d"
+          }
+        }
+      ],
+      "evidencia": "se queda esta"
+    },
+    {
+      "id": "revision-tanda-03-impresion-R03-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion/seleccion.json",
+      "objetos": [
+        {
+          "id": "R03",
+          "archivo": "web/revision/revision-tanda-03-impresion/R03-a.webp",
+          "sha256": "bd3fd2b54000c0c90456720f16d5183b983b49dcb2d63bec2f8a1558877f9562",
+          "commit": "47746b5a5a62afd45a486fb355fac287a246956d",
+          "ilustracion": {
+            "archivo": "web/revision/revision-tanda-03-impresion/arte/R03-a.webp",
+            "sha256": "465422d8544a6b44f5ede7ffec7f3adf104e59e88d08598121d7f80a946f4897",
+            "commit": "47746b5a5a62afd45a486fb355fac287a246956d"
+          }
+        }
+      ],
+      "evidencia": "conserva el arte, este es mas detallado en resolucion para imprimr iugal en la crta de caceria, pero, yo queria otra propuesta"
     }
   ]
 }

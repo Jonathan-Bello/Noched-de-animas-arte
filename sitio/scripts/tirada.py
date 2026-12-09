@@ -23,6 +23,7 @@ COLUMNAS, FILAS = 4, 4
 POR_HOJA = COLUMNAS * FILAS
 CAJA_ARTE = (22, 90, 558, 788)
 CAJA_FRENTE = (580, 880)
+CAJA_MONTAJE = (20, 88, 560, 792)
 INVESTIGADORES = (
     ("ines", "Inés"), ("rafael", "Rafael"), ("tomas", "Tomás"),
     ("amalia", "Amalia"), ("mateo", "Padre Mateo"),
@@ -134,7 +135,18 @@ def sumar_sangrado(imagen):
     return salida
 
 
-def imagen_impresion(path):
+def montar_arte_para_impresion(frente, path):
+    x0, y0, x1, y1 = CAJA_MONTAJE
+    con_marco = frente.resize((CAJA_FRENTE[0] * 2, CAJA_FRENTE[1] * 2), Image.Resampling.LANCZOS)
+    with Image.open(path) as original:
+        destino = ((x1 - x0) * 2, (y1 - y0) * 2)
+        if original.width < destino[0] or original.height < destino[1]:
+            raise ValueError(f"Falta resolución nativa para montar {path.name}")
+        con_marco.paste(ImageOps.fit(original.convert("RGB"), destino), (x0 * 2, y0 * 2))
+    return con_marco
+
+
+def imagen_impresion(path, arte=None):
     if path.suffix == ".svg":
         with pymupdf.open(stream=path.read_bytes(), filetype="svg") as svg:
             raster = svg[0].get_pixmap(dpi=300, alpha=False)
@@ -142,6 +154,8 @@ def imagen_impresion(path):
     else:
         with Image.open(path) as original:
             im = original.convert("RGB")
+        if arte is not None:
+            im = montar_arte_para_impresion(im, arte)
         if path.stem.endswith("-retrato"):
             im = ImageOps.fit(im, CAJA_FRENTE, centering=(.5, .25))
         im = sumar_sangrado(im)
@@ -174,6 +188,10 @@ def generar_tabloides(edicion, raiz, ruta_recurso, destino, retratos):
     imagen = lru_cache(maxsize=None)(imagen_impresion)
     corduras, cantidad_cordura = generar_cordura(edicion, raiz, retratos, ruta_recurso)
     hojas = planificar(edicion, corduras, cantidad_cordura, ruta_recurso)
+    artes = {
+        ruta_recurso("frentes", c["id"], c["frente"]): raiz / "recursos" / "arte" / f'{c["id"]}.webp'
+        for c in edicion["cartas"] if c.get("arte_montado_para_impresion")
+    }
     canvas = Canvas(str(destino), pagesize=TAMANO_TABLOIDE, pageCompression=1)
     canvas.setTitle(f"Noche de Ánimas · Edición {edicion['numero']:02d} · Tabloide")
     canvas.setSubject(f"Revisión de arte {edicion['revision_arte']} · {edicion['totales']['piezas']} piezas")
@@ -192,7 +210,7 @@ def generar_tabloides(edicion, raiz, ruta_recurso, destino, retratos):
             for i, (frente, reverso, extra) in enumerate(piezas):
                 ruta = reverso if vuelta else frente
                 x, y = posicion(i, vuelta)
-                canvas.drawImage(imagen(raiz / ruta), x-SANGRADO, y-SANGRADO,
+                canvas.drawImage(imagen(raiz / ruta, artes.get(ruta) if not vuelta else None), x-SANGRADO, y-SANGRADO,
                                  width=ANCHO+2*SANGRADO, height=ALTO+2*SANGRADO)
                 marcas(canvas, x, y)
                 if extra:

@@ -2,7 +2,7 @@
 import Wiki from "../layouts/Wiki.astro";
 import WikiIndice from "../components/WikiIndice.astro";
 import { estadosEdicion, oficial, recursoEdicion, tercera } from "../lib/ediciones";
-import lote from "../../../web/revision/revision-tanda-03-impresion/lote.json";
+import lote from "../../../web/revision/revision-tanda-03-impresion-ronda-2/lote.json";
 import plan from "../data/retoques-arte.json";
 import { url } from "../lib/url";
 
@@ -35,7 +35,7 @@ const grupos = [
       <p class="wiki-rotulo"><a href={url("cartas.html")}>Cartas</a> / Edición 03</p>
       <h1>Plan de retoques</h1>
       <p class="wiki-entrada">{plan.arte.length} cartas para revisión artística y {plan.validacion.length} frentes provisionales para cotejo.</p>
-      <p><a href={url("revision.html?lote=revision-tanda-03-impresion")}>Comparar las {lote.cartas.length} propuestas con los frentes vigentes</a></p>
+      <p><a href={url("revision.html?lote=revision-tanda-03-impresion-ronda-2")}>Comparar las {lote.cartas.length} propuestas con los frentes vigentes</a></p>
     </header>
     <div class="wiki-articulo">
       <WikiIndice secciones={indice} />
