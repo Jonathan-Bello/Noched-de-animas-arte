@@ -49,7 +49,9 @@ La portada en `/Noched-de-animas-arte/index.html` enlaza con las fichas de Alex 
 
 ## Imprimir y consultar el arte de la Edición 03
 
-El comando de compilación genera el PDF de tabloides por reverso y las ilustraciones individuales desde el manifiesto de la Edición 03. En la página de la edición, «Ver arte solo» abre la ilustración independiente o el recorte del área ilustrada del frente. El índice `web/ediciones/03/arte.json` conserva el archivo de origen y los hashes.
+El comando de compilación genera el PDF de tabloides compactos con su reverso por pieza y las ilustraciones individuales desde el manifiesto de la Edición 03. En la página de la edición, «Ver arte solo» abre la ilustración independiente o el recorte del área ilustrada del frente. El índice `web/ediciones/03/arte.json` conserva el archivo de origen y los hashes.
+
+Los tabloides de la Edición 03 ocupan todas las casillas y señalan los recambios de Cordura. La escala de Cordura usa los retratos de Inés, Rafael, Tomás, Amalia y Padre Mateo.
 
 ## Publicar
 

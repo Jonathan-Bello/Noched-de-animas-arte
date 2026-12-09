@@ -1,11 +1,153 @@
 {
-  "arte": [],
+  "arte": [
+    {
+      "id": "ev4",
+      "tipo": "Revisión de arte",
+      "accion": "Quitar el papel picado, simplificar el corredor y hacer legible el parpadeo con faroles encendidos y apagados.",
+      "comprobacion": "El indicio se reconoce a tamaño de carta."
+    },
+    {
+      "id": "ev6",
+      "tipo": "Revisión de arte",
+      "accion": "Hacer coincidir la forma de la puerta con el marco arqueado.",
+      "comprobacion": "Hojas, arco, jambas y umbral forman un solo vano."
+    },
+    {
+      "id": "id_chocarrero",
+      "tipo": "Revisión de arte",
+      "accion": "Retirar la planta que sobresale de la esquina superior y definir el fondo detrás de las sillas voladoras.",
+      "comprobacion": "Los muebles y muros tienen bordes definidos. Se conservan la figura, las sillas y los platos."
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "tipo": "Revisión de arte",
+      "accion": "Elevar el techo, separar y rehacer el borde de la ventana y mostrar el guajolote como una aparición translúcida.",
+      "comprobacion": "Se distingue la franja de muro encima de la ventana y se reconoce el ave fantasmal."
+    },
+    {
+      "id": "pentagrama",
+      "tipo": "Revisión de arte",
+      "accion": "Simplificar materia y detalle de las líneas con el acabado mate usado para la ceniza.",
+      "comprobacion": "La estrella, las velas y la forma de la marca siguen legibles."
+    },
+    {
+      "id": "h4",
+      "tipo": "Revisión de arte",
+      "accion": "Mostrar cómo la oscuridad retrocede y deja ver el corredor.",
+      "comprobacion": "Se percibe la transición de sombra a luz."
+    },
+    {
+      "id": "h1",
+      "tipo": "Revisión de arte",
+      "accion": "Añadir una puerta abierta o un vano frente a Inés para que se entienda que entra a una habitación.",
+      "comprobacion": "El cambio se limita al hueco de la puerta. Inés, el corredor y las huellas se cotejan con el original."
+    },
+    {
+      "id": "h2",
+      "tipo": "Revisión de arte",
+      "accion": "Quitar la boca gigante del fondo y el arco que está encima.",
+      "comprobacion": "Se conservan el casete, la grabadora y los demás elementos."
+    },
+    {
+      "id": "escalofrio",
+      "tipo": "Revisión de arte",
+      "accion": "Comparar la paleta vigente con un estudio más frío y desaturado.",
+      "comprobacion": "El azul de las líneas y la mano se lee junto a los demás efectos del mazo."
+    },
+    {
+      "id": "esc",
+      "tipo": "Revisión de arte",
+      "accion": "Reducir la dominante amarilla de la escena.",
+      "comprobacion": "Crema neutro en luces y piel. Ámbar localizado cerca del farol."
+    },
+    {
+      "id": "R01",
+      "tipo": "Rediseño de ilustración informativa",
+      "accion": "Preparar una ilustración independiente para Tu turno, con composición completa.",
+      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+    },
+    {
+      "id": "R02",
+      "tipo": "Rediseño de ilustración informativa",
+      "accion": "Preparar una ilustración independiente para Investigar, con composición completa.",
+      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+    },
+    {
+      "id": "R03",
+      "tipo": "Rediseño de ilustración informativa",
+      "accion": "Preparar una ilustración independiente para Peligro, con composición completa.",
+      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+    },
+    {
+      "id": "R04",
+      "tipo": "Rediseño de ilustración informativa",
+      "accion": "Preparar una ilustración independiente para El ánima, con composición completa.",
+      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+    },
+    {
+      "id": "R05",
+      "tipo": "Rediseño de ilustración informativa",
+      "accion": "Preparar una ilustración independiente para El espíritu, con composición completa.",
+      "comprobacion": "La ilustración funciona sola. El montaje conserva la información y los iconos de la carta."
+    }
+  ],
   "validacion": [
     {
       "id": "cordura",
       "tipo": "Cotejo de plantilla provisional",
       "accion": "Probar el recorrido del clip sobre la plantilla impresa. El contraste está confirmado y el icono de Cacería se elevó 1 mm junto al 4.",
       "comprobacion": "El clip se desplaza por toda la escala sin cubrir los números vecinos."
+    }
+  ],
+  "paleta": [
+    {
+      "id": "ev0",
+      "nombre": "Bajo cero",
+      "tono": "Azul hielo",
+      "hex": "#79ACC9",
+      "estado": "Azul elegido"
+    },
+    {
+      "id": "ev1",
+      "nombre": "Huellas de ceniza",
+      "tono": "Violeta ceniza",
+      "hex": "#9280AC",
+      "estado": "Propuesto"
+    },
+    {
+      "id": "ev2",
+      "nombre": "Susurros",
+      "tono": "Verde petróleo",
+      "hex": "#386F69",
+      "estado": "Propuesto"
+    },
+    {
+      "id": "ev3",
+      "nombre": "Objetos movidos",
+      "tono": "Terracota",
+      "hex": "#A8654E",
+      "estado": "Propuesto"
+    },
+    {
+      "id": "ev4",
+      "nombre": "Luces parpadeantes",
+      "tono": "Ámbar",
+      "hex": "#D89B49",
+      "estado": "Propuesto"
+    },
+    {
+      "id": "ev5",
+      "nombre": "Marcas en el espejo",
+      "tono": "Plata fría",
+      "hex": "#A8B6C0",
+      "estado": "Propuesto"
+    },
+    {
+      "id": "ev6",
+      "nombre": "Olor a azufre",
+      "tono": "Amarillo sulfuroso",
+      "hex": "#C7BE59",
+      "estado": "Propuesto"
     }
   ]
 }

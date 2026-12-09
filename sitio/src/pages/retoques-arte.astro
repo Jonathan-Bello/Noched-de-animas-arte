@@ -2,15 +2,17 @@
 import Wiki from "../layouts/Wiki.astro";
 import WikiIndice from "../components/WikiIndice.astro";
 import { estadosEdicion, oficial, recursoEdicion, tercera } from "../lib/ediciones";
+import lote from "../../../web/revision/revision-tanda-03-impresion/lote.json";
 import plan from "../data/retoques-arte.json";
 import { url } from "../lib/url";
 
+const propuestas = new Map(lote.cartas.map(carta => [carta.id, carta.a]));
 const vigentes = new Map(tercera.cartas.map(carta => [carta.id, carta]));
 const ficha = (nota: typeof plan.arte[number]) => {
   const carta = vigentes.get(nota.id);
   if (!carta) throw new Error(`Falta la carta de edición 03 ${nota.id}`);
   return {
-    ...nota, nombre: carta.nombre, estado: estadosEdicion[carta.estado],
+    ...nota, artePropuesto: propuestas.get(nota.id)?.ilustracion.archivo, nombre: carta.nombre, estado: estadosEdicion[carta.estado],
     imagen: recursoEdicion(oficial, "frentes", carta.id, carta.frente.archivo),
   };
 };
@@ -19,6 +21,8 @@ const secciones = [
   { id: "redisenos", nombre: "Rediseños" },
   { id: "validacion", nombre: "Frentes provisionales" },
 ];
+const indice = [{ id: "paleta-evidencias", nombre: "Paleta de evidencias" },
+  { id: "resolucion", nombre: "Resolución de los frentes" }, ...secciones];
 const grupos = [
   { ...secciones[0], cartas: plan.arte.filter(carta => !carta.tipo.startsWith("Rediseño")).map(ficha) },
   { ...secciones[1], cartas: plan.arte.filter(carta => carta.tipo.startsWith("Rediseño")).map(ficha) },
@@ -31,11 +35,25 @@ const grupos = [
       <p class="wiki-rotulo"><a href={url("cartas.html")}>Cartas</a> / Edición 03</p>
       <h1>Plan de retoques</h1>
       <p class="wiki-entrada">{plan.arte.length} cartas para revisión artística y {plan.validacion.length} frentes provisionales para cotejo.</p>
-      <p>Las acciones y criterios de cada fila están listos para revisión. Cada imagen enlaza al frente vigente de la edición 03.</p>
+      <p><a href={url("revision.html?lote=revision-tanda-03-impresion")}>Comparar las {lote.cartas.length} propuestas con los frentes vigentes</a></p>
     </header>
     <div class="wiki-articulo">
-      <WikiIndice secciones={secciones} />
+      <WikiIndice secciones={indice} />
       <div class="wiki-texto">
+        <section class="wiki-bloque" id="paleta-evidencias">
+          <h2>Paleta de evidencias</h2>
+          <p>El color identifica el indicio. Se aplica a la escena como acento, manteniendo legible el entorno.</p>
+          <ul>
+            {plan.paleta.map(muestra => <li>
+              <span aria-hidden="true" style={`display:inline-block;width:.85em;height:.85em;border-radius:.2em;background:${muestra.hex}`}></span>
+              <strong>{muestra.nombre}</strong> · {muestra.tono} · {muestra.estado}
+            </li>)}
+          </ul>
+        </section>
+        <section class="wiki-bloque" id="resolucion">
+          <h2>Resolución de los frentes</h2>
+          <p>El exportado anterior usa frentes de 580 × 880 px, unos 254 ppp al tamaño de corte. El inventario tiene 45 fuentes de arte independientes, 60 recortes y 6 cartas de consulta o componentes con otro tratamiento. Para llegar a 300 ppp hacen falta al menos 686 × 1040 px en un frente de 58 × 88 mm. El siguiente montaje debe partir de los maestros aptos. Los recortes requieren localizar su maestro o reconstruir la escena donde haga falta.</p>
+        </section>
         {grupos.map(grupo => <section class="wiki-bloque" id={grupo.id}>
           <h2>{grupo.nombre} <span class="wiki-meta">({grupo.cartas.length})</span></h2>
           {grupo.cartas.map(carta => <article class="retoque" id={carta.id}>
@@ -47,6 +65,7 @@ const grupos = [
               <p class="wiki-meta">{carta.tipo} · {carta.estado}</p>
               <p>{carta.accion}</p>
               <p><strong>Comprobar.</strong> {carta.comprobacion}</p>
+              {carta.artePropuesto && <a href={url(carta.artePropuesto)} target="_blank" rel="noopener">Ver propuesta sin marco</a>}
             </div>
           </article>)}
         </section>)}
