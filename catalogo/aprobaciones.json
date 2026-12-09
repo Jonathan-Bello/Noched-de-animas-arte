@@ -1610,6 +1610,30 @@
         }
       ],
       "evidencia": "La versión nueva de olor azufre la autorizó"
+    },
+    {
+      "id": "revision-tanda-03-impresion-ronda-4-h4-a",
+      "estado": "aprobado",
+      "alcance": "ilustración",
+      "fecha_registro": "2026-12-09",
+      "origen": "historial/2026-12-09/apagon-aprobado.md",
+      "objetos": [
+        {
+          "id": "h4",
+          "archivo": "web/ediciones/03/arte/h4.png",
+          "sha256": "18cd7a1020ad86171f8537eaae4a1e0e6be501726bb8a56a7833f85263189a53",
+          "frente_montado": {
+            "archivo": "web/ediciones/03/frentes/h4.webp",
+            "sha256": "1b1aec379c9ffb2c132064d1140275b21bcf0cfe671e6192525ddc39fcc0c5a2"
+          },
+          "frente_anterior": {
+            "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp",
+            "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f",
+            "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
+          }
+        }
+      ],
+      "evidencia": "La de apagon me gusto mcuho, la apruebo."
     }
   ]
 }

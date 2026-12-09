@@ -846,11 +846,20 @@
       "uso": "Deja una pista de Luces parpadeantes. Caza a uno con 4 o menos; el Rosario no sirve.",
       "evidencia": "Luces parpadeantes",
       "frente": {
-        "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp",
-        "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f",
-        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9"
+        "archivo": "web/ediciones/03/frentes/h4.webp",
+        "sha256": "1b1aec379c9ffb2c132064d1140275b21bcf0cfe671e6192525ddc39fcc0c5a2"
       },
-      "estado": "frente_aprobado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/ediciones/03/arte/h4.png",
+        "sha256": "18cd7a1020ad86171f8537eaae4a1e0e6be501726bb8a56a7833f85263189a53"
+      },
+      "seleccion": {
+        "lote": "revision-tanda-03-impresion-ronda-4",
+        "opcion": "a",
+        "sha256": "18cd7a1020ad86171f8537eaae4a1e0e6be501726bb8a56a7833f85263189a53",
+        "evidencia": "La de apagon me gusto mcuho, la apruebo."
+      }
     },
     {
       "id": "h5",
@@ -2725,7 +2734,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 15,
+  "revision_arte": 16,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }
