@@ -2471,11 +2471,20 @@
       "expansion": "base",
       "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
       "frente": {
-        "archivo": "web/mesa/cartas/R02.webp",
-        "sha256": "9ee91a9a293c6e2bcd45e4a6241b5762a7bd7bd7823a7a92602770abe8a1f8b2",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/R02.webp",
+        "sha256": "0263cd9a67f3306276a7cf069552e00e522319e40674c14863e756c1a903188b"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/ediciones/03/arte/R02.png",
+        "sha256": "e54406ad0ae901f99dc42d0a7e56141514dfaed2c6bfb9eabd9ce0e8ef10f357"
+      },
+      "seleccion": {
+        "lote": "investigar-retoques-ronda-7",
+        "opcion": "a",
+        "sha256": "e54406ad0ae901f99dc42d0a7e56141514dfaed2c6bfb9eabd9ce0e8ef10f357",
+        "evidencia": "la de investigar se queda, la primera, no está tan grande el MF, está bien, esa se queda."
+      }
     },
     {
       "id": "R03",
@@ -2734,7 +2743,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 16,
+  "revision_arte": 17,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }
