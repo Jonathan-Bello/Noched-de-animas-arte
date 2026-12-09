@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "lote": "revision-tanda-03-impresion-ronda-2",
+  "total": 7,
+  "completo": true,
+  "elecciones": [
+    {
+      "id": "ev6",
+      "opcion": "original",
+      "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
+      "porque": "me gusta mas esta, podrias hacer enfasis en la puerta osea hacer que en la crata solo se vea la parte de abajo de la puerta, porque aqui se ve muy pequeña, si hacemos esto, podemos darle un buen foco, y quitar las velas, y solo dejar la parte de abajo de la puerta y que se vea que se extiende hacia arriba sin terminar, la parte de arriba de las puerta sale de la carta "
+    },
+    {
+      "id": "id_chocarrero",
+      "opcion": "a",
+      "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f",
+      "nota": "aprobada"
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "opcion": "a",
+      "sha256": "f32a236a86f27dea1e65789d32971b9c92cf9cf0b8fe6fde869f742dc1150251",
+      "nota": "me gusta, pero debes de invertir la sombra, la cabeza de la sombra debe estar hacia los pies, y que se vea como la base de la sombra es grande, y se va afilando, asi para que se note q la sombra sale del juagolote,"
+    },
+    {
+      "id": "h4",
+      "opcion": "a",
+      "sha256": "acd9b777626612346b44deac0ae365d6dc25ffbc38b98c25bc4705e18ee6089e",
+      "nota": "me encanto solo haz q la le los ojos del fantasma brillen para que se vea mas, y la parte de el bord e de abajoo de la pared qe esta mas cerca que son 3 barrotes no tiene snetido debe verse solido como el que esta mas lejos "
+    },
+    {
+      "id": "R02",
+      "opcion": "a",
+      "sha256": "bdf8dea7c0082ca0d52e5d4729787eaeafec395df009944ce667012657b0380f",
+      "nota": "tiene demasiado detalle la imagen"
+    },
+    {
+      "id": "R03",
+      "opcion": "a",
+      "sha256": "e7dac2f71035dd82fba5e04720dfb3220b2a6972875086677d19411d71163955",
+      "nota": "me encanto, pero el personaje de ines, no se entiende, si se esta escondiendo, estaria bien que se este escondiendo, para que se vea una proteccion de reaccion que es lo del crucificjo y lo de defensa que seria escondeser,e pero se queda el homre y su pose, me encanto, solo que deberias hace r la piel mas clara y menos amarillenta"
+    },
+    {
+      "id": "caceria",
+      "opcion": "a",
+      "sha256": "684193a00382575699f559653ef3329d9cf6245fb2e76327139e4ab0d056c92c"
+    }
+  ],
+  "notas": []
+}

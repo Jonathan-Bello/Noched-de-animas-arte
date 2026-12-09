@@ -3,6 +3,11 @@
   "uso": "Índice que lee el selector (revision.html). El primer lote se abre por omisión. Lo actualiza .agents/skills/fabrica-cartas-animas/scripts/lote.py.",
   "lotes": [
     {
+      "lote": "revision-tanda-03-impresion-ronda-3",
+      "titulo": "Edición 03 · Retoques de impresión · tercera ronda",
+      "ruta": "web/revision/revision-tanda-03-impresion-ronda-3/lote.json"
+    },
+    {
       "lote": "revision-tanda-03-impresion-ronda-2",
       "titulo": "Edición 03 · Retoques de impresión · segunda ronda",
       "ruta": "web/revision/revision-tanda-03-impresion-ronda-2/lote.json"

@@ -1565,6 +1565,27 @@
         }
       ],
       "evidencia": "conserva el arte, este es mas detallado en resolucion para imprimr iugal en la crta de caceria, pero, yo queria otra propuesta"
+    },
+    {
+      "id": "revision-tanda-03-impresion-ronda-2-id_chocarrero-a",
+      "estado": "aprobado",
+      "alcance": "carta terminada",
+      "fecha_registro": "2026-12-08",
+      "origen": "fabrica/tirajes/revision-tanda-03-impresion-ronda-2/seleccion.json",
+      "objetos": [
+        {
+          "id": "id_chocarrero",
+          "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/id_chocarrero-a.webp",
+          "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f",
+          "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a",
+          "ilustracion": {
+            "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/id_chocarrero-a.webp",
+            "sha256": "ae6995ea4531567eb03105f59e50bdc056a2d79c41d0f9d42787a57fc32529a3",
+            "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a"
+          }
+        }
+      ],
+      "evidencia": "aprobada"
     }
   ]
 }

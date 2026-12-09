@@ -1,0 +1,100 @@
+{
+  "lote": "revision-tanda-03-impresion-ronda-3",
+  "cartas": [
+    {
+      "id": "ev6",
+      "nombre": "Olor a azufre",
+      "familia": "Evidencias",
+      "reverso": "back05",
+      "original": {
+        "archivo": "web/mesa/cartas/ev6.webp",
+        "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente original de la edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-3/arte/ev6-a.png",
+        "sha256": "fa190836d38aad95458e5c24a77cc8f6c9e204f7775514bd5c16dcd06b0ecf75",
+        "etiqueta": "Sólo la parte baja de la puerta en primer plano, con humo de azufre bajo el umbral",
+        "descripcion": "Ilustración para revisión. El montaje del frente se realiza después de la aprobación."
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "nombre": "Tlahuelpuchi",
+      "familia": "Identidades",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/id_tlahuelpuchi-a.webp",
+        "sha256": "a8b31c72067260b0ad6c26bb613e9b98c5f06a31137b211919b8c8d75cbcfa26",
+        "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a",
+        "etiqueta": "Ilustración elegida en la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-3/arte/id_tlahuelpuchi-a.png",
+        "sha256": "9c421b6d92485ecc4fc4c9cb0be51cde61572726044f5363036a75de6cd34b22",
+        "etiqueta": "La sombra se abre bajo el guajolote y se afila hacia los pies",
+        "descripcion": "Ilustración para revisión. El montaje del frente se realiza después de la aprobación."
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h4",
+      "nombre": "Apagón",
+      "familia": "Anima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/h4-a.webp",
+        "sha256": "6f9d399437e15748a2ddd70329116b3532e6ec31543fbe356f38f18385019a68",
+        "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a",
+        "etiqueta": "Ilustración elegida en la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-3/arte/h4-a.png",
+        "sha256": "fccd767b5183c4d8377f0f61531a4e2888442a4b753aa935a5eb3093f3b4e685",
+        "etiqueta": "Ojos brillantes y un panel macizo en el tramo cercano",
+        "descripcion": "Ilustración para revisión. El montaje del frente se realiza después de la aprobación."
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R02",
+      "nombre": "Reglas 2: Investigar",
+      "familia": "Consulta",
+      "reverso": "R02B",
+      "original": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/R02-a.webp",
+        "sha256": "fc6392137c61321dd28b0c20956790ae59c4e8f00aaf90810c8625315b8c6c19",
+        "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a",
+        "etiqueta": "Ilustración elegida en la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-3/arte/R02-a.png",
+        "sha256": "3dc6553447a986ef2a59c7bb079119bb87b3c6cbfea882034f9b5684b84d4c46",
+        "etiqueta": "Biblioteca simplificada y lectura clara de termómetro y escarcha",
+        "descripcion": "Ilustración para revisión. El montaje del frente se realiza después de la aprobación."
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R03",
+      "nombre": "Reglas 3: Peligro",
+      "familia": "Consulta",
+      "reverso": "R03B",
+      "original": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/R03-a.webp",
+        "sha256": "f0257c8e788a24495190ed47e34bb478aa80321d74b2333ee20b150e14922f9e",
+        "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a",
+        "etiqueta": "Ilustración elegida en la segunda ronda"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-3/arte/R03-a.png",
+        "sha256": "1781c61e8aa6234c0f557454aabca561ebb69135644b4f86a2f440625ed6ad4e",
+        "etiqueta": "Inés se agacha detrás del muro y el hombre sostiene el crucifijo",
+        "descripcion": "Ilustración para revisión. El montaje del frente se realiza después de la aprobación."
+      },
+      "una_propuesta": true
+    }
+  ]
+}
