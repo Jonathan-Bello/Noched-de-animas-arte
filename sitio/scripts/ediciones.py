@@ -89,7 +89,7 @@ def publicar(numero):
         zip_.writestr("imprimir.html", plancha(edicion))
     if numero == 3:
         generar_arte(edicion, raiz, bytes_verificados, nombre_recurso)
-        generar_tabloides(edicion, raiz, nombre_recurso, PUBLICO / "noche-de-animas-edicion-03-tabloide.pdf")
+        generar_tabloides(edicion, raiz, nombre_recurso, PUBLICO / "noche-de-animas-edicion-03-tabloide.pdf", REPO / "web/mesa/arte")
     print(f"Edición {numero:02}: {len(activos)} recursos verificados")
 
 if __name__ == "__main__":

@@ -1,0 +1,333 @@
+{
+  "lote": "revision-tanda-03-impresion",
+  "cartas": [
+    {
+      "id": "ev4",
+      "nombre": "Luces parpadeantes",
+      "familia": "Evidencias",
+      "reverso": "back05",
+      "original": {
+        "archivo": "web/revision/retoques-tanda-03-ronda-2/ev4-a.webp",
+        "sha256": "5545fd0cad9b69bb04ddd905aa142376f20849c8cca4bc4997a39b1742eab3dd",
+        "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/ev4-a.webp?v=ad9a904612",
+        "sha256": "ad9a904612f8b4186317cf97cfac1522a1776b0474ce0e1ad536487a448c71c5",
+        "etiqueta": "Faroles sin papel picado, efecto simplificado",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/ev4-a.webp",
+          "sha256": "48975a83ae4bd8b550b55f09cac5e5f46a6d5a6f764bc9b2da56ab01a0594e26"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "ev6",
+      "nombre": "Olor a azufre",
+      "familia": "Evidencias",
+      "reverso": "back05",
+      "original": {
+        "archivo": "web/mesa/cartas/ev6.webp",
+        "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/ev6-a.webp?v=1f56d2b083",
+        "sha256": "1f56d2b083c230f7d04532349335036aa0e5fc70e5ab0e48c5ce9441b91ab668",
+        "etiqueta": "Puerta y vano con el mismo arco",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/ev6-a.webp",
+          "sha256": "bfdb5e136a8da505a402fcd1d0c05741d2e0b9d0deb2e453972ebe2f85495287"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_chocarrero",
+      "nombre": "El Espíritu Chocarrero",
+      "familia": "Identidades",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/revision/retoques-tanda-03/id_chocarrero-b.webp",
+        "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
+        "commit": "c88d3479ddb5d9b2980566a95201a307b841b520",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/id_chocarrero-a.webp?v=495a72fa8b",
+        "sha256": "495a72fa8b9507d62095a6cc780e27ccc1e88d5e1d7a4a2b60c802305225daca",
+        "etiqueta": "Fondo morado con bordes claros, sin la planta superior",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/id_chocarrero-a.webp",
+          "sha256": "87e1308088185e704514412ae2b167e43e3defebe9ff33741fbdb639f9ec9181"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "id_tlahuelpuchi",
+      "nombre": "Tlahuelpuchi",
+      "familia": "Identidades",
+      "reverso": "back03",
+      "original": {
+        "archivo": "web/revision/retoques-tanda-03-ronda-2/id_tlahuelpuchi-a.webp",
+        "sha256": "b5cd78393078120ffa47d7785bfa1339cb4f4c64823406331543477917660330",
+        "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/id_tlahuelpuchi-a.webp?v=0e76bdc291",
+        "sha256": "0e76bdc291657830ff82f51ccb323dc1997b15728b3694b7c2af34a646c6ebb2",
+        "etiqueta": "Techo elevado, ventana definida y sombra espectral",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/id_tlahuelpuchi-a.webp",
+          "sha256": "4d73ba9edd590f351f8be6f1641dc09b0fcb22529eaec2047cbfbc618c1434b9"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "pentagrama",
+      "nombre": "Pentagrama",
+      "familia": "Anima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/ediciones/03/frentes/pentagrama.webp",
+        "sha256": "90dbc6959b5c6eb1774296d1dc2e98526d7ee05578077aa3eca22fa7c3ecbd95",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/pentagrama-a.webp?v=001346ff27",
+        "sha256": "001346ff2748a5190ed2ce3149539022de4e71d5fe86000c784d980c30324cd8",
+        "etiqueta": "Trazos y ceniza simplificados",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/pentagrama-a.webp",
+          "sha256": "c75a6206fb79685ea03942fbf773e10cb43b2582e08d9251781675b4bf9eab50"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h4",
+      "nombre": "Apagón",
+      "familia": "Anima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-3/h4-a.webp",
+        "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f",
+        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/h4-a.webp?v=0625758399",
+        "sha256": "0625758399e38d29edf60bd05b9f6462b3548014b31fb508697732f78cf9c56d",
+        "etiqueta": "La oscuridad se disipa",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/h4-a.webp",
+          "sha256": "e8829c1ef31fe38ce9c5784de0b27d541b7de1a0eef2beb1c1460ae473cd646f"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h1",
+      "nombre": "Acecho",
+      "familia": "Anima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-9/h1-a.webp",
+        "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720",
+        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/h1-a.webp?v=75a5f1f8bf",
+        "sha256": "75a5f1f8bfab0a1b46eaf87d8346766698030a901019c60d50534f2ee3cf7cae",
+        "etiqueta": "Vano abierto al fondo, en el punto de entrada",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/h1-a.webp",
+          "sha256": "f785d79a8b8e59d7dfccb5332ca0ce714956f8b5b7185f26feb3a404a7863652"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "h2",
+      "nombre": "Lamento",
+      "familia": "Anima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/ediciones/03/frentes/h2.webp",
+        "sha256": "6b28338f0f1efe07be73bf98dcc60527c436140a3fa53ddaebcf704c63c615d5",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/h2-a.webp?v=5084414937",
+        "sha256": "5084414937bc0c6c3a4144d9f7694e19ba4b03223dee43494f60e3f3943b611d",
+        "etiqueta": "Fondo sin boca gigante ni arco",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/h2-a.webp",
+          "sha256": "7663c0bf7af618ebda35834f4c69b6a683764df069ab053d3a695dba2bc2972b"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "escalofrio",
+      "nombre": "Escalofrío",
+      "familia": "Anima",
+      "reverso": "back02",
+      "original": {
+        "archivo": "web/revision/retoques-tanda-03-ronda-2/escalofrio-a.webp",
+        "sha256": "46e8db031de0b328676c3319ed20b1e07e19a9bd100d4e80b22118cd32a359ad",
+        "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/escalofrio-a.webp?v=619d74f125",
+        "sha256": "619d74f1250e5e7acd991b27810f6a10bf92085e443cd85044c2368c4646d144",
+        "etiqueta": "Prueba con fondo mate, sombras frías y líneas azules",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/escalofrio-a.webp",
+          "sha256": "4980966b0a95663c21a5c734ad795e486840dc57ce1417fecce13f5effd2bcaa"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "esc",
+      "nombre": "Esconderse",
+      "familia": "Investigadores",
+      "reverso": "back01",
+      "original": {
+        "archivo": "web/revision/dictado-casona-07-ronda-5/esc-a.webp",
+        "sha256": "e8c3eb8103335b6c4e063bf61c0fb7099e2af41aa936871303bde48766c51bee",
+        "commit": "2214977469bcf22196548ad4afd30a3242ef0af9",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/esc-a.webp?v=c09a07239d",
+        "sha256": "c09a07239ddbea03df2243b1da58b94dcde1528599163992912c8cd26d701c0d",
+        "etiqueta": "Luz neutra y amarillos reducidos",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/esc-a.webp",
+          "sha256": "cc85c0bbf068bfff312ba8bdbe535c29d0ccb41811ba56d31b69b24237820ebc"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R01",
+      "nombre": "Reglas 1: Tu turno",
+      "familia": "Consulta",
+      "reverso": "R01B",
+      "original": {
+        "archivo": "web/mesa/cartas/R01.webp",
+        "sha256": "02cc1a23d23e05fb7b272fadd96a677422b78abf5f66501a72f93cb558e60af1",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/R01-a.webp?v=c42167fadb",
+        "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
+        "etiqueta": "Ilustración informativa independiente",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/R01-a.webp",
+          "sha256": "958d768ce356568549f55b0f397dfadff982cbd4216cb8ce52a8425adfc3eba2"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R02",
+      "nombre": "Reglas 2: Investigar",
+      "familia": "Consulta",
+      "reverso": "R02B",
+      "original": {
+        "archivo": "web/mesa/cartas/R02.webp",
+        "sha256": "9ee91a9a293c6e2bcd45e4a6241b5762a7bd7bd7823a7a92602770abe8a1f8b2",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/R02-a.webp?v=06b4bbb3f4",
+        "sha256": "06b4bbb3f4549f636973514d51e1d56e7a327540d1dcb6fac1306fccce2c625a",
+        "etiqueta": "Ilustración informativa independiente",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/R02-a.webp",
+          "sha256": "982477283c15bb7724b3e4cb41728def660d53d04e0442a791d198e2f9aa36ea"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R03",
+      "nombre": "Reglas 3: Peligro",
+      "familia": "Consulta",
+      "reverso": "R03B",
+      "original": {
+        "archivo": "web/mesa/cartas/R03.webp",
+        "sha256": "5611f313c7bfc9c92dd5c760b30691a42356600c9c49bad10f2aafb6410a697f",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/R03-a.webp?v=bd3fd2b540",
+        "sha256": "bd3fd2b54000c0c90456720f16d5183b983b49dcb2d63bec2f8a1558877f9562",
+        "etiqueta": "Ilustración informativa independiente",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/R03-a.webp",
+          "sha256": "465422d8544a6b44f5ede7ffec7f3adf104e59e88d08598121d7f80a946f4897"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R04",
+      "nombre": "Reglas 4: El ánima",
+      "familia": "Consulta",
+      "reverso": "R04B",
+      "original": {
+        "archivo": "web/mesa/cartas/R04.webp",
+        "sha256": "3e5cbfd8be403dc342abe94cd2497ab2121f407b39d1a3df6141938dbf8708ee",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/R04-a.webp?v=d7c4107995",
+        "sha256": "d7c4107995ad6c42b2394bd3a95bec1c0aa1ab126aa650fe26b7fdf56c133d1e",
+        "etiqueta": "Ilustración informativa independiente",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/R04-a.webp",
+          "sha256": "ae730249bb1d7bf0d2ade941b6215ef99660da676579dc80429d12adfb64b220"
+        }
+      },
+      "una_propuesta": true
+    },
+    {
+      "id": "R05",
+      "nombre": "El espíritu",
+      "familia": "Consulta",
+      "reverso": "R05B",
+      "original": {
+        "archivo": "web/mesa/cartas/R05.webp",
+        "sha256": "9f667326e7eca10a83f3f5cbf6678681b939d586c4f588df511c1676ee234a23",
+        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e",
+        "etiqueta": "Frente vigente de la Edición 03"
+      },
+      "a": {
+        "archivo": "web/revision/revision-tanda-03-impresion/R05-a.webp?v=052d852938",
+        "sha256": "052d852938e76bd1032d0fad3a0f94e0d7a21b8135d1460f1af11166cb63cfd3",
+        "etiqueta": "Ilustración informativa independiente",
+        "ilustracion": {
+          "archivo": "web/revision/revision-tanda-03-impresion/arte/R05-a.webp",
+          "sha256": "cfaeffc3595adae3591b9845daad387d214422db11bbeb4a951f70bacdc6a5e6"
+        }
+      },
+      "una_propuesta": true
+    }
+  ]
+}

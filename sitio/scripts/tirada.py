@@ -1,13 +1,15 @@
 """Genera los tabloides y las ilustraciones individuales de la Edición 03."""
-from collections import defaultdict
+from base64 import b64encode
 from functools import lru_cache
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
+from itertools import cycle
 import json
+import re
 
 import pymupdf
-from PIL import Image
+from PIL import Image, ImageOps
 from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen.canvas import Canvas
@@ -21,6 +23,10 @@ COLUMNAS, FILAS = 4, 4
 POR_HOJA = COLUMNAS * FILAS
 CAJA_ARTE = (22, 90, 558, 788)
 CAJA_FRENTE = (580, 880)
+INVESTIGADORES = (
+    ("ines", "Inés"), ("rafael", "Rafael"), ("tomas", "Tomás"),
+    ("amalia", "Amalia"), ("mateo", "Padre Mateo"),
+)
 
 
 def generar_arte(edicion, raiz, obtener, ruta_recurso):
@@ -69,23 +75,49 @@ def generar_arte(edicion, raiz, obtener, ruta_recurso):
     (raiz / "arte.json").write_text(json.dumps(inventario, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def hojas_por_reverso(edicion):
-    grupos = defaultdict(list)
-    componentes = []
+def generar_cordura(edicion, raiz, retratos, ruta_recurso):
+    """Monta los cinco retratos sobre la plantilla vigente de la escala."""
+    cordura = next(c for c in edicion["cartas"] if c["id"] == "cordura")
+    plantilla = (raiz / ruta_recurso("frentes", "cordura", cordura["frente"])).read_text(encoding="utf-8")
+    salida = raiz / "recursos" / "cordura"
+    salida.mkdir(parents=True, exist_ok=True)
+    piezas = []
+    for id_, nombre in INVESTIGADORES:
+        frente = f"recursos/cordura/{id_}.svg"
+        vuelta = f"recursos/cordura/{id_}-retrato.webp"
+        retrato = (retratos / f"inv_{id_}.webp").read_bytes()
+        with Image.open(BytesIO(retrato)) as original:
+            original.thumbnail((410, 706))
+            png = BytesIO()
+            original.save(png, format="PNG")
+        imagen = (f'<g id="ilustracion"><image href="data:image/png;base64,{b64encode(png.getvalue()).decode()}"'
+                  ' x="3.2" y="11.7" width="40.8" height="70.6" preserveAspectRatio="xMidYMax slice"'
+                  ' clip-path="url(#zonaIlus)"/></g>')
+        svg, n = re.subn(r'<g id="ilustracion">.*?</g>', lambda _: imagen, plantilla, flags=re.S)
+        if n != 1:
+            raise ValueError("No se encontró la zona de retrato de Cordura")
+        svg = svg.replace(">Cordura</text>", f">Cordura · {nombre}</text>")
+        (raiz / frente).write_text(svg, encoding="utf-8")
+        (raiz / vuelta).write_bytes(retrato)
+        piezas.append((frente, vuelta))
+    return piezas, cordura["cantidad"]
+
+
+def planificar(edicion, corduras, cantidad_cordura, ruta_recurso):
+    reversos = {b["id"]: b["arte"] for b in edicion["reversos"]}
+    piezas = []
     for c in edicion["cartas"]:
-        piezas = componentes if c["tipo"] == "componente" else grupos[c["reverso"]]
-        piezas.extend([c] * c["cantidad"])
-    hojas = []
-    for r in edicion["reversos"]:
-        piezas = grupos.pop(r["id"], [])
-        nombre = r["nombre"].removesuffix(" (reverso)")
-        hojas.extend((nombre, piezas[i:i + POR_HOJA], r) for i in range(0, len(piezas), POR_HOJA))
-    if grupos:
-        raise ValueError(f"Reversos desconocidos: {', '.join(grupos)}")
-    hojas.extend(("Tarjetas de cordura", componentes[i:i + POR_HOJA], None) for i in range(0, len(componentes), POR_HOJA))
-    if sum(len(piezas) for _, piezas, _ in hojas) != edicion["totales"]["piezas"]:
+        if c["id"] == "cordura":
+            continue
+        frente = ruta_recurso("frentes", c["id"], c["frente"])
+        vuelta = ruta_recurso("reversos", c["reverso"], reversos[c["reverso"]])
+        piezas.extend([(frente, vuelta, False)] * c["cantidad"])
+    retratos = cycle(corduras)
+    piezas.extend((*next(retratos), False) for _ in range(cantidad_cordura))
+    if len(piezas) != edicion["totales"]["piezas"]:
         raise ValueError("El total de la tirada no coincide con el manifiesto")
-    return hojas
+    piezas.extend((*next(retratos), True) for _ in range(-len(piezas) % POR_HOJA))
+    return [piezas[n:n + POR_HOJA] for n in range(0, len(piezas), POR_HOJA)]
 
 
 def sumar_sangrado(imagen):
@@ -109,7 +141,10 @@ def imagen_impresion(path):
             im = Image.frombytes("RGB", (raster.width, raster.height), raster.samples)
     else:
         with Image.open(path) as original:
-            im = sumar_sangrado(original.convert("RGB"))
+            im = original.convert("RGB")
+        if path.stem.endswith("-retrato"):
+            im = ImageOps.fit(im, CAJA_FRENTE, centering=(.5, .25))
+        im = sumar_sangrado(im)
     datos = BytesIO()
     im.save(datos, "JPEG", quality=96, subsampling=0, optimize=True)
     datos.seek(0)
@@ -135,35 +170,37 @@ def marcas(canvas, x, y):
             canvas.line(a, b + dy * h, a, b + dy * (h + l))
 
 
-def generar_tabloides(edicion, raiz, ruta_recurso, destino):
+def generar_tabloides(edicion, raiz, ruta_recurso, destino, retratos):
     imagen = lru_cache(maxsize=None)(imagen_impresion)
-    hojas = hojas_por_reverso(edicion)
+    corduras, cantidad_cordura = generar_cordura(edicion, raiz, retratos, ruta_recurso)
+    hojas = planificar(edicion, corduras, cantidad_cordura, ruta_recurso)
     canvas = Canvas(str(destino), pagesize=TAMANO_TABLOIDE, pageCompression=1)
     canvas.setTitle(f"Noche de Ánimas · Edición {edicion['numero']:02d} · Tabloide")
     canvas.setSubject(f"Revisión de arte {edicion['revision_arte']} · {edicion['totales']['piezas']} piezas")
     w, h = TAMANO_TABLOIDE
     paginas = 0
-    for n, (grupo, piezas, reverso) in enumerate(hojas, 1):
-        for vuelta in (False, True) if reverso else (False,):
+    for n, piezas in enumerate(hojas, 1):
+        recambios = sum(extra for _, _, extra in piezas)
+        for vuelta in (False, True):
             lado = "REVERSO" if vuelta else "FRENTE"
             canvas.setFillColorRGB(.16, .13, .16)
             canvas.setStrokeColorRGB(.21, .18, .21)
             canvas.setFont("Helvetica-Bold", 10)
-            canvas.drawString(12 * mm, h - 13 * mm, f"NOCHE DE ÁNIMAS · {grupo.upper()}")
-            canvas.drawRightString(w - 12 * mm, h - 13 * mm, f"{n:02d}/{len(hojas):02d} · {lado} · {len(piezas)} piezas")
+            canvas.drawString(12 * mm, h - 13 * mm, "NOCHE DE ÁNIMAS · EDICIÓN 03")
+            canvas.drawRightString(w - 12 * mm, h - 13 * mm, f"{n:02d}/{len(hojas):02d} · {lado}")
             canvas.setLineWidth(.23)
-            for i, carta in enumerate(piezas):
-                if vuelta:
-                    ruta = ruta_recurso("reversos", reverso["id"], reverso["arte"])
-                else:
-                    ruta = ruta_recurso("frentes", carta["id"], carta["frente"])
+            for i, (frente, reverso, extra) in enumerate(piezas):
+                ruta = reverso if vuelta else frente
                 x, y = posicion(i, vuelta)
                 canvas.drawImage(imagen(raiz / ruta), x-SANGRADO, y-SANGRADO,
                                  width=ANCHO+2*SANGRADO, height=ALTO+2*SANGRADO)
                 marcas(canvas, x, y)
+                if extra:
+                    canvas.setFont("Helvetica", 5)
+                    canvas.drawCentredString(x + ANCHO / 2, y - 4.2 * mm, "RECAMBIO DE CORDURA")
             canvas.setFont("Helvetica", 8)
-            modo = "Dúplex por borde largo" if reverso else "Solo frente"
-            canvas.drawCentredString(w / 2, 13 * mm, f"11 × 17 pulg. · Corte 58 × 88 mm · Sangrado 3 mm · Escala 100 % · {modo}")
+            nota = f" · {recambios} recambios" if recambios else ""
+            canvas.drawCentredString(w / 2, 13 * mm, f"11 × 17 pulg. · Corte 58 × 88 mm · Sangrado 3 mm · Escala 100 % · Dúplex borde largo{nota}")
             canvas.showPage()
             paginas += 1
     canvas.save()

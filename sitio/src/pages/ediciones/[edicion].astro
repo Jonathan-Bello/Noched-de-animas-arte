@@ -20,9 +20,10 @@ const tipos = [...new Set(edicion.cartas.map(c => c.mazo))];
     <div class="flex flex-wrap gap-4">
       <a href={url(`cartas.html?edicion=${clave}`)}>Buscar en esta edición</a>
       <a href={url("ediciones.html")}>Ver las tres ediciones</a>
-      {clave === oficial && <a href={url("web/ediciones/noche-de-animas-edicion-03-tabloide.pdf")}>Abrir PDF imprimible en tabloide</a>}
-      <a href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}>Descargar ZIP para jugar</a>
+      {clave === oficial && <a href={url("web/ediciones/noche-de-animas-edicion-03-tabloide.pdf")}>Abrir PDF de 11 tabloides</a>}
+      {clave !== oficial && <a href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}>Descargar ZIP para jugar</a>}
       <a href={url(`web/ediciones/${clave}.json`)}>Ver manifiesto</a>
+      {clave === oficial && <a href={url("retoques-arte.html")}>Revisión de arte</a>}
     </div>
     {provisional.length > 0 && <p class="mt-4 text-tenue">Provisionales conservados en esta edición: {provisional.map(c => c.nombre).join(", ")}.</p>}
     <p class="mt-4 text-sm text-tenue">Las identidades y los Espantos revelan información de juego.</p>
@@ -36,6 +37,15 @@ const tipos = [...new Set(edicion.cartas.map(c => c.mazo))];
         </li>)}
       </ul>
     </details>)}
+    {clave === oficial && <details class="mt-4 tarjeta">
+      <summary>Cordura con retrato</summary>
+      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-5">
+        {[["ines", "Inés"], ["rafael", "Rafael"], ["tomas", "Tomás"], ["amalia", "Amalia"], ["mateo", "Padre Mateo"]].map(([id, nombre]) => {
+          const archivo = url(`web/ediciones/${clave}/recursos/cordura/${id}.svg`);
+          return <li><a href={archivo}><img src={archivo} alt={`Cordura de ${nombre}`} width="64" height="94" loading="lazy" class="w-full" />{nombre}</a></li>;
+        })}
+      </ul>
+    </details>}
     <details class="mt-4 tarjeta"><summary>Reversos</summary>
       <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
         {edicion.reversos.map(r => <li><a href={recurso("reversos",r.id,r.arte.archivo)}><img src={recurso("reversos",r.id,r.arte.archivo)} alt={r.nombre} loading="lazy" width="580" height="880" /></a><p class="mt-1 text-sm">{r.nombre}</p>{clave === oficial && <p class="text-xs text-oro">Arte de la edición 03</p>}</li>)}
