@@ -1845,21 +1845,21 @@
         "Luces parpadeantes"
       ],
       "frente": {
-        "archivo": "web/revision/retoques-tanda-03/id_chocarrero-b.webp",
-        "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
-        "commit": "c88d3479ddb5d9b2980566a95201a307b841b520"
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/id_chocarrero-a.webp",
+        "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f",
+        "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a"
       },
       "estado": "frente_aprobado",
       "ilustracion": {
-        "archivo": "web/revision/retoques-tanda-03/arte/id_chocarrero-b.webp",
-        "sha256": "baad9a517083b1f478cb665b0a158882ea19f9245c9826374f6e9dc31c94cbcb",
-        "commit": "c88d3479ddb5d9b2980566a95201a307b841b520"
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/id_chocarrero-a.webp",
+        "sha256": "ae6995ea4531567eb03105f59e50bdc056a2d79c41d0f9d42787a57fc32529a3",
+        "commit": "3d3cf5bbeaf3db9a726ad89eb7ab99cf5fdf581a"
       },
       "seleccion": {
-        "lote": "retoques-tanda-03",
-        "opcion": "b",
-        "sha256": "2992cc7f264304cd8e77fe739955e7fd7a540e0060c16b37fee9c674774236e0",
-        "evidencia": "apruebo este nuevo espiritu chocarrero."
+        "lote": "revision-tanda-03-impresion-ronda-2",
+        "opcion": "a",
+        "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f",
+        "evidencia": "aprobada"
       }
     },
     {
@@ -2116,11 +2116,20 @@
       "expansion": "base",
       "uso": "La busca: Sensor de gases. El ánima la entrega cuando se confirma.",
       "frente": {
-        "archivo": "web/mesa/cartas/ev6.webp",
-        "sha256": "597dae516cf3d64a461b37401e2e2809ae3b9874b9742655d4e00f74f28dfd5d",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/ediciones/03/frentes/ev6.webp",
+        "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "ilustracion_aprobada_montada",
+      "ilustracion": {
+        "archivo": "web/ediciones/03/arte/ev6.png",
+        "sha256": "fa190836d38aad95458e5c24a77cc8f6c9e204f7775514bd5c16dcd06b0ecf75"
+      },
+      "seleccion": {
+        "lote": "revision-tanda-03-impresion-ronda-3",
+        "opcion": "a",
+        "sha256": "fa190836d38aad95458e5c24a77cc8f6c9e204f7775514bd5c16dcd06b0ecf75",
+        "evidencia": "La versión nueva de olor azufre la autorizó"
+      }
     },
     {
       "id": "rol_vigia",
@@ -2716,7 +2725,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 13,
+  "revision_arte": 15,
   "estado_editorial": "en_revision",
   "referencia_por_identificar": "Duende del archivo"
 }

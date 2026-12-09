@@ -3110,6 +3110,28 @@
    "sha256": "9f667326e7eca10a83f3f5cbf6678681b939d586c4f588df511c1676ee234a23",
    "registrado": "2026-12-08",
    "nota": null
+  },
+  {
+   "id": "id_chocarrero",
+   "nombre": "El Espíritu Chocarrero",
+   "lote": "revision-tanda-03-impresion-ronda-2",
+   "voto": "a",
+   "alcance": "aprobacion_explicita",
+   "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/id_chocarrero-a.webp",
+   "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f",
+   "registrado": "2026-12-08",
+   "nota": "aprobada"
+  },
+  {
+   "id": "ev6",
+   "nombre": "Olor a azufre",
+   "lote": "revision-tanda-03-impresion-ronda-3",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/ediciones/03/arte/ev6.png",
+   "sha256": "fa190836d38aad95458e5c24a77cc8f6c9e204f7775514bd5c16dcd06b0ecf75",
+   "registrado": "2026-12-09",
+   "nota": "La versión nueva de olor azufre la autorizó"
   }
  ]
 }
