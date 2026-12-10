@@ -705,16 +705,21 @@
       "expansion": "base",
       "uso": "Caza a uno con 4 o menos de cordura (en Duelo, 3 o menos).",
       "frente": {
-        "archivo": "web/miniaturas/a08@2x.webp",
-        "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
-        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/caceria-a.webp",
+        "sha256": "684193a00382575699f559653ef3329d9cf6245fb2e76327139e4ab0d056c92c",
+        "commit": "d7c2fbc1384a31dd9baceda03b30a49a034f5178"
       },
       "estado": "frente_aprobado",
       "seleccion": {
-        "lote": "dictado-casona-02",
-        "opcion": "original",
-        "sha256": "9d8f345b3a9bbf671447df862e2a2006aa673ed3f5a1a7af09adb798e7976aa4",
-        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
+        "lote": "revision-tanda-03-impresion-ronda-2",
+        "opcion": "a",
+        "sha256": "684193a00382575699f559653ef3329d9cf6245fb2e76327139e4ab0d056c92c",
+        "evidencia": "Te confirmo que ya puedes subir"
+      },
+      "ilustracion": {
+        "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/arte/caceria-a.webp",
+        "sha256": "465422d8544a6b44f5ede7ffec7f3adf104e59e88d08598121d7f80a946f4897",
+        "commit": "d7c2fbc1384a31dd9baceda03b30a49a034f5178"
       }
     },
     {
@@ -2453,11 +2458,22 @@
       "expansion": "base",
       "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
       "frente": {
-        "archivo": "web/mesa/cartas/R01.webp",
-        "sha256": "02cc1a23d23e05fb7b272fadd96a677422b78abf5f66501a72f93cb558e60af1",
-        "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+        "archivo": "web/revision/revision-tanda-03-impresion/R01-a.webp",
+        "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
+        "commit": "d7c2fbc1384a31dd9baceda03b30a49a034f5178"
       },
-      "estado": "frente_de_mesa_conservado"
+      "estado": "frente_aprobado",
+      "seleccion": {
+        "lote": "revision-tanda-03-impresion",
+        "opcion": "a",
+        "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
+        "evidencia": "Te confirmo que ya puedes subir"
+      },
+      "ilustracion": {
+        "archivo": "web/revision/revision-tanda-03-impresion/arte/R01-a.webp",
+        "sha256": "958d768ce356568549f55b0f397dfadff982cbd4216cb8ce52a8425adfc3eba2",
+        "commit": "d7c2fbc1384a31dd9baceda03b30a49a034f5178"
+      }
     },
     {
       "id": "R02",
@@ -2739,7 +2755,7 @@
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 19,
-  "estado_editorial": "en_revision",
+  "revision_arte": 20,
+  "estado_editorial": "oficial",
   "referencia_por_identificar": "Duende del archivo"
 }

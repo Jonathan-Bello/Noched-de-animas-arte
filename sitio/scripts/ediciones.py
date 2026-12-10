@@ -1,4 +1,5 @@
 """Publica instantáneas verificadas y paquetes imprimibles de cada edición."""
+from argparse import ArgumentParser
 from hashlib import sha256
 from html import escape
 from pathlib import Path
@@ -65,7 +66,7 @@ grid-template-columns:repeat(3,58mm);grid-auto-rows:88mm;align-content:start;jus
 <p>Imprime en A4 al 100 %, a doble cara por el borde largo, con encabezados y pies desactivados. Haz una prueba de las dos primeras páginas y mide una carta de 58 × 88 mm antes de imprimir el mazo. Las tarjetas de cordura del paquete se usan por una cara.</p>
 <button onclick="window.print()">Imprimir</button></header>{hojas}</html>"""
 
-def publicar(numero):
+def publicar(numero, incluir_impresion=False):
     source = FUENTE / f"{numero:02}.json"
     edicion = json.loads(source.read_text())
     activos = [(nombre_recurso("frentes", c["id"], c["frente"]), c["frente"]) for c in edicion["cartas"]]
@@ -86,14 +87,19 @@ def publicar(numero):
             destino.write_bytes(datos)
             zip_.writestr(nombre, datos)
         zip_.write(source, "manifiesto.json")
-        zip_.writestr("imprimir.html", plancha(edicion))
+        if numero != 3 or incluir_impresion:
+            zip_.writestr("imprimir.html", plancha(edicion))
     if numero == 3:
         generar_arte(edicion, raiz, bytes_verificados, nombre_recurso)
-        generar_tabloides(edicion, raiz, nombre_recurso, PUBLICO / "noche-de-animas-edicion-03-tabloide.pdf", REPO / "web/mesa/arte")
+        if incluir_impresion:
+            generar_tabloides(edicion, raiz, nombre_recurso, PUBLICO / "noche-de-animas-edicion-03-tabloide.pdf", REPO / "web/mesa/arte")
     print(f"Edición {numero:02}: {len(activos)} recursos verificados")
 
 if __name__ == "__main__":
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--imprimir-edicion-03", action="store_true")
+    args = parser.parse_args()
     PUBLICO.mkdir(parents=True, exist_ok=True)
     copyfile(FUENTE / "01.json", PUBLICO / "01.json")
     for numero in (2,3):
-        publicar(numero)
+        publicar(numero, incluir_impresion=args.imprimir_edicion_03)

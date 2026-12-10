@@ -71,7 +71,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
           <option value="reedicion">Reediciones · {actualizadas}</option>
           <option value="aprobado">Arte aprobado</option>
           <option value="provisional_conservado">Provisionales</option>
-          <option value="revision_abierta">Retoques pendientes</option>
+          {tercera.cartas.some(c => "revision" in c) && <option value="revision_abierta">Retoques pendientes</option>}
           <option value="frente_por_confirmar">Versión por confirmar</option>
         </select>
       </label>
@@ -93,7 +93,9 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
       <p class="mt-2 text-sm text-tenue">{primera.impresion.frentes} diseños de frente, {primera.animas.length} ánimas y sus Espantos, sin roles. Abre una ficha para compararla con la edición 03.</p>
       <a class="mt-3 inline-block" href={catalogoOriginal}>Abrir PDF de imprenta</a>
     </article>
-    <p id="revision-abierta" class="mt-4 text-sm text-tenue">La tanda 03 está en revisión. Falta identificar la ficha mencionada como «{tercera.referencia_por_identificar}».</p>
+    {tercera.estado_editorial === "en_revision" && (
+      <p id="revision-abierta" class="mt-4 text-sm text-tenue">La tanda 03 está en revisión. Falta identificar la ficha mencionada como «{tercera.referencia_por_identificar}».</p>
+    )}
     <ul id="rejilla" class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
       {primera.cartas.map(c => {
         const actual = actuales.get(c.id);
@@ -133,7 +135,8 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
         </li>;
       })}
       {fichas.map(f => {
-        const frenteOficial = f.clave === oficial && ["frente_aprobado", "ilustracion_aprobada_montada"].includes(f.estado);
+        const frenteOficial = f.clave === oficial && (["frente_aprobado", "ilustracion_aprobada_montada"].includes(f.estado) ||
+          (tercera.estado_editorial === "oficial" && f.estado === "frente_de_mesa_conservado"));
         const seleccion = frenteOficial ? "Frente oficial · Tanda 03" : `Arte de la edición ${f.clave}`;
         const categoria = filtros.find(t => t.id === f.tipo)?.nombre ?? f.tipo;
         return <li hidden={f.clave !== oficial} data-edicion={f.clave} data-tipo={f.tipo} data-estado={f.revision ? "revision_abierta" : f.estado} data-reedicion={f.reedicion ? "si" : undefined}
@@ -196,7 +199,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
   const items = [...document.querySelectorAll<HTMLLIElement>("#rejilla > li")];
   const rejilla = document.querySelector<HTMLElement>("#rejilla")!;
   const anterior = document.querySelector<HTMLElement>("#catalogo-original")!;
-  const avisoRevision = document.querySelector<HTMLElement>("#revision-abierta")!;
+  const avisoRevision = document.querySelector<HTMLElement>("#revision-abierta");
   const categorias = document.querySelector<HTMLElement>("#categorias")!;
   const edicion = document.querySelector<HTMLSelectElement>("#edicion")!;
   const busqueda = document.querySelector<HTMLInputElement>("#busqueda")!;
@@ -211,7 +214,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
     const q = busqueda.value.trim().normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
     const historica = edicion.value === "01";
     anterior.hidden = !historica;
-    avisoRevision.hidden = edicion.value !== oficial;
+    if (avisoRevision) avisoRevision.hidden = edicion.value !== oficial;
     botones.forEach(b => { b.hidden = historica && b.dataset.filtro === "reverso"; });
     filtroArte.hidden = edicion.value !== oficial;
     enlaces.forEach(a => { a.hidden = a.dataset.edicionEnlace !== edicion.value; });

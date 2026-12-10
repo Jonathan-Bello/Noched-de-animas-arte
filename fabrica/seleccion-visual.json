@@ -3061,11 +3061,24 @@
    "nombre": "Reglas 1: Tu turno",
    "lote": "revision-tanda-03-impresion",
    "voto": "a",
-   "alcance": "preferencia_visual",
+   "alcance": "frente_aprobado",
    "archivo": "web/revision/revision-tanda-03-impresion/R01-a.webp",
    "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
-   "registrado": "2026-12-08",
-   "nota": null
+   "registrado": "2026-12-09",
+   "nota": "Te confirmo que ya puedes subir",
+   "historial": [
+    {
+     "id": "R01",
+     "nombre": "Reglas 1: Tu turno",
+     "lote": "revision-tanda-03-impresion",
+     "voto": "a",
+     "alcance": "preferencia_visual",
+     "archivo": "web/revision/revision-tanda-03-impresion/R01-a.webp",
+     "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
+     "registrado": "2026-12-08",
+     "nota": null
+    }
+   ]
   },
   {
    "id": "R02",
@@ -3176,6 +3189,17 @@
    "sha256": "8975f34db3ee7fc12f57d6d7c83de4566a95e57855ccda84c945854a0d83d8d0",
    "registrado": "2026-12-10",
    "nota": "quedo super y aprobado"
+  },
+  {
+   "id": "caceria",
+   "nombre": "Cacería",
+   "lote": "revision-tanda-03-impresion-ronda-2",
+   "voto": "a",
+   "alcance": "frente_aprobado",
+   "archivo": "web/revision/revision-tanda-03-impresion-ronda-2/caceria-a.webp",
+   "sha256": "684193a00382575699f559653ef3329d9cf6245fb2e76327139e4ab0d056c92c",
+   "registrado": "2026-12-09",
+   "nota": "Te confirmo que ya puedes subir"
   }
  ]
 }
