@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import Encabezado from "../components/Encabezado.astro";
 import { TIPOS } from "../lib/datos";
-import { catalogoOriginal, esReedicion, estadosEdicion, oficial, primera, posicionVista, recursoEdicion, segunda, tercera, tituloEdicionActual } from "../lib/ediciones";
+import { catalogoOriginal, esFrenteOficial, esReedicion, estadosEdicion, oficial, primera, posicionVista, recursoEdicion, segunda, tercera, tituloEdicionActual } from "../lib/ediciones";
 import { url } from "../lib/url";
 import { rutaHistorial } from "../lib/historial-cartas";
 
@@ -135,8 +135,7 @@ const actualizadas = tercera.cartas.filter(esReedicion).length;
         </li>;
       })}
       {fichas.map(f => {
-        const frenteOficial = f.clave === oficial && (["frente_aprobado", "ilustracion_aprobada_montada"].includes(f.estado) ||
-          (tercera.estado_editorial === "oficial" && f.estado === "frente_de_mesa_conservado"));
+        const frenteOficial = esFrenteOficial(f.clave, f.estado);
         const seleccion = frenteOficial ? "Frente oficial · Tanda 03" : `Arte de la edición ${f.clave}`;
         const categoria = filtros.find(t => t.id === f.tipo)?.nombre ?? f.tipo;
         return <li hidden={f.clave !== oficial} data-edicion={f.clave} data-tipo={f.tipo} data-estado={f.revision ? "revision_abierta" : f.estado} data-reedicion={f.reedicion ? "si" : undefined}

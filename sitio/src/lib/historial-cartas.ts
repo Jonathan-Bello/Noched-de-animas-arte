@@ -1,6 +1,6 @@
 import indice from "../../../web/revision/lotes.json";
 import aprobaciones from "../../../catalogo/aprobaciones.json";
-import { catalogoOriginal, oficial, primera, recursoEdicion, segunda, tercera } from "./ediciones";
+import { catalogoOriginal, esFrenteOficial, oficial, primera, recursoEdicion, segunda, tercera } from "./ediciones";
 import { url } from "./url";
 
 interface Recurso {
@@ -116,8 +116,7 @@ export function historialCarta(id: string) {
     { clave: oficial, carta: edicion03.get(id) },
   ].flatMap(({ clave, carta }) => carta ? [{
     clave, nombre: carta.nombre, archivo: recursoEdicion(clave, "frentes", id, carta.frente.archivo),
-    frenteOficial: clave === oficial && "estado" in carta &&
-      ["frente_aprobado", "ilustracion_aprobada_montada"].includes(carta.estado),
+    frenteOficial: "estado" in carta && esFrenteOficial(clave, carta.estado),
   }] : []);
 
   return {

@@ -11,6 +11,12 @@ export const catalogoOriginal = archivoHistorico(primera.impresion);
 export const catalogoVisualHistorico = archivoHistorico(primera.catalogo);
 export const tituloEdicionActual = tercera.estado_editorial === "en_revision" ? "En revisión" : "Edición oficial";
 
+export const esFrenteOficial = (clave: string, estado: string) =>
+  clave === oficial && (
+    ["frente_aprobado", "ilustracion_aprobada_montada"].includes(estado) ||
+    (tercera.estado_editorial === "oficial" && estado === "frente_de_mesa_conservado")
+  );
+
 export interface VistaImpresion { archivo: string; columna: number; fila: number }
 export const posicionVista = (vista: VistaImpresion) =>
   `background-image:url(${url(vista.archivo)});background-position:${vista.columna * 100 / 3}% ${vista.fila * 100 / 3}%`;
