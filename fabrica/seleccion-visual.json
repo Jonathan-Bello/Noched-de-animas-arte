@@ -3132,6 +3132,50 @@
    "sha256": "fa190836d38aad95458e5c24a77cc8f6c9e204f7775514bd5c16dcd06b0ecf75",
    "registrado": "2026-12-09",
    "nota": "La versión nueva de olor azufre la autorizó"
+  },
+  {
+   "id": "h4",
+   "nombre": "Apagón",
+   "lote": "revision-tanda-03-impresion-ronda-4",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/ediciones/03/arte/h4.png",
+   "sha256": "18cd7a1020ad86171f8537eaae4a1e0e6be501726bb8a56a7833f85263189a53",
+   "registrado": "2026-12-09",
+   "nota": "La de apagon me gusto mcuho, la apruebo."
+  },
+  {
+   "id": "R02",
+   "nombre": "Reglas 2: Investigar",
+   "lote": "investigar-retoques-ronda-7",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/ediciones/03/arte/R02.png",
+   "sha256": "e54406ad0ae901f99dc42d0a7e56141514dfaed2c6bfb9eabd9ce0e8ef10f357",
+   "registrado": "2026-12-09",
+   "nota": "la de investigar se queda, la primera, no está tan grande el MF, está bien, esa se queda."
+  },
+  {
+   "id": "R03",
+   "nombre": "Reglas 3: Peligro",
+   "lote": "peligro-retoques-ronda-9",
+   "voto": "a",
+   "alcance": "ilustracion_aprobada",
+   "archivo": "web/ediciones/03/arte/R03.png",
+   "sha256": "bd00979795d2cd63145b8173ddfa42a503711767eb842806503fd57f92cf1266",
+   "registrado": "2026-12-10",
+   "nota": "Y apruebio la de peligro."
+  },
+  {
+   "id": "id_tlahuelpuchi",
+   "nombre": "Tlahuelpuchi",
+   "lote": "tlahuelpuchi-azul-frente-ajustado",
+   "voto": "a",
+   "alcance": "aprobacion_explicita",
+   "archivo": "web/ediciones/03/frentes/id_tlahuelpuchi.webp",
+   "sha256": "8975f34db3ee7fc12f57d6d7c83de4566a95e57855ccda84c945854a0d83d8d0",
+   "registrado": "2026-12-10",
+   "nota": "quedo super y aprobado"
   }
  ]
 }
