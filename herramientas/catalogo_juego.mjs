@@ -13,7 +13,8 @@ if (!JUEGO) throw new Error("Indica la ruta del repo del juego de cartas.");
 const D = await import(pathToFileURL(join(JUEGO, "app/motor/data.js")).href);
 const main = readFileSync(join(JUEGO, "app/main.js"), "utf8");
 const objeto = (nombre) => { const i = main.indexOf(`const ${nombre} = {`); const j = main.indexOf("\n};", i); return Function(`return ${main.slice(i + `const ${nombre} = `.length, j + 2)}`)(); };
-const TEXTO = objeto("TEXTO"), ESPANTO_EFECTO = objeto("ESPANTO_EFECTO");
+const TEXTO = objeto("TEXTO");
+const { ESPANTO_EFECTO } = await import(pathToFileURL(join(JUEGO, "app/espantos.js")).href);
 let commitJuego = "desconocido"; try { commitJuego = execFileSync("git", ["-C", JUEGO, "rev-parse", "HEAD"]).toString().trim(); } catch {}
 
 const canon = JSON.parse(readFileSync(join(R, "catalogo/canon.cartas.json"), "utf8"));
@@ -58,6 +59,9 @@ for (const [k, v] of Object.entries(D.ROLES)) {
 }
 for (const k of ["rol_velar", "rol_manifestar"]) add({ id: k, nombre: k === "rol_velar" ? "Velar" : "Manifestar", tipo: "espiritu", mazo: "espiritus", cantidad: 4, reverso: "espiritu_reverso", expansion: "testigos", uso: TEXTO[k],
   id_arte: null, estado_arte: k === "rol_manifestar" ? "aprobado_sin_marco" : "candidato", nota: k === "rol_manifestar" ? "Arte original aprobado (extras_aprobados.manifestar_original); falta registrar la carta terminada." : "Valorar Velar actual o la alternativa v10 (PENDIENTES.md)." });
+// Rasgos del ánima (v7, en prueba): solo con 3 o 4 investigadores; el ánima toma uno al azar y no dice su nombre.
+if (D.RASGOS_CARTAS) for (const [k, v] of Object.entries(D.RASGOS_CARTAS)) add({ id: `rasgo_${k}`, nombre: v.nombre, tipo: "rasgo", mazo: "rasgos", cantidad: 1, reverso: "rasgo_reverso", expansion: "rasgos", familia_rasgo: v.familia, uso: v.texto,
+  id_arte: null, estado_arte: "falta", nota: "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md" });
 // Consulta y reglas (dos caras)
 for (let i = 1; i <= 5; i++) add({ id: `Q${i}`, nombre: porId[`Q${i}`].nombre, tipo: "consulta", mazo: "consulta", cantidad: 1, reverso: `Q${i}B`, uso: "Carta de consulta de íconos (dos caras).", ...arte(porId[`Q${i}`]) });
 for (let i = 1; i <= 5; i++) add({ id: `R0${i}`, nombre: porId[`p0${i + 2}`].nombre, tipo: "reglas", mazo: "consulta", cantidad: 1, reverso: `R0${i}B`, id_reverso_arte: `R0${i}`, uso: "Carta de reglas: ilustración al frente y resumen al reverso.", ...arte(porId[`p0${i + 2}`]) });
@@ -78,7 +82,7 @@ writeFileSync(join(R, "fabrica/catalogo_juego.json"), JSON.stringify(out, null, 
 
 // Tabla legible
 const E = { aprobado: "✅ Aprobado", aprobado_sin_marco: "🟡 Arte aprobado, falta carta", candidato: "🟡 Candidato", requiere_correccion: "🔴 Rehacer", falta: "⬜ Falta" };
-const MAZOS = [["investigadores", "Mazo de investigadores"], ["anima", "Mazo del ánima"], ["identidades", "Identidades de las ánimas"], ["espantos", "Espantos"], ["evidencias", "Cartas de evidencia"], ["roles", "Roles (Los testigos de la casona)"], ["espiritus", "Cartas de espíritu"], ["consulta", "Consulta y reglas"], ["componentes", "Componentes"]];
+const MAZOS = [["investigadores", "Mazo de investigadores"], ["anima", "Mazo del ánima"], ["identidades", "Identidades de las ánimas"], ["espantos", "Espantos"], ["evidencias", "Cartas de evidencia"], ["roles", "Roles (Los testigos de la casona)"], ["espiritus", "Cartas de espíritu"], ["rasgos", "Rasgos del ánima (v7, en prueba)"], ["consulta", "Consulta y reglas"], ["componentes", "Componentes"]];
 let md = `# Cartas del juego\n\nGenerado con \`herramientas/catalogo_juego.mjs\` desde el juego (commit \`${commitJuego.slice(0, 7)}\`). No editar a mano.\n\n**${cartas.length} caras distintas · ${total} cartas físicas.**\n\n`;
 const cuenta = {}; for (const c of cartas) cuenta[c.estado_arte] = (cuenta[c.estado_arte] ?? 0) + 1;
 md += "| Estado del arte | Caras |\n|---|---|\n" + Object.entries(cuenta).map(([k, v]) => `| ${E[k]} | ${v} |`).join("\n") + "\n\n";

@@ -91,3 +91,7 @@ Las ocho ilustraciones aprobadas se identifican por ID, ruta y SHA-256 en [el re
 ## Skill de producción
 
 La [fábrica de ilustración](../.agents/skills/fabrica-cartas-animas/SKILL.md) recibe una descripción editorial y produce y revisa su dibujo. Claude y Codex aplican la misma dirección gráfica. El [selector](SELECTOR.md) administra por separado los tirajes y las elecciones.
+
+
+## Reglas vigentes (v7)
+Resumen para el arte en [`REGLAS_V7.md`](REGLAS_V7.md). Encargo de los 8 rasgos del ánima: [`fichas/rasgos_v7.md`](fichas/rasgos_v7.md).

@@ -10,6 +10,8 @@ Registrados el 20 de noviembre de 2026 por petición expresa del usuario.
 
 Estos pendientes no autorizan regenerar automáticamente las cartas durante la importación del repositorio.
 
+- [ ] **Rasgos del ánima (v7):** ilustrar las 8 cartas de rasgo (`fabrica/fichas/rasgos_v7.md`). Contexto de reglas en `fabrica/REGLAS_V7.md`.
+
 ## Plan de trabajo
 
 Conservar intactas las cartas elegidas en la guía de estilo y los reversos ilustrados. Trabajar una carta piloto por categoría antes de ampliar el lote. Terminar primero los roles; después herramientas (Termómetro), evidencias (Objetos movidos), objetos malditos (Tarot), identidades (El Guardián del Entierro) y consulta (El espíritu).

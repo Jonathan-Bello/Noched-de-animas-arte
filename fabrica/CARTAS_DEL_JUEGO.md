@@ -1,13 +1,13 @@
 # Cartas del juego
 
-Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `a832d3a`). No editar a mano.
+Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `c5619d2`). No editar a mano.
 
-**111 caras distintas · 169 cartas físicas.**
+**117 caras distintas · 174 cartas físicas.**
 
 | Estado del arte | Caras |
 |---|---|
-| ✅ Aprobado | 99 |
-| ⬜ Falta | 2 |
+| ✅ Aprobado | 97 |
+| ⬜ Falta | 10 |
 | 🟡 Arte aprobado, falta carta | 9 |
 | 🟡 Candidato | 1 |
 
@@ -24,15 +24,13 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `a832d3a`)
 | `t6` | `i07` | Sensor de gases | 2 | `back01` | Busca Olor a azufre; detecta con 4 o más. Cuesta 1 de cordura. | ✅ Aprobado |
 | `kit` | `i08` | Kit de campo | 6 | `back01` | Eliges la evidencia; detecta con 5 o 6. Cuesta 1 de cordura. | ✅ Aprobado |
 | `te` | `i09` | Té de tila | 8 | `back01` | Recuperas 2 de cordura. | ✅ Aprobado |
-| `resp` | `i10` | Respirar hondo | 4 | `back01` | Recuperas 1 de cordura y robas 1 carta. | ✅ Aprobado |
+| `resp` | `i10` | Respirar hondo | 4 | `back01` | Recuperas 1 de cordura; al final del turno repones tu mano hasta 4 cartas. | ✅ Aprobado |
 | `ros` | `i11` | Rosario | 7 | `back01` | Reacción: cancela una cacería contra ti. | ✅ Aprobado |
 | `esc` | `i12` | Esconderse | 3 | `back01` | Reacción: cancela una cacería; tu siguiente turno, sin herramientas. | ✅ Aprobado |
 | `ult` | `i15` | Ultraje espiritual | 2 | `back01` | Reacción: cancela una cacería; el ánima roba 1 carta. | ✅ Aprobado |
-| `ruda` | `i13` | Ruda | 2 | `back01` | Hasta tu siguiente turno el ánima no puede elegirte ni cazarte. | ✅ Aprobado |
+| `ruda` | `i13` | Ruda | 2 | `back01` | Durante 2 turnos del ánima, nadie del equipo puede ser elegido ni cazado. | ✅ Aprobado |
 | `copal` | `i14` | Copal | 2 | `back01` | Reacción de cualquiera: cancela una carta del ánima o salva de un Espanto. | ✅ Aprobado |
 | `alba` | `p02` | Alba | 1 | `back01` | Va boca arriba debajo del mazo de investigadores: cuando solo queda ella, termina la noche. | ✅ Aprobado |
-| `radio` | `o01` | Radio *(objetos)* | 2 | `back01` | Pasa 1 carta de tu mano a otro investigador vivo. | ✅ Aprobado |
-| `tablilla` | `o02` | Tablilla espiritista *(objetos)* | 1 | `back01` | Elige a un espíritu: desde ahora puede hablar con normalidad. | ✅ Aprobado |
 | `mano` | `o03` | Mano del mono *(objetos)* | 1 | `back01` | Solo si hay un muerto. Tira el dado: con 1–3 mueres tú; con 4–6 revive el compañero que elijas, con 5 de cordura. | ✅ Aprobado |
 | `limpia` | `o04` | Limpia con huevo *(objetos)* | 1 | `back01` | Quita la Muñeca y el Pentagrama; cada vivo recupera 2 de cordura. | ✅ Aprobado |
 | `espejo_plata` | `o05` | Espejo de plata *(objetos)* | 1 | `back01` | Mira en secreto la mano del ánima. | ✅ Aprobado |
@@ -58,7 +56,7 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `a832d3a`)
 | `h4` | `h05` | Apagón | 1 | `back02` | Deja una pista de Luces parpadeantes. Caza a uno con 4 o menos; el Rosario no sirve. | ✅ Aprobado |
 | `h5` | `h06` | Arrastrar | 1 | `back02` | Deja una pista de Marcas en el espejo. El de menos cordura pierde 3. | ✅ Aprobado |
 | `h6` | `h07` | Furia | 1 | `back02` | Deja una pista de Olor a azufre. Caza a uno con 6 o menos. | ✅ Aprobado |
-| `muneca` | `o07` | Muñeca de la isla *(objetos)* | 1 | `back02` | Frente a un investigador: pierde 1 de cordura al inicio de cada turno suyo. | ✅ Aprobado |
+| `muneca` | `o07` | Muñeca de la isla *(objetos)* | 1 | `back02` | Frente a un investigador: al inicio de su siguiente turno pierde 2 de cordura y la Muñeca se descarta. | ✅ Aprobado |
 | `espejo_obsidiana` | `o08` | Espejo de obsidiana *(objetos)* | 1 | `back02` | Mira en secreto la mano de un investigador. | ✅ Aprobado |
 | `pentagrama` | — | Pentagrama *(objetos)* | 1 | `back02` | Durante tus 2 siguientes turnos nadie puede usar Copal. | ⬜ Falta |
 
@@ -102,7 +100,7 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `a832d3a`)
 | `es_yohualtepuztli` | `s08` | Hacha nocturna | 1 | `back04` | Cacería a todos con 5 o menos; ni Esconderse ni Ruda sirven. Si alguien lo enfrenta con un Ultraje espiritual, le arranca el corazón y el Espanto se detiene para todos | ✅ Aprobado |
 | `es_cihuateteo` | `s09` | Encrucijada | 1 | `back04` | Dos cacerías seguidas a todos con 3 o menos | ✅ Aprobado |
 | `es_tlahuelpuchi` | `s10` | Vuelo de sangre | 1 | `back04` | Caza al de menos cordura y salta al siguiente más débil, a todos los que tengan 5 o menos; solo lo detienen la Ruda o el Copal | ✅ Aprobado |
-| `es_matlacihuatl` | `s11` | La red | 1 | `back04` | Cacería a todos con 4 o menos; el Rosario no sirve | ✅ Aprobado |
+| `es_matlacihuatl` | `s11` | La red | 1 | `back04` | Cacería a todos con 5 o menos; el Rosario no sirve | ✅ Aprobado |
 | `es_charro` | `s12` | Trato con el diablo | 1 | `back04` | Todos descartan 1 carta al azar; después, cacería a todos con 4 o menos; el Ultraje no sirve | ✅ Aprobado |
 | `es_planchada` | `s13` | Ronda nocturna | 1 | `back04` | Cacería a todos con 5 o menos; Esconderse no sirve | ✅ Aprobado |
 | `es_xtabay` | `s14` | Canto de la ceiba | 1 | `back04` | Cada investigador pierde 1 de cordura por cada investigador vivo; después, cacería a todos con 4 o menos | ✅ Aprobado |
@@ -132,12 +130,12 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `a832d3a`)
 |---|---|---|---|---|---|---|
 | `rol_vigia` | — | El vigía *(testigos)* | 1 | `rol_reverso` | Cuando una carta o habilidad del ánima te haga descartar al azar, eliges tú qué cartas descartas; si te hace cambiar toda la mano, conservas 1. | 🟡 Arte aprobado, falta carta |
 | `rol_improvisador` | — | El improvisador *(testigos)* | 1 | `rol_reverso` | Al improvisar con 2 cartas detectas con 4 o más, como una herramienta. También puedes improvisar con 1 sola carta: detectas con 5 o 6. | 🟡 Arte aprobado, falta carta |
-| `rol_tecnico` | — | El técnico *(testigos)* | 1 | `rol_reverso` | Cuando una herramienta tuya da «Nada», puedes repetir el dado pagando 1 de cordura. Una repetición por herramienta, en cada herramienta que uses. También bajo el vaso. | 🟡 Arte aprobado, falta carta |
-| `rol_detective` | — | El detective *(testigos)* | 1 | `rol_reverso` | Una vez por partida, cuando confirmes una evidencia, pregunta en voz alta por otra y el ánima responde si la tiene. En Sálvese quien pueda, solo responde si sacas 4 o más. Es una pista: no cuenta para acusar. | 🟡 Arte aprobado, falta carta |
+| `rol_tecnico` | — | El técnico *(testigos)* | 1 | `rol_reverso` | Cuando una herramienta tuya da «Nada», puedes repetir el dado pagando 1 de cordura. Una repetición por herramienta, en cada herramienta que uses. | 🟡 Arte aprobado, falta carta |
+| `rol_detective` | — | El detective *(testigos)* | 1 | `rol_reverso` | Una vez por partida, cuando tú confirmes una evidencia, pregunta en voz alta por otra (también una ya confirmada) y el ánima responde la verdad a la vista de todos. Es una pista: no cuenta para acusar. Si dice «No» sobre una confirmada, era un mímico. | 🟡 Arte aprobado, falta carta |
 | `rol_curandero` | — | El curandero *(testigos)* | 1 | `rol_reverso` | Tu Té de tila cura 3 y puedes dárselo a otro investigador. | 🟡 Arte aprobado, falta carta |
 | `rol_devota` | — | La devota *(testigos)* | 1 | `rol_reverso` | Tu Rosario puede salvar a otro investigador cazado, o cancelar como Copal una carta del ánima que no sea un Espanto. | 🟡 Arte aprobado, falta carta |
 | `rol_sensitivo` | — | El sensitivo *(testigos)* | 1 | `rol_reverso` | La primera vez que el ánima revele una habilidad, sabes si es la verdadera o la falsa. Es una pista: no cuenta para acusar. | 🟡 Arte aprobado, falta carta |
-| `rol_guardaespaldas` | — | El guardaespaldas *(testigos)* | 1 | `rol_reverso` | Una vez por partida, cuando cazan a alguien sin defensa, eliges: te pones frente a otro (pierdes 2 de cordura y la cacería se detiene) o, si te cazan a ti, aguantas el golpe y te quedas sin cordura. Necesitas 2 o más. | 🟡 Arte aprobado, falta carta |
+| `rol_guardaespaldas` | — | El guardaespaldas *(testigos)* | 1 | `rol_reverso` | Hombro: 3 veces por partida, cuando el ánima va a quitarle cordura a otro investigador, puedes cubrirlo. Absorbes hasta 3 puntos, pagas lo mismo (máximo 2), robas 1 carta y te quedas con al menos 1 de cordura. | 🟡 Arte aprobado, falta carta |
 
 ## Cartas de espíritu
 
@@ -145,6 +143,19 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `a832d3a`)
 |---|---|---|---|---|---|---|
 | `rol_velar` | — | Velar *(testigos)* | 4 | `espiritu_reverso` | Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado. | 🟡 Candidato |
 | `rol_manifestar` | — | Manifestar *(testigos)* | 4 | `espiritu_reverso` | Carta de espíritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta. | 🟡 Arte aprobado, falta carta |
+
+## Rasgos del ánima (v7, en prueba)
+
+| Id juego | Id arte | Carta | Copias | Reverso | Qué hace | Arte |
+|---|---|---|---|---|---|---|
+| `rasgo_rencorosa` | — | Rencorosa *(rasgos)* | 1 | `rasgo_reverso` | Cada vez que muere un investigador, los demás pierden 2 de cordura y el ánima roba 1 carta. | ⬜ Falta |
+| `rasgo_sombria` | — | Sombría *(rasgos)* | 1 | `rasgo_reverso` | La primera muerte: como Rencorosa. Después, la siguiente cacería que alcance a alguien (aunque se salve) hace perder 2 de cordura a los demás. Una vez. | ⬜ Falta |
+| `rasgo_implacable` | — | Implacable *(rasgos)* | 1 | `rasgo_reverso` | Al confirmarse la 2.ª evidencia todos pierden 3. Desde el siguiente turno del ánima, al final de cada turno suyo todos pierden 1. | ⬜ Falta |
+| `rasgo_cazadora` | — | Cazadora *(rasgos)* | 1 | `rasgo_reverso` | Al confirmarse la 2.ª evidencia todos pierden 3. En el siguiente turno del ánima lanza una Cacería gratis contra el más débil a su alcance. | ⬜ Falta |
+| `rasgo_paciente` | — | Paciente *(rasgos)* | 1 | `rasgo_reverso` | El primer «Nada» descarta 2 cartas del mazo de investigadores; cada «Nada» posterior, otras 2. | ⬜ Falta |
+| `rasgo_constante` | — | Constante *(rasgos)* | 1 | `rasgo_reverso` | El primer «Nada» descarta 2 cartas del mazo de investigadores. Después, cada 2 turnos del ánima se descarta 1 carta. | ⬜ Falta |
+| `rasgo_enganosa` | — | Engañosa *(rasgos)* | 1 | `rasgo_reverso` | 2 habilidades falsas más en el mazo del ánima. Cada habilidad que se revela cuesta 1 de cordura a todos. | ⬜ Falta |
+| `rasgo_mimico` | — | Mímico *(rasgos)* | 1 | `rasgo_reverso` | Una 4.ª evidencia falsa guardada en un sobre: si la buscan y el dado da «Sí», el ánima responde «Sí» y cuenta como confirmada. | ⬜ Falta |
 
 ## Consulta y reglas
 

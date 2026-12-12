@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generado": "2026-11-21",
+  "generado": "2026-12-12",
   "juego": {
     "repositorio": "Jonathan-Bello/NOCHE-DE-ANIMAS",
-    "commit": "a832d3ab1ede2c6559e41ab601fd10bb13b8cd8c"
+    "commit": "c5619d2a88d8ad974675a1d6f9cf132200d5ba2b"
   },
   "nota": "Catálogo de lo que existe en el juego. El arte aprobado se registra en el canon y en el registro de ilustraciones de roles; este archivo solo lo relaciona con el juego.",
   "totales": {
-    "caras_distintas": 111,
-    "cartas_fisicas": 169
+    "caras_distintas": 117,
+    "cartas_fisicas": 174
   },
   "cartas": [
     {
@@ -143,7 +143,7 @@
       "mazo": "investigadores",
       "cantidad": 4,
       "reverso": "back01",
-      "uso": "Recuperas 1 de cordura y robas 1 carta.",
+      "uso": "Recuperas 1 de cordura; al final del turno repones tu mano hasta 4 cartas.",
       "id_arte": "i10",
       "estado_arte": "aprobado",
       "aprobacion": "base-cartas-2026-11-14"
@@ -195,7 +195,7 @@
       "mazo": "investigadores",
       "cantidad": 2,
       "reverso": "back01",
-      "uso": "Hasta tu siguiente turno el ánima no puede elegirte ni cazarte.",
+      "uso": "Durante 2 turnos del ánima, nadie del equipo puede ser elegido ni cazado.",
       "id_arte": "i13",
       "estado_arte": "aprobado",
       "aprobacion": "base-cartas-2026-11-14"
@@ -223,32 +223,6 @@
       "reverso": "back01",
       "uso": "Va boca arriba debajo del mazo de investigadores: cuando solo queda ella, termina la noche.",
       "id_arte": "p02",
-      "estado_arte": "aprobado",
-      "aprobacion": "base-cartas-2026-11-14"
-    },
-    {
-      "expansion": "objetos",
-      "id": "radio",
-      "nombre": "Radio",
-      "tipo": "objeto",
-      "mazo": "investigadores",
-      "cantidad": 2,
-      "reverso": "back01",
-      "uso": "Pasa 1 carta de tu mano a otro investigador vivo.",
-      "id_arte": "o01",
-      "estado_arte": "aprobado",
-      "aprobacion": "base-cartas-2026-11-14"
-    },
-    {
-      "expansion": "objetos",
-      "id": "tablilla",
-      "nombre": "Tablilla espiritista",
-      "tipo": "objeto",
-      "mazo": "investigadores",
-      "cantidad": 1,
-      "reverso": "back01",
-      "uso": "Elige a un espíritu: desde ahora puede hablar con normalidad.",
-      "id_arte": "o02",
       "estado_arte": "aprobado",
       "aprobacion": "base-cartas-2026-11-14"
     },
@@ -527,7 +501,7 @@
       "mazo": "anima",
       "cantidad": 1,
       "reverso": "back02",
-      "uso": "Frente a un investigador: pierde 1 de cordura al inicio de cada turno suyo.",
+      "uso": "Frente a un investigador: al inicio de su siguiente turno pierde 2 de cordura y la Muñeca se descarta.",
       "id_arte": "o07",
       "estado_arte": "aprobado",
       "aprobacion": "base-cartas-2026-11-14"
@@ -939,7 +913,7 @@
       "bloqueos": [
         "ros"
       ],
-      "uso": "Cacería a todos con 4 o menos; el Rosario no sirve",
+      "uso": "Cacería a todos con 5 o menos; el Rosario no sirve",
       "id_arte": "s11",
       "estado_arte": "aprobado",
       "aprobacion": "base-cartas-2026-11-14"
@@ -1421,7 +1395,7 @@
       "mazo": "roles",
       "cantidad": 1,
       "reverso": "rol_reverso",
-      "uso": "Cuando una herramienta tuya da «Nada», puedes repetir el dado pagando 1 de cordura. Una repetición por herramienta, en cada herramienta que uses. También bajo el vaso.",
+      "uso": "Cuando una herramienta tuya da «Nada», puedes repetir el dado pagando 1 de cordura. Una repetición por herramienta, en cada herramienta que uses.",
       "id_arte": null,
       "estado_arte": "aprobado_sin_marco",
       "ilustracion_aprobada": "web/miniaturas/roles-aprobados/tecnico.webp",
@@ -1436,7 +1410,7 @@
       "mazo": "roles",
       "cantidad": 1,
       "reverso": "rol_reverso",
-      "uso": "Una vez por partida, cuando confirmes una evidencia, pregunta en voz alta por otra y el ánima responde si la tiene. En Sálvese quien pueda, solo responde si sacas 4 o más. Es una pista: no cuenta para acusar.",
+      "uso": "Una vez por partida, cuando tú confirmes una evidencia, pregunta en voz alta por otra (también una ya confirmada) y el ánima responde la verdad a la vista de todos. Es una pista: no cuenta para acusar. Si dice «No» sobre una confirmada, era un mímico.",
       "id_arte": null,
       "estado_arte": "aprobado_sin_marco",
       "ilustracion_aprobada": "web/miniaturas/roles-aprobados/detective.webp",
@@ -1496,7 +1470,7 @@
       "mazo": "roles",
       "cantidad": 1,
       "reverso": "rol_reverso",
-      "uso": "Una vez por partida, cuando cazan a alguien sin defensa, eliges: te pones frente a otro (pierdes 2 de cordura y la cacería se detiene) o, si te cazan a ti, aguantas el golpe y te quedas sin cordura. Necesitas 2 o más.",
+      "uso": "Hombro: 3 veces por partida, cuando el ánima va a quitarle cordura a otro investigador, puedes cubrirlo. Absorbes hasta 3 puntos, pagas lo mismo (máximo 2), robas 1 carta y te quedas con al menos 1 de cordura.",
       "id_arte": null,
       "estado_arte": "aprobado_sin_marco",
       "ilustracion_aprobada": "web/miniaturas/roles-aprobados/guardaespaldas.webp",
@@ -1527,6 +1501,118 @@
       "id_arte": null,
       "estado_arte": "aprobado_sin_marco",
       "nota": "Arte original aprobado (extras_aprobados.manifestar_original); falta registrar la carta terminada."
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_rencorosa",
+      "nombre": "Rencorosa",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Primer golpe",
+      "uso": "Cada vez que muere un investigador, los demás pierden 2 de cordura y el ánima roba 1 carta.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_sombria",
+      "nombre": "Sombría",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Primer golpe",
+      "uso": "La primera muerte: como Rencorosa. Después, la siguiente cacería que alcance a alguien (aunque se salve) hace perder 2 de cordura a los demás. Una vez.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_implacable",
+      "nombre": "Implacable",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Segunda evidencia",
+      "uso": "Al confirmarse la 2.ª evidencia todos pierden 3. Desde el siguiente turno del ánima, al final de cada turno suyo todos pierden 1.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_cazadora",
+      "nombre": "Cazadora",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Segunda evidencia",
+      "uso": "Al confirmarse la 2.ª evidencia todos pierden 3. En el siguiente turno del ánima lanza una Cacería gratis contra el más débil a su alcance.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_paciente",
+      "nombre": "Paciente",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Reloj",
+      "uso": "El primer «Nada» descarta 2 cartas del mazo de investigadores; cada «Nada» posterior, otras 2.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_constante",
+      "nombre": "Constante",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Reloj",
+      "uso": "El primer «Nada» descarta 2 cartas del mazo de investigadores. Después, cada 2 turnos del ánima se descarta 1 carta.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_enganosa",
+      "nombre": "Engañosa",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Falsedades",
+      "uso": "2 habilidades falsas más en el mazo del ánima. Cada habilidad que se revela cuesta 1 de cordura a todos.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
+    },
+    {
+      "expansion": "rasgos",
+      "id": "rasgo_mimico",
+      "nombre": "Mímico",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "familia_rasgo": "Falsedades",
+      "uso": "Una 4.ª evidencia falsa guardada en un sobre: si la buscan y el dado da «Sí», el ánima responde «Sí» y cuenta como confirmada.",
+      "id_arte": null,
+      "estado_arte": "falta",
+      "nota": "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md"
     },
     {
       "expansion": "base",
