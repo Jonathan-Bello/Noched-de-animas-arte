@@ -6,7 +6,7 @@
     "cartas": [
       {
         "id": "i01",
-        "nombre": "Termómetro",
+        "nombre": "Term�metro",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -30,7 +30,7 @@
       },
       {
         "id": "i02",
-        "nombre": "Lámpara UV",
+        "nombre": "L�mpara UV",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -78,7 +78,7 @@
       },
       {
         "id": "i04",
-        "nombre": "Cámara de movimiento",
+        "nombre": "C�mara de movimiento",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -198,7 +198,7 @@
       },
       {
         "id": "i09",
-        "nombre": "Té de tila",
+        "nombre": "T� de tila",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -366,7 +366,7 @@
       },
       {
         "id": "a01",
-        "nombre": "Escalofrío",
+        "nombre": "Escalofr�o",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -438,7 +438,7 @@
       },
       {
         "id": "a04",
-        "nombre": "Manifestación",
+        "nombre": "Manifestaci�n",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -462,7 +462,7 @@
       },
       {
         "id": "a05",
-        "nombre": "Posesión demoníaca",
+        "nombre": "Posesi�n demon�aca",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -534,7 +534,7 @@
       },
       {
         "id": "a08",
-        "nombre": "Cacería",
+        "nombre": "Cacer�a",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -558,7 +558,7 @@
       },
       {
         "id": "a09",
-        "nombre": "Cacería total",
+        "nombre": "Cacer�a total",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -846,7 +846,7 @@
       },
       {
         "id": "h05",
-        "nombre": "Apagón",
+        "nombre": "Apag�n",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -966,7 +966,7 @@
       },
       {
         "id": "id03",
-        "nombre": "Ánima en pena",
+        "nombre": "�nima en pena",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -1206,7 +1206,7 @@
       },
       {
         "id": "s05",
-        "nombre": "Aparición final",
+        "nombre": "Aparici�n final",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -1350,7 +1350,7 @@
       },
       {
         "id": "id11",
-        "nombre": "Matlacíhuatl",
+        "nombre": "Matlac�huatl",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -1638,7 +1638,7 @@
       },
       {
         "id": "id16",
-        "nombre": "El Guardián del Entierro",
+        "nombre": "El Guardi�n del Entierro",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -1662,7 +1662,7 @@
       },
       {
         "id": "s16",
-        "nombre": "Maldición del entierro",
+        "nombre": "Maldici�n del entierro",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -1782,7 +1782,7 @@
       },
       {
         "id": "id19",
-        "nombre": "Espíritu Chocarrero",
+        "nombre": "Esp�ritu Chocarrero",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -1830,7 +1830,7 @@
       },
       {
         "id": "id20",
-        "nombre": "La Mulata de Córdoba",
+        "nombre": "La Mulata de C�rdoba",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2070,7 +2070,7 @@
       },
       {
         "id": "o07",
-        "nombre": "Muñeca de la isla",
+        "nombre": "Mu�eca de la isla",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2214,7 +2214,7 @@
       },
       {
         "id": "p06",
-        "nombre": "Reglas 4: El ánima",
+        "nombre": "Reglas 4: El �nima",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2238,7 +2238,7 @@
       },
       {
         "id": "p07",
-        "nombre": "El espíritu",
+        "nombre": "El esp�ritu",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2262,7 +2262,7 @@
       },
       {
         "id": "Q1",
-        "nombre": "Consulta de íconos 1",
+        "nombre": "Consulta de �conos 1",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2286,7 +2286,7 @@
       },
       {
         "id": "Q2",
-        "nombre": "Consulta de íconos 2",
+        "nombre": "Consulta de �conos 2",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2310,7 +2310,7 @@
       },
       {
         "id": "Q3",
-        "nombre": "Consulta de íconos 3",
+        "nombre": "Consulta de �conos 3",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2334,7 +2334,7 @@
       },
       {
         "id": "Q4",
-        "nombre": "Consulta de íconos 4",
+        "nombre": "Consulta de �conos 4",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -2358,7 +2358,7 @@
       },
       {
         "id": "Q5",
-        "nombre": "Consulta de íconos 5",
+        "nombre": "Consulta de �conos 5",
         "aprobacion": "base-cartas-2026-11-14",
         "formatos": {
           "webp": {
@@ -4149,7 +4149,64 @@
       "objeto": "objetos/4d/4df79e4a370d69ade1892705f26a5bff0213bd2e7b390b9d065a446390db0d8e.png",
       "sha256": "4df79e4a370d69ade1892705f26a5bff0213bd2e7b390b9d065a446390db0d8e",
       "aprobacion": "manifestar-original"
+    },
+    {
+      "id": "rasgo_rencorosa",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_rencorosa.webp",
+      "sha256": "3b91810b3bf034318e71c0d3bc0a0070a756f451a72b8fb1f4c64a6d53a619ad",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_sombria",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_sombria.webp",
+      "sha256": "f2e785be01accbc4443fe4042a81648a8c6d772e40692ae28de191364b635a97",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_implacable",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_implacable.webp",
+      "sha256": "3f8f02f1ed7360e81891652dc456c88b623b17e84cb75f94a144baaf9a4dbabb",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_cazadora",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_cazadora.webp",
+      "sha256": "c792ce3c2c179a5ce708f29b9e2f3e1d40bc3b709707884200c9dd40c902a064",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_paciente",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_paciente.webp",
+      "sha256": "402cb40f0b8d1cf17a7dbed4273869e0bc2fca3783b02bfcc8f456ec4dd044b6",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_constante",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_constante.webp",
+      "sha256": "7fc3d2436f3a2388cafcb8421d2cdc1594f4d5c974500356f5f01ee62786b8f0",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_enganosa",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_enganosa.webp",
+      "sha256": "7c1210b2e5db6a877ab65a14f73ce45e90e08902e87bc71fa504bc61017411ea",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_mimico",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_mimico.webp",
+      "sha256": "d5dcf6353e6f7019c1aaa4155c99e5ec52a6a0b32b6694d3a93a0c6f76f582ac",
+      "aprobacion": "rasgos-v7-arte-autorizado"
     }
   ],
   "pendientes": "PENDIENTES.md"
 }
+

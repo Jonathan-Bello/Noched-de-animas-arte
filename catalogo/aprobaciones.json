@@ -1,12 +1,12 @@
 {
-  "advertencia": "Aprobación de identidad no implica aprobación de cada escena/exportación. Fotografías no incluidas.",
+  "advertencia": "Aprobaci�n de identidad no implica aprobaci�n de cada escena/exportaci�n. Fotograf�as no incluidas.",
   "registros": [
     {
       "id": "base-cartas-2026-11-14",
       "alcance": "cartas_base",
       "estado": "aprobado",
       "fecha": "2026-11-14",
-      "evidencia": "AGENTS.md de Noche_de_Animas_Importacion_Web indica imágenes actuales aprobadas; guía registra siete rediseños aprobados e integrados.",
+      "evidencia": "AGENTS.md de Noche_de_Animas_Importacion_Web indica im�genes actuales aprobadas; gu�a registra siete redise�os aprobados e integrados.",
       "origen": "2026-11-13/ho/outputs/Noche_de_Animas_Importacion_Web/AGENTS.md"
     },
     {
@@ -14,14 +14,14 @@
       "alcance": "identidad_y_estilo_facial; no todas las escenas posteriores",
       "estado": "aprobado",
       "fecha": "2026-11-15",
-      "evidencia": "rasgos_ilustrados_aprobados_v03.json registra aprobación expresa de personajes v03."
+      "evidencia": "rasgos_ilustrados_aprobados_v03.json registra aprobaci�n expresa de personajes v03."
     },
     {
       "id": "tecnico-v08",
       "alcance": "arte_sin_marco_con_asistente_piernas_corregidas",
       "estado": "aprobado",
-      "fecha_precision": "contexto de conversación; día aproximado",
-      "evidencia": "En este chat el usuario respondió Perfecto tras la corrección de piernas y solicitó sus variantes; guía actualizacion_devota_tecnico_v09 registra aceptación de v08.",
+      "fecha_precision": "contexto de conversaci�n; d�a aproximado",
+      "evidencia": "En este chat el usuario respondi� Perfecto tras la correcci�n de piernas y solicit� sus variantes; gu�a actualizacion_devota_tecnico_v09 registra aceptaci�n de v08.",
       "fecha_contexto_aproximada": null,
       "fecha": null
     },
@@ -29,8 +29,8 @@
       "id": "manifestar-original",
       "alcance": "arte_y_carta_original_manifestar",
       "estado": "aprobado",
-      "fecha_precision": "contexto de conversación; día aproximado",
-      "evidencia": "Usuario en este chat: el de manifestacion esta bien; solicitó otra versión como alternativa.",
+      "fecha_precision": "contexto de conversaci�n; d�a aproximado",
+      "evidencia": "Usuario en este chat: el de manifestacion esta bien; solicit� otra versi�n como alternativa.",
       "fecha_contexto_aproximada": null,
       "fecha": null
     },
@@ -39,13 +39,13 @@
       "alcance": "identidad_actual_vigia",
       "estado": "requiere_correccion",
       "fecha": "2026-11-20",
-      "evidencia": "Usuario pide rehacer el Vigía porque se desvió del modelo original."
+      "evidencia": "Usuario pide rehacer el Vig�a porque se desvi� del modelo original."
     },
     {
       "id": "roles-presentados-2026-11-21",
       "estado": "aprobado",
       "fecha": "2026-11-21",
-      "alcance": "Ilustraciones presentadas de los siete roles distintos de El Vigía. La variante morada de El Técnico queda para revisión.",
+      "alcance": "Ilustraciones presentadas de los siete roles distintos de El Vig�a. La variante morada de El T�cnico queda para revisi�n.",
       "objetos": [
         {
           "id": "improvisador",
@@ -76,13 +76,13 @@
           "sha256": "f2bde6e011b380bd01aa0fcf26ffb49fcb12bf6cc3c05c0a944e81bf789c92c0"
         }
       ],
-      "evidencia": "Confirmación de dirección artística del 21 de noviembre de 2026."
+      "evidencia": "Confirmaci�n de direcci�n art�stica del 21 de noviembre de 2026."
     },
     {
       "id": "cierre-seis-roles-2026-11-21",
       "fecha": "2026-11-21",
       "estado": "aprobado",
-      "alcance": "Improvisador, Detective, Curandero, Devota, Sensitivo y Guardaespaldas. El Vigía se rehace desde el modelo original. El Técnico queda en revisión con overol morado oscuro y sin pañuelo."
+      "alcance": "Improvisador, Detective, Curandero, Devota, Sensitivo y Guardaespaldas. El Vig�a se rehace desde el modelo original. El T�cnico queda en revisi�n con overol morado oscuro y sin pa�uelo."
     },
     {
       "id": "ocho-ilustraciones-roles-2026-11-21",
@@ -93,14 +93,14 @@
       "id": "ruda-ilustracion-estilo-01",
       "fecha": "2026-11-27",
       "estado": "aprobado",
-      "alcance": "escena (ilustración sin marco) de Ruda: web/revision/comparativa-01/ruda-a.webp, sha256 458fa4cb9c114e94c0579a4d5e6a5429cdf9b85988ea0189adbb15a873886482. La carta terminada se arma después con disenar-carta-animas.",
-      "evidencia": "Jonathan eligió «Aprobar la votada» para Ruda en el selector estilo-01 y envió la selección en el hilo del proyecto (fabrica/tirajes/estilo-01/seleccion-estilo-01.json, aprobar_votada)."
+      "alcance": "escena (ilustraci�n sin marco) de Ruda: web/revision/comparativa-01/ruda-a.webp, sha256 458fa4cb9c114e94c0579a4d5e6a5429cdf9b85988ea0189adbb15a873886482. La carta terminada se arma despu�s con disenar-carta-animas.",
+      "evidencia": "Jonathan eligi� �Aprobar la votada� para Ruda en el selector estilo-01 y envi� la selecci�n en el hilo del proyecto (fabrica/tirajes/estilo-01/seleccion-estilo-01.json, aprobar_votada)."
     },
     {
       "id": "camara-movimiento-ilustracion-retoques-02",
       "fecha": "2026-11-29",
       "estado": "aprobado",
-      "alcance": "Escena de Cámara de movimiento (t3), ilustración sin marco. Opción A de Retoques 02.",
+      "alcance": "Escena de C�mara de movimiento (t3), ilustraci�n sin marco. Opci�n A de Retoques 02.",
       "objetos": [
         {
           "id": "t3",
@@ -108,13 +108,13 @@
           "sha256": "0416749a654188dca21e4bbaa4ebffa355e31b249031366d4cadebeeb691edd1"
         }
       ],
-      "evidencia": "«Apruebo esta», selección de Retoques 02 enviada por el autor."
+      "evidencia": "�Apruebo esta�, selecci�n de Retoques 02 enviada por el autor."
     },
     {
       "id": "huellas-ceniza-ilustracion-retoques-03",
       "fecha": "2026-11-29",
       "estado": "aprobado",
-      "alcance": "Escena de Huellas de ceniza (ev1), ilustración sin marco. Opción A de Retoques 03.",
+      "alcance": "Escena de Huellas de ceniza (ev1), ilustraci�n sin marco. Opci�n A de Retoques 03.",
       "objetos": [
         {
           "id": "ev1",
@@ -122,13 +122,13 @@
           "sha256": "71315e1a091b9484c4e43944caa8b14da4cc73ee75e3c890ab975a4153754dee"
         }
       ],
-      "evidencia": "«Te apruebo la A», selección dictada por el autor en el hilo del proyecto."
+      "evidencia": "�Te apruebo la A�, selecci�n dictada por el autor en el hilo del proyecto."
     },
     {
       "id": "lampara-uv-ilustracion-retoques-04",
       "fecha": "2026-11-29",
       "estado": "aprobado",
-      "alcance": "Escena de Lámpara UV (t1), ilustración sin marco. A de Retoques 04.",
+      "alcance": "Escena de L�mpara UV (t1), ilustraci�n sin marco. A de Retoques 04.",
       "objetos": [
         {
           "id": "t1",
@@ -136,13 +136,13 @@
           "sha256": "c411252c6ae0a7853d11dbc934faf0b5517fa6d95469ec887423b27dd21ad8a7"
         }
       ],
-      "evidencia": "«Se queda», selección del autor. El encuadre más cercano se compara como variante independiente."
+      "evidencia": "�Se queda�, selecci�n del autor. El encuadre m�s cercano se compara como variante independiente."
     },
     {
       "id": "lampara-uv-ilustracion-retoques-05",
       "fecha": "2026-11-29",
       "estado": "aprobado",
-      "alcance": "Ilustración sin marco de Lámpara UV. Variante A con acercamiento de Retoques 05, preferida para el montaje.",
+      "alcance": "Ilustraci�n sin marco de L�mpara UV. Variante A con acercamiento de Retoques 05, preferida para el montaje.",
       "objetos": [
         {
           "id": "t1",
@@ -150,14 +150,14 @@
           "sha256": "4c97fa47c441a8b05cd642392aef7cca5c0614915418b7016c3bd98f35471990"
         }
       ],
-      "evidencia": "«Queda aprobada», voto explícito del autor en Retoques 05.",
+      "evidencia": "�Queda aprobada�, voto expl�cito del autor en Retoques 05.",
       "sustituye": "lampara-uv-ilustracion-retoques-04"
     },
     {
       "id": "susurros-ilustracion-cierre-01",
       "fecha": "2026-11-29",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "objetos": [
         {
           "id": "ev2",
@@ -165,7 +165,7 @@
           "sha256": "b036a1b7fd1633e85a12fbbd7777d09489a190f27586f767eb895e3ee9f0f24a"
         }
       ],
-      "evidencia": "«Mil veces mejor se queda», opción A de Cierre 01."
+      "evidencia": "�Mil veces mejor se queda�, opci�n A de Cierre 01."
     },
     {
       "id": "testigos-frentes-montaje-01",
@@ -219,7 +219,7 @@
           "sha256": "330fef976b197036196315b9f8db11630ddabac9b4b0492d3fe06f1f3f5c093b"
         }
       ],
-      "evidencia": "«Todas las cartas de roles están aprobadas». Manifestar conserva el original elegido. Guardaespaldas A se registra por el comentario «Aprobado» sin selección marcada, aplicado al único montaje nuevo."
+      "evidencia": "�Todas las cartas de roles est�n aprobadas�. Manifestar conserva el original elegido. Guardaespaldas A se registra por el comentario �Aprobado� sin selecci�n marcada, aplicado al �nico montaje nuevo."
     },
     {
       "id": "dictado-casona-07-espejo_plata-frente",
@@ -234,7 +234,7 @@
           "sha256": "f3dcde126ad9ba9446630f02101a3b0ee12c5263640c9bfbe44d72457b4083e0"
         }
       ],
-      "evidencia": "Espejo de plata, opción A de Dictado 07. Comentario del autor: «se queda»."
+      "evidencia": "Espejo de plata, opci�n A de Dictado 07. Comentario del autor: �se queda�."
     },
     {
       "id": "dictado-casona-07-h6-frente",
@@ -249,7 +249,7 @@
           "sha256": "33a20341eabb77c2d98f832b98068546d30073f6be77e9f59c3e0cc521384492"
         }
       ],
-      "evidencia": "Furia, opción A de Dictado 07. Comentario del autor: «aprobada»."
+      "evidencia": "Furia, opci�n A de Dictado 07. Comentario del autor: �aprobada�."
     },
     {
       "id": "retoques-dictado-casona-07-h4-frente",
@@ -264,7 +264,7 @@
           "sha256": "d2b53a696e2ce3b8b90f6d9ad4ad67644c01ca252dcaf80efe19fb57fd28261c"
         }
       ],
-      "evidencia": "Apagón, opción A. El autor dice «Excelente, queda aprobada» y pide una variante con textura e iluminación más cercanas al estilo del juego, manteniendo la pose y la acción del ánima."
+      "evidencia": "Apag�n, opci�n A. El autor dice �Excelente, queda aprobada� y pide una variante con textura e iluminaci�n m�s cercanas al estilo del juego, manteniendo la pose y la acci�n del �nima."
     },
     {
       "id": "dictado-casona-07-ronda-3-h0-frente",
@@ -279,7 +279,7 @@
           "sha256": "324daa79cf59922bb1ae09a46b0a4f85bb8f75cf64b551a504bfdbd34a49b8c0"
         }
       ],
-      "evidencia": "Helada, opción A de la tercera ronda. Comentario del autor: «Aprobada»."
+      "evidencia": "Helada, opci�n A de la tercera ronda. Comentario del autor: �Aprobada�."
     },
     {
       "id": "dictado-casona-07-ronda-3-h4-frente",
@@ -294,7 +294,7 @@
           "sha256": "5d2fa5579ab1a61066582623dc56117240ebb6f5df75c2cd2741532b00c8ce3f"
         }
       ],
-      "evidencia": "Apagón, opción A de la tercera ronda. Comentario del autor: «Aprobada»."
+      "evidencia": "Apag�n, opci�n A de la tercera ronda. Comentario del autor: �Aprobada�."
     },
     {
       "id": "dictado-casona-07-ronda-5-esc-frente",
@@ -309,7 +309,7 @@
           "sha256": "e8c3eb8103335b6c4e063bf61c0fb7099e2af41aa936871303bde48766c51bee"
         }
       ],
-      "evidencia": "Esconderse, opción A de la quinta ronda. Comentario del autor: «Aprobada»."
+      "evidencia": "Esconderse, opci�n A de la quinta ronda. Comentario del autor: �Aprobada�."
     },
     {
       "id": "dictado-casona-07-ronda-9-escalofrio-frente",
@@ -324,7 +324,7 @@
           "sha256": "7de9471977326f4c893bcfb160d74eac8e1bec5ea3e817f1900b51484110b4a7"
         }
       ],
-      "evidencia": "Escalofrío, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
+      "evidencia": "Escalofr�o, opci�n A de la novena ronda. Comentario del autor: �Ambas quedan aprobadas�."
     },
     {
       "id": "dictado-casona-07-ronda-9-h1-frente",
@@ -339,12 +339,12 @@
           "sha256": "38f38d2dc9822c9d9ec5ba0eef1b5e75dc19b054a406e96565c635f47c0d6720"
         }
       ],
-      "evidencia": "Acecho, opción A de la novena ronda. Comentario del autor: «Ambas quedan aprobadas»."
+      "evidencia": "Acecho, opci�n A de la novena ronda. Comentario del autor: �Ambas quedan aprobadas�."
     },
     {
       "id": "edicion-03-recuperacion-t0",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/termometro-retoques-01/lote.json",
       "objetos": [
@@ -354,12 +354,12 @@
           "sha256": "8975a75a5ce50f7dccfbef05c041e0117d2ca38cddb7bc484beee49db5254272"
         }
       ],
-      "evidencia": "Versión digital a −4 °C elegida tras la comparación de la capilla."
+      "evidencia": "Versi�n digital a -4 �C elegida tras la comparaci�n de la capilla."
     },
     {
       "id": "edicion-03-recuperacion-t1",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-03/lote.json",
       "objetos": [
@@ -369,12 +369,12 @@
           "sha256": "c6e4b66500fc3aa4fd55ba2d34345b602720117265d43d7871e5363d25da8750"
         }
       ],
-      "evidencia": "Corrección elegida en los votos de Dictado 03."
+      "evidencia": "Correcci�n elegida en los votos de Dictado 03."
     },
     {
       "id": "edicion-03-recuperacion-t2",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-02/lote.json",
       "objetos": [
@@ -399,7 +399,7 @@
           "sha256": "fbe8e8b3c94a01d36d8e74c7ca6c87489c2b019c0103f986c32fa94cbf20cd62"
         }
       ],
-      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
     },
     {
       "id": "edicion-03-recuperacion-ult",
@@ -429,12 +429,12 @@
           "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81"
         }
       ],
-      "evidencia": "Dictado 05. Nota del autor «aprobada», aplicada a la única propuesta nueva del lote."
+      "evidencia": "Dictado 05. Nota del autor �aprobada�, aplicada a la �nica propuesta nueva del lote."
     },
     {
       "id": "edicion-03-recuperacion-mano",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-02/lote.json",
       "objetos": [
@@ -459,7 +459,7 @@
           "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567"
         }
       ],
-      "evidencia": "Dictado 05. Nota del autor «Aprobada»."
+      "evidencia": "Dictado 05. Nota del autor �Aprobada�."
     },
     {
       "id": "edicion-03-recuperacion-portazo",
@@ -504,12 +504,12 @@
           "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394"
         }
       ],
-      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
     },
     {
       "id": "edicion-03-recuperacion-h5",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-02/lote.json",
       "objetos": [
@@ -519,7 +519,7 @@
           "sha256": "cdae21ffdad0b4acb865de0e235dd3689b3e81f1287037f0b06d6ec46e1c6f0f"
         }
       ],
-      "evidencia": "Es mejor este fondo más simple, para no quitar foco al evento y aprobado"
+      "evidencia": "Es mejor este fondo m�s simple, para no quitar foco al evento y aprobado"
     },
     {
       "id": "edicion-03-recuperacion-espejo_obsidiana",
@@ -539,7 +539,7 @@
     {
       "id": "edicion-03-recuperacion-pentagrama",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-03/lote.json",
       "objetos": [
@@ -549,7 +549,7 @@
           "sha256": "6a20a48d2a5a0f9d2e28053144f6ece1e23abd8c7cfbb1c2dda6a3c8b7a21143"
         }
       ],
-      "evidencia": "Corrección elegida en los votos de Dictado 03."
+      "evidencia": "Correcci�n elegida en los votos de Dictado 03."
     },
     {
       "id": "edicion-03-recuperacion-es_demonio",
@@ -564,7 +564,7 @@
           "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5"
         }
       ],
-      "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+      "evidencia": "El autor conserv� la carta en los votos de Estilo 03."
     },
     {
       "id": "edicion-03-recuperacion-es_aparecido",
@@ -579,7 +579,7 @@
           "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152"
         }
       ],
-      "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+      "evidencia": "El autor conserv� la carta en los votos de Estilo 03."
     },
     {
       "id": "edicion-03-recuperacion-id_bruja",
@@ -594,7 +594,7 @@
           "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d"
         }
       ],
-      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
     },
     {
       "id": "edicion-03-recuperacion-es_bruja",
@@ -624,7 +624,7 @@
           "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a"
         }
       ],
-      "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+      "evidencia": "El autor conserv� la carta en los votos de Estilo 03."
     },
     {
       "id": "edicion-03-recuperacion-id_xtabay",
@@ -654,12 +654,12 @@
           "sha256": "a025483263df1b41180689a3d0a93afb46c402c0fd4d9a88f93b5fbf2517ac60"
         }
       ],
-      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
     },
     {
       "id": "edicion-03-recuperacion-id_guardian",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-02/lote.json",
       "objetos": [
@@ -699,12 +699,12 @@
           "sha256": "654bbbbc14cae4ca7377415aa0e327b28fd729dd2324d5598733eb8e61b20c84"
         }
       ],
-      "evidencia": "Opción A aprobada en los votos de Dictado 06."
+      "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
     },
     {
       "id": "edicion-03-recuperacion-interferencia",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/dictado-casona-02/lote.json",
       "objetos": [
@@ -714,12 +714,12 @@
           "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d"
         }
       ],
-      "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
+      "evidencia": "Confirmaci�n del autor el 6 de diciembre de 2026. �justo esa version de interferencia se queda.�"
     },
     {
       "id": "retoque-aparecido-01-id_aparecido-a",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-06",
       "origen": "web/revision/retoque-aparecido-01/lote.json",
       "objetos": [
@@ -729,12 +729,12 @@
           "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c"
         }
       ],
-      "evidencia": "Apruebo la modificación A"
+      "evidencia": "Apruebo la modificaci�n A"
     },
     {
       "id": "retoques-locales-01-id_matlacihuatl-a",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-07",
       "origen": "web/revision/retoques-locales-01/lote.json",
       "objetos": [
@@ -744,12 +744,12 @@
           "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312"
         }
       ],
-      "evidencia": "El autor aprobó la variante A de Matlacíhuatl el 7 de diciembre de 2026."
+      "evidencia": "El autor aprob� la variante A de Matlac�huatl el 7 de diciembre de 2026."
     },
     {
       "id": "retoques-locales-01-es_yohualtepuztli-a",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-07",
       "origen": "web/revision/retoques-locales-01/lote.json",
       "objetos": [
@@ -759,12 +759,12 @@
           "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
         }
       ],
-      "evidencia": "El autor aprobó la variante A de Hacha nocturna el 7 de diciembre de 2026."
+      "evidencia": "El autor aprob� la variante A de Hacha nocturna el 7 de diciembre de 2026."
     },
     {
       "id": "retoques-locales-01-id_yohualtepuztli-a",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-07",
       "origen": "web/revision/retoques-locales-01/lote.json",
       "objetos": [
@@ -774,12 +774,12 @@
           "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547"
         }
       ],
-      "evidencia": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026."
+      "evidencia": "El autor aprob� la variante A de Yohualtepuztli el 7 de diciembre de 2026."
     },
     {
       "id": "retoques-locales-02-es_uaychivo-a",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-07",
       "origen": "web/revision/retoques-locales-02/lote.json",
       "objetos": [
@@ -789,7 +789,7 @@
           "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492"
         }
       ],
-      "evidencia": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026."
+      "evidencia": "El autor aprob� el retoque de las dos pupilas sobre la ilustraci�n original el 7 de diciembre de 2026."
     },
     {
       "id": "aprobaciones-edicion-03-20261207-es_anima",
@@ -808,8 +808,8 @@
           }
         }
       ],
-      "evidencia": "«Ok se queda y aprobada».",
-      "leyenda": "Le debía un rezo. Ella rezó con mi voz."
+      "evidencia": "�Ok se queda y aprobada�.",
+      "leyenda": "Le deb�a un rezo. Ella rez� con mi voz."
     },
     {
       "id": "aprobaciones-edicion-03-20261207-id_charro",
@@ -828,7 +828,7 @@
           }
         }
       ],
-      "evidencia": "«Apruebo el charo negro y el mal aire»."
+      "evidencia": "�Apruebo el charo negro y el mal aire�."
     },
     {
       "id": "aprobaciones-edicion-03-20261207-id_malaire",
@@ -847,13 +847,13 @@
           }
         }
       ],
-      "evidencia": "«Apruebo el charo negro y el mal aire».",
-      "leyenda": "El aire pasó. El cempasúchil amaneció negro."
+      "evidencia": "�Apruebo el charo negro y el mal aire�.",
+      "leyenda": "El aire pas�. El cempas�chil amaneci� negro."
     },
     {
       "id": "ronda-nocturna-03-es_planchada-a",
       "estado": "aprobado",
-      "alcance": "ilustración sin marco",
+      "alcance": "ilustraci�n sin marco",
       "fecha_registro": "2026-12-07",
       "origen": "web/revision/ronda-nocturna-03/lote.json",
       "objetos": [
@@ -883,7 +883,7 @@
           }
         }
       ],
-      "evidencia": "Frente montado a partir de la ilustración aprobada en retoque-aparecido-01-id_aparecido-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+      "evidencia": "Frente montado a partir de la ilustraci�n aprobada en retoque-aparecido-01-id_aparecido-a. Se conservaron el t�tulo, el marco y la leyenda del frente anterior."
     },
     {
       "id": "montajes-tanda-03-20261207-id_yohualtepuztli",
@@ -903,7 +903,7 @@
           }
         }
       ],
-      "evidencia": "Frente montado a partir de la ilustración aprobada en retoques-locales-01-id_yohualtepuztli-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+      "evidencia": "Frente montado a partir de la ilustraci�n aprobada en retoques-locales-01-id_yohualtepuztli-a. Se conservaron el t�tulo, el marco y la leyenda del frente anterior."
     },
     {
       "id": "montajes-tanda-03-20261207-es_yohualtepuztli",
@@ -923,7 +923,7 @@
           }
         }
       ],
-      "evidencia": "Frente montado a partir de la ilustración aprobada en retoques-locales-01-es_yohualtepuztli-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+      "evidencia": "Frente montado a partir de la ilustraci�n aprobada en retoques-locales-01-es_yohualtepuztli-a. Se conservaron el t�tulo, el marco y la leyenda del frente anterior."
     },
     {
       "id": "montajes-tanda-03-20261207-id_matlacihuatl",
@@ -943,7 +943,7 @@
           }
         }
       ],
-      "evidencia": "Frente montado a partir de la ilustración aprobada en retoques-locales-01-id_matlacihuatl-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+      "evidencia": "Frente montado a partir de la ilustraci�n aprobada en retoques-locales-01-id_matlacihuatl-a. Se conservaron el t�tulo, el marco y la leyenda del frente anterior."
     },
     {
       "id": "montajes-tanda-03-20261207-es_planchada",
@@ -963,7 +963,7 @@
           }
         }
       ],
-      "evidencia": "Frente montado a partir de la ilustración aprobada en ronda-nocturna-03-es_planchada-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+      "evidencia": "Frente montado a partir de la ilustraci�n aprobada en ronda-nocturna-03-es_planchada-a. Se conservaron el t�tulo, el marco y la leyenda del frente anterior."
     },
     {
       "id": "montajes-tanda-03-20261207-es_uaychivo",
@@ -983,7 +983,7 @@
           }
         }
       ],
-      "evidencia": "Frente montado a partir de la ilustración aprobada en retoques-locales-02-es_uaychivo-a. Se conservaron el título, el marco y la leyenda del frente anterior."
+      "evidencia": "Frente montado a partir de la ilustraci�n aprobada en retoques-locales-02-es_uaychivo-a. Se conservaron el t�tulo, el marco y la leyenda del frente anterior."
     },
     {
       "id": "retoques-tanda-03-es_anima-a",
@@ -1480,7 +1480,7 @@
           }
         }
       ],
-      "evidencia": "El autor adjunta la ilustración de Acecho con el cuarto al frente y confirma «esa se queda»."
+      "evidencia": "El autor adjunta la ilustraci�n de Acecho con el cuarto al frente y confirma �esa se queda�."
     },
     {
       "id": "revision-tanda-03-impresion-h2-a",
@@ -1590,7 +1590,7 @@
     {
       "id": "revision-tanda-03-impresion-ronda-3-ev6-a",
       "estado": "aprobado",
-      "alcance": "ilustración",
+      "alcance": "ilustraci�n",
       "fecha_registro": "2026-12-09",
       "origen": "historial/2026-12-09/frentes-aprobados-olor-a-azufre-y-chocarrero.md",
       "objetos": [
@@ -1609,12 +1609,12 @@
           }
         }
       ],
-      "evidencia": "La versión nueva de olor azufre la autorizó"
+      "evidencia": "La versi�n nueva de olor azufre la autoriz�"
     },
     {
       "id": "revision-tanda-03-impresion-ronda-4-h4-a",
       "estado": "aprobado",
-      "alcance": "ilustración",
+      "alcance": "ilustraci�n",
       "fecha_registro": "2026-12-09",
       "origen": "historial/2026-12-09/apagon-aprobado.md",
       "objetos": [
@@ -1638,7 +1638,7 @@
     {
       "id": "investigar-retoques-ronda-7-R02-a",
       "estado": "aprobado",
-      "alcance": "ilustración",
+      "alcance": "ilustraci�n",
       "fecha_registro": "2026-12-09",
       "origen": "historial/2026-12-09/investigar-aprobada.md",
       "objetos": [
@@ -1657,12 +1657,12 @@
           }
         }
       ],
-      "evidencia": "la de investigar se queda, la primera, no está tan grande el MF, está bien, esa se queda."
+      "evidencia": "la de investigar se queda, la primera, no est� tan grande el MF, est� bien, esa se queda."
     },
     {
       "id": "peligro-retoques-ronda-9-R03-a",
       "estado": "aprobado",
-      "alcance": "ilustración",
+      "alcance": "ilustraci�n",
       "fecha_registro": "2026-12-10",
       "origen": "historial/2026-12-10/peligro-aprobada.md",
       "objetos": [
@@ -1758,6 +1758,48 @@
         }
       ],
       "evidencia": "Te confirmo que ya puedes subir"
+    },
+    {
+      "id": "rasgos-v7-arte-autorizado",
+      "alcance": "arte_sin_marco",
+      "estado": "aprobado",
+      "fecha": "2026-12-11",
+      "evidencia": "El autor autoriz� subir las ocho ilustraciones revisadas de Rasgos del �nima.",
+      "artes": [
+        {
+          "id": "rasgo_rencorosa",
+          "sha256": "3b91810b3bf034318e71c0d3bc0a0070a756f451a72b8fb1f4c64a6d53a619ad"
+        },
+        {
+          "id": "rasgo_sombria",
+          "sha256": "f2e785be01accbc4443fe4042a81648a8c6d772e40692ae28de191364b635a97"
+        },
+        {
+          "id": "rasgo_implacable",
+          "sha256": "3f8f02f1ed7360e81891652dc456c88b623b17e84cb75f94a144baaf9a4dbabb"
+        },
+        {
+          "id": "rasgo_cazadora",
+          "sha256": "c792ce3c2c179a5ce708f29b9e2f3e1d40bc3b709707884200c9dd40c902a064"
+        },
+        {
+          "id": "rasgo_paciente",
+          "sha256": "402cb40f0b8d1cf17a7dbed4273869e0bc2fca3783b02bfcc8f456ec4dd044b6"
+        },
+        {
+          "id": "rasgo_constante",
+          "sha256": "7fc3d2436f3a2388cafcb8421d2cdc1594f4d5c974500356f5f01ee62786b8f0"
+        },
+        {
+          "id": "rasgo_enganosa",
+          "sha256": "7c1210b2e5db6a877ab65a14f73ce45e90e08902e87bc71fa504bc61017411ea"
+        },
+        {
+          "id": "rasgo_mimico",
+          "sha256": "d5dcf6353e6f7019c1aaa4155c99e5ec52a6a0b32b6694d3a93a0c6f76f582ac"
+        }
+      ]
     }
   ]
 }
+

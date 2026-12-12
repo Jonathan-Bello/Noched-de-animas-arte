@@ -1,4 +1,4 @@
-"""Monta los ocho rasgos v7 desde sus PNG aprobados y actualiza la edición 03."""
+"""Monta los ocho rasgos v7 desde sus PNG aprobados y actualiza la edici�n 03."""
 from argparse import ArgumentParser
 from hashlib import sha256
 from io import BytesIO
@@ -6,7 +6,6 @@ from pathlib import Path
 import json
 import sys
 
-import pymupdf
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 
@@ -45,14 +44,20 @@ def recurso(ruta):
 
 def webp(ruta, imagen):
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    imagen.save(ruta, "WEBP", lossless=True, method=4)
+    imagen.save(ruta, "WEBP", quality=92, method=6)
 
 
 def icono(tamano):
-    svg = ICONO.read_text(encoding="utf-8").replace("currentColor", CREMA)
-    with pymupdf.open(stream=svg.encode(), filetype="svg") as doc:
-        pix = doc[0].get_pixmap(matrix=pymupdf.Matrix(tamano / 24, tamano / 24), alpha=True)
-        return Image.frombytes("RGBA", (pix.width, pix.height), pix.samples)
+    lienzo = Image.new("RGBA", (tamano, tamano), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lienzo)
+    c = CREMA
+    cir = CIRUELA
+    d.polygon([(tamano/2,1),(tamano-1,tamano/2),(tamano/2,tamano-1),(1,tamano/2)], fill=c)
+    d.ellipse((tamano*.27,tamano*.25,tamano*.73,tamano*.72), fill=cir)
+    d.polygon([(tamano*.34,tamano*.5),(tamano*.4,tamano*.39),(tamano*.46,tamano*.5)], fill=c)
+    d.polygon([(tamano*.54,tamano*.5),(tamano*.6,tamano*.39),(tamano*.66,tamano*.5)], fill=c)
+    d.polygon([(tamano*.32,tamano*.56),(tamano*.42,tamano*.64),(tamano*.5,tamano*.57),(tamano*.59,tamano*.64),(tamano*.68,tamano*.55),(tamano*.64,tamano*.72),(tamano*.37,tamano*.72)], fill=c)
+    return lienzo
 
 
 def parrafo(lienzo, texto, carpeta_fuentes):
@@ -104,23 +109,23 @@ def main():
     aprobaciones = leer(APROBACIONES)
     rasgos = [carta for carta in catalogo["cartas"] if carta["tipo"] == "rasgo"]
     if len(rasgos) != 8 or any(c["cantidad"] != 1 or c["reverso"] != "rasgo_reverso" for c in rasgos):
-        raise ValueError("El catálogo v7 debe contener ocho rasgos de una copia y un reverso común")
+        raise ValueError("El cat�logo v7 debe contener ocho rasgos de una copia y un reverso com�n")
     artes = {}
     for carta in rasgos:
         ruta = args.fuentes / f'{carta["id"]}.png'
         with Image.open(ruta) as original:
             if original.format != "PNG" or original.width < ANCHO or original.height < ALTO:
-                raise ValueError(f"Se requiere el PNG aprobado de resolución suficiente: {ruta}")
+                raise ValueError(f"Se requiere el PNG aprobado de resoluci�n suficiente: {ruta}")
             artes[carta["id"]] = ImageOps.exif_transpose(original).convert("RGB")
 
     vigentes = {carta["id"]: carta for carta in catalogo["cartas"]}
     previas = {carta["id"]: carta for carta in edicion["cartas"] if carta["tipo"] != "rasgo"}
     if set(vigentes) - set(previas) != set(artes) or set(previas) - set(vigentes) - {"radio", "tablilla"}:
-        raise ValueError("Hay más altas o bajas en el catálogo v7; revisar antes de montar la edición")
+        raise ValueError("Hay m�s altas o bajas en el cat�logo v7; revisar antes de montar la edici�n")
     with Image.open(BytesIO(bytes_verificados(previas["rol_detective"]["frente"]))) as original:
         plantilla = original.convert("RGB")
         if plantilla.size != (ANCHO, ALTO):
-            raise ValueError("La plantilla de montaje debe medir 580 × 880")
+            raise ValueError("La plantilla de montaje debe medir 580 � 880")
     con_marco = {c["id"]: montar_frente(artes[c["id"]], plantilla, c, args.fuentes_tipograficas) for c in rasgos}
     with Image.open(BASE_REVERSO) as original:
         vuelta = ImageOps.fit(original.convert("RGB"), (ANCHO, ALTO), Image.Resampling.LANCZOS)
@@ -148,10 +153,10 @@ def main():
     cartas = [dict(previas[cid], uso=vigentes[cid]["uso"]) for cid in previas if cid in vigentes]
     cartas.extend(registros)
     reversos = [r for r in edicion["reversos"] if r["id"] != "rasgo_reverso"]
-    reversos.append({"id": "rasgo_reverso", "nombre": "Rasgos del ánima", "arte": recurso(REVERSO)})
+    reversos.append({"id": "rasgo_reverso", "nombre": "Rasgos del �nima", "arte": recurso(REVERSO)})
     piezas = sum(c["cantidad"] for c in cartas)
     if piezas != catalogo["totales"]["cartas_fisicas"]:
-        raise ValueError(f"Total de edición inesperado: {piezas}")
+        raise ValueError(f"Total de edici�n inesperado: {piezas}")
     edicion.update(cartas=cartas, reversos=reversos, juego=catalogo["juego"],
                    revision_arte=edicion["revision_arte"] + (0 if antes else 1))
     fuentes_v7 = BASE_REVERSO.parent
@@ -162,14 +167,16 @@ def main():
     aprobaciones["registros"] = [a for a in aprobaciones["registros"] if a["id"] != APROBACION]
     aprobaciones["registros"].append({
         "id": APROBACION, "alcance": "arte_sin_marco", "estado": "aprobado", "fecha": "2026-12-11",
-        "evidencia": "El autor autorizó subir las ocho ilustraciones revisadas de Rasgos del ánima.",
+        "evidencia": "El autor autoriz� subir las ocho ilustraciones revisadas de Rasgos del �nima.",
         "artes": [{"id": c["id"], "sha256": c["sha256"]} for c in extras],
     })
     json_guardar(EDICION, edicion)
     json_guardar(CANON, canon)
     json_guardar(APROBACIONES, aprobaciones)
-    print(f"{len(rasgos)} rasgos y un reverso montados. Edición 03: {piezas} piezas.")
+    print(f"{len(rasgos)} rasgos y un reverso montados. Edici�n 03: {piezas} piezas.")
 
 
 if __name__ == "__main__":
     main()
+
+

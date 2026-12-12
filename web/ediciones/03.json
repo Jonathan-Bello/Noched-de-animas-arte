@@ -4,18 +4,18 @@
   "commit_arte": "2214977469bcf22196548ad4afd30a3242ef0af9",
   "juego": {
     "repositorio": "Jonathan-Bello/NOCHE-DE-ANIMAS",
-    "commit": "a832d3ab1ede2c6559e41ab601fd10bb13b8cd8c"
+    "commit": "c5619d2a88d8ad974675a1d6f9cf132200d5ba2b"
   },
   "cartas": [
     {
       "id": "t0",
-      "nombre": "Termómetro",
+      "nombre": "Term�metro",
       "tipo": "herramienta",
       "mazo": "investigadores",
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Bajo cero; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Bajo cero; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Bajo cero",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t0.webp",
@@ -31,18 +31,18 @@
         "lote": "termometro-retoques-01",
         "opcion": "a",
         "sha256": "8975a75a5ce50f7dccfbef05c041e0117d2ca38cddb7bc484beee49db5254272",
-        "evidencia": "Versión digital a −4 °C elegida tras la comparación de la capilla."
+        "evidencia": "Versi�n digital a -4 �C elegida tras la comparaci�n de la capilla."
       }
     },
     {
       "id": "t1",
-      "nombre": "Lámpara UV",
+      "nombre": "L�mpara UV",
       "tipo": "herramienta",
       "mazo": "investigadores",
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Huellas de ceniza; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Huellas de ceniza; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Huellas de ceniza",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/t1-a.webp",
@@ -70,7 +70,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Susurros; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Susurros; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Susurros",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t2.webp",
@@ -91,13 +91,13 @@
     },
     {
       "id": "t3",
-      "nombre": "Cámara de movimiento",
+      "nombre": "C�mara de movimiento",
       "tipo": "herramienta",
       "mazo": "investigadores",
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Objetos movidos; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Objetos movidos; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Objetos movidos",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t3.webp",
@@ -118,7 +118,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Luces parpadeantes; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Luces parpadeantes; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Luces parpadeantes",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t4.webp",
@@ -145,7 +145,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Marcas en el espejo; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Marcas en el espejo; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Marcas en el espejo",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t5.webp",
@@ -172,7 +172,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Busca Olor a azufre; detecta con 4 o más. Cuesta 1 de cordura.",
+      "uso": "Busca Olor a azufre; detecta con 4 o m�s. Cuesta 1 de cordura.",
       "evidencia": "Olor a azufre",
       "frente": {
         "archivo": "web/ediciones/03/frentes/t6.webp",
@@ -220,7 +220,7 @@
     },
     {
       "id": "te",
-      "nombre": "Té de tila",
+      "nombre": "T� de tila",
       "tipo": "apoyo",
       "mazo": "investigadores",
       "cantidad": 8,
@@ -248,7 +248,7 @@
       "cantidad": 4,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Recuperas 1 de cordura y robas 1 carta.",
+      "uso": "Recuperas 1 de cordura; al final del turno repones tu mano hasta 4 cartas.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/resp.webp",
         "sha256": "17dd54f5f9c9acb25736401f9130b1cf2d0b86583650a853301b7aa7cfa5523d"
@@ -274,7 +274,7 @@
       "cantidad": 7,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Reacción: cancela una cacería contra ti.",
+      "uso": "Reacci�n: cancela una cacer�a contra ti.",
       "frente": {
         "archivo": "web/revision/dictado-casona-06/ros-a.webp",
         "sha256": "fbe8e8b3c94a01d36d8e74c7ca6c87489c2b019c0103f986c32fa94cbf20cd62",
@@ -285,7 +285,7 @@
         "lote": "dictado-casona-06",
         "opcion": "a",
         "sha256": "fbe8e8b3c94a01d36d8e74c7ca6c87489c2b019c0103f986c32fa94cbf20cd62",
-        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+        "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
       }
     },
     {
@@ -296,7 +296,7 @@
       "cantidad": 3,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Reacción: cancela una cacería; tu siguiente turno, sin herramientas.",
+      "uso": "Reacci�n: cancela una cacer�a; tu siguiente turno, sin herramientas.",
       "frente": {
         "archivo": "web/revision/revision-tanda-03-impresion/esc-a.webp",
         "sha256": "c09a07239ddbea03df2243b1da58b94dcde1528599163992912c8cd26d701c0d",
@@ -324,7 +324,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Reacción: cancela una cacería; el ánima roba 1 carta.",
+      "uso": "Reacci�n: cancela una cacer�a; el �nima roba 1 carta.",
       "frente": {
         "archivo": "web/revision/dictado-casona-04/ult-b.webp",
         "sha256": "e6befa9914abc57189d37c707c3b122249f66ec53bbb67f60228f6cdeaab5d5e",
@@ -346,7 +346,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Hasta tu siguiente turno el ánima no puede elegirte ni cazarte.",
+      "uso": "Durante 2 turnos del �nima, nadie del equipo puede ser elegido ni cazado.",
       "frente": {
         "archivo": "web/revision/dictado-casona-06/ruda-a.webp",
         "sha256": "f778df1c8e99f8f78dc9b84023fe257aae9fb1ffc023b2fb07d196a42feb7dd5",
@@ -362,7 +362,7 @@
       "cantidad": 2,
       "reverso": "back01",
       "expansion": "base",
-      "uso": "Reacción de cualquiera: cancela una carta del ánima o salva de un Espanto.",
+      "uso": "Reacci�n de cualquiera: cancela una carta del �nima o salva de un Espanto.",
       "frente": {
         "archivo": "web/miniaturas/i14@2x.webp",
         "sha256": "5fd76a2b99eda3ecb3adcb1fb3bd5ce3da6a90bffa95ca397c3f77e2ed7d0d47",
@@ -393,54 +393,6 @@
       "estado": "frente_de_mesa_conservado"
     },
     {
-      "id": "radio",
-      "nombre": "Radio",
-      "tipo": "objeto",
-      "mazo": "investigadores",
-      "cantidad": 2,
-      "reverso": "back01",
-      "expansion": "objetos",
-      "uso": "Pasa 1 carta de tu mano a otro investigador vivo.",
-      "frente": {
-        "archivo": "web/revision/dictado-casona-05/radio-a.webp",
-        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
-        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
-      },
-      "estado": "frente_aprobado",
-      "seleccion": {
-        "lote": "dictado-casona-05",
-        "opcion": "a",
-        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
-        "evidencia": "Dictado 05. Nota del autor «aprobada», aplicada a la única propuesta nueva del lote."
-      }
-    },
-    {
-      "id": "tablilla",
-      "nombre": "Tablilla espiritista",
-      "tipo": "objeto",
-      "mazo": "investigadores",
-      "cantidad": 1,
-      "reverso": "back01",
-      "expansion": "objetos",
-      "uso": "Elige a un espíritu: desde ahora puede hablar con normalidad.",
-      "frente": {
-        "archivo": "web/ediciones/03/frentes/tablilla.webp",
-        "sha256": "f2454573701b54eadd743583e25d8bee2f50205c09c15a228748367a31f6fc7d"
-      },
-      "estado": "frente_aprobado",
-      "ilustracion": {
-        "archivo": "web/revision/retoques-06/tablilla-a.webp",
-        "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
-        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
-      },
-      "seleccion": {
-        "lote": "dictado-casona-02",
-        "opcion": "original",
-        "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
-        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
-      }
-    },
-    {
       "id": "mano",
       "nombre": "Mano del mono",
       "tipo": "objeto",
@@ -448,7 +400,7 @@
       "cantidad": 1,
       "reverso": "back01",
       "expansion": "objetos",
-      "uso": "Solo si hay un muerto. Tira el dado: con 1–3 mueres tú; con 4–6 revive el compañero que elijas, con 5 de cordura.",
+      "uso": "Solo si hay un muerto. Tira el dado: con 1-3 mueres t�; con 4-6 revive el compa�ero que elijas, con 5 de cordura.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/mano.webp",
         "sha256": "1d15682ef4f5383d883e85c8603a8a3099346e5f641c7422e3f8b43c75ef4431"
@@ -474,7 +426,7 @@
       "cantidad": 1,
       "reverso": "back01",
       "expansion": "objetos",
-      "uso": "Quita la Muñeca y el Pentagrama; cada vivo recupera 2 de cordura.",
+      "uso": "Quita la Mu�eca y el Pentagrama; cada vivo recupera 2 de cordura.",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/limpia-a.webp",
         "sha256": "1651cadecf43d179b7ff1cfaa566a50c98d2b7d1f5fc916cd3ce744a27d22697",
@@ -501,7 +453,7 @@
       "cantidad": 1,
       "reverso": "back01",
       "expansion": "objetos",
-      "uso": "Mira en secreto la mano del ánima.",
+      "uso": "Mira en secreto la mano del �nima.",
       "frente": {
         "archivo": "web/revision/dictado-casona-07/espejo_plata-a.webp",
         "sha256": "f3dcde126ad9ba9446630f02101a3b0ee12c5263640c9bfbe44d72457b4083e0",
@@ -517,7 +469,7 @@
       "cantidad": 1,
       "reverso": "back01",
       "expansion": "objetos",
-      "uso": "Tira el dado: con 5 o 6, el ánima dice una evidencia que no tiene.",
+      "uso": "Tira el dado: con 5 o 6, el �nima dice una evidencia que no tiene.",
       "frente": {
         "archivo": "web/revision/dictado-casona-05/tarot-b.webp",
         "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567",
@@ -528,12 +480,12 @@
         "lote": "dictado-casona-05",
         "opcion": "b",
         "sha256": "2864f8f3d5b1d1f3ec19770d976b90123eecf906f23f86504b30f99bec4f4567",
-        "evidencia": "Dictado 05. Nota del autor «Aprobada»."
+        "evidencia": "Dictado 05. Nota del autor �Aprobada�."
       }
     },
     {
       "id": "escalofrio",
-      "nombre": "Escalofrío",
+      "nombre": "Escalofr�o",
       "tipo": "anima",
       "mazo": "anima",
       "cantidad": 5,
@@ -605,7 +557,7 @@
     },
     {
       "id": "manifestacion",
-      "nombre": "Manifestación",
+      "nombre": "Manifestaci�n",
       "tipo": "anima",
       "mazo": "anima",
       "cantidad": 3,
@@ -627,7 +579,7 @@
     },
     {
       "id": "posesion",
-      "nombre": "Posesión demoníaca",
+      "nombre": "Posesi�n demon�aca",
       "tipo": "anima",
       "mazo": "anima",
       "cantidad": 1,
@@ -644,7 +596,7 @@
         "lote": "dictado-casona-06",
         "opcion": "a",
         "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394",
-        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+        "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
       }
     },
     {
@@ -655,7 +607,7 @@
       "cantidad": 3,
       "reverso": "back02",
       "expansion": "base",
-      "uso": "Reacción: una herramienta falla.",
+      "uso": "Reacci�n: una herramienta falla.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/interferencia.webp",
         "sha256": "b66bb7d133a1f481043fb461b9a4b8b1b8a0326d9a8a28dec4f75584cd550919"
@@ -670,7 +622,7 @@
         "lote": "dictado-casona-02",
         "opcion": "a",
         "sha256": "878806fea2d9304689a70049b16ec2aafacaedd2749e597ffce1db10af32ba1d",
-        "evidencia": "Confirmación del autor el 6 de diciembre de 2026. «justo esa version de interferencia se queda.»"
+        "evidencia": "Confirmaci�n del autor el 6 de diciembre de 2026. �justo esa version de interferencia se queda.�"
       }
     },
     {
@@ -697,7 +649,7 @@
     },
     {
       "id": "caceria",
-      "nombre": "Cacería",
+      "nombre": "Cacer�a",
       "tipo": "anima",
       "mazo": "anima",
       "cantidad": 4,
@@ -724,7 +676,7 @@
     },
     {
       "id": "caceria_total",
-      "nombre": "Cacería total",
+      "nombre": "Cacer�a total",
       "tipo": "anima",
       "mazo": "anima",
       "cantidad": 2,
@@ -769,7 +721,7 @@
       "cantidad": 1,
       "reverso": "back02",
       "expansion": "base",
-      "uso": "Deja una pista de Huellas de ceniza. Elige a cualquiera: con 4 o menos lo caza; con 5 o más pierde 2 de cordura.",
+      "uso": "Deja una pista de Huellas de ceniza. Elige a cualquiera: con 4 o menos lo caza; con 5 o m�s pierde 2 de cordura.",
       "evidencia": "Huellas de ceniza",
       "frente": {
         "archivo": "web/ediciones/03/frentes/h1.webp",
@@ -785,7 +737,7 @@
         "lote": "revision-tanda-03-impresion",
         "opcion": "adjunto",
         "sha256": "5e900467c5fdfaadbf420c58743aab967a0c4682a8430b3c915a177f29a831db",
-        "evidencia": "El autor adjunta la ilustración de Acecho con el cuarto al frente y confirma «esa se queda»."
+        "evidencia": "El autor adjunta la ilustraci�n de Acecho con el cuarto al frente y confirma �esa se queda�."
       }
     },
     {
@@ -842,7 +794,7 @@
     },
     {
       "id": "h4",
-      "nombre": "Apagón",
+      "nombre": "Apag�n",
       "tipo": "habilidad",
       "mazo": "anima",
       "cantidad": 1,
@@ -890,7 +842,7 @@
         "lote": "dictado-casona-02",
         "opcion": "a",
         "sha256": "cdae21ffdad0b4acb865de0e235dd3689b3e81f1287037f0b06d6ec46e1c6f0f",
-        "evidencia": "Es mejor este fondo más simple, para no quitar foco al evento y aprobado"
+        "evidencia": "Es mejor este fondo m�s simple, para no quitar foco al evento y aprobado"
       }
     },
     {
@@ -912,13 +864,13 @@
     },
     {
       "id": "muneca",
-      "nombre": "Muñeca de la isla",
+      "nombre": "Mu�eca de la isla",
       "tipo": "objeto",
       "mazo": "anima",
       "cantidad": 1,
       "reverso": "back02",
       "expansion": "objetos",
-      "uso": "Frente a un investigador: pierde 1 de cordura al inicio de cada turno suyo.",
+      "uso": "Frente a un investigador: al inicio de su siguiente turno pierde 2 de cordura y la Mu�eca se descarta.",
       "frente": {
         "archivo": "web/miniaturas/o07@2x.webp",
         "sha256": "8092b6248efa9f98df916d20a70929063ac1db5b859390791894351fcc75fe60",
@@ -990,7 +942,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Susurros, Marcas en el espejo.",
+      "uso": "�nima secreta. Deja Bajo cero, Susurros, Marcas en el espejo.",
       "evidencias": [
         "Bajo cero",
         "Susurros",
@@ -1011,7 +963,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Todos pierden 3 de cordura; después, cacería a todos con 4 o menos",
+      "uso": "Todos pierden 3 de cordura; despu�s, cacer�a a todos con 4 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_llorona.webp",
         "sha256": "19f7001dd6339c1fdb4ed665f8c1f107b914eb1f0cf673b05e2835b78839920a",
@@ -1027,7 +979,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Huellas de ceniza, Objetos movidos, Olor a azufre.",
+      "uso": "�nima secreta. Deja Huellas de ceniza, Objetos movidos, Olor a azufre.",
       "evidencias": [
         "Huellas de ceniza",
         "Objetos movidos",
@@ -1048,7 +1000,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 6 o menos",
+      "uso": "Cacer�a a todos con 6 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_nahual.webp",
         "sha256": "e41d004e9ec84b1f371dd54d7c8161afa0c91a6a51c42a7e85534e55fe966be8",
@@ -1058,13 +1010,13 @@
     },
     {
       "id": "id_anima",
-      "nombre": "Ánima en pena",
+      "nombre": "�nima en pena",
       "tipo": "identidad",
       "mazo": "identidades",
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Huellas de ceniza, Susurros, Luces parpadeantes.",
+      "uso": "�nima secreta. Deja Huellas de ceniza, Susurros, Luces parpadeantes.",
       "evidencias": [
         "Huellas de ceniza",
         "Susurros",
@@ -1095,7 +1047,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cada investigador descarta un Rosario; quien no tenga, pierde 3 de cordura; después, cacería a todos con 4 o menos",
+      "uso": "Cada investigador descarta un Rosario; quien no tenga, pierde 3 de cordura; despu�s, cacer�a a todos con 4 o menos",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03/es_anima-a.webp",
         "sha256": "42beb8267d5bdf9aec22ff968bfcebed4fb012eaf0c60a4d53373e44dcd75fcc",
@@ -1122,7 +1074,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Susurros, Luces parpadeantes, Olor a azufre.",
+      "uso": "�nima secreta. Deja Susurros, Luces parpadeantes, Olor a azufre.",
       "evidencias": [
         "Susurros",
         "Luces parpadeantes",
@@ -1149,7 +1101,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 5 o menos; el Copal no salva a nadie",
+      "uso": "Cacer�a a todos con 5 o menos; el Copal no salva a nadie",
       "frente": {
         "archivo": "web/miniaturas/s04@2x.webp",
         "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5",
@@ -1160,7 +1112,7 @@
         "lote": "estilo-03",
         "opcion": "original",
         "sha256": "1b5d7fd408a19abb7947b251fe853539ffaf212f91c8cddb779685e867684ec5",
-        "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+        "evidencia": "El autor conserv� la carta en los votos de Estilo 03."
       }
     },
     {
@@ -1171,7 +1123,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Objetos movidos, Luces parpadeantes.",
+      "uso": "�nima secreta. Deja Bajo cero, Objetos movidos, Luces parpadeantes.",
       "evidencias": [
         "Bajo cero",
         "Objetos movidos",
@@ -1191,18 +1143,18 @@
         "lote": "retoque-aparecido-01",
         "opcion": "a",
         "sha256": "0772c63d0a6348ebc60c6e39633a1a5daa68dbfdb8d77013965981e11c2be03c",
-        "evidencia": "Apruebo la modificación A"
+        "evidencia": "Apruebo la modificaci�n A"
       }
     },
     {
       "id": "es_aparecido",
-      "nombre": "Aparición final",
+      "nombre": "Aparici�n final",
       "tipo": "espanto",
       "mazo": "espantos",
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 4 o menos; solo sirve el Rosario",
+      "uso": "Cacer�a a todos con 4 o menos; solo sirve el Rosario",
       "frente": {
         "archivo": "web/miniaturas/s05@2x.webp",
         "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152",
@@ -1213,7 +1165,7 @@
         "lote": "estilo-03",
         "opcion": "original",
         "sha256": "8e5151c9899df60de95411aa7a5f934ce7de691b9d12e28fad3d0fa318c8d152",
-        "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+        "evidencia": "El autor conserv� la carta en los votos de Estilo 03."
       }
     },
     {
@@ -1224,7 +1176,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Objetos movidos, Marcas en el espejo, Olor a azufre.",
+      "uso": "�nima secreta. Deja Objetos movidos, Marcas en el espejo, Olor a azufre.",
       "evidencias": [
         "Objetos movidos",
         "Marcas en el espejo",
@@ -1240,7 +1192,7 @@
         "lote": "dictado-casona-06",
         "opcion": "a",
         "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d",
-        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+        "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
       }
     },
     {
@@ -1251,7 +1203,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "El ánima elige a un investigador: pierde 4 de cordura; después, cacería a todos con 5 o menos",
+      "uso": "El �nima elige a un investigador: pierde 4 de cordura; despu�s, cacer�a a todos con 5 o menos",
       "frente": {
         "archivo": "web/revision/dictado-casona-04/es_bruja-a.webp",
         "sha256": "f7119e166df448b761e74a3cab6a3fd9a38167b0bec4bdd7eb759ecac7aae684",
@@ -1273,7 +1225,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Huellas de ceniza, Susurros, Objetos movidos.",
+      "uso": "�nima secreta. Deja Huellas de ceniza, Susurros, Objetos movidos.",
       "evidencias": [
         "Huellas de ceniza",
         "Susurros",
@@ -1304,7 +1256,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cada investigador se queda con una sola carta al azar; después, cacería a todos con 4 o menos",
+      "uso": "Cada investigador se queda con una sola carta al azar; despu�s, cacer�a a todos con 4 o menos",
       "frente": {
         "archivo": "web/miniaturas/s07@2x.webp",
         "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a",
@@ -1315,7 +1267,7 @@
         "lote": "estilo-03",
         "opcion": "original",
         "sha256": "315f00551d164f4c3c24d35f8003a686de024edce5d181cc369857a10c20ca1a",
-        "evidencia": "El autor conservó la carta en los votos de Estilo 03."
+        "evidencia": "El autor conserv� la carta en los votos de Estilo 03."
       }
     },
     {
@@ -1326,7 +1278,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Objetos movidos, Olor a azufre.",
+      "uso": "�nima secreta. Deja Bajo cero, Objetos movidos, Olor a azufre.",
       "evidencias": [
         "Bajo cero",
         "Objetos movidos",
@@ -1346,7 +1298,7 @@
         "lote": "retoques-locales-01",
         "opcion": "a",
         "sha256": "bfc78b0ed4596b8ef8eb8cdbf9567937c572a55cecfac61bd876effda8b4f547",
-        "evidencia": "El autor aprobó la variante A de Yohualtepuztli el 7 de diciembre de 2026."
+        "evidencia": "El autor aprob� la variante A de Yohualtepuztli el 7 de diciembre de 2026."
       }
     },
     {
@@ -1357,7 +1309,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 5 o menos; ni Esconderse ni Ruda sirven. Si alguien lo enfrenta con un Ultraje espiritual, le arranca el corazón y el Espanto se detiene para todos",
+      "uso": "Cacer�a a todos con 5 o menos; ni Esconderse ni Ruda sirven. Si alguien lo enfrenta con un Ultraje espiritual, le arranca el coraz�n y el Espanto se detiene para todos",
       "frente": {
         "archivo": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
         "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe"
@@ -1372,7 +1324,7 @@
         "lote": "retoques-locales-01",
         "opcion": "a",
         "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087",
-        "evidencia": "El autor aprobó la variante A de Hacha nocturna el 7 de diciembre de 2026."
+        "evidencia": "El autor aprob� la variante A de Hacha nocturna el 7 de diciembre de 2026."
       }
     },
     {
@@ -1383,7 +1335,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Huellas de ceniza, Luces parpadeantes.",
+      "uso": "�nima secreta. Deja Bajo cero, Huellas de ceniza, Luces parpadeantes.",
       "evidencias": [
         "Bajo cero",
         "Huellas de ceniza",
@@ -1410,7 +1362,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Dos cacerías seguidas a todos con 3 o menos",
+      "uso": "Dos cacer�as seguidas a todos con 3 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_cihuateteo.webp",
         "sha256": "2e2d9bdbc463b9fab143eaed4a1ebb7bdc1de7c3525e8bf1cc291e7fd0b21761",
@@ -1426,7 +1378,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Luces parpadeantes, Marcas en el espejo, Olor a azufre.",
+      "uso": "�nima secreta. Deja Luces parpadeantes, Marcas en el espejo, Olor a azufre.",
       "evidencias": [
         "Luces parpadeantes",
         "Marcas en el espejo",
@@ -1456,7 +1408,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Caza al de menos cordura y salta al siguiente más débil, a todos los que tengan 5 o menos; solo lo detienen la Ruda o el Copal",
+      "uso": "Caza al de menos cordura y salta al siguiente m�s d�bil, a todos los que tengan 5 o menos; solo lo detienen la Ruda o el Copal",
       "frente": {
         "archivo": "web/mesa/cartas/es_tlahuelpuchi.webp",
         "sha256": "127b1bdea61b74cfa3edf4ee788fbdefcbe654dbebd321751d9c578724497cf7",
@@ -1466,13 +1418,13 @@
     },
     {
       "id": "id_matlacihuatl",
-      "nombre": "Matlacíhuatl",
+      "nombre": "Matlac�huatl",
       "tipo": "identidad",
       "mazo": "identidades",
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Huellas de ceniza, Marcas en el espejo.",
+      "uso": "�nima secreta. Deja Bajo cero, Huellas de ceniza, Marcas en el espejo.",
       "evidencias": [
         "Bajo cero",
         "Huellas de ceniza",
@@ -1492,7 +1444,7 @@
         "lote": "retoques-locales-01",
         "opcion": "a",
         "sha256": "ff94fcae2fef5c9670e0741eb058f6692321800e1e0eed26ff18c613a2689312",
-        "evidencia": "El autor aprobó la variante A de Matlacíhuatl el 7 de diciembre de 2026."
+        "evidencia": "El autor aprob� la variante A de Matlac�huatl el 7 de diciembre de 2026."
       }
     },
     {
@@ -1503,7 +1455,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 4 o menos; el Rosario no sirve",
+      "uso": "Cacer�a a todos con 5 o menos; el Rosario no sirve",
       "frente": {
         "archivo": "web/miniaturas/s11@2x.webp",
         "sha256": "e669c08fb9f6b32d75ea083e717aec348cb7d580dfec514c15fcf196b30bcb18",
@@ -1525,7 +1477,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Huellas de ceniza, Olor a azufre.",
+      "uso": "�nima secreta. Deja Bajo cero, Huellas de ceniza, Olor a azufre.",
       "evidencias": [
         "Bajo cero",
         "Huellas de ceniza",
@@ -1544,7 +1496,7 @@
         "lote": "aprobaciones-edicion-03-20261207",
         "opcion": "a",
         "sha256": "cea6fcb65fc9112306a99aadc72d87060e4453a2f95f60e049ac73083a70d95d",
-        "evidencia": "«Apruebo el charo negro y el mal aire»."
+        "evidencia": "�Apruebo el charo negro y el mal aire�."
       }
     },
     {
@@ -1555,7 +1507,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Todos descartan 1 carta al azar; después, cacería a todos con 4 o menos; el Ultraje no sirve",
+      "uso": "Todos descartan 1 carta al azar; despu�s, cacer�a a todos con 4 o menos; el Ultraje no sirve",
       "frente": {
         "archivo": "web/mesa/cartas/es_charro.webp",
         "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
@@ -1577,7 +1529,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Objetos movidos, Luces parpadeantes, Marcas en el espejo.",
+      "uso": "�nima secreta. Deja Objetos movidos, Luces parpadeantes, Marcas en el espejo.",
       "evidencias": [
         "Objetos movidos",
         "Luces parpadeantes",
@@ -1598,14 +1550,14 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 5 o menos; Esconderse no sirve",
+      "uso": "Cacer�a a todos con 5 o menos; Esconderse no sirve",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/es_planchada-a.webp",
         "sha256": "548c468d83c2d2897cd31b72b06b34bc8e0a93ed637e019057ff75417178ef26",
         "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
       },
       "estado": "frente_aprobado",
-      "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa corrección.",
+      "nota": "Hay indicaciones para corregir el fondo. Falta identificar el archivo aprobado del Espanto con esa correcci�n.",
       "ilustracion": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/arte/es_planchada-a.webp",
         "sha256": "244dda81aab8adfe80f2faf3c0bb0082555d75769c9b3eeac82016f5f4c57e10",
@@ -1626,7 +1578,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Huellas de ceniza, Susurros, Marcas en el espejo.",
+      "uso": "�nima secreta. Deja Huellas de ceniza, Susurros, Marcas en el espejo.",
       "evidencias": [
         "Huellas de ceniza",
         "Susurros",
@@ -1653,7 +1605,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cada investigador pierde 1 de cordura por cada investigador vivo; después, cacería a todos con 4 o menos",
+      "uso": "Cada investigador pierde 1 de cordura por cada investigador vivo; despu�s, cacer�a a todos con 4 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_xtabay.webp",
         "sha256": "0465bc610539802b6b363b921b41209ab11e2358ac2f676ec9d11ddde8f3fb7e",
@@ -1669,7 +1621,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Luces parpadeantes, Marcas en el espejo.",
+      "uso": "�nima secreta. Deja Bajo cero, Luces parpadeantes, Marcas en el espejo.",
       "evidencias": [
         "Bajo cero",
         "Luces parpadeantes",
@@ -1701,7 +1653,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 3 o menos; solo salvan el Rosario, la Ruda y el Copal",
+      "uso": "Cacer�a a todos con 3 o menos; solo salvan el Rosario, la Ruda y el Copal",
       "frente": {
         "archivo": "web/mesa/cartas/es_malaire.webp",
         "sha256": "9f56303fec71515097a36f1a0c9c520f9b425cc6e1a453b1f591ee8bb13e2e47",
@@ -1711,13 +1663,13 @@
     },
     {
       "id": "id_guardian",
-      "nombre": "El Guardián del Entierro",
+      "nombre": "El Guardi�n del Entierro",
       "tipo": "identidad",
       "mazo": "identidades",
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Susurros, Objetos movidos.",
+      "uso": "�nima secreta. Deja Bajo cero, Susurros, Objetos movidos.",
       "evidencias": [
         "Bajo cero",
         "Susurros",
@@ -1742,20 +1694,20 @@
     },
     {
       "id": "es_guardian",
-      "nombre": "Maldición del entierro",
+      "nombre": "Maldici�n del entierro",
       "tipo": "espanto",
       "mazo": "espantos",
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cada investigador elige: devuelve el oro (descarta 2 cartas) o se lo queda y será cazado sin importar su cordura; después, cacería a todos con 5 o menos",
+      "uso": "Cada investigador elige: devuelve el oro (descarta 2 cartas) o se lo queda y ser� cazado sin importar su cordura; despu�s, cacer�a a todos con 5 o menos",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/es_guardian-a.webp",
         "sha256": "923a344b8d205601feb1f755469ccfa8c449e7eb08b03e9c5d5993ffe0767045",
         "commit": "355bc8432c6dbb617a1ee127c3833ba2a189c111"
       },
       "estado": "frente_aprobado",
-      "nota": "Hay una selección de guion. Falta identificar la ilustración terminada que quedó aprobada para este Espanto.",
+      "nota": "Hay una selecci�n de guion. Falta identificar la ilustraci�n terminada que qued� aprobada para este Espanto.",
       "seleccion": {
         "lote": "retoques-tanda-03-ronda-2",
         "opcion": "a",
@@ -1776,7 +1728,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Huellas de ceniza, Objetos movidos, Marcas en el espejo.",
+      "uso": "�nima secreta. Deja Huellas de ceniza, Objetos movidos, Marcas en el espejo.",
       "evidencias": [
         "Huellas de ceniza",
         "Objetos movidos",
@@ -1797,7 +1749,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cacería a todos con 3 o menos; el de más cordura entre ellos es cazado dos veces (si hay empate, el ánima elige)",
+      "uso": "Cacer�a a todos con 3 o menos; el de m�s cordura entre ellos es cazado dos veces (si hay empate, el �nima elige)",
       "frente": {
         "archivo": "web/mesa/cartas/es_cucuy.webp",
         "sha256": "53e5a060ec5eff94d6758d1509f62dc1f5ee46fece9c801d16cc52de9e1d1752",
@@ -1813,7 +1765,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Huellas de ceniza, Luces parpadeantes, Olor a azufre.",
+      "uso": "�nima secreta. Deja Huellas de ceniza, Luces parpadeantes, Olor a azufre.",
       "evidencias": [
         "Huellas de ceniza",
         "Luces parpadeantes",
@@ -1834,7 +1786,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Encadena al de menos cordura con el de más cordura; cacería a todos con 4 o menos; si uno muere, el otro también. En Duelo: sin cadenas, cacería con 5 o menos",
+      "uso": "Encadena al de menos cordura con el de m�s cordura; cacer�a a todos con 4 o menos; si uno muere, el otro tambi�n. En Duelo: sin cadenas, cacer�a con 5 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_cadejo.webp",
         "sha256": "9a7721d8d22e6db5fbe0eaac45abd9e1e0994375b7d7df8e41d7f94f5baa4b56",
@@ -1844,13 +1796,13 @@
     },
     {
       "id": "id_chocarrero",
-      "nombre": "El Espíritu Chocarrero",
+      "nombre": "El Esp�ritu Chocarrero",
       "tipo": "identidad",
       "mazo": "identidades",
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Susurros, Objetos movidos, Luces parpadeantes.",
+      "uso": "�nima secreta. Deja Susurros, Objetos movidos, Luces parpadeantes.",
       "evidencias": [
         "Susurros",
         "Objetos movidos",
@@ -1882,7 +1834,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cada investigador pierde 1 de cordura por cada carta en su mano; después, cacería a todos con 5 o menos",
+      "uso": "Cada investigador pierde 1 de cordura por cada carta en su mano; despu�s, cacer�a a todos con 5 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_chocarrero.webp",
         "sha256": "17b37b418e826adc17956c83c780b286e5d2c4fa9947fb7d0b601bd36e42560e",
@@ -1892,13 +1844,13 @@
     },
     {
       "id": "id_mulata",
-      "nombre": "La Mulata de Córdoba",
+      "nombre": "La Mulata de C�rdoba",
       "tipo": "identidad",
       "mazo": "identidades",
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Susurros, Marcas en el espejo, Olor a azufre.",
+      "uso": "�nima secreta. Deja Susurros, Marcas en el espejo, Olor a azufre.",
       "evidencias": [
         "Susurros",
         "Marcas en el espejo",
@@ -1929,7 +1881,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "Cada investigador pasa su mano a la izquierda; después, cacería a todos con 5 o menos. En Duelo: cambia su mano por los últimos descartes y cacería con 4 o menos",
+      "uso": "Cada investigador pasa su mano a la izquierda; despu�s, cacer�a a todos con 5 o menos. En Duelo: cambia su mano por los �ltimos descartes y cacer�a con 4 o menos",
       "frente": {
         "archivo": "web/mesa/cartas/es_mulata.webp",
         "sha256": "b2ce31ac7c9c4d3cff512715290ce313328145c2042f3644e648aa2ec86e2c33",
@@ -1945,7 +1897,7 @@
       "cantidad": 1,
       "reverso": "back03",
       "expansion": "base",
-      "uso": "Ánima secreta. Deja Bajo cero, Susurros, Olor a azufre.",
+      "uso": "�nima secreta. Deja Bajo cero, Susurros, Olor a azufre.",
       "evidencias": [
         "Bajo cero",
         "Susurros",
@@ -1966,7 +1918,7 @@
       "cantidad": 1,
       "reverso": "back04",
       "expansion": "base",
-      "uso": "El ánima elige a un investigador: solo podrá defenderse con el Rosario (otros pueden salvarlo con Copal); después, cacería a todos con 4 o menos",
+      "uso": "El �nima elige a un investigador: solo podr� defenderse con el Rosario (otros pueden salvarlo con Copal); despu�s, cacer�a a todos con 4 o menos",
       "frente": {
         "archivo": "web/ediciones/03/frentes/es_uaychivo.webp",
         "sha256": "8ba515693572c0ccf7ec3204f6b21b2dc64b2c9196bc454edbb0a78e981a3ba4"
@@ -1981,7 +1933,7 @@
         "lote": "retoques-locales-02",
         "opcion": "a",
         "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492",
-        "evidencia": "El autor aprobó el retoque de las dos pupilas sobre la ilustración original el 7 de diciembre de 2026."
+        "evidencia": "El autor aprob� el retoque de las dos pupilas sobre la ilustraci�n original el 7 de diciembre de 2026."
       }
     },
     {
@@ -1992,7 +1944,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Termómetro. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: Term�metro. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/revision/dictado-casona-04/ev0-a.webp",
         "sha256": "09b3e01398c09380fb94935fce26fb84438c69eb1a9d3ba5195a7dc5724051b2",
@@ -2014,7 +1966,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Lámpara UV. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: L�mpara UV. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/ev1-c.webp",
         "sha256": "1742f5cda215b611acfadb84d250b397a3c1a1126fe5eabf44015e73c2958bb2",
@@ -2041,7 +1993,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Grabadora. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: Grabadora. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/ev2.webp",
         "sha256": "157ee11ac6ed23518f4cacb7d73389bf2221eaf2645b829b5594962e05f13a31"
@@ -2061,7 +2013,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Cámara de movimiento. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: C�mara de movimiento. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/revision/dictado-casona-06/ev3-a.webp",
         "sha256": "654bbbbc14cae4ca7377415aa0e327b28fd729dd2324d5598733eb8e61b20c84",
@@ -2072,7 +2024,7 @@
         "lote": "dictado-casona-06",
         "opcion": "a",
         "sha256": "654bbbbc14cae4ca7377415aa0e327b28fd729dd2324d5598733eb8e61b20c84",
-        "evidencia": "Opción A aprobada en los votos de Dictado 06."
+        "evidencia": "Opci�n A aprobada en los votos de Dictado 06."
       }
     },
     {
@@ -2083,7 +2035,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Detector EMF. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: Detector EMF. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/revision/retoques-tanda-03-ronda-2/ev4-a.webp",
         "sha256": "5545fd0cad9b69bb04ddd905aa142376f20849c8cca4bc4997a39b1742eab3dd",
@@ -2110,7 +2062,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Espejo de mano. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: Espejo de mano. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/mesa/cartas/ev5.webp",
         "sha256": "fba54be27340867c5930ce7dd82a2e71d1961e310e5134d6d4e8449d2cd393c2",
@@ -2126,7 +2078,7 @@
       "cantidad": 1,
       "reverso": "back05",
       "expansion": "base",
-      "uso": "La busca: Sensor de gases. El ánima la entrega cuando se confirma.",
+      "uso": "La busca: Sensor de gases. El �nima la entrega cuando se confirma.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/ev6.webp",
         "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
@@ -2140,18 +2092,18 @@
         "lote": "revision-tanda-03-impresion-ronda-3",
         "opcion": "a",
         "sha256": "fa190836d38aad95458e5c24a77cc8f6c9e204f7775514bd5c16dcd06b0ecf75",
-        "evidencia": "La versión nueva de olor azufre la autorizó"
+        "evidencia": "La versi�n nueva de olor azufre la autoriz�"
       }
     },
     {
       "id": "rol_vigia",
-      "nombre": "El vigía",
+      "nombre": "El vig�a",
       "tipo": "rol",
       "mazo": "roles",
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Cuando una carta o habilidad del ánima te haga descartar al azar, eliges tú qué cartas descartas; si te hace cambiar toda la mano, conservas 1.",
+      "uso": "Cuando una carta o habilidad del �nima te haga descartar al azar, eliges t� qu� cartas descartas; si te hace cambiar toda la mano, conservas 1.",
       "id_motor": "vigia",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_vigia-a.webp",
@@ -2173,7 +2125,7 @@
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Al improvisar con 2 cartas detectas con 4 o más, como una herramienta. También puedes improvisar con 1 sola carta: detectas con 5 o 6.",
+      "uso": "Al improvisar con 2 cartas detectas con 4 o m�s, como una herramienta. Tambi�n puedes improvisar con 1 sola carta: detectas con 5 o 6.",
       "id_motor": "improvisador",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_improvisador-a.webp",
@@ -2189,13 +2141,13 @@
     },
     {
       "id": "rol_tecnico",
-      "nombre": "El técnico",
+      "nombre": "El t�cnico",
       "tipo": "rol",
       "mazo": "roles",
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Cuando una herramienta tuya da «Nada», puedes repetir el dado pagando 1 de cordura. Una repetición por herramienta, en cada herramienta que uses. También bajo el vaso.",
+      "uso": "Cuando una herramienta tuya da �Nada�, puedes repetir el dado pagando 1 de cordura. Una repetici�n por herramienta, en cada herramienta que uses.",
       "id_motor": "tecnico",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_tecnico-a.webp",
@@ -2217,7 +2169,7 @@
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Una vez por partida, cuando confirmes una evidencia, pregunta en voz alta por otra y el ánima responde si la tiene. En Sálvese quien pueda, solo responde si sacas 4 o más. Es una pista: no cuenta para acusar.",
+      "uso": "Una vez por partida, cuando t� confirmes una evidencia, pregunta en voz alta por otra (tambi�n una ya confirmada) y el �nima responde la verdad a la vista de todos. Es una pista: no cuenta para acusar. Si dice �No� sobre una confirmada, era un m�mico.",
       "id_motor": "detective",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_detective-a.webp",
@@ -2239,7 +2191,7 @@
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Tu Té de tila cura 3 y puedes dárselo a otro investigador.",
+      "uso": "Tu T� de tila cura 3 y puedes d�rselo a otro investigador.",
       "id_motor": "curandera",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_curandero-a.webp",
@@ -2261,7 +2213,7 @@
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Tu Rosario puede salvar a otro investigador cazado, o cancelar como Copal una carta del ánima que no sea un Espanto.",
+      "uso": "Tu Rosario puede salvar a otro investigador cazado, o cancelar como Copal una carta del �nima que no sea un Espanto.",
       "id_motor": "padre",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_devota-a.webp",
@@ -2283,7 +2235,7 @@
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "La primera vez que el ánima revele una habilidad, sabes si es la verdadera o la falsa. Es una pista: no cuenta para acusar.",
+      "uso": "La primera vez que el �nima revele una habilidad, sabes si es la verdadera o la falsa. Es una pista: no cuenta para acusar.",
       "id_motor": "sensitiva",
       "frente": {
         "archivo": "web/revision/montaje-01/rol_sensitivo-a.webp",
@@ -2305,7 +2257,7 @@
       "cantidad": 1,
       "reverso": "rol_reverso",
       "expansion": "testigos",
-      "uso": "Una vez por partida, cuando cazan a alguien sin defensa, eliges: te pones frente a otro (pierdes 2 de cordura y la cacería se detiene) o, si te cazan a ti, aguantas el golpe y te quedas sin cordura. Necesitas 2 o más.",
+      "uso": "Hombro: 3 veces por partida, cuando el �nima va a quitarle cordura a otro investigador, puedes cubrirlo. Absorbes hasta 3 puntos, pagas lo mismo (m�ximo 2), robas 1 carta y te quedas con al menos 1 de cordura.",
       "id_motor": "guardaespaldas",
       "frente": {
         "archivo": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp",
@@ -2333,7 +2285,7 @@
       "cantidad": 4,
       "reverso": "espiritu_reverso",
       "expansion": "testigos",
-      "uso": "Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado.",
+      "uso": "Carta de esp�ritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el �nima lo da�e. En S�lvese quien pueda, marca a tu aliado.",
       "frente": {
         "archivo": "web/revision/velar-tanda-03/rol_velar-a.webp",
         "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
@@ -2360,7 +2312,7 @@
       "cantidad": 4,
       "reverso": "espiritu_reverso",
       "expansion": "testigos",
-      "uso": "Carta de espíritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta.",
+      "uso": "Carta de esp�ritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta.",
       "frente": {
         "archivo": "web/mesa/cartas/rol_manifestar.webp",
         "sha256": "e1986f19717568512766998e84333988cf0309ec479a7776fcf68aa940042b27",
@@ -2370,13 +2322,13 @@
     },
     {
       "id": "Q1",
-      "nombre": "Consulta de íconos 1",
+      "nombre": "Consulta de �conos 1",
       "tipo": "consulta",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "Q1B",
       "expansion": "base",
-      "uso": "Carta de consulta de íconos (dos caras).",
+      "uso": "Carta de consulta de �conos (dos caras).",
       "frente": {
         "archivo": "web/mesa/cartas/Q1.webp",
         "sha256": "5f610114754f87576a0c2d8f978cc8f6fc44baff8070bdcbef56fa25e1843d85",
@@ -2386,13 +2338,13 @@
     },
     {
       "id": "Q2",
-      "nombre": "Consulta de íconos 2",
+      "nombre": "Consulta de �conos 2",
       "tipo": "consulta",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "Q2B",
       "expansion": "base",
-      "uso": "Carta de consulta de íconos (dos caras).",
+      "uso": "Carta de consulta de �conos (dos caras).",
       "frente": {
         "archivo": "web/mesa/cartas/Q2.webp",
         "sha256": "f6f6a7394e5ed733d51f6448b8e6f8c646614de46da384f31c3d8ff7c15e9919",
@@ -2402,13 +2354,13 @@
     },
     {
       "id": "Q3",
-      "nombre": "Consulta de íconos 3",
+      "nombre": "Consulta de �conos 3",
       "tipo": "consulta",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "Q3B",
       "expansion": "base",
-      "uso": "Carta de consulta de íconos (dos caras).",
+      "uso": "Carta de consulta de �conos (dos caras).",
       "frente": {
         "archivo": "web/mesa/cartas/Q3.webp",
         "sha256": "e8ea7ff9afcf3e3a0c966e9cad6bed315317d560b329413c377e66dc5a741407",
@@ -2418,13 +2370,13 @@
     },
     {
       "id": "Q4",
-      "nombre": "Consulta de íconos 4",
+      "nombre": "Consulta de �conos 4",
       "tipo": "consulta",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "Q4B",
       "expansion": "base",
-      "uso": "Carta de consulta de íconos (dos caras).",
+      "uso": "Carta de consulta de �conos (dos caras).",
       "frente": {
         "archivo": "web/mesa/cartas/Q4.webp",
         "sha256": "5f5c82eb99c9844590953504dafe10da801cdc45930120b01e68d7472bc648b7",
@@ -2434,13 +2386,13 @@
     },
     {
       "id": "Q5",
-      "nombre": "Consulta de íconos 5",
+      "nombre": "Consulta de �conos 5",
       "tipo": "consulta",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "Q5B",
       "expansion": "base",
-      "uso": "Carta de consulta de íconos (dos caras).",
+      "uso": "Carta de consulta de �conos (dos caras).",
       "frente": {
         "archivo": "web/mesa/cartas/Q5.webp",
         "sha256": "0e643ea69df18d9157eaad7aef491926efe27d83b518c157bdf54ef6a9e5ef4b",
@@ -2456,7 +2408,7 @@
       "cantidad": 1,
       "reverso": "R01B",
       "expansion": "base",
-      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "uso": "Carta de reglas: ilustraci�n al frente y resumen al reverso.",
       "frente": {
         "archivo": "web/revision/revision-tanda-03-impresion/R01-a.webp",
         "sha256": "c42167fadb76a220a2c18b31a28d04462aabd139611ee5a55d2e932364a49b95",
@@ -2483,7 +2435,7 @@
       "cantidad": 1,
       "reverso": "R02B",
       "expansion": "base",
-      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "uso": "Carta de reglas: ilustraci�n al frente y resumen al reverso.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/R02.webp",
         "sha256": "0263cd9a67f3306276a7cf069552e00e522319e40674c14863e756c1a903188b"
@@ -2497,7 +2449,7 @@
         "lote": "investigar-retoques-ronda-7",
         "opcion": "a",
         "sha256": "e54406ad0ae901f99dc42d0a7e56141514dfaed2c6bfb9eabd9ce0e8ef10f357",
-        "evidencia": "la de investigar se queda, la primera, no está tan grande el MF, está bien, esa se queda."
+        "evidencia": "la de investigar se queda, la primera, no est� tan grande el MF, est� bien, esa se queda."
       }
     },
     {
@@ -2508,7 +2460,7 @@
       "cantidad": 1,
       "reverso": "R03B",
       "expansion": "base",
-      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "uso": "Carta de reglas: ilustraci�n al frente y resumen al reverso.",
       "frente": {
         "archivo": "web/ediciones/03/frentes/R03.webp",
         "sha256": "9cffda076ca5ea826e002f2991befc5403ad31048c879375e7c97565c73ba10e"
@@ -2528,13 +2480,13 @@
     },
     {
       "id": "R04",
-      "nombre": "Reglas 4: El ánima",
+      "nombre": "Reglas 4: El �nima",
       "tipo": "reglas",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "R04B",
       "expansion": "base",
-      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "uso": "Carta de reglas: ilustraci�n al frente y resumen al reverso.",
       "frente": {
         "archivo": "web/mesa/cartas/R04.webp",
         "sha256": "3e5cbfd8be403dc342abe94cd2497ab2121f407b39d1a3df6141938dbf8708ee",
@@ -2544,13 +2496,13 @@
     },
     {
       "id": "R05",
-      "nombre": "El espíritu",
+      "nombre": "El esp�ritu",
       "tipo": "reglas",
       "mazo": "consulta",
       "cantidad": 1,
       "reverso": "R05B",
       "expansion": "base",
-      "uso": "Carta de reglas: ilustración al frente y resumen al reverso.",
+      "uso": "Carta de reglas: ilustraci�n al frente y resumen al reverso.",
       "frente": {
         "archivo": "web/mesa/cartas/R05.webp",
         "sha256": "9f667326e7eca10a83f3f5cbf6678681b939d586c4f588df511c1676ee234a23",
@@ -2572,7 +2524,167 @@
         "sha256": "2fd661de895acb4371301efa6f3f44505c1080e953ce2f363f9d936e5baa4321"
       },
       "estado": "provisional_conservado",
-      "nota": "Contraste confirmado por el autor. Icono de Cacería elevado 1 mm junto al 4. Pendiente de comprobar el clip en una tarjeta física."
+      "nota": "Contraste confirmado por el autor. Icono de Cacer�a elevado 1 mm junto al 4. Pendiente de comprobar el clip en una tarjeta f�sica."
+    },
+    {
+      "id": "rasgo_rencorosa",
+      "nombre": "Rencorosa",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Primer golpe",
+      "uso": "Cada vez que muere un investigador, los dem�s pierden 2 de cordura y el �nima roba 1 carta.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_rencorosa.webp",
+        "sha256": "053ec3e643cd0e706a4737723f188c5ee6078fc313b9ea2f11f2a1c6abc6750b"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_rencorosa.webp",
+        "sha256": "3b91810b3bf034318e71c0d3bc0a0070a756f451a72b8fb1f4c64a6d53a619ad"
+      }
+    },
+    {
+      "id": "rasgo_sombria",
+      "nombre": "Sombr�a",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Primer golpe",
+      "uso": "La primera muerte: como Rencorosa. Despu�s, la siguiente cacer�a que alcance a alguien (aunque se salve) hace perder 2 de cordura a los dem�s. Una vez.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_sombria.webp",
+        "sha256": "06bb6f637304b40312b667521cbb7718bcf1081dc58e17f319416b5cf5db1946"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_sombria.webp",
+        "sha256": "f2e785be01accbc4443fe4042a81648a8c6d772e40692ae28de191364b635a97"
+      }
+    },
+    {
+      "id": "rasgo_implacable",
+      "nombre": "Implacable",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Segunda evidencia",
+      "uso": "Al confirmarse la 2.� evidencia todos pierden 3. Desde el siguiente turno del �nima, al final de cada turno suyo todos pierden 1.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_implacable.webp",
+        "sha256": "028954221717b16b9aeae6c778ba99504c11f09ff5ed4f701762280217ed3a7c"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_implacable.webp",
+        "sha256": "3f8f02f1ed7360e81891652dc456c88b623b17e84cb75f94a144baaf9a4dbabb"
+      }
+    },
+    {
+      "id": "rasgo_cazadora",
+      "nombre": "Cazadora",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Segunda evidencia",
+      "uso": "Al confirmarse la 2.� evidencia todos pierden 3. En el siguiente turno del �nima lanza una Cacer�a gratis contra el m�s d�bil a su alcance.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_cazadora.webp",
+        "sha256": "04b4bcc5b4a56b1c48e51980468dc8cc2a806b79d0d1d209cbc102f7bfdaf39e"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_cazadora.webp",
+        "sha256": "c792ce3c2c179a5ce708f29b9e2f3e1d40bc3b709707884200c9dd40c902a064"
+      }
+    },
+    {
+      "id": "rasgo_paciente",
+      "nombre": "Paciente",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Reloj",
+      "uso": "El primer �Nada� descarta 2 cartas del mazo de investigadores; cada �Nada� posterior, otras 2.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_paciente.webp",
+        "sha256": "5e1a3ec265429633b9288fb74d221a132f7aaaeb3dd0c14c0e47576f0ba070e8"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_paciente.webp",
+        "sha256": "402cb40f0b8d1cf17a7dbed4273869e0bc2fca3783b02bfcc8f456ec4dd044b6"
+      }
+    },
+    {
+      "id": "rasgo_constante",
+      "nombre": "Constante",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Reloj",
+      "uso": "El primer �Nada� descarta 2 cartas del mazo de investigadores. Despu�s, cada 2 turnos del �nima se descarta 1 carta.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_constante.webp",
+        "sha256": "5f6dca63142df0b0c4a39c756d8b47660c7c59388c7bd09720db5f73313c8567"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_constante.webp",
+        "sha256": "7fc3d2436f3a2388cafcb8421d2cdc1594f4d5c974500356f5f01ee62786b8f0"
+      }
+    },
+    {
+      "id": "rasgo_enganosa",
+      "nombre": "Enga�osa",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Falsedades",
+      "uso": "2 habilidades falsas m�s en el mazo del �nima. Cada habilidad que se revela cuesta 1 de cordura a todos.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_enganosa.webp",
+        "sha256": "a5f93f1f0ef7a25d8cb32883ebbae466c4d86d6c3353ac4516c7569a30f5b71d"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_enganosa.webp",
+        "sha256": "7c1210b2e5db6a877ab65a14f73ce45e90e08902e87bc71fa504bc61017411ea"
+      }
+    },
+    {
+      "id": "rasgo_mimico",
+      "nombre": "M�mico",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Falsedades",
+      "uso": "Una 4.� evidencia falsa guardada en un sobre: si la buscan y el dado da �S��, el �nima responde �S�� y cuenta como confirmada.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_mimico.webp",
+        "sha256": "09b5ad121f23c7eefcdbc6e85a9b1a354fb3cc45f1681b34bb5ff7ff542c7ac3"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_mimico.webp",
+        "sha256": "d5dcf6353e6f7019c1aaa4155c99e5ec52a6a0b32b6694d3a93a0c6f76f582ac"
+      }
     }
   ],
   "reversos": [
@@ -2587,7 +2699,7 @@
     },
     {
       "id": "back02",
-      "nombre": "Ánima",
+      "nombre": "�nima",
       "arte": {
         "archivo": "web/mesa/cartas/back02.webp",
         "sha256": "7dce6238d01a99baff9b029d217e90edd9bcf42887ce03bc5c2eb4bf0710d302",
@@ -2641,7 +2753,7 @@
     },
     {
       "id": "espiritu_reverso",
-      "nombre": "Espíritus",
+      "nombre": "Esp�ritus",
       "arte": {
         "archivo": "web/mesa/cartas/espiritu_reverso.webp",
         "sha256": "0b268ff01ef6d9d97b5041287207d73cceb8718aa4f659ce1ad4a208eaa32761",
@@ -2737,25 +2849,32 @@
         "sha256": "2266b741ea161dd71b89c6ee2856d981c22c714ce9bcb9c9c5f72c4f7b45da37",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       }
+    },
+    {
+      "id": "rasgo_reverso",
+      "nombre": "Rasgos del �nima",
+      "arte": {
+        "archivo": "web/revision/rasgos-v7/rasgo_reverso.webp",
+        "sha256": "e484401a26de528c1094b77ddac78ae691f7e815875d1464fb0f3d1d340bc891"
+      }
     }
   ],
   "reglamento": {
-    "archivo": "web/mesa/reglamento.html",
-    "sha256": "df7e0fbe2ffc8e1b3c56104f818e34ae6da8ab40e8e4c2b04a88367b2f12b505",
-    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+    "archivo": "web/revision/rasgos-v7/reglamento.html",
+    "sha256": "ae7c25b84a211abe65bc1724fe20840ef9eebd1d3976f30806a701f99a3e7116"
   },
   "totales": {
-    "frentes": 111,
-    "piezas": 169,
+    "frentes": 117,
+    "piezas": 174,
     "animas": 21,
-    "reversos": 18
+    "reversos": 19
   },
   "estilos_reglamento": {
-    "archivo": "web/mesa/consulta.css",
-    "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
-    "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
+    "archivo": "web/revision/rasgos-v7/consulta.css",
+    "sha256": "84fbce927d4272611f4cc6ef6c74d6225b328c0093cc2bec6d3cf7262417c08e"
   },
-  "revision_arte": 20,
+  "revision_arte": 21,
   "estado_editorial": "oficial",
   "referencia_por_identificar": "Duende del archivo"
 }
+
