@@ -27,6 +27,11 @@ PERSONAS = re.compile(r"\b(Inés|Rafael|Tomás|Amalia|Mateo|investigador(es|a)?|
 REPLICA = re.compile(r"\b(se conserva|mantener la composición|igual que la carta|replica[r]?|"
                      r"como en la carta actual|misma composición)\b", re.I)
 SOLO_ANIMA = {"identidad", "espanto"}
+# Estilo de la Tanda 03 (referencias/estilo-tanda-03.md)
+ARCOS = re.compile(r"\b(arcos?|arcadas?|pilares?|columnas?|arquer[ií]as?)\b", re.I)
+PICADO = re.compile(r"papel picado", re.I)
+NOMBRADOS = re.compile(r"\b(Inés|Rafael|Tomás|Amalia|Mateo)\b")
+MAZO_ANIMA = {"anima", "habilidad"}
 
 
 def familia(card_id, tipo=None):
@@ -47,6 +52,15 @@ def revisar(card_id, tipo, texto):
     if familia(card_id, tipo) in SOLO_ANIMA and PERSONAS.search(texto):
         obs.append(f"persona «{PERSONAS.search(texto).group(0)}» en {tipo or familia(card_id)}: "
                    "solo aparece el ánima; contar la consecuencia con el entorno")
+    if ARCOS.search(texto):
+        obs.append(f"fondo «{ARCOS.search(texto).group(0)}»: la Tanda 03 retiró los arcos y pilares genéricos; "
+                   "usar un cuarto concreto con sus anclas, salvo que ese lugar los tenga y se vean desde el encuadre")
+    if PICADO.search(texto):
+        obs.append("papel picado: es técnica, no utilería de fondo; quitarlo o justificarlo con una ofrenda o fiesta "
+                   "y su soporte visible")
+    if familia(card_id, tipo) in MAZO_ANIMA and NOMBRADOS.search(texto):
+        obs.append(f"persona «{NOMBRADOS.search(texto).group(0)}» en carta del mazo del ánima: dibujar un modelo "
+                   "simplificado «en blanco»: persona genérica, sin la identidad ni los rasgos de un investigador")
     if REPLICA.search(texto):
         obs.append(f"réplica «{REPLICA.search(texto).group(0)}»: proponer una escena nueva de la misma leyenda")
     return obs

@@ -1,24 +1,408 @@
 {
- "descripcion": "Cartas que el autor marcó «en el punto» de estilo. Van adjuntas en todo encargo de ilustración (control.py lo exige).",
- "origen": "fabrica/tirajes/calibracion-estilo-01/seleccion.json",
+ "descripcion": "Cartas de punto de estilo de la Tanda 03, elegidas por Jonathan el 11-dic-2026: sus favoritas de cada familia (al menos dos por familia). Cada encargo adjunta las de la familia de su carta (campo «tipos»); si la familia no tiene, las marcadas «general». Se toma de ellas el acabado y lo que muestran, no su composición; «no_copiar» señala lo que no es modelo (arcos, papel picado colgado).",
+ "origen": "Indicación de Jonathan del 11-dic-2026; frentes oficiales de web/ediciones/03.json",
  "referencias": [
   {
-   "ruta": "web/miniaturas/a03@2x.webp",
-   "carta": "a03",
-   "nombre": "Travesura",
-   "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024"
+   "ruta": "web/ediciones/03/frentes/t3.webp",
+   "carta": "t3",
+   "nombre": "Cámara de movimiento",
+   "familia": "Herramientas",
+   "tipos": [
+    "herramienta"
+   ],
+   "muestra": "La herramienta y lo que detecta en el mismo cuadro: la luz roja de la cámara y la mecedora que se mueve sola, con líneas de movimiento gráficas.",
+   "sha256": "3807c0e4f7026cd328e90cade5ad82dfbbbded40f38f383144eea5f7ca7e80f2",
+   "no_copiar": "la ventana arqueada del fondo"
   },
   {
-   "ruta": "web/miniaturas/id01@2x.webp",
-   "carta": "id01",
-   "nombre": "La Llorona",
-   "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922"
+   "ruta": "web/ediciones/03/frentes/t6.webp",
+   "carta": "t6",
+   "nombre": "Sensor de gases",
+   "familia": "Herramientas",
+   "tipos": [
+    "herramienta"
+   ],
+   "muestra": "Aparato grande y con volumen (canto, correa, carátula); la aguja en rojo y el gas amarillo que entra por la toma cuentan la detección.",
+   "sha256": "e1ee2c0d11e351948b9b026c93e99e778a9db5bcf7a63198c5df97f8ae21eb4e"
   },
   {
-   "ruta": "web/miniaturas/i06@2x.webp",
-   "carta": "i06",
-   "nombre": "Espejo de mano",
-   "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f"
+   "ruta": "web/revision/retoques-tanda-03-ronda-2/t1-a.webp",
+   "carta": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "tipos": [
+    "herramienta"
+   ],
+   "muestra": "El aparato revela el indicio: el haz violeta descubre las huellas sobre el piso; un solo acento de color contra el guinda.",
+   "sha256": "5c93feadf6bfbc91891c801b2347e3183bc51d14931726bb67afe8c0c643ab96",
+   "no_copiar": "la ventana arqueada del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/resp.webp",
+   "carta": "resp",
+   "nombre": "Respirar hondo",
+   "familia": "Apoyos y reacciones",
+   "tipos": [
+    "apoyo",
+    "reaccion"
+   ],
+   "muestra": "El gesto explica el efecto (mano en el pecho, ojos cerrados); Rafael con su piel real y luz cálida del patio.",
+   "sha256": "17dd54f5f9c9acb25736401f9130b1cf2d0b86583650a853301b7aa7cfa5523d",
+   "general": true
+  },
+  {
+   "ruta": "web/miniaturas/i09@2x.webp",
+   "carta": "te",
+   "nombre": "Té de tila",
+   "familia": "Apoyos y reacciones",
+   "tipos": [
+    "apoyo",
+    "reaccion"
+   ],
+   "muestra": "Objeto de apoyo en primer plano, cálido y sencillo; calados de papel en el tapete y la taza como técnica, no como fondo.",
+   "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-04/ult-b.webp",
+   "carta": "ult",
+   "nombre": "Ultraje espiritual",
+   "familia": "Apoyos y reacciones",
+   "tipos": [
+    "apoyo",
+    "reaccion"
+   ],
+   "muestra": "Acción clara entre dos figuras: el grito de ella expulsa a la sombra; fantasma de humo con bordes de papel recortado.",
+   "sha256": "e6befa9914abc57189d37c707c3b122249f66ec53bbb67f60228f6cdeaab5d5e",
+   "no_copiar": "la columna del fondo"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-07/espejo_plata-a.webp",
+   "carta": "espejo_plata",
+   "nombre": "Espejo de plata",
+   "familia": "Alba y objetos malditos",
+   "tipos": [
+    "marcador",
+    "objeto"
+   ],
+   "muestra": "Objeto maldito centrado y simétrico; el reflejo cuenta el efecto (los naipes son la excepción del espejo).",
+   "sha256": "f3dcde126ad9ba9446630f02101a3b0ee12c5263640c9bfbe44d72457b4083e0"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/mano.webp",
+   "carta": "mano",
+   "nombre": "Mano del mono",
+   "familia": "Alba y objetos malditos",
+   "tipos": [
+    "marcador",
+    "objeto"
+   ],
+   "muestra": "Objeto maldito con detalle selectivo sobre su cojín; la mano que se acerca da la tensión del trato.",
+   "sha256": "1d15682ef4f5383d883e85c8603a8a3099346e5f641c7422e3f8b43c75ef4431",
+   "no_copiar": "el nicho arqueado del fondo"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-04/espejo_obsidiana-b.webp",
+   "carta": "espejo_obsidiana",
+   "nombre": "Espejo de obsidiana",
+   "familia": "Alba y objetos malditos",
+   "tipos": [
+    "marcador",
+    "objeto"
+   ],
+   "muestra": "El reflejo cuenta lo que el objeto revela; vidrio negro con un solo brillo y la vela como única luz.",
+   "sha256": "0d0f21a849b8f17e22f2f5be50e48fb39bcb7e7078278d31650f284aceb9351a"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-06/posesion-a.webp",
+   "carta": "posesion",
+   "nombre": "Posesión demoníaca",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "Persona genérica en pose extrema, brazos abiertos; los objetos que suelta caen alrededor y el humo del ánima la envuelve.",
+   "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394",
+   "no_copiar": "las ventanas arqueadas del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/interferencia.webp",
+   "carta": "interferencia",
+   "nombre": "Interferencia",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "Sin personas: la mano espectral y las chispas sobre los aparatos bastan; tres objetos legibles en fila.",
+   "sha256": "b66bb7d133a1f481043fb461b9a4b8b1b8a0326d9a8a28dec4f75584cd550919"
+  },
+  {
+   "ruta": "web/miniaturas/a07@2x.webp",
+   "carta": "presencia",
+   "nombre": "Presencia",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "Persona genérica que siente algo detrás; la sombra en el fondo y el farol en la mano, mirada fuera de cuadro.",
+   "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
+   "no_copiar": "el corredor de arcos"
+  },
+  {
+   "ruta": "web/revision/revision-tanda-03-impresion-ronda-2/caceria-a.webp",
+   "carta": "caceria",
+   "nombre": "Cacería",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "Dos personas genéricas huyen hacia el espectador; el ánima pequeña al fondo da profundidad y amenaza.",
+   "sha256": "684193a00382575699f559653ef3329d9cf6245fb2e76327139e4ab0d056c92c",
+   "no_copiar": "el corredor de arcos"
+  },
+  {
+   "ruta": "web/miniaturas/h04@2x.webp",
+   "carta": "h3",
+   "nombre": "Lluvia de objetos",
+   "familia": "Habilidades de evidencia",
+   "tipos": [
+    "habilidad"
+   ],
+   "muestra": "Personas genéricas «en blanco» reaccionando; los objetos del juego en el aire cuentan la habilidad.",
+   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+   "general": true
+  },
+  {
+   "ruta": "web/revision/revision-tanda-03-impresion/h2-a.webp",
+   "carta": "h2",
+   "nombre": "Lamento",
+   "familia": "Habilidades de evidencia",
+   "tipos": [
+    "habilidad"
+   ],
+   "muestra": "Cuarto concreto (piano y biombo); el sonido como cintas y fantasmas de papel que salen del casete.",
+   "sha256": "5084414937bc0c6c3a4144d9f7694e19ba4b03223dee43494f60e3f3943b611d"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-04/ev0-a.webp",
+   "carta": "ev0",
+   "nombre": "Bajo cero",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "Evidencia legible al instante: el vaho del aliento y la escarcha de la ventana; casi monocromo azul petróleo.",
+   "sha256": "09b3e01398c09380fb94935fce26fb84438c69eb1a9d3ba5195a7dc5724051b2"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/ev6.webp",
+   "carta": "ev6",
+   "nombre": "Olor a azufre",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "Sutil: el indicio entra bajo la puerta, sin aparato ni persona; amarillo azufre contra guinda.",
+   "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/ev2.webp",
+   "carta": "ev2",
+   "nombre": "Susurros",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "El dedo presiona y el susurro sale de la grabadora como fantasma violeta; lámpara como única luz.",
+   "sha256": "157ee11ac6ed23518f4cacb7d73389bf2221eaf2645b829b5594962e05f13a31"
+  },
+  {
+   "ruta": "web/mesa/cartas/ev5.webp",
+   "carta": "ev5",
+   "nombre": "Marcas en el espejo",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "La marca de la mano en el vaho, centrada y simétrica entre dos velas.",
+   "sha256": "fba54be27340867c5930ce7dd82a2e71d1961e310e5134d6d4e8449d2cd393c2",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/id_charro.webp",
+   "carta": "id_charro",
+   "nombre": "Charro Negro",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Ánima sola, silueta negra clara contra azul noche y luna; el gesto (ofrece monedas) cuenta la leyenda.",
+   "sha256": "cea6fcb65fc9112306a99aadc72d87060e4453a2f95f60e049ac73083a70d95d",
+   "no_copiar": "la arcada del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/id_aparecido.webp",
+   "carta": "id_aparecido",
+   "nombre": "Aparecido",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Ánima sola en el umbral, rostro simple y expresivo; cempasúchil en primer plano como marco natural.",
+   "sha256": "fc9215ba99cbb09acd52db36fc76df8c04069551d26aaa54b1a934662417ccc8"
+  },
+  {
+   "ruta": "web/revision/retoques-tanda-03/id_demonio-a.webp",
+   "carta": "id_demonio",
+   "nombre": "Demonio",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "La amenaza sugerida: solo ojos y cuernos rojos bajo la escalera; azul petróleo con un acento rojo.",
+   "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad"
+  },
+  {
+   "ruta": "web/revision/revision-tanda-03-impresion-ronda-2/id_chocarrero-a.webp",
+   "carta": "id_chocarrero",
+   "nombre": "El Espíritu Chocarrero",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Ánima en movimiento en un cuarto concreto (cocina con vigas); los objetos que vuelan cuentan su travesura.",
+   "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f"
+  },
+  {
+   "ruta": "web/mesa/cartas/es_charro.webp",
+   "carta": "es_charro",
+   "nombre": "Trato con el diablo",
+   "familia": "Espantos",
+   "tipos": [
+    "espanto"
+   ],
+   "muestra": "Monocromo carmín; el pacto que arde en primer plano y el ánima detrás; fuego como única luz.",
+   "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
+   "carta": "es_yohualtepuztli",
+   "nombre": "Hacha nocturna",
+   "familia": "Espantos",
+   "tipos": [
+    "espanto"
+   ],
+   "muestra": "Monocromo carmín y guinda; ánima sola y simétrica, de frente, en un exterior simplificado en capas.",
+   "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe"
+  },
+  {
+   "ruta": "web/mesa/cartas/es_cucuy.webp",
+   "carta": "es_cucuy",
+   "nombre": "Desde la penumbra",
+   "familia": "Espantos",
+   "tipos": [
+    "espanto"
+   ],
+   "muestra": "La amenaza sin mostrar el cuerpo: las sombras de manos que entran al cuarto; monocromo rojo.",
+   "sha256": "53e5a060ec5eff94d6758d1509f62dc1f5ee46fece9c801d16cc52de9e1d1752",
+   "no_copiar": "las guirnaldas de papel picado y los arcos"
+  },
+  {
+   "ruta": "web/revision/montaje-01/rol_curandero-a.webp",
+   "carta": "rol_curandero",
+   "nombre": "El curandero",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigador con su identidad y piel, sirviendo su remedio; las manos y el objeto del rol en primer plano.",
+   "sha256": "5a1f389bb86a3f665699b620065eb7fe694b39b6b69e88f51571f31ec298a1e8",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp",
+   "carta": "rol_guardaespaldas",
+   "nombre": "El guardaespaldas",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigador en acción protegiendo a otro; el fantasma a un lado y el farol dan la lectura.",
+   "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/revision/montaje-01/rol_sensitivo-a.webp",
+   "carta": "rol_sensitivo",
+   "nombre": "El sensitivo",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigador con su rasgo propio (calavera pintada) y los ecos de espíritus a cada lado; simetría.",
+   "sha256": "7aeca65c7d7c6d1c95b75ff9270bb63b8f8ba9eb5c460f7ce549c38e11fddf31",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/revision/montaje-01/rol_devota-a.webp",
+   "carta": "rol_devota",
+   "nombre": "La devota",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigadora con rosario y sahumerio; el humo que sube cuenta lo que su rol hace.",
+   "sha256": "bfefbe59ab6408939e1a84cd2a5a03c0313bf04bca23d0081fb753785ddb1924",
+   "no_copiar": "los arcos y el vitral del fondo"
+  },
+  {
+   "ruta": "web/revision/velar-tanda-03/rol_velar-a.webp",
+   "carta": "rol_velar",
+   "nombre": "Velar",
+   "familia": "Cartas de espíritu",
+   "tipos": [
+    "espiritu"
+   ],
+   "muestra": "Espíritu translúcido azul que protege a una persona; contraste frío del espíritu contra el guinda.",
+   "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/mesa/cartas/rol_manifestar.webp",
+   "carta": "rol_manifestar",
+   "nombre": "Manifestar",
+   "familia": "Cartas de espíritu",
+   "tipos": [
+    "espiritu"
+   ],
+   "muestra": "Espíritu translúcido que actúa sobre un objeto (la radio); contraste frío contra el guinda.",
+   "sha256": "e1986f19717568512766998e84333988cf0309ec479a7776fcf68aa940042b27",
+   "no_copiar": "los arcos del fondo"
+  }
+ ],
+ "historial": [
+  {
+   "retiradas": [
+    {
+     "ruta": "web/miniaturas/a03@2x.webp",
+     "carta": "a03",
+     "nombre": "Travesura",
+     "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024"
+    },
+    {
+     "ruta": "web/miniaturas/id01@2x.webp",
+     "carta": "id01",
+     "nombre": "La Llorona",
+     "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922"
+    },
+    {
+     "ruta": "web/miniaturas/i06@2x.webp",
+     "carta": "i06",
+     "nombre": "Espejo de mano",
+     "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f"
+    }
+   ],
+   "motivo": "Travesura y Espejo de mano tienen arcos de fondo y empujaban al estilo anterior. Reemplazadas por frentes de la Tanda 03 (11-dic-2026)."
   }
  ]
 }

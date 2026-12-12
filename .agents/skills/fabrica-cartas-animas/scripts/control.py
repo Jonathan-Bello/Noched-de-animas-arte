@@ -66,7 +66,7 @@ def calibracion(lote, cid):
 def plantilla(p):
     f, refs = aprobadas(p.id)
     refs.update(calibracion(p.lote, p.id))
-    for r in punto_de_estilo() or []:  # las anclas de estilo van en todo encargo
+    for r in punto_de_estilo(f.get("tipo")) or []:  # las anclas de estilo de su familia van en todo encargo
         refs.setdefault(r, {"ruta": r, "sha256": None, "funciones": ["punto de estilo"]})
     destino = ruta_control(p.lote, p.id)
     if destino.exists() and not p.forzar:
@@ -91,9 +91,14 @@ def plantilla(p):
     print(f"  python3 .agents/skills/fabrica-cartas-animas/scripts/revisar.py {p.id} --a A.png --b B.png --salida web/revision/{p.lote}/hojas/{p.id}-58x88.webp")
 
 
-def punto_de_estilo():
+def punto_de_estilo(tipo=None):
+    """Anclas de estilo de la familia de la carta (campo «tipos»); si ninguna coincide, las «general»."""
     p = R / PUNTO
-    return [x["ruta"] for x in json.loads(p.read_text(encoding="utf-8"))["referencias"]] if p.is_file() else None
+    if not p.is_file():
+        return None
+    refs = json.loads(p.read_text(encoding="utf-8"))["referencias"]
+    propias = [x["ruta"] for x in refs if tipo and tipo in x.get("tipos", [])]
+    return propias or [x["ruta"] for x in refs if x.get("general")] or [x["ruta"] for x in refs]
 
 
 def comprobar_retoque(variante, resultado):
@@ -137,11 +142,11 @@ def errores(lote, cid, imgs=None):
     if not destino.is_file():
         return [f"falta el control {destino.relative_to(R)} (crea la plantilla con control.py plantilla {lote} {cid})"]
     c = json.loads(destino.read_text(encoding="utf-8"))
-    _, refs = aprobadas(cid)
+    f, refs = aprobadas(cid)
     ancla = calibracion(lote, cid)
     refs.update(ancla)
     mal = []
-    punto = punto_de_estilo()
+    punto = punto_de_estilo(f.get("tipo"))
     if punto is None:
         mal.append(f"falta {PUNTO}: el autor aún no marcó las cartas «en el punto» de estilo")
     else:

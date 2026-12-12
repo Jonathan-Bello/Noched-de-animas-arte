@@ -4,13 +4,13 @@ Guía de trabajo para ilustración, encabezados y pruebas físicas. La [guía ar
 
 ## Estilo general elegido (estilo-01, 27-nov-2026)
 
-Jonathan eligió **Papel recortado cálido** como estilo común de todas las ilustraciones nuevas: la línea actual, ordenada. Capas de papel recortado, contorno por cambio de tinta en café oscuro, grano fino, seis tintas (petróleo, crema, cempasúchil, ámbar, guinda y morado), una sola luz cálida por escena, fondo de arcos en dos planos sencillos y rostros de rasgos suaves. Amigable y agradable: el miedo sale de la atmósfera, no de heridas ni rostros deformes. Referencias: Té de tila, Rosario, Copal y Espejo de mano. La composición elegida para cada tipo de carta está en [las reglas por familia](../.agents/skills/fabrica-cartas-animas/referencias/familias.md).
+Jonathan eligió **Papel recortado cálido** como estilo común de todas las ilustraciones nuevas: la línea actual, ordenada. Capas de papel recortado, contorno por cambio de tinta en café oscuro, grano fino, seis tintas (petróleo, crema, cempasúchil, ámbar, guinda y morado), una sola luz cálida por escena y rostros de rasgos suaves. El fondo de arcos quedó retirado en la Tanda 03 (11-dic-2026): cada escena va en un lugar concreto; ver [estilo de la Tanda 03](../.agents/skills/fabrica-cartas-animas/referencias/estilo-tanda-03.md). Amigable y agradable: el miedo sale de la atmósfera, no de heridas ni rostros deformes. Referencias: Té de tila, Rosario, Copal y Espejo de mano. La composición elegida para cada tipo de carta está en [las reglas por familia](../.agents/skills/fabrica-cartas-animas/referencias/familias.md).
 
 ## Cómo debe verse una carta
 
 La referencia es una ilustración narrativa de folclor mexicano con formas de papel recortado e impresión artesanal. El sujeto debe reconocerse al tamaño de una carta. Un farol se lee por su silueta, el canto de su estructura y sus planos de luz ámbar. Una camisa conserva pliegues y tonos medios. Los cambios de tinta construyen el contorno, con una irregularidad leve y grano fino de papel.
 
-Usar sombras amplias, superficies mate y profundidad por superposición, escala y tono. Conservar la paleta de la escena: azul petróleo y crema, naranja de cempasúchil y ámbar, guinda, magenta y morado. Bordados, papel picado, cerámica y arquitectura pueden llevar detalle abundante donde apoye la acción. La guía descarta el acabado fotográfico, el bisel 3D, el brillo cromado, los halos añadidos y la simplificación en pictogramas. Las apariciones dejan entrever el fondo mediante capas de tono.
+Usar sombras amplias, superficies mate y profundidad por superposición, escala y tono. Conservar la paleta de la escena: azul petróleo y crema, naranja de cempasúchil y ámbar, guinda, magenta y morado. Bordados, calados, cerámica y arquitectura del lugar pueden llevar detalle abundante donde apoye la acción. El papel picado vive en la técnica; no se cuelga de fondo por defecto. La guía descarta el acabado fotográfico, el bisel 3D, el brillo cromado, los halos añadidos y la simplificación en pictogramas. Las apariciones dejan entrever el fondo mediante capas de tono.
 
 ## Referencias elegidas por el autor
 
