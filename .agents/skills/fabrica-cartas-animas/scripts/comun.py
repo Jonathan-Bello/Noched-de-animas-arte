@@ -218,9 +218,16 @@ class Fabrica:
                     "No usar como referencia de estilo ni de composición; sirve para saber qué no repetir.", usar=False)
             elif not (v and v["voto"] == "original"):
                 add(miniatura(d["id_arte"]), "arte actual", "Solo para la escena; el estilo se toma de las cartas elegidas.")
-        # 6. Acabado de la familia: cartas Conservar
+        # 6. Acabado de la familia: desde la Tanda 03 (11-dic-2026), las dos cartas de punto de estilo
+        #    de la familia (guias/punto-de-estilo.json). Las miniaturas «Conservar» anteriores traen
+        #    arcos y papel picado de fondo, así que solo se usan si la familia no tiene punto de estilo.
         fam, tipos = familia(tipo)
         n = 0
+        punto = R / "guias/punto-de-estilo.json"
+        for x in (json.loads(punto.read_text(encoding="utf-8"))["referencias"] if punto.is_file() else []):
+            if tipo in x.get("tipos", []) and x.get("carta") != cid:
+                add(x["ruta"], "acabado de la familia", f"«{x['nombre']}», punto de estilo de la Tanda 03: {x['muestra']}")
+                n = 3
         for o in self.desc.values():
             if o["tipo"] in tipos and o["estado"] == "conservar" and o["id"] != cid and o["id_arte"] and n < 3:
                 add(miniatura(o["id_arte"]), "acabado de la familia", f"«{o['nombre']}» ({o['id']}), carta Conservar de {fam}: materiales, planos y nivel de detalle.")

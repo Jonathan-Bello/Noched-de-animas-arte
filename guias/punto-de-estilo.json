@@ -1,55 +1,130 @@
 {
- "descripcion": "Cartas de punto de estilo de la Tanda 03 (11-dic-2026): Jonathan conservó Respirar hondo, Olor a azufre y Lluvia de objetos y pidió a Claude completar con frentes sin arcos. Van adjuntas en todo encargo de ilustración (control.py lo exige). Se toma de ellas el acabado y las reglas que muestra cada una, no su composición.",
+ "descripcion": "Cartas de punto de estilo de la Tanda 03 (11-dic-2026): dos por familia. Jonathan conservó Respirar hondo, Olor a azufre y Lluvia de objetos, descartó Tlahuelpuchi y pidió al menos dos por familia. control.py adjunta a cada encargo las dos de la familia de la carta (campo «tipos»); si ninguna coincide, todas. Se toma de ellas el acabado y la regla que muestran, no su composición.",
  "origen": "Indicación de Jonathan del 11-dic-2026; frentes oficiales de web/ediciones/03.json",
  "referencias": [
   {
    "ruta": "web/revision/fondos-casona-01/resp-b.webp",
    "carta": "resp",
    "nombre": "Respirar hondo",
-   "muestra": "Mazo de investigadores: Rafael con su tono de piel real, en el patio concreto.",
+   "familia": "Mazo de investigadores",
+   "tipos": [
+    "herramienta",
+    "apoyo",
+    "reaccion",
+    "objeto",
+    "marcador",
+    "rol",
+    "espiritu"
+   ],
+   "muestra": "Rafael con su tono de piel real, en el patio concreto.",
    "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc"
-  },
-  {
-   "ruta": "web/ediciones/03/frentes/ev6.webp",
-   "carta": "ev6",
-   "nombre": "Olor a azufre",
-   "muestra": "Evidencia: el indicio de cerca, puerta de una sola bisagra, color concreto.",
-   "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
-  },
-  {
-   "ruta": "web/miniaturas/h04@2x.webp",
-   "carta": "h3",
-   "nombre": "Lluvia de objetos",
-   "muestra": "Mazo del ánima: personas como modelo simplificado «en blanco», genérico.",
-   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc"
   },
   {
    "ruta": "web/revision/retoques-tanda-03-ronda-2/arte/limpia-a.webp",
    "carta": "limpia",
    "nombre": "Limpia con huevo",
-   "muestra": "Investigadora con su piel (Amalia), rostro simple, verde dominante sin velo amarillo.",
+   "familia": "Mazo de investigadores",
+   "tipos": [
+    "herramienta",
+    "apoyo",
+    "reaccion",
+    "objeto",
+    "marcador",
+    "rol",
+    "espiritu"
+   ],
+   "muestra": "Amalia con su piel, rostro simple, verde dominante sin velo amarillo.",
    "sha256": "7357ccdcdaa270f3e81bf5c5ab84d3758d3cfcea8712555ff67aab9f9193f4a7"
+  },
+  {
+   "ruta": "web/miniaturas/h04@2x.webp",
+   "carta": "h3",
+   "nombre": "Lluvia de objetos",
+   "familia": "Mazo del ánima",
+   "tipos": [
+    "anima",
+    "habilidad"
+   ],
+   "muestra": "Personas como modelo simplificado «en blanco», genérico.",
+   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc"
   },
   {
    "ruta": "web/revision/revision-tanda-03-impresion/arte/h2-a.webp",
    "carta": "h2",
    "nombre": "Lamento",
+   "familia": "Mazo del ánima",
+   "tipos": [
+    "anima",
+    "habilidad"
+   ],
    "muestra": "Cuarto concreto: sala de música con piano y biombo, sin arcos.",
    "sha256": "7663c0bf7af618ebda35834f4c69b6a683764df069ab053d3a695dba2bc2972b"
   },
   {
-   "ruta": "web/ediciones/03/frentes/id_tlahuelpuchi.webp",
-   "carta": "id_tlahuelpuchi",
-   "nombre": "Tlahuelpuchi",
-   "muestra": "Ánima sola en la cocina: vigas y horno continuos, techo sin papel picado.",
-   "sha256": "8975f34db3ee7fc12f57d6d7c83de4566a95e57855ccda84c945854a0d83d8d0"
+   "ruta": "web/ediciones/03/frentes/ev6.webp",
+   "carta": "ev6",
+   "nombre": "Olor a azufre",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "El indicio de cerca, puerta de una sola bisagra, color concreto.",
+   "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
+  },
+  {
+   "ruta": "web/revision/retoques-tanda-03-ronda-2/arte/ev1-c.webp",
+   "carta": "ev1",
+   "nombre": "Huellas de ceniza",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "Huellas reconocibles y planas sobre el piso, ceniza agrupada con brillo suave.",
+   "sha256": "adcd723897888aa1f6bfb481cd77feb0096423e69403f0c54655fba12760e025"
+  },
+  {
+   "ruta": "web/revision/retoques-04/id_mulata-a.webp",
+   "carta": "id_mulata",
+   "nombre": "La Mulata de Córdoba",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Ánima sola con su tono de piel propio, en su celda.",
+   "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-06/id_bruja-a.webp",
+   "carta": "id_bruja",
+   "nombre": "La Bruja",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Ánima sola en un cuarto concreto: hierbas colgadas, olla y fogón; sin arcos.",
+   "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d"
   },
   {
    "ruta": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
    "carta": "es_yohualtepuztli",
    "nombre": "Hacha nocturna",
-   "muestra": "Espanto en monocromo carmín, solo el ánima, exterior sin arcos.",
+   "familia": "Espantos",
+   "tipos": [
+    "espanto"
+   ],
+   "muestra": "Monocromo carmín, solo el ánima, exterior sin arcos.",
    "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
+  },
+  {
+   "ruta": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
+   "carta": "es_uaychivo",
+   "nombre": "Mirada de cabra",
+   "familia": "Espantos",
+   "tipos": [
+    "espanto"
+   ],
+   "muestra": "Monocromo carmín y negro, la amenaza del ánima en primer plano.",
+   "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492"
   }
  ],
  "historial": [

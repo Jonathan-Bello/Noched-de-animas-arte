@@ -11,7 +11,17 @@ Pasamos de un extremo al otro porque el estilo estaba descrito con adjetivos. **
 
 ## Anclas vigentes (11-dic-2026)
 
-Desde la Tanda 03 las cartas de punto de estilo son **Respirar hondo, Olor a azufre, Lluvia de objetos, Limpia con huevo, Lamento, Tlahuelpuchi y Hacha nocturna** (`guias/punto-de-estilo.json`). Jonathan conservó las tres primeras y pidió completar con frentes sin arcos. Cada una muestra una regla: piel real del investigador (Respirar hondo, Limpia), modelo «en blanco» del mazo del ánima (Lluvia), cuarto concreto (Lamento, Tlahuelpuchi), indicio de cerca (Olor a azufre) y Espanto carmín (Hacha nocturna). Lo que sigue sobre papel, grano y capas sigue vigente.
+Desde la Tanda 03 hay **dos cartas de punto de estilo por familia** (`guias/punto-de-estilo.json`), y cada encargo adjunta solo las dos de su familia:
+
+| Familia | Cartas | Qué muestran |
+|---|---|---|
+| Mazo de investigadores (herramientas, apoyos, reacciones, objetos, Alba, roles y espíritus) | Respirar hondo, Limpia con huevo | Investigador con su piel real, rostro simple, color dominante sin velo amarillo |
+| Mazo del ánima (acciones y habilidades) | Lluvia de objetos, Lamento | Personas genéricas «en blanco»; cuarto concreto (sala de música) |
+| Evidencias | Olor a azufre, Huellas de ceniza | El indicio de cerca; huellas planas y ceniza agrupada |
+| Identidades | La Mulata de Córdoba, La Bruja | Ánima sola con su tono propio, en un lugar concreto |
+| Espantos | Hacha nocturna, Mirada de cabra | Monocromo carmín, solo el ánima |
+
+Jonathan conservó Respirar hondo, Olor a azufre y Lluvia de objetos, descartó Tlahuelpuchi y pidió dos por familia (11-dic-2026). Lo que sigue sobre papel, grano y capas sigue vigente.
 
 ## Anclas anteriores (28-nov-2026, retiradas)
 
@@ -39,13 +49,13 @@ Cada límite se revisa en las dos direcciones. Si la imagen cae en cualquiera de
 
 ## Referencias reproducibles del papel
 
-Adjuntar las mismas imágenes de `guias/punto-de-estilo.json` y señalar zonas en ellas. En **Limpia con huevo** comparar el verde del muro con el rebozo calado. En **Lamento** mirar el guinda del piso y la madera del piano. En **Hacha nocturna** comparar las capas carmín del monte con la tela de la figura. Revisar al 100 % y nuevamente a tamaño de carta. Para un retoque, la zona vecina del máster manda sobre estas referencias.
+Adjuntar las dos imágenes de punto de estilo de la familia y señalar zonas en ellas: un color del fondo contra uno de la figura, la textura del papel en una tela y en un muro. Revisar al 100 % y nuevamente a tamaño de carta. Para un retoque, la zona vecina del máster manda sobre estas referencias.
 
 El acabado combina moteado fino de tinta, tonos medios dentro de cada capa y sombras cortas donde las capas se tocan. Conservar esos tres rasgos aun cuando se reduzca el número de objetos o se limpie el fondo. Un archivo de textura genérica superpuesto a todo el dibujo no reproduce las sombras del recorte ni las variaciones de tinta del mazo.
 
 ## Párrafo para el prompt (pegar tal cual en cada encargo)
 
 ```text
-Estilo: papel recortado como en los adjuntos de punto de estilo (Respirar hondo, Olor a azufre, Lluvia de objetos, Limpia con huevo, Lamento, Tlahuelpuchi y Hacha nocturna); toma su acabado, no su composición. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Prohibir el velo amarillo generalizado que altere la paleta, los blancos o los tonos de piel establecidos. Revisar toda imagen con predominio amarillo antes de publicar. El oro, la luz ámbar de una fuente visible y el cempasúchil pueden aparecer como acentos localizados.
+Estilo: papel recortado como en las dos cartas de punto de estilo adjuntas de esta familia; toma su acabado, no su composición. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Prohibir el velo amarillo generalizado que altere la paleta, los blancos o los tonos de piel establecidos. Revisar toda imagen con predominio amarillo antes de publicar. El oro, la luz ámbar de una fuente visible y el cempasúchil pueden aparecer como acentos localizados.
 Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto.
 ```
