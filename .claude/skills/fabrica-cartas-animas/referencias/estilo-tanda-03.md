@@ -41,6 +41,23 @@ Jonathan confirmó (11-dic-2026) que Escalofrío, Presencia y Cacería ya cumple
 
 Las cartas de `guias/punto-de-estilo.json` se cambiaron el 11-dic-2026 por **las favoritas de Jonathan en cada una de las diez familias**, al menos dos por familia (lista en [estilo-simple.md](estilo-simple.md)). Cada encargo adjunta solo las de su familia (`control.py` las elige por el tipo de carta; las familias sin anclas usan las marcadas «general»). Donde una ancla tiene arcos o papel picado colgado, `no_copiar` lo dice: de ella se toma el acabado, no el escenario. Travesura, La Llorona y Espejo de mano dejaron de adjuntarse.
 
+## 6. Qué hace buenas a las favoritas de Jonathan
+
+Análisis de las 32 cartas de punto de estilo (11-dic-2026). Cada propuesta se compara contra estos puntos antes de publicarla.
+
+1. **Una sola idea que se lee a tamaño de carta.** El sujeto y su efecto en el mismo cuadro: la cámara y la mecedora que se mueve, el sensor y el gas que entra por la toma, la lámpara y las huellas que revela, el dedo en el casete y el susurro que sale. Si hay que explicar la imagen, sobra algo.
+2. **El sujeto grande y cerca.** Ocupa la mitad del cuadro o más, casi siempre al centro o en diagonal clara. El fondo es un cuarto concreto resuelto con pocos elementos (una repisa, un reloj, dos cuadros, un piano), más oscuro y menos detallado que el sujeto.
+3. **Una familia de color y un solo acento.** Dos o tres tonos dominan (guinda, petróleo, carmín) y un único color contrastante lleva la mirada: el violeta de la lámpara UV, el amarillo del azufre, el verde del sensor, el azul frío de los espíritus. Los Espantos van casi en monocromo rojo; Bajo cero casi en monocromo petróleo.
+4. **La luz sale de algo visible.** Velas, un farol, una lámpara, la luna o el fuego del pacto. El brillo es local y cálido; no hay halos ni degradados de fondo.
+5. **Papel recortado de verdad.** Formas planas en capas, siluetas limpias, grano de papel y sombras cortas de contacto. Los calados están en telas, tapetes, marcos y cerámica (Té de tila, La Devota, el Chocarrero), no colgados del techo.
+6. **Lo sobrenatural como humo o cinta de papel.** Fantasmas translúcidos con bordes recortados, cintas de sonido, sombras de manos. Rostros de espíritu mínimos: dos ojos y una boca.
+7. **Sugerir antes que mostrar.** Las más fuertes insinúan: el azufre bajo la puerta, los ojos bajo la escalera (Demonio), las sombras de manos (Desde la penumbra). El ánima completa solo en Identidades y Espantos.
+8. **Gesto claro y rostro simple.** Poses que cuentan la acción (gritar, huir, abrir los brazos, respirar con la mano en el pecho), con ojos gráficos y pocas líneas en la cara.
+9. **Objetos con cuerpo.** Aparatos y objetos con canto, correas, botones y sombra de contacto, sin brillo cromado. El objeto del juego es reconocible por su silueta.
+10. **Acentos de casa, pocos.** Cempasúchil y velas pequeños, en las esquinas o en primer plano, nunca tapando la acción.
+
+Lo que **no** se toma de ellas: los arcos y el papel picado colgado que aparecen en 17 de las 32 (campo `no_copiar` en `guias/punto-de-estilo.json`).
+
 ## Párrafo para el prompt (pegar después del párrafo de punto de estilo)
 
 ```text
