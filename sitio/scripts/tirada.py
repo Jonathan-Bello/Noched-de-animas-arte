@@ -85,7 +85,7 @@ def generar_cordura(edicion, raiz, retratos, ruta_recurso):
     piezas = []
     for id_, nombre in INVESTIGADORES:
         frente = f"recursos/cordura/{id_}.svg"
-        vuelta = f"recursos/cordura/{id_}-retrato.webp"
+        vuelta = ruta_recurso("reversos", "back01", next(b["arte"] for b in edicion["reversos"] if b["id"] == "back01"))
         retrato = (retratos / f"inv_{id_}.webp").read_bytes()
         with Image.open(BytesIO(retrato)) as original:
             original.thumbnail((410, 706))
@@ -99,7 +99,6 @@ def generar_cordura(edicion, raiz, retratos, ruta_recurso):
             raise ValueError("No se encontró la zona de retrato de Cordura")
         svg = svg.replace(">Cordura</text>", f">Cordura · {nombre}</text>")
         (raiz / frente).write_text(svg, encoding="utf-8")
-        (raiz / vuelta).write_bytes(retrato)
         piezas.append((frente, vuelta))
     return piezas, cordura["cantidad"]
 
@@ -117,21 +116,16 @@ def planificar(edicion, corduras, cantidad_cordura, ruta_recurso):
     piezas.extend((*next(retratos), False) for _ in range(cantidad_cordura))
     if len(piezas) != edicion["totales"]["piezas"]:
         raise ValueError("El total de la tirada no coincide con el manifiesto")
-    piezas.extend((*next(retratos), True) for _ in range(-len(piezas) % POR_HOJA))
     return [piezas[n:n + POR_HOJA] for n in range(0, len(piezas), POR_HOJA)]
 
 
-def sumar_sangrado(imagen):
-    """Extiende el borde original hasta el margen que se elimina al cortar."""
+def sumar_sangrado(imagen, color_borde=None):
+    """Extiende un color uniforme al margen que se elimina al cortar."""
     w, h = imagen.size
     bx, by = round(w * SANGRADO / ANCHO), round(h * SANGRADO / ALTO)
-    salida = Image.new("RGB", (w + bx * 2, h + by * 2))
+    color = color_borde or imagen.getpixel((0, 0))
+    salida = Image.new("RGB", (w + bx * 2, h + by * 2), color)
     salida.paste(imagen, (bx, by))
-    for x, destino in ((0, 0), (w - 1, bx + w)):
-        salida.paste(imagen.crop((x, 0, x + 1, h)).resize((bx, h)), (destino, by))
-    for y, destino in ((by, 0), (by + h - 1, by + h)):
-        borde = salida.crop((0, y, salida.width, y + 1))
-        salida.paste(borde.resize((salida.width, by)), (0, destino))
     return salida
 
 
@@ -146,7 +140,7 @@ def montar_arte_para_impresion(frente, path):
     return con_marco
 
 
-def imagen_impresion(path, arte=None):
+def imagen_impresion(path, arte=None, reverso=False):
     if path.suffix == ".svg":
         with pymupdf.open(stream=path.read_bytes(), filetype="svg") as svg:
             raster = svg[0].get_pixmap(dpi=300, alpha=False)
@@ -156,9 +150,7 @@ def imagen_impresion(path, arte=None):
             im = original.convert("RGB")
         if arte is not None:
             im = montar_arte_para_impresion(im, arte)
-        if path.stem.endswith("-retrato"):
-            im = ImageOps.fit(im, CAJA_FRENTE, centering=(.5, .25))
-        im = sumar_sangrado(im)
+        im = sumar_sangrado(im, (0, 0, 0) if reverso else None)
     datos = BytesIO()
     im.save(datos, "JPEG", quality=96, subsampling=0, optimize=True)
     datos.seek(0)
@@ -198,7 +190,6 @@ def generar_tabloides(edicion, raiz, ruta_recurso, destino, retratos):
     w, h = TAMANO_TABLOIDE
     paginas = 0
     for n, piezas in enumerate(hojas, 1):
-        recambios = sum(extra for _, _, extra in piezas)
         for vuelta in (False, True):
             lado = "REVERSO" if vuelta else "FRENTE"
             canvas.setFillColorRGB(.16, .13, .16)
@@ -207,18 +198,14 @@ def generar_tabloides(edicion, raiz, ruta_recurso, destino, retratos):
             canvas.drawString(12 * mm, h - 13 * mm, "NOCHE DE ÁNIMAS · EDICIÓN 03")
             canvas.drawRightString(w - 12 * mm, h - 13 * mm, f"{n:02d}/{len(hojas):02d} · {lado}")
             canvas.setLineWidth(.23)
-            for i, (frente, reverso, extra) in enumerate(piezas):
+            for i, (frente, reverso) in enumerate(piezas):
                 ruta = reverso if vuelta else frente
                 x, y = posicion(i, vuelta)
-                canvas.drawImage(imagen(raiz / ruta, artes.get(ruta) if not vuelta else None), x-SANGRADO, y-SANGRADO,
+                canvas.drawImage(imagen(raiz / ruta, artes.get(ruta) if not vuelta else None, vuelta), x-SANGRADO, y-SANGRADO,
                                  width=ANCHO+2*SANGRADO, height=ALTO+2*SANGRADO)
                 marcas(canvas, x, y)
-                if extra:
-                    canvas.setFont("Helvetica", 5)
-                    canvas.drawCentredString(x + ANCHO / 2, y - 4.2 * mm, "RECAMBIO DE CORDURA")
             canvas.setFont("Helvetica", 8)
-            nota = f" · {recambios} recambios" if recambios else ""
-            canvas.drawCentredString(w / 2, 13 * mm, f"11 × 17 pulg. · Corte 58 × 88 mm · Sangrado 3 mm · Escala 100 % · Dúplex borde largo{nota}")
+            canvas.drawCentredString(w / 2, 13 * mm, "11 × 17 pulg. · Corte 58 × 88 mm · Sangrado 3 mm · Escala 100 % · Dúplex borde largo")
             canvas.showPage()
             paginas += 1
     canvas.save()
