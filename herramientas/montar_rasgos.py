@@ -68,7 +68,7 @@ def parrafo(lienzo, texto, carpeta_fuentes):
                 lineas.append(palabra)
         if len(lineas) <= 4:
             paso = tamano + 3
-            y = 789 - (len(lineas) - 1) * paso / 2
+            y = 804 - (len(lineas) - 1) * paso / 2
             for linea in lineas:
                 dibujar.text((290, y), linea, font=fuente, fill=TINTA, anchor="mm")
                 y += paso
@@ -154,6 +154,9 @@ def main():
         raise ValueError(f"Total de edición inesperado: {piezas}")
     edicion.update(cartas=cartas, reversos=reversos, juego=catalogo["juego"],
                    revision_arte=edicion["revision_arte"] + (0 if antes else 1))
+    fuentes_v7 = BASE_REVERSO.parent
+    edicion["reglamento"] = recurso(fuentes_v7 / "reglamento.html")
+    edicion["estilos_reglamento"] = recurso(fuentes_v7 / "consulta.css")
     edicion["totales"].update(frentes=len(cartas), piezas=piezas, reversos=len(reversos))
     canon["extras_aprobados"] = [c for c in canon["extras_aprobados"] if c["id"] not in artes] + extras
     aprobaciones["registros"] = [a for a in aprobaciones["registros"] if a["id"] != APROBACION]

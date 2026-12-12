@@ -1,0 +1,1584 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reglamento v7 · Noche de Ánimas</title><link rel="stylesheet" href="consulta.css">
+<!-- Texto de docs/reglamento-v7.md (generado con tools/reglamento_html.py) -->
+<nav aria-label="Consulta"><a href="index.html">Mesa de juego</a><a href="libreta.html">Libreta de investigación</a></nav><main><h1 id="noche-de-ánimas--reglamento-v7-en-prueba">Noche de Ánimas — Reglamento v7 (en prueba)</h1>
+<p>Reglamento detallado · 2026-12-11 · Jonathan</p>
+<details><summary>Índice del reglamento</summary><ol><li><a href="#cómo-leer-este-reglamento">Cómo leer este reglamento</a></li><li><a href="#la-historia">La historia</a></li><li><a href="#resumen">Resumen</a></li><li><a href="#componentes">Componentes</a></li><li><a href="#preparación">Preparación</a></li><li><a href="#el-turno">El turno</a></li><li><a href="#investigar">Investigar</a></li><li><a href="#cordura-cacerías-y-defensas">Cordura, cacerías y defensas</a></li><li><a href="#muerte-y-espíritus">Muerte y espíritus</a></li><li><a href="#acusación-y-el-alba">Acusación y el Alba</a></li><li><a href="#el-espanto">El Espanto</a></li><li><a href="#fin-de-la-partida">Fin de la partida</a></li><li><a href="#ejemplo-de-juego">Ejemplo de juego</a></li><li><a href="#modos-de-juego">Modos de juego</a></li><li><a href="#las-21-ánimas">Las 21 ánimas</a></li><li><a href="#cartas-de-investigador-48">Cartas de investigador (48)</a></li><li><a href="#cartas-del-ánima-24">Cartas del ánima (24)</a></li><li><a href="#habilidades-de-evidencia-7">Habilidades de evidencia (7)</a></li><li><a href="#expansión-objetos-malditos">Expansión: Objetos malditos</a></li><li><a href="#variantes">Variantes</a></li><li><a href="#de-dónde-vienen-las-leyendas">De dónde vienen las leyendas</a></li><li><a href="#glosario">Glosario</a></li><li><a href="#aclaraciones">Aclaraciones</a></li><li><a href="#referencia-rápida">Referencia rápida</a></li><li><a href="#módulo-los-testigos-de-la-casona-roles--v7">Módulo: Los testigos de la casona (roles) · v7</a></li><li><a href="#módulo-rasgos-del-ánima-v7-en-prueba">Módulo: Rasgos del ánima (v7, en prueba)</a></li><li><a href="#reglas-en-prueba">Reglas en prueba</a></li></ol></details>
+<p><strong>Qué cambió desde la v6:</strong> se añade el <em>rasgo secreto del ánima</em> (8 rasgos, solo con 3 o 4 investigadores) y se actualizan <em>Los testigos de la casona</em>: el Detective pregunta una vez y el ánima responde la verdad en voz alta, el Sensitivo y los demás roles se mantienen, y el Guardaespaldas cambia por completo («Hombro»). Los rasgos se calibraron para jugar <strong>junto con Objetos malditos y Los testigos de la casona</strong>: con ese paquete el ánima gana alrededor de 45–55 % de las partidas simuladas, frente a ~38 % sin rasgo. El juego base (mazos, turnos, Espantos, Bolsa del espíritu) <strong>no cambia</strong>. Los números de balance están en <code>roles-y-rasgos-v7b.md</code> y en <code>matriz-roles-rasgos-v7.md</code>.</p>
+<p><strong>Dos versiones de este reglamento:</strong> este archivo es la versión <strong>detallada</strong> (para resolver dudas precisas). La versión <strong>visual</strong> para consultar y enseñar está en la web (<code>reglamento-visual.html</code>).</p>
+<h2 id="cómo-leer-este-reglamento">Cómo leer este reglamento</h2>
+<ul>
+<li><strong>Para tu primera partida</strong> basta con leer de <em>La historia</em> a <em>Fin de la partida</em> y jugar la variante <em>Noche de aprendizaje</em>. Lo demás puede esperar.</li>
+<li><strong>Modos oficiales:</strong> <em>En equipo</em> (1 ánima contra 2 a 4 investigadores) y <em>Duelo</em> (1 contra 1).</li>
+<li><strong>Las cartas</strong> (de <em>Las 21 ánimas</em> a <em>Habilidades de evidencia</em>) se consultan cuando hace falta.</li>
+<li><strong>Al final</strong> están el <em>Glosario</em>, las <em>Aclaraciones</em> y la <em>Referencia rápida</em>.</li>
+<li><strong>Lo marcado <em>(en prueba)</em></strong> ya se puede jugar, pero todavía se está probando en mesa: los <em>Rasgos del ánima</em>, <em>Los testigos de la casona</em>, <em>Objetos malditos</em>, el Pentagrama y las cartas de lectura.</li>
+<li><strong>Para jugar la v7 completa</strong> usa tres módulos a la vez: <em>Objetos malditos</em>, <em>Los testigos de la casona</em> y <em>Rasgos del ánima</em> (este último solo con 3 o 4 investigadores).</li>
+<li><strong>Los números de balance, las simulaciones y la historia de los cambios</strong> están en <code>notas-de-diseno-v6.md</code>. No hace falta leerlos para jugar.</li>
+</ul>
+<h2 id="la-historia">La historia</h2>
+<p>Es la noche del 1 al 2 de noviembre. Mientras el pueblo pone sus ofrendas, en la vieja casona del final de la calle algo no quiere irse. Las veladoras se apagan solas, los espejos se empañan y en la grabadora se oyen voces que nadie pronunció.</p>
+<p>Un grupo de investigadores de lo paranormal entra con termómetros, lámparas y un puño de copal. Tienen hasta el amanecer para descubrir qué ánima habita la casa. Si la nombran correctamente, podrán liberarla. Si se equivocan, la casona cobrará su precio.</p>
+<p>Uno de los jugadores no investiga: <strong>es el ánima</strong>. Conoce su identidad desde el principio y hará todo lo posible por quebrar la cordura de los vivos, cazarlos o retenerlos hasta que amanezca. Y si la acorralan, guarda un último recurso: su <strong>Espanto</strong>, un ataque desesperado que puede acabar con todos… o delatarla para siempre.</p>
+<p>Las 21 ánimas vienen del folclor mexicano: La Llorona, el Nahual, el Yohualtepuztli, la Xtabay y otras presencias que se cuentan en voz baja en cualquier pueblo.</p>
+<h2 id="resumen">Resumen</h2>
+<p><em>Noche de Ánimas</em> es un juego de cartas asimétrico de deducción: 1 ánima contra 1 a 4 investigadores. Los investigadores juegan <strong>En equipo</strong>: ganan o pierden juntos. Con un solo investigador se juega el <strong>Duelo</strong>. En la v7, con 3 o 4 investigadores, el ánima además esconde un <strong>rasgo secreto</strong> que los investigadores solo pueden deducir por lo que ocurre en la mesa.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Dato</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jugadores</td>
+<td>2 a 5 (con 2 se juega el Duelo)</td>
+</tr>
+<tr class="even">
+<td>Edad</td>
+<td>12 años en adelante</td>
+</tr>
+<tr class="odd">
+<td>Duración</td>
+<td>30 a 45 minutos</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Deducción oculta, uno contra todos</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ganan los investigadores</strong> si acusan correctamente al ánima, o si el ánima usa su Espanto y quedan vivos 2 o más investigadores (o alguno, si solo quedaban 1 o 2).</p>
+<p><strong>Gana el ánima</strong> si su Espanto deja como máximo a un investigador vivo (o a ninguno, si solo quedaban 1 o 2), si mueren todos los investigadores, si los investigadores fallan una acusación, o si llega el Alba sin que acierten (se acaba el mazo de investigadores).</p>
+<h2 id="componentes">Componentes</h2>
+<p>El juego base trae 137 cartas de 58 × 88 mm, un dado, un bloc de deducción y la Bolsa del espíritu con 15 fichas. La expansión en prueba <em>Objetos malditos</em> agrega 7 cartas y el módulo en prueba <em>Los testigos de la casona</em>, 8 cartas de rol.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Componente</th>
+<th>Cantidad</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cartas de identidad</td>
+<td>21</td>
+<td>Una por ánima; el jugador ánima toma una en secreto</td>
+</tr>
+<tr class="even">
+<td>Cartas de Espanto</td>
+<td>21</td>
+<td>Una por ánima; el ánima guarda la suya boca abajo</td>
+</tr>
+<tr class="odd">
+<td>Cartas de evidencia</td>
+<td>7</td>
+<td>Una por evidencia; el ánima guarda sus 3 y las entrega cuando se confirman</td>
+</tr>
+<tr class="even">
+<td>Habilidades de evidencia</td>
+<td>7</td>
+<td>Una por evidencia; el ánima mete 2 en su mazo: una verdadera y una falsa</td>
+</tr>
+<tr class="odd">
+<td>Cartas de investigador</td>
+<td>48</td>
+<td>Mazo común de los investigadores</td>
+</tr>
+<tr class="even">
+<td>Carta del Alba</td>
+<td>1</td>
+<td>Va boca arriba debajo del mazo de investigadores: marca el fin de la noche</td>
+</tr>
+<tr class="odd">
+<td>Cartas del ánima</td>
+<td>24</td>
+<td>Mazo común del ánima</td>
+</tr>
+<tr class="even">
+<td>Tarjetas de cordura</td>
+<td>4</td>
+<td>Escala de 10 a 0, una por investigador, con un clip</td>
+</tr>
+<tr class="odd">
+<td>Cartas de reglas</td>
+<td>4</td>
+<td>3 para investigadores y 1 para el ánima, con lo esencial de cada turno y el tamaño de su mano</td>
+</tr>
+<tr class="even">
+<td>Bloc de deducción</td>
+<td>1</td>
+<td>Para anotar pistas, «No» y «Nada»</td>
+</tr>
+<tr class="odd">
+<td>Dado de seis caras</td>
+<td>1</td>
+<td>Para herramientas, Kit de campo, Tarot y Mano del mono</td>
+</tr>
+<tr class="even">
+<td>Bolsa del espíritu</td>
+<td>1 bolsa de tela y 15 fichas</td>
+<td>La usan los investigadores muertos (ver <em>Muerte y espíritus</em>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada tipo de carta tiene su color y su reverso; el diseño completo está en el <em>Catálogo de cartas</em>.</p>
+<p><strong>Para las expansiones y las reglas en prueba:</strong></p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Componente</th>
+<th>Cantidad</th>
+<th>Cuándo se usa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objetos malditos (expansión en prueba)</td>
+<td>7 cartas</td>
+<td>4 en el mazo de investigadores y 3 en el del ánima</td>
+</tr>
+<tr class="even">
+<td>Cartas de rol (<em>Los testigos de la casona</em>, módulo en prueba)</td>
+<td>8</td>
+<td>Roles de investigador</td>
+</tr>
+<tr class="odd">
+<td>Cartas de lectura</td>
+<td>6 (del 1 al 6)</td>
+<td>Variante <em>(en prueba)</em> en lugar del dado</td>
+</tr>
+<tr class="even">
+<td>Cartas de rasgo (<em>Rasgos del ánima</em>, v7 en prueba)</td>
+<td>8</td>
+<td>El ánima toma 1 en secreto con 3 o 4 investigadores</td>
+</tr>
+<tr class="odd">
+<td>Sobre del mímico</td>
+<td>1</td>
+<td>Para guardar la evidencia falsa si el rasgo es el Mímico</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="preparación">Preparación</h2>
+<ol type="1">
+<li><strong>Elijan quién será el ánima.</strong> Puede decidirse por acuerdo, con el dado o por rotación (cada partida le toca al siguiente jugador).</li>
+<li><strong>El ánima toma su identidad:</strong> baraja las 21 cartas de identidad y toma una sin mostrarla. Para probar un ánima concreta, también puede elegirla. Las demás vuelven a la caja.</li>
+<li><strong>El ánima toma su Espanto y sus 3 cartas de evidencia</strong> y los deja boca abajo junto a su identidad, fuera del mazo. Las otras 4 cartas de evidencia vuelven a la caja.</li>
+<li><strong>El ánima elige sus 2 habilidades:</strong> en secreto, una <strong>verdadera</strong> (de una de sus 3 evidencias) y una <strong>falsa</strong> (de una evidencia que no tiene). Las otras 5 vuelven a la caja.</li>
+<li><strong>El ánima arma su mazo:</strong> sus 24 cartas comunes más sus 2 habilidades (26 cartas; 29 con la expansión). Lo baraja y roba su mano inicial (ver tabla).</li>
+<li><strong>Con 3 o 4 investigadores y rasgos (v7, en prueba),</strong> el ánima baraja las 8 cartas de rasgo, toma una en secreto y la deja boca abajo junto a su identidad. Si es el <strong>Mímico</strong>, toma además una carta de evidencia que <strong>no</strong> sea una de las suyas y la guarda en el sobre; si es la <strong>Engañosa</strong>, mete 2 habilidades falsas más (ver <em>Rasgos del ánima</em>).</li>
+<li><strong>Los investigadores barajan su mazo</strong> de 48 cartas (52 con la expansión), ponen la <strong>carta del Alba boca arriba debajo del mazo</strong> y cada uno roba <strong>3 cartas</strong>.</li>
+<li><strong>Cada investigador pone su cordura en 10.</strong></li>
+<li><strong>Metan las 15 fichas en la Bolsa del espíritu</strong> y déjenla al centro.</li>
+<li><strong>Abran el bloc de deducción</strong> al centro.</li>
+<li><strong>Empieza el investigador</strong> a la izquierda del ánima; se juega en el sentido de las manecillas del reloj.</li>
+</ol>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Investigadores</th>
+<th>Cordura inicial</th>
+<th>Mano del ánima</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 (Duelo)</td>
+<td>10</td>
+<td>3 cartas</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>10</td>
+<td>4 cartas</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>10</td>
+<td>5 cartas</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>10</td>
+<td>5 cartas</td>
+</tr>
+</tbody>
+</table></div>
+<p>Todas las mesas empiezan igual en cordura; lo que cambia con el número de jugadores es la mano del ánima. Un Té de tila al inicio ya no se desperdicia.</p>
+<h2 id="el-turno">El turno</h2>
+<p>Todos juegan por turnos, y el ánima no espera: <strong>después del turno de cada investigador vivo viene un turno del ánima</strong>. Así reacciona a cada jugada y la casa nunca está en calma.</p>
+<h3 id="turno-de-un-investigador-vivo">Turno de un investigador vivo</h3>
+<ol type="1">
+<li><strong>Acusa, si quieres</strong> (ver <em>Acusación</em>). Empiezas tu turno con la mano que repusiste al terminar el anterior.</li>
+<li><strong>Juega 1 carta o descarta las que quieras</strong>, boca arriba. No se puede pasar. Cada carta descartada acerca el Alba.</li>
+<li><strong>Roba hasta tener 3 cartas</strong> (4 en el Duelo), al final de tu turno. Si ya tienes 3 o más (por ejemplo, porque un compañero te pasó una carta), no robas. No hay límite de mano: una carta extra se queda contigo hasta que la uses. Si al robar solo queda el Alba, la noche terminó y el ánima ya no juega ese turno (ver <em>El Alba</em>).</li>
+</ol>
+<p><strong>Improvisar.</strong> Si descartas 2 cartas juntas, puedes buscar una evidencia como si hubieras jugado un Kit de campo: eliges la evidencia, pagas 1 de cordura y solo detecta con 5 o 6. El ánima puede usar Interferencia igual que contra una herramienta.</p>
+<h3 id="turno-del-ánima">Turno del ánima</h3>
+<p>Después del turno de cada investigador vivo, el ánima juega 1 carta o descarta las que quiera boca abajo, y roba hasta completar su mano. Interferencia es una reacción y no gasta su turno. Si su mazo se acaba, baraja su descarte. El turno de un espíritu nunca provoca un turno del ánima.</p>
+<h3 id="hasta-tu-siguiente-turno">«Hasta tu siguiente turno»</h3>
+<p>Una carta que dura «hasta tu siguiente turno» sigue activa una vuelta completa de la mesa, con todos los turnos del ánima que haya en medio.</p>
+<h3 id="reglas-de-conversación">Reglas de conversación</h3>
+<p>Los investigadores pueden hablar de la investigación y hacer planes, pero <strong>nadie puede decir ni mostrar qué cartas tiene</strong>. Se vale decir «yo me encargo»; no se vale decir «tengo un Rosario». El ánima puede provocar, pero nunca mentir cuando una regla le pide responder.</p>
+<h3 id="descartes-al-azar">Descartes al azar</h3>
+<p>Cuando una carta pide descartar «al azar», el investigador no elige: toma su mano boca abajo, la muestra en abanico por el reverso y <strong>el ánima escoge</strong> cuáles se van al descarte. Así nadie puede soltar a propósito la carta que menos le sirve.</p>
+<h2 id="investigar">Investigar</h2>
+<p>Cada ánima deja 3 de las 7 evidencias posibles. Se buscan con herramientas.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Evidencia</th>
+<th>Herramienta</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bajo cero</td>
+<td>Termómetro</td>
+</tr>
+<tr class="even">
+<td>Huellas de ceniza</td>
+<td>Lámpara UV</td>
+</tr>
+<tr class="odd">
+<td>Susurros</td>
+<td>Grabadora</td>
+</tr>
+<tr class="even">
+<td>Objetos movidos</td>
+<td>Cámara de movimiento</td>
+</tr>
+<tr class="odd">
+<td>Luces parpadeantes</td>
+<td>Detector EMF</td>
+</tr>
+<tr class="even">
+<td>Marcas en el espejo</td>
+<td>Espejo de mano</td>
+</tr>
+<tr class="odd">
+<td>Olor a azufre</td>
+<td>Sensor de gases</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cómo-usar-una-herramienta">Cómo usar una herramienta</h3>
+<ol type="1">
+<li>Juega la carta y <strong>pierde 1 de cordura</strong> (siempre se paga).</li>
+<li><strong>Tira el dado.</strong></li>
+<li>Si salió <strong>4, 5 o 6</strong>, el ánima responde con la verdad: <strong>«Sí»</strong> si tiene la evidencia, <strong>«No»</strong> si no la tiene.</li>
+<li>Si salió <strong>1, 2 o 3</strong>, la herramienta no detecta nada y el ánima responde <strong>«Nada»</strong>.</li>
+</ol>
+<p>Así, un 4 o más da una respuesta segura; un 3 o menos no dice nada.</p>
+<p>El <strong>Kit de campo</strong> es una herramienta comodín: eliges qué evidencia buscar, pero solo funciona con <strong>5 o 6</strong>. Es el plan B cuando las herramientas específicas fallaron o se agotaron.</p>
+<h3 id="confirmadas-y-pistas">Confirmadas y pistas</h3>
+<ul>
+<li><strong>Confirmada:</strong> una herramienta dio «Sí». Cuenta para acusar.</li>
+<li><strong>Descartada:</strong> una herramienta dio «No». El ánima no la tiene.</li>
+<li><strong>Pista:</strong> lo que deja ver una habilidad del ánima o lo que da a entender un espíritu. No cuenta para acusar hasta confirmarla con una herramienta. La pista de un espíritu siempre es verdad; la de una habilidad <strong>puede ser falsa</strong>, porque el ánima lleva una habilidad verdadera y una de engaño.</li>
+</ul>
+<p><strong>Cartas de evidencia.</strong> Cuando una herramienta da «Sí», el ánima entrega a los investigadores la carta de esa evidencia y la ponen boca arriba al centro. Así todos ven de un vistazo qué está confirmado, y el ánima no puede equivocarse ni mentir. Las pistas y los «No» se anotan en el bloc.</p>
+<h2 id="cordura-cacerías-y-defensas">Cordura, cacerías y defensas</h2>
+<ul>
+<li>Empiezas con 10 de cordura. El máximo es <strong>10</strong> y el mínimo es 0. Con 0 sigues vivo, pero no puedes usar herramientas ni improvisar.</li>
+<li>Una <strong>cacería</strong> es un ataque mortal contra un investigador con <strong>4 o menos de cordura</strong>. Si no se defiende, muere.</li>
+</ul>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Defensa</th>
+<th>Quién</th>
+<th>Cuándo</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rosario</td>
+<td>El cazado</td>
+<td>Al ser cazado</td>
+<td>Cancela la cacería</td>
+</tr>
+<tr class="even">
+<td>Esconderse</td>
+<td>El cazado</td>
+<td>Al ser cazado</td>
+<td>Cancela la cacería; en tu siguiente turno no puedes usar herramientas</td>
+</tr>
+<tr class="odd">
+<td>Ultraje espiritual</td>
+<td>El cazado</td>
+<td>Al ser cazado</td>
+<td>Cancela la cacería, pero el ánima, ofendida, roba 1 carta</td>
+</tr>
+<tr class="even">
+<td>Copal</td>
+<td>Cualquier investigador</td>
+<td>En cualquier momento</td>
+<td>Cancela una carta del ánima. No cancela un Espanto, pero salva de él a un cazado</td>
+</tr>
+<tr class="odd">
+<td>Ruda</td>
+<td>Todo el equipo</td>
+<td>En tu turno</td>
+<td>Durante los 2 siguientes turnos del ánima, nadie del equipo puede ser elegido ni cazado; los efectos globales sí los alcanzan</td>
+</tr>
+</tbody>
+</table></div>
+<p>Algunas cartas dicen que cierta defensa no sirve contra ellas; la carta siempre manda.</p>
+<h2 id="muerte-y-espíritus">Muerte y espíritus</h2>
+<p>Morir no te saca del juego: te vuelves un espíritu que sabe algo que los vivos no saben, pero que ya no puede hablar.</p>
+<ol type="1">
+<li>Al morir, descarta tu mano boca arriba.</li>
+<li>El ánima te muestra <strong>en secreto una de sus cartas de evidencia</strong>, la que ella elija.</li>
+<li>Desde ahora no puedes hablar, ni hacer señas que apunten a cartas o al bloc. No tienes cordura, no tienes mano y no puedes acusar.</li>
+</ol>
+<h3 id="tu-turno-como-espíritu-la-bolsa-del-espíritu">Tu turno como espíritu: la Bolsa del espíritu</h3>
+<ol type="1">
+<li><strong>Saca 2 fichas</strong> de la bolsa, sin mirar.</li>
+<li><strong>Las fichas malas se aplican</strong> (Noche y Llamado).</li>
+<li><strong>De las buenas, usa una.</strong> Si no te sirve ninguna, no uses nada.</li>
+<li><strong>Toda ficha que se aplica sale del juego</strong>, sea buena o mala. La ficha buena que no usaste vuelve a la bolsa.</li>
+<li>Si la bolsa está vacía, tu turno no hace nada.</li>
+</ol>
+<p>El turno de un espíritu nunca provoca un turno del ánima.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Ficha</th>
+<th>Cant.</th>
+<th>Clase</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Susurro</strong></td>
+<td>3</td>
+<td>Buena</td>
+<td>Los vivos te hacen 1 pregunta y respondes como en una tablilla espiritista: «sí», «no» o «tal vez». Usa «tal vez» cuando no lo sepas o la pregunta no se pueda responder con sí o no. Lo que diga un espíritu cuenta como pista</td>
+</tr>
+<tr class="even">
+<td><strong>Manifestación</strong></td>
+<td>4</td>
+<td>Buena</td>
+<td>Robas la carta de arriba del mazo de investigadores. Si es una herramienta o un Kit de campo, la usas de inmediato, sin pagar cordura: la herramienta solo detecta con <strong>5 o 6</strong> y el Kit solo con <strong>6</strong>. El ánima puede usar Interferencia como siempre. Cualquier otra carta vuelve <strong>boca abajo al fondo del mazo</strong>, encima del Alba. Un «Sí» del espíritu es una evidencia confirmada</td>
+</tr>
+<tr class="odd">
+<td><strong>Guarda</strong></td>
+<td>2</td>
+<td>Buena</td>
+<td>Pon la ficha frente a un investigador vivo. La siguiente cacería contra él se cancela, salvo la de un Espanto. Después sale del juego</td>
+</tr>
+<tr class="even">
+<td><strong>Alivio</strong></td>
+<td>1</td>
+<td>Buena</td>
+<td>Un investigador vivo recupera 2 de cordura</td>
+</tr>
+<tr class="odd">
+<td><strong>Noche</strong></td>
+<td>3</td>
+<td>Mala</td>
+<td>Descarta la carta de arriba del mazo de investigadores: el Alba se acerca</td>
+</tr>
+<tr class="even">
+<td><strong>Llamado</strong></td>
+<td>2</td>
+<td>Mala</td>
+<td>El ánima roba 1 carta; puede pasar el tamaño de su mano</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las fichas buenas llevan un anillo continuo y las malas un anillo punteado. Todas tienen el mismo reverso.</p>
+<p>Si solo queda el Alba en el mazo, la Manifestación y la Noche no hacen nada.</p>
+<h2 id="acusación-y-el-alba">Acusación y el Alba</h2>
+<ul>
+<li>Acusa un investigador vivo, al inicio de su turno, diciendo el nombre del ánima. No gasta el turno.</li>
+<li>Se necesitan <strong>2 evidencias confirmadas</strong>. Las pistas no cuentan.</li>
+<li><strong>Si aciertan</strong>, ganan los investigadores. <strong>Si fallan</strong>, gana el ánima. Solo hay una oportunidad.</li>
+</ul>
+<p>Con 2 evidencias siempre quedan exactamente <strong>3 ánimas posibles</strong>. El equipo decide: apostar ya (1 entre 3) o buscar la tercera evidencia mientras el ánima caza y el mazo se acaba.</p>
+<h3 id="el-alba">El Alba</h3>
+<p>La carta del Alba está boca arriba debajo del mazo de investigadores, así que todos ven cuánto falta para que termine la noche. Cuando un investigador debe robar y solo queda el Alba:</p>
+<ol type="1">
+<li><strong>El ánima ataca primero:</strong> en cuanto aparece el Alba, hace de inmediato una cacería gratis contra un investigador con 4 o menos de cordura.</li>
+<li><strong>La noche cobra su precio:</strong> si en toda la partida no ha muerto ningún investigador, esa cacería puede ser contra <strong>cualquier investigador, sin importar su cordura</strong>. Las defensas sirven como siempre.</li>
+<li><strong>Acusación final:</strong> los investigadores que sigan vivos pueden acusar una última vez, y para esta basta con <strong>1 evidencia confirmada</strong>. El ánima todavía puede usar su Espanto antes de que acusen.</li>
+<li>Si aciertan, ganan. Si fallan, o no tienen ni una evidencia confirmada, <strong>gana el ánima</strong>.</li>
+</ol>
+<h2 id="el-espanto">El Espanto</h2>
+<p>El Espanto es la apuesta del ánima: un ataque único y desesperado que gana la partida o la delata para siempre.</p>
+<ul>
+<li>Solo se usa <strong>una vez</strong>, y solo cuando los investigadores ya pueden acusar: con 2 evidencias confirmadas, o durante la acusación final del Alba.</li>
+<li>Gasta <strong>el turno</strong> del ánima: se juega en lugar de una carta, y todo su texto se resuelve en orden, de una vez.</li>
+<li>Al voltearlo, <strong>todos saben quién es</strong>.</li>
+</ul>
+<h3 id="cómo-se-resuelve">Cómo se resuelve</h3>
+<ol type="1">
+<li>Se aplica el efecto de la carta, en orden. Casi siempre termina en una cacería a todos los que tengan cierta cordura o menos.</li>
+<li><strong>Si queda como máximo 1 investigador vivo, gana el ánima.</strong> Si solo quedaban 2, deben morir ambos; en el Duelo, debe morir el único investigador. Si sobrevive alguien más, el ánima quedó expuesta y <strong>ganan los investigadores</strong>.</li>
+</ol>
+<p>El Copal nunca cancela un Espanto, pero puede salvar a un cazado. La Ruda también protege. Si un Espanto anula alguna defensa, <strong>lo dice su propia carta</strong>: no hay excepciones que memorizar.</p>
+<p><strong>En Duelo</strong>, el Cadejo y la Mulata usan la versión de Duelo que trae su carta.</p>
+<p>Usarlo sin pensar casi siempre significa perder: espera a que los investigadores estén bajos de cordura o sin las defensas que tu Espanto respeta. Es un último recurso: con buen momento acierta más o menos la mitad de las veces, igual que la acusación desesperada del Alba con una sola evidencia.</p>
+<h2 id="fin-de-la-partida">Fin de la partida</h2>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Situación</th>
+<th>Gana</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Acusación correcta (incluida la acusación final del Alba)</td>
+<td>Investigadores</td>
+</tr>
+<tr class="even">
+<td>El Espanto deja vivos a 2 o más investigadores (o a alguno, si quedaban 1 o 2)</td>
+<td>Investigadores</td>
+</tr>
+<tr class="odd">
+<td>Acusación equivocada</td>
+<td>Ánima</td>
+</tr>
+<tr class="even">
+<td>El Espanto deja como máximo a 1 investigador vivo (a ninguno, si quedaban 1 o 2)</td>
+<td>Ánima</td>
+</tr>
+<tr class="odd">
+<td>Mueren todos los investigadores</td>
+<td>Ánima</td>
+</tr>
+<tr class="even">
+<td>Aparece el Alba y la acusación final falla o no se puede hacer</td>
+<td>Ánima</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ejemplo-de-juego">Ejemplo de juego</h2>
+<p>Ana, Beto y Caro investigan; Dani es el ánima y sacó a <strong>La Llorona</strong> (Bajo cero, Susurros, Marcas en el espejo). Juegan En equipo, así que todos empiezan con 10 de cordura.</p>
+<p><strong>Una herramienta.</strong> Ana roba hasta tener 3 cartas y juega un Termómetro: paga 1 (queda en 9) y tira un 5. Como salió 4 o más, Dani responde la verdad: «Sí». Entrega la carta de evidencia Bajo cero, que va boca arriba al centro: es la primera confirmada.</p>
+<p><strong>El turno del ánima.</strong> Después del turno de Ana viene uno de Dani. Juega Escalofrío: todos pierden 1. Ana queda en 8, Beto en 9 y Caro en 9. Dani roba hasta completar su mano de 5.</p>
+<p><strong>Una cacería.</strong> Varias vueltas después Beto está en 4 de cordura y Dani juega la Cacería contra él. Beto responde con un Rosario y la cacería se cancela. Si no lo tuviera, Ana o Caro podrían gastar un Copal para cancelar la carta.</p>
+<p><strong>Una habilidad.</strong> Dani anuncia que usará una habilidad de evidencia, sin mostrarla. El equipo decide dejarla pasar: es Lamento (todos pierden 2) y deja una pista de Susurros. La anotan en el bloc como pista, no como confirmada, porque podría ser la habilidad falsa.</p>
+<p><strong>El Espanto.</strong> Más tarde, un Espejo de mano confirma Marcas en el espejo. Con Bajo cero y Marcas quedan 3 sospechosas: La Llorona, Matlacíhuatl y El Mal Aire. En ese momento Ana tiene 5 de cordura, Beto 4 y Caro 8. Antes de que acusen, Dani voltea su Espanto, <em>Llanto eterno</em>: todos pierden 3 y después hay cacería a todos con 4 o menos. Ana baja a 2, Beto a 1 y Caro a 5. Ana se salva con un Rosario; Caro gasta su Copal para salvar a Beto. Quedan 3 vivos: el ánima quedó expuesta y <strong>ganan los investigadores</strong>.</p>
+<p><strong>Con un rasgo (v7).</strong> Si Dani hubiera sacado el rasgo <strong>Rencorosa</strong>, habría ocurrido algo así: Beto muere en una cacería y Dani, sin decir el nombre de su rasgo, dice «los demás pierden 2 de cordura» y roba 1 carta. Ana y Caro no saben aún si es <em>Rencorosa</em> o <em>Sombría</em> (las dos hacen exactamente eso con la primera muerte). Si la siguiente baja vuelve a quitarles 2 a todos, ya saben que es la Rencorosa; si no pasa nada, es más probable que sea la Sombría, que espera una Cacería para golpear de nuevo.</p>
+<h2 id="modos-de-juego">Modos de juego</h2>
+<h3 id="en-equipo-modo-principal">En equipo (modo principal)</h3>
+<p>Todo lo anterior, con 2 a 4 investigadores: ganan o pierden juntos. Es una sola partida.</p>
+<h3 id="duelo-1-investigador">Duelo (1 investigador)</h3>
+<p>Ver <em>Duelo</em>, más abajo.</p>
+<h2 id="las-21-ánimas">Las 21 ánimas</h2>
+<p>Cada Espanto tiene una sola idea propia, sacada de su leyenda. Las familias: daño a todos (Llorona, Xtabay), alcance (Nahual), defensas que no sirven (Demonio, Aparecido, Hacha nocturna, Matlacíhuatl, Charro, Planchada, Mal Aire), manos (Chaneque, Chocarrero, Mulata, Guardián, Ánima en pena) y a quién atacan (Aquelarre, Uay Chivo, Cucuy, Tlahuelpuchi, Cadejo, Cihuateteo).</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Ánima</th>
+<th>Evidencias</th>
+<th>Espanto</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>La Llorona</td>
+<td>Bajo cero, Susurros, Marcas en el espejo</td>
+<td>Llanto eterno</td>
+<td>Todos pierden 3 de cordura; después, cacería a todos con 4 o menos</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Nahual</td>
+<td>Huellas de ceniza, Objetos movidos, Olor a azufre</td>
+<td>La bestia</td>
+<td>Cacería a todos con 6 o menos</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Ánima en pena</td>
+<td>Huellas de ceniza, Susurros, Luces parpadeantes</td>
+<td>Penitencia</td>
+<td>Cada investigador descarta un Rosario; quien no tenga, pierde 3 de cordura; después, cacería a todos con 4 o menos</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Demonio</td>
+<td>Susurros, Luces parpadeantes, Olor a azufre</td>
+<td>Infierno</td>
+<td>Cacería a todos con 5 o menos; el Copal no salva a nadie</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Aparecido</td>
+<td>Bajo cero, Objetos movidos, Luces parpadeantes</td>
+<td>Aparición final</td>
+<td>Cacería a todos con 4 o menos; solo sirve el Rosario</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Bruja</td>
+<td>Objetos movidos, Marcas en el espejo, Olor a azufre</td>
+<td>Aquelarre</td>
+<td>El ánima elige a un investigador: pierde 4 de cordura; después, cacería a todos con 5 o menos</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Chaneque</td>
+<td>Huellas de ceniza, Susurros, Objetos movidos</td>
+<td>Juego del monte</td>
+<td>Cada investigador se queda con una sola carta al azar; después, cacería a todos con 4 o menos</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Yohualtepuztli</td>
+<td>Bajo cero, Objetos movidos, Olor a azufre</td>
+<td>Hacha nocturna</td>
+<td>Cacería a todos con 5 o menos; ni Esconderse ni Ruda sirven. Si alguien lo enfrenta con un Ultraje espiritual, le arranca el corazón y el Espanto se detiene para todos</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Cihuateteo</td>
+<td>Bajo cero, Huellas de ceniza, Luces parpadeantes</td>
+<td>Encrucijada</td>
+<td>Dos cacerías seguidas a todos con 3 o menos</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Tlahuelpuchi</td>
+<td>Luces parpadeantes, Marcas en el espejo, Olor a azufre</td>
+<td>Vuelo de sangre</td>
+<td>Caza al de menos cordura y salta al siguiente más débil, a todos los que tengan 5 o menos. Solo la Ruda o el Copal lo detienen; quien se salve con otra carta no detiene el vuelo</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Matlacíhuatl</td>
+<td>Bajo cero, Huellas de ceniza, Marcas en el espejo</td>
+<td>La red</td>
+<td>Cacería a todos con <strong>5</strong> o menos; el Rosario no sirve <em>(en prueba; antes 4)</em></td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Charro Negro</td>
+<td>Bajo cero, Huellas de ceniza, Olor a azufre</td>
+<td>Trato con el diablo</td>
+<td>Todos descartan 1 carta al azar; después, cacería a todos con 4 o menos; el Ultraje no sirve</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>La Planchada</td>
+<td>Objetos movidos, Luces parpadeantes, Marcas en el espejo</td>
+<td>Ronda nocturna</td>
+<td>Cacería a todos con 5 o menos; Esconderse no sirve</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>Xtabay</td>
+<td>Huellas de ceniza, Susurros, Marcas en el espejo</td>
+<td>Canto de la ceiba</td>
+<td>Cada investigador pierde 1 de cordura por cada investigador vivo; después, cacería a todos con 4 o menos</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>El Mal Aire</td>
+<td>Bajo cero, Luces parpadeantes, Marcas en el espejo</td>
+<td>Soplo del mal viento</td>
+<td>Cacería a todos con 3 o menos; solo salvan el Rosario, la Ruda y el Copal</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>El Guardián del Entierro</td>
+<td>Bajo cero, Susurros, Objetos movidos</td>
+<td>Maldición del entierro</td>
+<td>Cada investigador elige: devuelve el oro (descarta 2 cartas) o se lo queda y será cazado sin importar su cordura; después, cacería a todos con 5 o menos</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>El Cucuy</td>
+<td>Huellas de ceniza, Objetos movidos, Marcas en el espejo</td>
+<td>Desde la penumbra</td>
+<td>Cacería a todos con 3 o menos; el de más cordura entre ellos es cazado dos veces (si hay empate, el ánima elige)</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>El Cadejo Negro</td>
+<td>Huellas de ceniza, Luces parpadeantes, Olor a azufre</td>
+<td>Arrastre de cadenas</td>
+<td>Encadena al de menos cordura con el de más cordura; cacería a todos con 4 o menos; si uno de los encadenados muere, el otro también. <strong>Duelo:</strong> sin cadenas, cacería con 5 o menos</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>El Espíritu Chocarrero</td>
+<td>Susurros, Objetos movidos, Luces parpadeantes</td>
+<td>Tornado de objetos</td>
+<td>Cada investigador pierde 1 de cordura por cada carta que tenga en la mano; después, cacería a todos con 5 o menos</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>La Mulata de Córdoba</td>
+<td>Susurros, Marcas en el espejo, Olor a azufre</td>
+<td>El barco en la pared</td>
+<td>Cada investigador pasa su mano al de su izquierda; después, cacería a todos con 5 o menos. <strong>Duelo:</strong> cambia su mano por las últimas cartas descartadas; cacería con 4 o menos</td>
+</tr>
+<tr class="odd">
+<td>21</td>
+<td>El Uay Chivo</td>
+<td>Bajo cero, Susurros, Olor a azufre</td>
+<td>Mirada de cabra</td>
+<td>El ánima elige a un investigador: solo podrá defenderse con el Rosario (otro puede salvarlo con Copal); después, cacería a todos con 4 o menos</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada ánima nueva ocupa una de las 7 combinaciones de evidencias que mantienen el reparto parejo. Se asignaron por su leyenda: el frío y el vaho del Mal Aire, el entierro que susurra y mueve sus monedas, los dedos del Cucuy en el ropero, las pezuñas y los ojos de brasa del Cadejo, el alboroto del Chocarrero, el carbón y el azufre de la Mulata, el pacto y la mirada del Uay Chivo.</p>
+<h3 id="por-qué-ninguna-combinación-es-obvia">Por qué ninguna combinación es obvia</h3>
+<ul>
+<li>Con <strong>1 evidencia</strong> siempre quedan 9 ánimas posibles.</li>
+<li>Con <strong>2 evidencias</strong> siempre quedan exactamente 3: cada par de evidencias lo comparten justo tres ánimas.</li>
+<li>Con <strong>3 evidencias</strong> solo queda una.</li>
+</ul>
+<h2 id="cartas-de-investigador-48">Cartas de investigador (48)</h2>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Carta</th>
+<th>Cant.</th>
+<th>Efecto</th>
+<th>Leyenda</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Termómetro</td>
+<td>2</td>
+<td>Busca Bajo cero: pagas 1 de cordura y tiras el dado</td>
+<td><em>El cempasúchil amaneció con escarcha.</em></td>
+</tr>
+<tr class="even">
+<td>Lámpara UV</td>
+<td>2</td>
+<td>Busca Huellas de ceniza</td>
+<td><em>Las pisadas empezaban en mitad del cuarto.</em></td>
+</tr>
+<tr class="odd">
+<td>Grabadora</td>
+<td>2</td>
+<td>Busca Susurros</td>
+<td><em>La cinta ya no se estaba reproduciendo.</em></td>
+</tr>
+<tr class="even">
+<td>Cámara de movimiento</td>
+<td>2</td>
+<td>Busca Objetos movidos</td>
+<td><em>La mecedora iba y venía sola.</em></td>
+</tr>
+<tr class="odd">
+<td>Detector EMF</td>
+<td>2</td>
+<td>Busca Luces parpadeantes</td>
+<td><em>El quinto foco temblaba con mi mano.</em></td>
+</tr>
+<tr class="even">
+<td>Espejo de mano</td>
+<td>2</td>
+<td>Busca Marcas en el espejo</td>
+<td><em>Otra cara me devolvió la mirada.</em></td>
+</tr>
+<tr class="odd">
+<td>Sensor de gases</td>
+<td>2</td>
+<td>Busca Olor a azufre</td>
+<td><em>La aguja se clavó en la zona roja.</em></td>
+</tr>
+<tr class="even">
+<td>Kit de campo</td>
+<td>6</td>
+<td>Herramienta comodín: eliges la evidencia; solo detecta con 5 o 6</td>
+<td><em>Si una falla, siempre queda otra.</em></td>
+</tr>
+<tr class="odd">
+<td>Té de tila</td>
+<td>8</td>
+<td>Recuperas 2 de cordura</td>
+<td><em>El barro todavía guardaba el calor.</em></td>
+</tr>
+<tr class="even">
+<td>Respirar hondo</td>
+<td>4</td>
+<td>Recuperas 1 de cordura; al final de tu turno repones tu mano hasta 4 cartas</td>
+<td><em>Conté hasta cuatro. Ya no escucho mi corazón.</em></td>
+</tr>
+<tr class="odd">
+<td>Rosario</td>
+<td>7</td>
+<td>Reacción: cancela una cacería contra ti, salvo que la carta lo impida</td>
+<td><em>Recé con las cuentas de mi abuela.</em></td>
+</tr>
+<tr class="even">
+<td>Esconderse</td>
+<td>3</td>
+<td>Reacción: cancela una cacería contra ti; en tu siguiente turno no puedes usar herramientas</td>
+<td><em>La sombra pasó de largo por la rendija.</em></td>
+</tr>
+<tr class="odd">
+<td>Ultraje espiritual</td>
+<td>2</td>
+<td>Reacción: cancela una cacería contra ti, pero el ánima, ofendida, roba 1 carta</td>
+<td><em>Le grité lo que nunca le diría a mi abuela. Se fue.</em></td>
+</tr>
+<tr class="even">
+<td>Ruda</td>
+<td>2</td>
+<td>Durante los 2 siguientes turnos del ánima, ningún investigador vivo puede ser elegido ni cazado, salvo que su carta diga lo contrario. Los efectos globales sí los alcanzan</td>
+<td><em>Até el ramo al dintel con hilo rojo.</em></td>
+</tr>
+<tr class="odd">
+<td>Copal</td>
+<td>2</td>
+<td>Reacción de cualquier investigador: cancela una carta del ánima o quita la Muñeca. No cancela un Espanto, pero salva de él a un cazado, salvo que el Espanto diga que no sirve</td>
+<td><em>El humo cerró el círculo a tiempo.</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="cartas-del-ánima-24">Cartas del ánima (24)</h2>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Carta</th>
+<th>Cant.</th>
+<th>Efecto</th>
+<th>Leyenda</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Escalofrío</td>
+<td>5</td>
+<td>Todos los investigadores pierden 1 de cordura</td>
+<td><em>Algo helado me rozó la nuca.</em></td>
+</tr>
+<tr class="even">
+<td>Portazo</td>
+<td>3</td>
+<td>Cada investigador descarta 1 carta al azar</td>
+<td><em>Los papeles llegaron antes que el golpe.</em></td>
+</tr>
+<tr class="odd">
+<td>Travesura</td>
+<td>1</td>
+<td>Cada investigador descarta su mano completa y roba la misma cantidad de cartas</td>
+<td><em>Es imposible que desaparezcan las cosas… ¿verdad?</em></td>
+</tr>
+<tr class="even">
+<td>Manifestación</td>
+<td>3</td>
+<td>Elige a un investigador: pierde 2 de cordura</td>
+<td><em>Desenchufé la tele. La figura seguía ahí.</em></td>
+</tr>
+<tr class="odd">
+<td>Posesión demoníaca</td>
+<td>1</td>
+<td>Elige a un investigador: descarta toda su mano y roba la misma cantidad de cartas</td>
+<td><em>Mis manos soltaron todo. Ya no eran mías.</em></td>
+</tr>
+<tr class="even">
+<td>Interferencia</td>
+<td>3</td>
+<td>Reacción: cuando un investigador o un espíritu usa una herramienta, falla y se pierde la cordura pagada. No gasta tu turno; el Copal puede cancelarla</td>
+<td><em>Escuché algo, y los instrumentos ya no sirven.</em></td>
+</tr>
+<tr class="odd">
+<td>Presencia</td>
+<td>2</td>
+<td>El ánima roba 2 cartas; puede pasar el tamaño de su mano</td>
+<td><em>Sientes que hay alguien más en este cuarto.</em></td>
+</tr>
+<tr class="even">
+<td>Cacería</td>
+<td>4</td>
+<td>Caza a un investigador con 4 o menos de cordura (en Duelo, 3 o menos)</td>
+<td><em>Todo quedó en silencio, y algo viene hacia mí.</em></td>
+</tr>
+<tr class="odd">
+<td>Cacería total</td>
+<td>2</td>
+<td>Caza a todos los investigadores con 4 o menos (en Duelo, 3 o menos); cada uno se defiende por separado</td>
+<td><em>Cada ventana ardía del mismo rojo. No había dónde esconderse.</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="habilidades-de-evidencia-7">Habilidades de evidencia (7)</h2>
+<p>El ánima mete <strong>2</strong> en su mazo: una <strong>verdadera</strong>, de una de sus 3 evidencias, y una <strong>falsa</strong>, de una evidencia que no tiene. Por eso la pista de una habilidad nunca es segura: puede ser el rastro real del ánima o un engaño. Solo una herramienta confirma.</p>
+<h3 id="cómo-se-usa">Cómo se usa</h3>
+<ol type="1">
+<li><strong>El ánima anuncia</strong> en voz alta que usará una habilidad de evidencia, sin mostrar la carta. No dice a quién va dirigida. Si la habilidad necesita un objetivo, lo elige solo si la dejan pasar.</li>
+<li><strong>Los investigadores deciden:</strong>
+<ul>
+<li><strong>Bloquearla con Copal:</strong> la habilidad se descarta boca abajo, sin revelarse. No hay efecto, pero tampoco pista, y el ánima la pierde.</li>
+<li><strong>Dejarla pasar:</strong> el ánima voltea la carta, elige el objetivo si hace falta y se aplica su efecto. A cambio, los investigadores ganan una <strong>pista</strong> de esa evidencia, que puede ser verdadera o falsa.</li>
+</ul></li>
+<li>Si nadie tiene Copal, la habilidad se resuelve normalmente.</li>
+</ol>
+<p>Es una decisión de equipo: protegerse ahora o pagar el golpe para acercarse a la verdad.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Habilidad</th>
+<th>Pista</th>
+<th>Efecto</th>
+<th>Leyenda</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Helada</td>
+<td>Bajo cero</td>
+<td>Caza a un investigador con 4 o menos; Esconderse no sirve</td>
+<td><em>El picaporte se me quedó pegado a la palma.</em></td>
+</tr>
+<tr class="even">
+<td>Acecho</td>
+<td>Huellas de ceniza</td>
+<td>Elige a cualquier investigador: si tiene 4 o menos, lo caza; si tiene 5 o más, pierde 2 de cordura</td>
+<td><em>Las últimas pisadas eran de mi tamaño.</em></td>
+</tr>
+<tr class="odd">
+<td>Lamento</td>
+<td>Susurros</td>
+<td>Todos pierden 2 de cordura</td>
+<td><em>La cinta siguió llorando fuera del casete.</em></td>
+</tr>
+<tr class="even">
+<td>Lluvia de objetos</td>
+<td>Objetos movidos</td>
+<td>Cada investigador descarta 2 cartas al azar</td>
+<td><em>Hasta la brújula salió disparada.</em></td>
+</tr>
+<tr class="odd">
+<td>Apagón</td>
+<td>Luces parpadeantes</td>
+<td>Caza a un investigador con 4 o menos; el Rosario no sirve</td>
+<td><em>La última chispa dibujó una mano.</em></td>
+</tr>
+<tr class="even">
+<td>Arrastrar</td>
+<td>Marcas en el espejo</td>
+<td>El investigador con menos cordura pierde 3</td>
+<td><em>Mi reflejo tiró primero.</em></td>
+</tr>
+<tr class="odd">
+<td>Furia</td>
+<td>Olor a azufre</td>
+<td>Caza a un investigador con 6 o menos</td>
+<td><em>El humo formó una cara.</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="expansión-objetos-malditos">Expansión: Objetos malditos</h2>
+<p><em>Expansión en prueba.</em> Siete cartas que se barajan en los mazos: 4 en el de investigadores y 3 en el del ánima. Funcionan en los dos modos, salvo lo que se indica para el Duelo.</p>
+<h3 id="cómo-se-usan">Cómo se usan</h3>
+<ul>
+<li><strong>Un objeto se juega como cualquier carta:</strong> cuenta como tu carta del turno. Ninguno es reacción.</li>
+<li><strong>Hay dos clases de objeto:</strong>
+<ul>
+<li><strong>De un uso:</strong> haces lo que dice y va al descarte.</li>
+<li><strong>De mesa</strong> (Muñeca de la isla, Pentagrama): se queda frente a alguien o al centro hasta que se cumpla o algo lo quite.</li>
+</ul></li>
+<li><strong>Mirar en secreto</strong> significa que solo quien juega el objeto ve las cartas, durante unos segundos, sin tomar notas delante de los demás.</li>
+<li><strong>El ánima nunca miente</strong> cuando un objeto le pide decir algo (Tarot).</li>
+<li><strong>Los espíritus no usan objetos:</strong> si al manifestarse sacan uno, vuelve al fondo del mazo como cualquier carta que no sirve.</li>
+</ul>
+<h3 id="los-objetos">Los objetos</h3>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Objeto</th>
+<th>Mazo</th>
+<th>Clase</th>
+<th>Efecto</th>
+<th>Leyenda</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mano del mono</td>
+<td>Investigadores</td>
+<td>De un uso</td>
+<td>Solo si hay un investigador muerto. Tira el dado: con 1 a 3 mueres tú; con 4 a 6 revive el compañero que elijas, con 5 de cordura y sin cartas. Las fichas que ya usó como espíritu no vuelven a la bolsa</td>
+<td><em>Un dedo se cerró al hacer el trato.</em></td>
+</tr>
+<tr class="even">
+<td>Limpia con huevo</td>
+<td>Investigadores</td>
+<td>De un uso</td>
+<td>Quita la Muñeca de la isla y el Pentagrama, y cada investigador vivo recupera 2 de cordura</td>
+<td><em>El pirul perfumó el cuarto.</em></td>
+</tr>
+<tr class="odd">
+<td>Espejo de plata</td>
+<td>Investigadores</td>
+<td>De un uso</td>
+<td>Mira en secreto la mano del ánima</td>
+<td><em>En la plata, sus cartas se veían al revés.</em></td>
+</tr>
+<tr class="even">
+<td>Tarot</td>
+<td>Investigadores</td>
+<td>De un uso</td>
+<td>Tira el dado: con 5 o 6, el ánima dice en voz alta una evidencia que no tiene (ella elige cuál, pero no puede repetir una ya descartada)</td>
+<td><em>La carta salió al revés y dijo lo que no era.</em></td>
+</tr>
+<tr class="odd">
+<td>Muñeca de la isla</td>
+<td>Ánima</td>
+<td>De mesa</td>
+<td>Colócala frente a un investigador: <strong>al inicio de su siguiente turno pierde 2 de cordura</strong> y la Muñeca se descarta. Se quita antes con Copal o con la Limpia; si su dueño muere, se descarta</td>
+<td><em>La vi parpadear sobre el canal.</em></td>
+</tr>
+<tr class="even">
+<td>Espejo de obsidiana</td>
+<td>Ánima</td>
+<td>De un uso</td>
+<td>Mira en secreto la mano de un investigador</td>
+<td><em>El vidrio negro conocía nuestra mano.</em></td>
+</tr>
+<tr class="odd">
+<td>Pentagrama <em>(en prueba)</em></td>
+<td>Ánima</td>
+<td>De mesa</td>
+<td>Colócalo al centro. Durante tus 2 siguientes turnos nadie puede usar Copal; después se descarta. Lo quita la Limpia</td>
+<td><em>Alguien trazó una estrella con ceniza bajo la mesa.</em></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="duelo">Duelo</h3>
+<p>Se retira la Mano del mono: sin compañeros, no hace nada.</p>
+<h2 id="variantes">Variantes</h2>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Variante</th>
+<th>Cambio</th>
+<th>Para quién</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Noche de aprendizaje</td>
+<td>Las herramientas no usan dado: el ánima siempre responde «Sí» o «No»</td>
+<td>Primeras partidas</td>
+</tr>
+<tr class="even">
+<td>Sin Espantos</td>
+<td>Se juega sin cartas de Espanto</td>
+<td>Partidas más tranquilas</td>
+</tr>
+<tr class="odd">
+<td>Espíritus mudos</td>
+<td>Se retiran los 3 Susurros de la bolsa</td>
+<td>Más silencio y misterio</td>
+</tr>
+<tr class="even">
+<td>Noche corta</td>
+<td>Se retiran 6 cartas del mazo de investigadores que no sean herramientas ni Kit de campo</td>
+<td>Partidas más rápidas</td>
+</tr>
+<tr class="odd">
+<td>Ánima experta</td>
+<td>La mano del ánima sube 1 carta</td>
+<td>Investigadores con experiencia</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="duelo-2-jugadores">Duelo (2 jugadores)</h3>
+<p>Un ánima contra un solo investigador. El investigador empieza con 10 de cordura y roba hasta tener 4 cartas en cada turno. La mano del ánima es de 3 cartas. Si el investigador muere, gana el ánima. No hay espíritus, así que no se usa la Bolsa del espíritu.</p>
+<p>Cuatro reglas solo para el Duelo:</p>
+<ol type="1">
+<li><strong>Cacería y Cacería total alcanzan a 3 o menos</strong>, no a 4. Las habilidades y la cacería del Alba no cambian.</li>
+<li><strong>El Cadejo y la Mulata</strong> usan la versión de Duelo de su Espanto.</li>
+<li><strong>Objetos malditos:</strong> se retira la Mano del mono.</li>
+<li><strong>Los testigos de la casona</strong> no se usan.</li>
+</ol>
+<h2 id="de-dónde-vienen-las-leyendas">De dónde vienen las leyendas</h2>
+<p>Cada carta lleva al pie una frase en cursiva: un apunte del diario de los investigadores que entraron a la casona. Detrás de cada frase hay una leyenda, una creencia o un objeto real de la cultura mexicana.</p>
+<h3 id="las-ánimas">Las ánimas</h3>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Ánima</th>
+<th>Origen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>La Llorona</td>
+<td>La mujer que vaga junto al agua llorando por sus hijos; una de las leyendas más antiguas y conocidas de México</td>
+</tr>
+<tr class="even">
+<td>Nahual</td>
+<td>Creencia mesoamericana en personas, a menudo brujos, que pueden transformarse en animales</td>
+</tr>
+<tr class="odd">
+<td>Ánima en pena</td>
+<td>Del catolicismo popular: almas que no encuentran descanso y piden oraciones y veladoras a los vivos</td>
+</tr>
+<tr class="even">
+<td>Demonio</td>
+<td>La tradición cristiana del diablo; el olor a azufre se asocia con el infierno</td>
+</tr>
+<tr class="odd">
+<td>Aparecido</td>
+<td>Relatos de rancho y de pueblo sobre muertos que regresan, reconocibles por su ropa o su sombrero</td>
+</tr>
+<tr class="even">
+<td>Bruja</td>
+<td>La brujería popular; el ojo de venado es un amuleto tradicional contra el mal de ojo</td>
+</tr>
+<tr class="odd">
+<td>Chaneque</td>
+<td>Seres pequeños de la región del Golfo, como Veracruz, que esconden cosas y extravían a la gente en el monte</td>
+</tr>
+<tr class="even">
+<td>Yohualtepuztli</td>
+<td>El «Hacha Nocturna» que recogió fray Bernardino de Sahagún: un hombre sin cabeza con el pecho abierto. A quien huía lo perseguía; quien lo enfrentaba podía arrancarle el corazón</td>
+</tr>
+<tr class="odd">
+<td>Cihuateteo</td>
+<td>Para los mexicas, mujeres muertas en el parto, honradas como guerreras, que bajaban al atardecer a los cruces de caminos</td>
+</tr>
+<tr class="even">
+<td>Tlahuelpuchi</td>
+<td>Bruja de Tlaxcala que, según la creencia, se quita las piernas y vuela convertida en ave</td>
+</tr>
+<tr class="odd">
+<td>Matlacíhuatl</td>
+<td>La «mujer de la red», de la Sierra Norte de Puebla y Veracruz, que atrapa a los hombres que andan de noche</td>
+</tr>
+<tr class="even">
+<td>Charro Negro</td>
+<td>Jinete elegante que ofrece riquezas a cambio del alma</td>
+</tr>
+<tr class="odd">
+<td>La Planchada</td>
+<td>Enfermera fantasma de un hospital de la Ciudad de México que de noche cuida a los enfermos, con su uniforme impecable</td>
+</tr>
+<tr class="even">
+<td>Xtabay</td>
+<td>Leyenda maya de Yucatán: una mujer bajo la ceiba que atrae con su canto a quienes se pierden</td>
+</tr>
+<tr class="odd">
+<td>El Mal Aire</td>
+<td>Entidad invisible y helada de la tradición mesoamericana que ronda de noche y provoca escalofríos, parálisis o locura al penetrar en el cuerpo</td>
+</tr>
+<tr class="even">
+<td>El Guardián del Entierro</td>
+<td>Espíritu de un antiguo dueño que ocultó oro en los muros o bajo el suelo; se aparece como flama azulada o espectro silencioso para castigar a quien profana su tesoro</td>
+</tr>
+<tr class="odd">
+<td>El Cucuy</td>
+<td>El espíritu nocturno más antiguo del folclor hispano-mexicano; acecha en armarios, esquinas oscuras y debajo de las camas a quienes bajan la guardia de noche</td>
+</tr>
+<tr class="even">
+<td>El Cadejo Negro</td>
+<td>Perro espectral gigante del sur de México, con pelaje erizado, pezuñas de cabra, ojos como brasas y cadenas oxidadas, que acecha de noche para devorar el alma</td>
+</tr>
+<tr class="odd">
+<td>El Espíritu Chocarrero</td>
+<td>Alma burlona y ruidosa que habita casas viejas para esconder objetos, mover muebles, azotar puertas y apagar veladoras</td>
+</tr>
+<tr class="even">
+<td>La Mulata de Córdoba</td>
+<td>Hechicera virreinal de Veracruz acusada por la Inquisición; antes de ser ejecutada dibujó un barco con carbón en su celda y zarpó en él hacia la niebla</td>
+</tr>
+<tr class="odd">
+<td>El Uay Chivo</td>
+<td>Brujo maya de Yucatán que pacta para transformarse en un macho cabrío gigante de ojos ardientes, cuya mirada provoca fiebre y locura</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="las-defensas-y-los-remedios">Las defensas y los remedios</h3>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Carta</th>
+<th>Origen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rosario</td>
+<td>La oración católica de las abuelas; la leyenda recuerda a quien reza por los suyos</td>
+</tr>
+<tr class="even">
+<td>Ruda</td>
+<td>Planta de las limpias populares; se cuelga sobre la puerta para alejar el mal</td>
+</tr>
+<tr class="odd">
+<td>Copal</td>
+<td>Resina que se quema desde tiempos prehispánicos en ofrendas y rituales</td>
+</tr>
+<tr class="even">
+<td>Té de tila</td>
+<td>Remedio casero para calmar los nervios</td>
+</tr>
+<tr class="odd">
+<td>Limpia con huevo</td>
+<td>Práctica de las curanderas: el huevo «absorbe» el mal, acompañado de ramas de pirul</td>
+</tr>
+<tr class="even">
+<td>Termómetro</td>
+<td>El cempasúchil es la flor de Día de Muertos que guía a las almas; amanecer con escarcha anuncia que algo frío pasó por la ofrenda</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="los-objetos-malditos">Los objetos malditos</h3>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Objeto</th>
+<th>Origen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mano del mono</td>
+<td>El cuento clásico de W. W. Jacobs (1902): una mano que concede deseos a un precio terrible</td>
+</tr>
+<tr class="even">
+<td>Espejo de obsidiana</td>
+<td>El espejo humeante de Tezcatlipoca, dios mexica que todo lo veía</td>
+</tr>
+<tr class="odd">
+<td>Espejo de plata</td>
+<td>Contraparte del de obsidiana: en la tradición, la plata revela lo oculto</td>
+</tr>
+<tr class="even">
+<td>Tarot</td>
+<td>La adivinación con cartas, donde una carta al revés cambia su significado</td>
+</tr>
+<tr class="odd">
+<td>Muñeca de la isla</td>
+<td>La Isla de las Muñecas, en Xochimilco, donde cuelgan cientos de muñecas viejas de los árboles</td>
+</tr>
+<tr class="even">
+<td>Pentagrama</td>
+<td>Símbolo usado en el ocultismo para invocar y encerrar fuerzas</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="las-herramientas-y-las-cartas-del-ánima">Las herramientas y las cartas del ánima</h3>
+<p>Las herramientas vienen del equipo de los cazafantasmas modernos: medidores EMF, grabadoras de psicofonías, termómetros y cámaras. Las cartas del ánima retoman los fenómenos clásicos de las casas embrujadas: escalofríos en la nuca, portazos, figuras en la televisión, objetos que desaparecen y lugares que se apagan de golpe.</p>
+<h2 id="glosario">Glosario</h2>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Término</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Alba</strong></td>
+<td>La carta boca arriba al fondo del mazo de investigadores. Si hay que robar y solo queda ella, termina la noche</td>
+</tr>
+<tr class="even">
+<td><strong>Cacería</strong></td>
+<td>Ataque mortal contra un investigador con cierta cordura o menos (normalmente 4). Quien no se defiende, muere</td>
+</tr>
+<tr class="odd">
+<td><strong>Cazado</strong></td>
+<td>El investigador al que alcanza una cacería; puede defenderse con una reacción o recibir un Copal</td>
+</tr>
+<tr class="even">
+<td><strong>Confirmada</strong></td>
+<td>Evidencia que una herramienta respondió con «Sí». Su carta va al centro. Es lo único que cuenta para acusar</td>
+</tr>
+<tr class="odd">
+<td><strong>Rasgo</strong></td>
+<td>Regla secreta del ánima (v7, con 3 o 4 investigadores). El ánima nunca dice su nombre; los investigadores lo deducen por sus efectos</td>
+</tr>
+<tr class="even">
+<td><strong>Familia de rasgos</strong></td>
+<td>Rasgos que se ven idénticos en su primera manifestación y se distinguen después (Primer golpe, Segunda evidencia, Reloj, Falsedades)</td>
+</tr>
+<tr class="odd">
+<td><strong>Hombro</strong></td>
+<td>Poder del Guardaespaldas: cubrir la pérdida de cordura de otro</td>
+</tr>
+<tr class="even">
+<td><strong>Mímico</strong></td>
+<td>Rasgo del ánima: una cuarta evidencia falsa que puede confirmarse</td>
+</tr>
+<tr class="odd">
+<td><strong>Bolsa del espíritu</strong></td>
+<td>Bolsa con 15 fichas que usan los espíritus: en su turno sacan 2</td>
+</tr>
+<tr class="even">
+<td><strong>De mesa / De un uso</strong></td>
+<td>Un objeto de mesa se queda en juego hasta que algo lo quite; uno de un uso va al descarte</td>
+</tr>
+<tr class="odd">
+<td><strong>Descartada</strong></td>
+<td>Evidencia que una herramienta respondió con «No»: el ánima no la tiene</td>
+</tr>
+<tr class="even">
+<td><strong>Efecto global</strong></td>
+<td>Lo que afecta a todos los investigadores a la vez sin elegir a nadie (Escalofrío, Portazo). La Ruda no lo detiene</td>
+</tr>
+<tr class="odd">
+<td><strong>Elegir</strong></td>
+<td>Cuando una carta del ánima escoge a un investigador concreto. La Ruda impide que te elijan</td>
+</tr>
+<tr class="even">
+<td><strong>Espanto</strong></td>
+<td>Ataque único del ánima, que la delata. Se usa cuando ya pueden acusarla</td>
+</tr>
+<tr class="odd">
+<td><strong>Espíritu</strong></td>
+<td>Investigador muerto. No habla ni acusa; en su turno saca 2 fichas de la Bolsa del espíritu</td>
+</tr>
+<tr class="even">
+<td><strong>Habilidad de evidencia</strong></td>
+<td>Carta del ánima que deja una pista. Una es verdadera y otra falsa</td>
+</tr>
+<tr class="odd">
+<td><strong>«Hasta tu siguiente turno»</strong></td>
+<td>Dura una vuelta completa de la mesa, con todos los turnos del ánima que haya en medio</td>
+</tr>
+<tr class="even">
+<td><strong>Improvisar</strong></td>
+<td>Descartar 2 cartas para buscar una evidencia como con un Kit de campo</td>
+</tr>
+<tr class="odd">
+<td><strong>Investigador vivo</strong></td>
+<td>Quien no ha muerto. Solo su turno provoca un turno del ánima</td>
+</tr>
+<tr class="even">
+<td><strong>Ficha buena / mala</strong></td>
+<td>Las buenas (anillo continuo) se usan a elección del espíritu; las malas (anillo punteado) se aplican siempre</td>
+</tr>
+<tr class="odd">
+<td><strong>Pista</strong></td>
+<td>Lo que deja ver una habilidad, un espíritu o un rol. Ayuda a deducir, pero no cuenta para acusar</td>
+</tr>
+<tr class="even">
+<td><strong>Reacción</strong></td>
+<td>Carta que se juega fuera de tu turno, en respuesta a algo (Rosario, Esconderse, Ultraje, Copal, Interferencia). No gasta turno</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="aclaraciones">Aclaraciones</h2>
+<p><strong>¿El ánima juega después de un espíritu?</strong> No. Solo el turno de un investigador vivo provoca un turno del ánima, aunque el espíritu juegue.</p>
+<p><strong>¿Un espíritu puede usar Té de tila, Rosario u otra carta?</strong> No. Al manifestarse solo le sirven las herramientas y el Kit de campo; cualquier otra carta vuelve al fondo del mazo.</p>
+<p><strong>¿Si saco una Noche y una Guarda, uso la Guarda?</strong> Sí. La Noche se aplica y además usas la Guarda; las dos salen del juego.</p>
+<p><strong>¿Y si saco dos fichas malas?</strong> Se aplican las dos y no usas nada.</p>
+<p><strong>¿La Guarda protege de la cacería del Alba?</strong> Sí. Solo no protege de un Espanto.</p>
+<p><strong>¿Puedo poner una Guarda frente a quien ya tiene una?</strong> No: cada investigador vivo tiene como máximo una Guarda frente a él.</p>
+<p><strong>¿Un espíritu puede acusar?</strong> No.</p>
+<p><strong>¿Copal puede cancelar una Interferencia?</strong> Sí: la herramienta funciona y se tira el dado.</p>
+<p><strong>¿Ruda protege contra un Espanto?</strong> Sí, salvo que el Espanto diga que la Ruda no sirve, como el Hacha nocturna.</p>
+<p><strong>¿«El Copal no salva a nadie» contradice que el Copal no cancela Espantos?</strong> No. El Copal tiene dos usos: cancelar una carta del ánima (nunca sirve contra un Espanto) y salvar a alguien que está siendo cazado. Cuando un Espanto dice que el Copal no salva, anula ese segundo uso.</p>
+<p><strong>Hacha nocturna: ¿el Ultraje también salva a quien lo usa?</strong> Sí, y además detiene todas las cacerías que faltaban. Las muertes que ya ocurrieron no se deshacen.</p>
+<p><strong>Tlahuelpuchi: ¿qué pasa si alguien se salva con un Rosario?</strong> Sobrevive, pero el vuelo sigue con el siguiente más débil. Solo se detiene si alguien se salva con Ruda o Copal.</p>
+<p><strong>Guardián: si tengo menos de 2 cartas, ¿puedo devolver el oro?</strong> No: te quedas el oro.</p>
+<p><strong>¿Ruda me protege de una Cacería total o de la cacería del Alba?</strong> Sí: ninguna cacería te alcanza mientras dure. Los «efectos globales» que sí te alcanzan son los de cordura y descarte, como Escalofrío o Portazo.</p>
+<p><strong>¿Qué hago si mi mano son puras reacciones?</strong> No se puede pasar: descartas la que creas que menos te servirá contra el ánima que sospechas, o improvisas con 2 de ellas.</p>
+<p><strong>¿Si bloquean mi habilidad con Copal, la tengo que mostrar?</strong> No: se descarta boca abajo, sin efecto y sin pista, y la pierdes.</p>
+<p><strong>¿La pista de una habilidad siempre es verdad?</strong> No. El ánima lleva una habilidad verdadera y una falsa, así que la pista puede ser un engaño. Solo cuenta lo que confirma una herramienta.</p>
+<p><strong>¿Qué pasa con la Muñeca de la isla si su objetivo muere antes de su turno?</strong> Se descarta sin efecto.</p>
+<p><strong>¿Puedo usar una herramienta con 0 de cordura?</strong> No: necesitas al menos 1.</p>
+<p><strong>¿Se puede acusar con 1 evidencia confirmada y 1 pista?</strong> Solo durante la acusación final del Alba.</p>
+<p><strong>¿Esconderse sirve contra Manifestación?</strong> No: solo cancela cacerías.</p>
+<p><strong>¿Cuándo debe decir la verdad el ánima?</strong> Siempre que una regla le pide responder: herramientas, acusaciones, Tarot, el Detective y la evidencia que le muestra a un espíritu. En todo lo demás puede farolear, incluida su habilidad falsa. <strong>Única excepción:</strong> con el rasgo Mímico responde «Sí» a su evidencia falsa.</p>
+<p><strong>¿El ánima puede decir su rasgo?</strong> No, nunca durante la partida. Solo anuncia el efecto cuando se activa.</p>
+<p><strong>¿Los rasgos se usan con 2 investigadores o en Duelo?</strong> No. Con 2 el ánima ya gana cerca de la mitad de las veces.</p>
+<p><strong>¿Un rasgo puede matar?</strong> Directamente no: solo quita cordura, descarta cartas del mazo o suelta una cacería (Cazadora). Con 0 de cordura sigues vivo, pero ya estás al alcance de cualquier cacería.</p>
+<p><strong>¿El Espanto dispara la Sombría?</strong> No. La cacería de un Espanto no cuenta.</p>
+<p><strong>¿Mímico: puedo acusar con la evidencia falsa?</strong> Sí, cuenta como confirmada. Si acusas con ella y la ánima no es la que nombras, gana el ánima.</p>
+<p><strong>¿Mímico: qué pasa si el Tarot hace que el ánima diga que no tiene la evidencia falsa?</strong> Dice la verdad (no es una de sus evidencias) y esa evidencia queda descartada; ya no se puede confirmar.</p>
+<p><strong>¿El Detective puede preguntar por una evidencia ya confirmada?</strong> Sí. Si el ánima dice «No», esa carta era falsa (un mímico) y se quita de las confirmadas.</p>
+<p><strong>Guardaespaldas: ¿puedo cubrir a alguien si quedaría con menos de 1 de cordura?</strong> No. Tras pagar debes quedarte con al menos 1. Si no puedes pagar, no cubres.</p>
+<p><strong>Guardaespaldas: ¿pago lo mismo que absorbo?</strong> Sí, hasta un máximo de 2 por vez. Si absorbes 1, pagas 1; si absorbes 3, pagas 2.</p>
+<p><strong>Constante: ¿cómo se cuentan los turnos del ánima?</strong> A partir del primer «Nada» (el que activa el rasgo), el ánima cuenta sus propios turnos; el segundo turno descarta 1 carta del mazo, el cuarto, otra, y así.</p>
+<h2 id="referencia-rápida">Referencia rápida</h2>
+<p><strong>Investigador vivo:</strong> (acusar) → jugar 1 carta o descartar varias (descartar 2 = buscar como Kit de campo) → robar hasta 3.</p>
+<p><strong>Ánima, tras cada investigador vivo:</strong> jugar 1 carta o descartar varias → robar hasta completar su mano.</p>
+<p><strong>Espíritu:</strong> sacar 2 fichas de la bolsa → se aplican las malas → usar una buena → las fichas aplicadas salen del juego.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Regla</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cordura inicial</td>
+<td>10 en todas las mesas (máximo siempre 10)</td>
+</tr>
+<tr class="even">
+<td>Mano del investigador</td>
+<td>Robas al final de tu turno hasta tener 3 (4 en el Duelo); sin límite de mano</td>
+</tr>
+<tr class="odd">
+<td>Mano del ánima</td>
+<td>4 con 2 investigadores; 5 con 3 o 4; 3 en el Duelo</td>
+</tr>
+<tr class="even">
+<td>Herramienta</td>
+<td>Pagas 1 de cordura; con 4 o más, el ánima dice «Sí» o «No»</td>
+</tr>
+<tr class="odd">
+<td>Kit de campo e improvisar</td>
+<td>Igual, pero solo con 5 o 6</td>
+</tr>
+<tr class="even">
+<td>Manifestación de un espíritu</td>
+<td>Sin costo; herramienta con 5 o 6, Kit con 6; si no sirve, al fondo del mazo</td>
+</tr>
+<tr class="odd">
+<td>Pueden cazarte con</td>
+<td>4 o menos de cordura (Cacería en Duelo: 3 o menos)</td>
+</tr>
+<tr class="even">
+<td>Para acusar</td>
+<td>2 evidencias confirmadas</td>
+</tr>
+<tr class="odd">
+<td>Acusación fallida</td>
+<td>Gana el ánima</td>
+</tr>
+<tr class="even">
+<td>El Alba</td>
+<td>El ánima caza gratis (a cualquiera, si nadie ha muerto); después, una acusación final con 1 confirmada. Si no aciertan, gana el ánima</td>
+</tr>
+<tr class="odd">
+<td>Espanto</td>
+<td>Una vez, cuando ya pueden acusarte; ganas si queda como máximo 1 vivo (ninguno, si quedaban 1 o 2)</td>
+</tr>
+<tr class="even">
+<td>Rasgo del ánima (v7)</td>
+<td>Con 3 o 4 investigadores; secreto; efectos por eventos visibles (muerte, 2.ª evidencia, «Nada», habilidad revelada)</td>
+</tr>
+<tr class="odd">
+<td>Guardaespaldas (v7)</td>
+<td>Cubre cordura de otro: absorbe hasta 3, paga lo mismo (máx. 2), roba 1, queda con 1 o más</td>
+</tr>
+<tr class="even">
+<td>Detective (v7)</td>
+<td>Una vez, al confirmar tú una evidencia; el ánima responde la verdad en voz alta</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="módulo-los-testigos-de-la-casona-roles--v7">Módulo: Los testigos de la casona (roles) · v7</h2>
+<p>Cada investigador es un testigo con un rol. Un rol rompe <strong>una sola regla</strong> a su favor. Se usan en el modo En equipo, con 2 a 4 investigadores. Esta versión sustituye a la de la v6.</p>
+<p><strong>Preparación:</strong></p>
+<ul>
+<li><strong>Reparto</strong> (se acuerda antes de empezar):
+<ul>
+<li><strong>Roba 2 y quédate con 1</strong> (recomendado): cada investigador roba 2 roles, se queda con 1 y devuelve el otro.</li>
+<li><strong>Al azar:</strong> cada investigador roba 1 rol y se lo queda.</li>
+<li><strong>Cada quien elige:</strong> en orden, empezando por el primer investigador, cada uno toma el rol que quiera de los que quedan.</li>
+</ul></li>
+<li><strong>La carta de rol queda siempre boca arriba</strong> frente a su dueño. Cualquiera puede leerla cuando quiera, como la información pública del ánima.</li>
+<li><strong>Compensación:</strong> el ánima juega con <strong>1 carta más</strong> en la mano. No se retiran cartas del mazo.</li>
+<li><strong>Carta inicial:</strong> el Curandero empieza con un Té de tila y la Devota con un Rosario, tomados del mazo de investigadores antes de barajar.</li>
+<li><strong>No se usan en el Duelo.</strong> Dos jugadores nunca tienen el mismo rol.</li>
+</ul>
+<p>Lo que <strong>averigua un rol es una pista, no una evidencia confirmada:</strong> ayuda a deducir, pero no cuenta para las 2 evidencias de la acusación. Un «No» descarta como siempre.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Rol</th>
+<th>Qué hace (v7)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>El vigía</strong></td>
+<td>Cuando una carta o habilidad del ánima te hace descartar al azar (Portazo, Lluvia de objetos), <strong>eliges tú</strong> qué descartas, la misma cantidad. Si te hace cambiar toda la mano (Travesura, Posesión), <strong>conservas 1 carta</strong>. No sirve contra Espantos</td>
+</tr>
+<tr class="even">
+<td><strong>El improvisador</strong></td>
+<td>Al improvisar con 2 cartas <strong>detectas con 4 o más</strong>, como una herramienta. También puedes improvisar con <strong>1 sola carta</strong>: detectas con 5 o 6</td>
+</tr>
+<tr class="odd">
+<td><strong>El técnico</strong></td>
+<td>Cuando una herramienta tuya da «Nada», puedes <strong>repetir el dado pagando 1 de cordura</strong>. Una repetición por herramienta, en cada herramienta que uses. No sirve con el Kit ni al improvisar</td>
+</tr>
+<tr class="even">
+<td><strong>El detective</strong></td>
+<td><strong>Una sola vez por partida</strong>, cuando <strong>tú</strong> confirmas una evidencia con una herramienta, preguntas en voz alta por <strong>otra evidencia cualquiera</strong>, incluso una ya confirmada. El ánima responde <strong>la verdad, a la vista de todos</strong>. «Sí»: es una pista (no cuenta para acusar). «No»: queda descartada. Si preguntas por una evidencia <strong>ya confirmada</strong> y el ánima dice «No», esa evidencia era falsa (un <strong>mímico</strong>): se quita de las confirmadas</td>
+</tr>
+<tr class="odd">
+<td><strong>El curandero</strong></td>
+<td>Tu Té de tila cura <strong>3</strong> en lugar de 2, y puedes <strong>dárselo a otro</strong> investigador. Empiezas con un Té de tila</td>
+</tr>
+<tr class="even">
+<td><strong>La devota</strong></td>
+<td>Tu Rosario puede <strong>salvar a otro</strong> investigador cazado, o usarse como <strong>Copal</strong> para cancelar una carta del ánima que no sea un Espanto. No sirve donde el Rosario está bloqueado. Empiezas con un Rosario</td>
+</tr>
+<tr class="odd">
+<td><strong>El sensitivo</strong></td>
+<td>La primera vez que el ánima revela una habilidad, <strong>sabes si es la verdadera o la falsa</strong></td>
+</tr>
+<tr class="even">
+<td><strong>El guardaespaldas («Hombro»)</strong></td>
+<td><strong>3 cargas por partida, y tú decides cada vez.</strong> Cuando una carta, habilidad, rasgo o Espanto del ánima va a quitarle cordura a <strong>otro</strong> investigador, puedes cubrirlo (o dejar que pase): <strong>absorbes hasta 3 puntos</strong> de esa pérdida, <strong>pagas tú esa misma cantidad (máximo 2 por vez)</strong> y <strong>robas 1 carta</strong>. Siempre debes quedarte con <strong>al menos 1</strong> de cordura: no puedes llegar a 0 por cubrir. No te cubres a ti mismo y solo sirve contra pérdidas de cordura, no contra cacerías</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Efectos que alcanzan a todos.</strong> Si un efecto quita cordura a todos (Escalofrío, un rasgo), el Guardaespaldas decide por cada investigador por separado, en el orden de la mesa.</p>
+<p><strong>En la mesa virtual</strong> el juego te pregunta cada vez que otro investigador va a perder cordura y puedes cubrirlo («Cubrir» o «No cubrir»). Cada cobertura gasta 1 de tus 3 cargas.</p>
+<h2 id="módulo-rasgos-del-ánima-v7-en-prueba">Módulo: Rasgos del ánima (v7, en prueba)</h2>
+<p>Con 3 o 4 investigadores, el ánima tiene además un <strong>rasgo secreto</strong>: una regla extra que le da un empuje y que los investigadores no ven escrita. Se calibró junto con <em>Los testigos de la casona</em> y <em>Objetos malditos</em>: sin rasgo, esa mesa favorece a los investigadores (el ánima gana ~38 % de las partidas simuladas); con un rasgo al azar queda alrededor de 45–55 %.</p>
+<h3 id="cómo-funcionan">Cómo funcionan</h3>
+<ul>
+<li><strong>Se sortea al preparar la partida</strong> (paso 6) y no se dice. Con 2 investigadores y en el Duelo <strong>no hay rasgo</strong>.</li>
+<li><strong>El ánima nunca dice el nombre de su rasgo.</strong> Cuando se activa, anuncia solo el efecto («los demás pierden 2 de cordura»), igual que si fuera una carta. Al terminar la partida lo revela.</li>
+<li><strong>No gasta turno ni usa cartas.</strong> Se activa cuando ocurre un evento que todos pueden ver en la mesa. El ánima no tiene que recordar nada que los demás no vean.</li>
+<li><strong>Los efectos cuentan como causados por el ánima:</strong> el Hombro del Guardaespaldas puede cubrirlos; la Ruda no protege de un efecto global.</li>
+<li><strong>Las pérdidas de cordura de un rasgo nunca matan por sí solas:</strong> con 0 de cordura sigues vivo, pero ya estás al alcance de cualquier cacería.</li>
+<li><strong>Los rasgos vienen en familias que se parecen:</strong> la <strong>primera vez que se activan se ven idénticos</strong> y se diferencian en el siguiente suceso. Esa ambigüedad es parte del juego: el equipo debe decidir con información incompleta y el ánima puede jugar con ella.</li>
+</ul>
+<h3 id="los-8-rasgos">Los 8 rasgos</h3>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Familia</th>
+<th>Rasgo</th>
+<th>Primera manifestación (igual en la familia)</th>
+<th>Después</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Primer golpe</strong></td>
+<td><strong>Rencorosa</strong></td>
+<td>Muere un investigador: los demás pierden <strong>2</strong> de cordura y el ánima roba 1 carta</td>
+<td>Lo repite con <strong>cada</strong> muerte</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>Sombría</strong></td>
+<td>La 1.ª muerte: igual que Rencorosa</td>
+<td>La siguiente cacería (de carta o habilidad, no de un Espanto) que alcance a alguien hace que los demás investigadores pierdan <strong>2</strong> más, aunque el cazado se salve. Solo una vez</td>
+</tr>
+<tr class="odd">
+<td><strong>Segunda evidencia</strong></td>
+<td><strong>Implacable</strong></td>
+<td>Se confirma la 2.ª evidencia: todos pierden <strong>3</strong></td>
+<td>Desde el siguiente turno del ánima (no cuenta el que sigue inmediatamente), <strong>al final de cada turno del ánima todos pierden 1</strong></td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>Cazadora</strong></td>
+<td>Se confirma la 2.ª evidencia: todos pierden <strong>3</strong></td>
+<td>En ese turno del ánima suelta <strong>una Cacería gratis</strong> contra el investigador más débil que esté a su alcance (con cordura de cacería y sin Ruda); las defensas sirven. Una sola vez; si nadie está al alcance, espera al siguiente turno</td>
+</tr>
+<tr class="odd">
+<td><strong>Reloj</strong></td>
+<td><strong>Paciente</strong></td>
+<td>El primer «Nada» (de cualquier herramienta, improvisación o manifestación) descarta las <strong>2</strong> cartas de arriba del mazo de investigadores</td>
+<td>Cada «Nada» posterior vuelve a descartar 2</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>Constante</strong></td>
+<td>El primer «Nada»: igual que Paciente</td>
+<td>Después, <strong>cada 2 turnos del ánima</strong> se descarta <strong>1</strong> carta del mazo de investigadores, aunque nadie falle</td>
+</tr>
+<tr class="odd">
+<td><strong>Falsedades</strong></td>
+<td><strong>Engañosa</strong></td>
+<td>El ánima mete <strong>2 habilidades falsas más</strong> en su mazo (en total 1 verdadera y 3 falsas) y <strong>cada habilidad que se revela cuesta 1 de cordura a todos</strong>, además de su efecto</td>
+<td>La pista de una habilidad casi nunca es fiable</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>Mímico</strong></td>
+<td>Una <strong>cuarta evidencia falsa</strong> en un sobre: si una herramienta busca esa evidencia y el dado da «Sí», el ánima responde «Sí» y entrega esa carta como si fuera real</td>
+<td>Cuenta como confirmada y puede llevar a acusar a la ánima equivocada</td>
+</tr>
+</tbody>
+</table></div>
+<p>El descarte del mazo acerca el Alba: la carta del Alba nunca se descarta, y si solo queda ella, no se descarta nada.</p>
+<h3 id="detalles-de-cada-rasgo">Detalles de cada rasgo</h3>
+<p><strong>Rencorosa.</strong> Cada muerte de un investigador (por cacería, Espanto o cualquier causa) hace que los demás vivos pierdan 2 y que el ánima robe 1 carta, de inmediato. Es el rasgo que más castiga las pérdidas; la defensa es proteger al más débil.</p>
+<p><strong>Sombría.</strong> La primera muerte actúa igual que Rencorosa (los demás pierden 2 y el ánima roba 1). A partir de ahí queda «armada»: la siguiente cacería de una carta o habilidad que alcance a alguien (tuviera 4 o menos, o el umbral que pida la carta) hace perder 2 de cordura a los <strong>demás</strong> investigadores. Se cuenta aunque el cazado se salve con Rosario, Esconderse o Ultraje. El Espanto no dispara este efecto.</p>
+<p><strong>Implacable.</strong> Con la 2.ª evidencia confirmada todos pierden 3 de golpe. A partir del siguiente turno del ánima (el que viene justo después de la confirmación no cuenta), cada turno del ánima termina con todos los investigadores perdiendo 1. La decisión del equipo: acusar ya, antes de que el desgaste los consuma.</p>
+<p><strong>Cazadora.</strong> Con la 2.ª evidencia todos pierden 3. En su siguiente turno el ánima lanza una Cacería gratis, una sola vez, contra el investigador más débil que esté a su alcance. Las defensas funcionan como siempre. La decisión del equipo: jugar a la defensiva y cuidar a los bajos de cordura.</p>
+<p><strong>Paciente.</strong> El primer «Nada» (también el de un espíritu que se manifiesta) descarta 2 cartas del mazo de investigadores. Cada «Nada» posterior hace lo mismo. Castiga fallar: las herramientas con riesgo de «Nada» acercan el Alba.</p>
+<p><strong>Constante.</strong> El primer «Nada» descarta 2 cartas del mazo, exactamente igual que en Paciente. Después, <strong>cada 2 turnos del ánima</strong> se descarta 1 carta sin importar lo que haga el equipo. La cuenta la lleva el ánima, que conoce su rasgo. Para los investigadores se nota porque el mazo baja de vez en cuando aunque nadie haya sacado «Nada».</p>
+<p><strong>Engañosa.</strong> El ánima mete 2 habilidades falsas extra (verdadera: 1; falsas: 3). Cada vez que se revela una habilidad (no se bloqueó con Copal), todos pierden 1 de cordura, además de lo que haga la habilidad. Las pistas de habilidades pesan menos que nunca; el Sensitivo la desenmascara con más facilidad.</p>
+<p><strong>Mímico.</strong> Al preparar, el ánima toma una carta de evidencia que <strong>no</strong> sea una de las suyas y la guarda en un sobre. Reglas:</p>
+<ol type="1">
+<li>Si una herramienta, un Kit de campo, una improvisación o la manifestación de un espíritu busca justo esa evidencia y el dado da «Sí», el ánima responde «Sí» (la única excepción a su obligación de decir la verdad) y entrega esa carta como cualquier evidencia confirmada.</li>
+<li>La evidencia falsa <strong>cuenta como confirmada</strong> para acusar. Si acusan con ella, probablemente acusarán a la ánima equivocada y <strong>ganará el ánima</strong>.</li>
+<li>Como el ánima solo tiene 3 evidencias reales, con <strong>4 confirmadas</strong> (o con evidencias que no cuadran con ninguna ánima) ya saben que hay un mímico.</li>
+<li><strong>El Detective</strong> puede desenmascararlo: si pregunta por una evidencia ya confirmada y el ánima responde «No», esa carta era falsa y se quita de las confirmadas.</li>
+<li>No hay ninguna otra señal. La pista para deducirlo es la ausencia de otros efectos: si el ánima no ha hecho nada de lo que haría otro rasgo y las evidencias empiezan a no cuadrar, puede ser un mímico.</li>
+</ol>
+<h3 id="cómo-se-pueden-deducir-para-investigadores">Cómo se pueden deducir (para investigadores)</h3>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th>Si ves...</th>
+<th>Puede ser</th>
+<th>Qué hacer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tras la 1.ª muerte, todos pierden 2</td>
+<td>Rencorosa o Sombría</td>
+<td>Si la siguiente muerte vuelve a quitar 2: Rencorosa. Si no pasa nada y una cacería (aunque se salve) vuelve a quitar 2: Sombría</td>
+</tr>
+<tr class="even">
+<td>Con la 2.ª evidencia, todos pierden 3</td>
+<td>Implacable o Cazadora</td>
+<td>Si al final de cada turno del ánima todos pierden 1: Implacable. Si el ánima lanza una Cacería gratis: Cazadora</td>
+</tr>
+<tr class="odd">
+<td>El mazo de investigadores baja de repente tras un «Nada»</td>
+<td>Paciente o Constante</td>
+<td>Si baja con cada «Nada»: Paciente. Si baja cada dos turnos del ánima aunque nadie falle: Constante</td>
+</tr>
+<tr class="even">
+<td>Las habilidades cuestan cordura a todos</td>
+<td>Engañosa</td>
+<td>No te fíes de las pistas de habilidades</td>
+</tr>
+<tr class="odd">
+<td>Las evidencias confirmadas no encajan con ninguna ánima</td>
+<td>Mímico</td>
+<td>Busca otra evidencia o usa al Detective</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="balance-simulaciones">Balance (simulaciones)</h3>
+<p>Ánima gana, de media, entre todas las combinaciones de roles (3 / 4 investigadores; 600 partidas por celda, bots con 5 % de error): sin rasgo 38 / 39 %; Rencorosa 45 / 45; Sombría 46 / 46; Engañosa 46 / 47; Paciente 46 / 51; Constante 47 / 51; Cazadora 47 / 45; Implacable 50 / 50; <strong>Mímico 62 / 65</strong>. El Mímico queda por encima del objetivo (45–55 %) por decisión de diseño; los demás rasgos dejan la mayoría de las combinaciones dentro del objetivo (≈65–68 %). Los bots no usan la deducción entre rasgos parecidos, así que <strong>esa parte solo se puede medir con jugadores humanos</strong>.</p>
+<h2 id="reglas-en-prueba">Reglas en prueba</h2>
+<p>Ya se pueden jugar, pero todavía se están probando en mesa.</p>
+<h3 id="expansiones-en-prueba">Expansiones en prueba</h3>
+<p><em>Objetos malditos</em>, <em>Los testigos de la casona</em> y <em>Rasgos del ánima</em> no forman parte del juego base. Se pueden jugar y están pensados para jugarse <strong>juntos</strong>: sin rasgos, con las dos expansiones y 3 o 4 investigadores, las simulaciones favorecen claramente a los investigadores. Lo que falta por probar con humanos: la deducción entre rasgos parecidos (Primer golpe, Segunda evidencia, Reloj), cuántas veces conviene cubrir al Guardaespaldas (en la mesa virtual lo hace solo, y suele morir en 7 de cada 10 partidas con Hombro) y el Mímico, que favorece al ánima más de lo previsto (~62–65 %).</p>
+<h3 id="pentagrama">Pentagrama</h3>
+<p>Objeto del ánima en <em>Objetos malditos</em> (ver su tabla).</p>
+<h3 id="cartas-de-lectura">Cartas de lectura</h3>
+<p>Para quien quiera menos rachas de mala suerte sin cambiar las probabilidades.</p>
+<ul>
+<li><strong>Material:</strong> 6 cartas numeradas del 1 al 6 en lugar del dado.</li>
+<li><strong>Cómo se usa:</strong> cada vez que la regla dice «tira el dado», se roba una carta de lectura y se deja boca arriba en su descarte. Cuando salen las 6, se rebarajan todas.</li>
+<li><strong>Lo que cambia:</strong> cada número sale una vez por cada 6 lecturas. Así, después de varios «Nada» es seguro que pronto llega un 4, 5 o 6. Todos pueden contar qué cartas faltan.</li>
+</ul>
+<h3 id="en-rediseño-no-se-usan">En rediseño (no se usan)</h3>
+<ul>
+<li><strong>Sálvese quien pueda</strong> y la sesión <em>Una tarde en la casona</em>: borrador en <code>salvese-quien-pueda-borrador.md</code>.</li>
+<li><strong>El dado bajo el vaso</strong>: retirado del modo principal; la cordura por mesa hace su trabajo.</li>
+</ul>
+</main></html>
