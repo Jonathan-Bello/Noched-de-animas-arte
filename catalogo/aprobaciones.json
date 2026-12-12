@@ -1758,6 +1758,47 @@
         }
       ],
       "evidencia": "Te confirmo que ya puedes subir"
+    },
+    {
+      "id": "rasgos-v7-arte-autorizado",
+      "alcance": "arte_sin_marco",
+      "estado": "aprobado",
+      "fecha": "2026-12-11",
+      "evidencia": "El autor autoriz� subir las ocho ilustraciones revisadas de Rasgos del �nima.",
+      "artes": [
+        {
+          "id": "rasgo_rencorosa",
+          "sha256": "3b91810b3bf034318e71c0d3bc0a0070a756f451a72b8fb1f4c64a6d53a619ad"
+        },
+        {
+          "id": "rasgo_sombria",
+          "sha256": "f2e785be01accbc4443fe4042a81648a8c6d772e40692ae28de191364b635a97"
+        },
+        {
+          "id": "rasgo_implacable",
+          "sha256": "3f8f02f1ed7360e81891652dc456c88b623b17e84cb75f94a144baaf9a4dbabb"
+        },
+        {
+          "id": "rasgo_cazadora",
+          "sha256": "c792ce3c2c179a5ce708f29b9e2f3e1d40bc3b709707884200c9dd40c902a064"
+        },
+        {
+          "id": "rasgo_paciente",
+          "sha256": "402cb40f0b8d1cf17a7dbed4273869e0bc2fca3783b02bfcc8f456ec4dd044b6"
+        },
+        {
+          "id": "rasgo_constante",
+          "sha256": "7fc3d2436f3a2388cafcb8421d2cdc1594f4d5c974500356f5f01ee62786b8f0"
+        },
+        {
+          "id": "rasgo_enganosa",
+          "sha256": "7c1210b2e5db6a877ab65a14f73ce45e90e08902e87bc71fa504bc61017411ea"
+        },
+        {
+          "id": "rasgo_mimico",
+          "sha256": "d5dcf6353e6f7019c1aaa4155c99e5ec52a6a0b32b6694d3a93a0c6f76f582ac"
+        }
+      ]
     }
   ]
 }

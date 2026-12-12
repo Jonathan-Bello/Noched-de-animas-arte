@@ -4149,6 +4149,62 @@
       "objeto": "objetos/4d/4df79e4a370d69ade1892705f26a5bff0213bd2e7b390b9d065a446390db0d8e.png",
       "sha256": "4df79e4a370d69ade1892705f26a5bff0213bd2e7b390b9d065a446390db0d8e",
       "aprobacion": "manifestar-original"
+    },
+    {
+      "id": "rasgo_rencorosa",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_rencorosa.webp",
+      "sha256": "3b91810b3bf034318e71c0d3bc0a0070a756f451a72b8fb1f4c64a6d53a619ad",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_sombria",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_sombria.webp",
+      "sha256": "f2e785be01accbc4443fe4042a81648a8c6d772e40692ae28de191364b635a97",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_implacable",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_implacable.webp",
+      "sha256": "3f8f02f1ed7360e81891652dc456c88b623b17e84cb75f94a144baaf9a4dbabb",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_cazadora",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_cazadora.webp",
+      "sha256": "c792ce3c2c179a5ce708f29b9e2f3e1d40bc3b709707884200c9dd40c902a064",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_paciente",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_paciente.webp",
+      "sha256": "402cb40f0b8d1cf17a7dbed4273869e0bc2fca3783b02bfcc8f456ec4dd044b6",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_constante",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_constante.webp",
+      "sha256": "7fc3d2436f3a2388cafcb8421d2cdc1594f4d5c974500356f5f01ee62786b8f0",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_enganosa",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_enganosa.webp",
+      "sha256": "7c1210b2e5db6a877ab65a14f73ce45e90e08902e87bc71fa504bc61017411ea",
+      "aprobacion": "rasgos-v7-arte-autorizado"
+    },
+    {
+      "id": "rasgo_mimico",
+      "alcance": "arte_sin_marco",
+      "objeto": "web/miniaturas/rasgos-v7/rasgo_mimico.webp",
+      "sha256": "d5dcf6353e6f7019c1aaa4155c99e5ec52a6a0b32b6694d3a93a0c6f76f582ac",
+      "aprobacion": "rasgos-v7-arte-autorizado"
     }
   ],
   "pendientes": "PENDIENTES.md"

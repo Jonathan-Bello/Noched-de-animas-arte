@@ -37,6 +37,7 @@ if (astroCompleto) {
     "cartas.html",
     "cartas",
     "retoques-arte.html",
+    "rasgos-del-anima.html",
     "ediciones.html",
     "ediciones",
     "_astro",

@@ -23,6 +23,7 @@ export interface CartaJuego {
   uso?: string;
   estado_arte: EstadoArte;
   evidencia?: string;
+  familia_rasgo?: string;
   evidencias?: string[];
   anima?: string;
   umbral?: number;
@@ -86,6 +87,7 @@ export const TIPOS: { id: string; nombre: string; que: string }[] = [
   { id: "evidencia", nombre: "Evidencias", que: "Se entregan cuando una herramienta confirma la señal." },
   { id: "rol", nombre: "Roles", que: "Expansión Los testigos de la casona: una habilidad por investigador." },
   { id: "espiritu", nombre: "Espíritus", que: "Lo que puede hacer un investigador que ya murió." },
+  { id: "rasgo", nombre: "Rasgos del ánima", que: "El rasgo secreto del ánima en partidas con tres o cuatro investigadores." },
   { id: "consulta", nombre: "Consulta", que: "Explican los íconos." },
   { id: "reglas", nombre: "Reglas", que: "Resumen del turno y de la partida." },
   { id: "componente", nombre: "Componentes", que: "Piezas que no se barajan, como la tarjeta de cordura." },

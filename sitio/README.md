@@ -58,3 +58,15 @@ Los tabloides de la Edición 03 ocupan todas las casillas y señalan los recambi
 GitHub Actions compila Astro y ejecuta `sitio/scripts/empaquetar-publicacion.mjs`. El modo híbrido conserva las páginas heredadas y superpone la portada Astro, las fichas, la guía editorial y `archivo-3d.html`. Los pull requests compilan. Los cambios en `main` pueden desplegarse en el mismo sitio de Pages.
 
 Activa `SITIO_ASTRO=true` sólo después de migrar y validar las rutas existentes, sus anclas y los datos del paquete público. Consulta las fases de la propuesta antes de cambiar la variable.
+
+## Rasgos del ánima (reglamento v7)
+
+La sección `rasgos-del-anima.html` se alimenta del catálogo del juego y de la edición 03. Para montar los ocho PNG aprobados, instala las dependencias de `sitio/requirements.txt` y ejecuta desde la raíz:
+
+```sh
+python herramientas/montar_rasgos.py /ruta/png-aprobados
+cd sitio
+npm run build
+```
+
+La carpeta de origen debe contener los ocho `rasgo_<id>.png` con los IDs del catálogo. Usa `--fuentes-tipograficas` si las fuentes DejaVu Serif están en una carpeta distinta de la estándar de Linux. El montaje incorpora el arte independiente, el frente con título, familia y efecto, el reverso único y las huellas SHA-256. La compilación genera el PDF a doble cara cuando el manifiesto contiene el lote completo. El paquete v7 sigue las cantidades del catálogo del motor.
