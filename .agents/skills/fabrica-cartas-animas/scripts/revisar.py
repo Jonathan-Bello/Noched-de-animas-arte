@@ -107,7 +107,7 @@ def main():
     if punto.is_file():
         vistas = {r["ruta"] for r in refs}
         anclas = json.loads(punto.read_text(encoding="utf-8"))["referencias"]
-        anclas = [x for x in anclas if f["tipo"] in x.get("tipos", [])] or anclas  # las dos de su familia
+        anclas = [x for x in anclas if f["tipo"] in x.get("tipos", [])] or [x for x in anclas if x.get("general")] or anclas  # las de su familia
         refs += [{"ruta": x["ruta"], "funciones": ["punto de estilo"]} for x in anclas if x["ruta"] not in vistas]
 
     amp = {k: v.convert("RGB").resize((round(v.width * AMPLIADA / v.height), AMPLIADA), Image.LANCZOS) for k, v in variantes.items()}

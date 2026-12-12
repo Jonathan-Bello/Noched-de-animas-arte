@@ -1,64 +1,197 @@
 {
- "descripcion": "Cartas de punto de estilo de la Tanda 03 (11-dic-2026): dos por familia. Jonathan conservó Respirar hondo, Olor a azufre y Lluvia de objetos, descartó Tlahuelpuchi y pidió al menos dos por familia. control.py adjunta a cada encargo las dos de la familia de la carta (campo «tipos»); si ninguna coincide, todas. Se toma de ellas el acabado y la regla que muestran, no su composición.",
+ "descripcion": "Cartas de punto de estilo de la Tanda 03, elegidas por Jonathan el 11-dic-2026: sus favoritas de cada familia (al menos dos por familia). Cada encargo adjunta las de la familia de su carta (campo «tipos»); si la familia no tiene, las marcadas «general». Se toma de ellas el acabado y lo que muestran, no su composición; «no_copiar» señala lo que no es modelo (arcos, papel picado colgado).",
  "origen": "Indicación de Jonathan del 11-dic-2026; frentes oficiales de web/ediciones/03.json",
  "referencias": [
   {
-   "ruta": "web/revision/fondos-casona-01/resp-b.webp",
-   "carta": "resp",
-   "nombre": "Respirar hondo",
-   "familia": "Mazo de investigadores",
+   "ruta": "web/ediciones/03/frentes/t3.webp",
+   "carta": "t3",
+   "nombre": "Cámara de movimiento",
+   "familia": "Herramientas",
    "tipos": [
-    "herramienta",
-    "apoyo",
-    "reaccion",
-    "objeto",
-    "marcador",
-    "rol",
-    "espiritu"
+    "herramienta"
    ],
-   "muestra": "Rafael con su tono de piel real, en el patio concreto.",
-   "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc"
+   "muestra": "Refleja la herramienta y la acción que detecta.",
+   "sha256": "3807c0e4f7026cd328e90cade5ad82dfbbbded40f38f383144eea5f7ca7e80f2",
+   "no_copiar": "la ventana arqueada del fondo"
   },
   {
-   "ruta": "web/revision/retoques-tanda-03-ronda-2/arte/limpia-a.webp",
-   "carta": "limpia",
-   "nombre": "Limpia con huevo",
-   "familia": "Mazo de investigadores",
+   "ruta": "web/ediciones/03/frentes/t6.webp",
+   "carta": "t6",
+   "nombre": "Sensor de gases",
+   "familia": "Herramientas",
    "tipos": [
-    "herramienta",
-    "apoyo",
-    "reaccion",
-    "objeto",
-    "marcador",
-    "rol",
-    "espiritu"
+    "herramienta"
    ],
-   "muestra": "Amalia con su piel, rostro simple, verde dominante sin velo amarillo.",
-   "sha256": "7357ccdcdaa270f3e81bf5c5ab84d3758d3cfcea8712555ff67aab9f9193f4a7"
+   "muestra": "La herramienta y lo que detecta, en un cuarto concreto.",
+   "sha256": "e1ee2c0d11e351948b9b026c93e99e778a9db5bcf7a63198c5df97f8ae21eb4e"
+  },
+  {
+   "ruta": "web/revision/retoques-tanda-03-ronda-2/t1-a.webp",
+   "carta": "t1",
+   "nombre": "Lámpara UV",
+   "familia": "Herramientas",
+   "tipos": [
+    "herramienta"
+   ],
+   "muestra": "El aparato revela las huellas que detecta.",
+   "sha256": "5c93feadf6bfbc91891c801b2347e3183bc51d14931726bb67afe8c0c643ab96",
+   "no_copiar": "la ventana arqueada del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/resp.webp",
+   "carta": "resp",
+   "nombre": "Respirar hondo",
+   "familia": "Apoyos y reacciones",
+   "tipos": [
+    "apoyo",
+    "reaccion"
+   ],
+   "muestra": "Rafael con su piel real, en el patio.",
+   "sha256": "17dd54f5f9c9acb25736401f9130b1cf2d0b86583650a853301b7aa7cfa5523d",
+   "general": true
+  },
+  {
+   "ruta": "web/miniaturas/i09@2x.webp",
+   "carta": "te",
+   "nombre": "Té de tila",
+   "familia": "Apoyos y reacciones",
+   "tipos": [
+    "apoyo",
+    "reaccion"
+   ],
+   "muestra": "El objeto de apoyo de cerca, cálido y simple.",
+   "sha256": "82097b0f97056e7a6c4414c42680d142f5b333662af4d09d9d3be7320fbb719f"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-04/ult-b.webp",
+   "carta": "ult",
+   "nombre": "Ultraje espiritual",
+   "familia": "Apoyos y reacciones",
+   "tipos": [
+    "apoyo",
+    "reaccion"
+   ],
+   "muestra": "Una de las favoritas de Jonathan: la reacción contra el espíritu.",
+   "sha256": "e6befa9914abc57189d37c707c3b122249f66ec53bbb67f60228f6cdeaab5d5e",
+   "no_copiar": "la columna del fondo"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-07/espejo_plata-a.webp",
+   "carta": "espejo_plata",
+   "nombre": "Espejo de plata",
+   "familia": "Alba y objetos malditos",
+   "tipos": [
+    "marcador",
+    "objeto"
+   ],
+   "muestra": "Objeto maldito protagonista; los naipes son el efecto (excepción).",
+   "sha256": "f3dcde126ad9ba9446630f02101a3b0ee12c5263640c9bfbe44d72457b4083e0"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/mano.webp",
+   "carta": "mano",
+   "nombre": "Mano del mono",
+   "familia": "Alba y objetos malditos",
+   "tipos": [
+    "marcador",
+    "objeto"
+   ],
+   "muestra": "Objeto maldito sobre su cojín, detalle selectivo.",
+   "sha256": "1d15682ef4f5383d883e85c8603a8a3099346e5f641c7422e3f8b43c75ef4431",
+   "no_copiar": "el nicho arqueado del fondo"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-04/espejo_obsidiana-b.webp",
+   "carta": "espejo_obsidiana",
+   "nombre": "Espejo de obsidiana",
+   "familia": "Alba y objetos malditos",
+   "tipos": [
+    "marcador",
+    "objeto"
+   ],
+   "muestra": "Objeto maldito y su reflejo; los naipes son el efecto (excepción).",
+   "sha256": "0d0f21a849b8f17e22f2f5be50e48fb39bcb7e7078278d31650f284aceb9351a"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-06/posesion-a.webp",
+   "carta": "posesion",
+   "nombre": "Posesión demoníaca",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "El efecto sobre una persona genérica «en blanco».",
+   "sha256": "dccee18e2403e993a568fb8ad07c24010c4ae5a18a032a1feadbbb4017704394",
+   "no_copiar": "las ventanas arqueadas del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/interferencia.webp",
+   "carta": "interferencia",
+   "nombre": "Interferencia",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "El efecto sobre los aparatos, sin personas.",
+   "sha256": "b66bb7d133a1f481043fb461b9a4b8b1b8a0326d9a8a28dec4f75584cd550919"
+  },
+  {
+   "ruta": "web/miniaturas/a07@2x.webp",
+   "carta": "presencia",
+   "nombre": "Presencia",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "Persona genérica que siente el efecto.",
+   "sha256": "c1a06443f29a6b71160ede6c14b2587556400e55064ac58399036bce6591336d",
+   "no_copiar": "el corredor de arcos"
+  },
+  {
+   "ruta": "web/revision/revision-tanda-03-impresion-ronda-2/caceria-a.webp",
+   "carta": "caceria",
+   "nombre": "Cacería",
+   "familia": "Acciones del ánima",
+   "tipos": [
+    "anima"
+   ],
+   "muestra": "Personas genéricas huyendo del ánima.",
+   "sha256": "684193a00382575699f559653ef3329d9cf6245fb2e76327139e4ab0d056c92c",
+   "no_copiar": "el corredor de arcos"
   },
   {
    "ruta": "web/miniaturas/h04@2x.webp",
    "carta": "h3",
    "nombre": "Lluvia de objetos",
-   "familia": "Mazo del ánima",
+   "familia": "Habilidades de evidencia",
    "tipos": [
-    "anima",
     "habilidad"
    ],
-   "muestra": "Personas como modelo simplificado «en blanco», genérico.",
-   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc"
+   "muestra": "Personas genéricas «en blanco»; objetos en el aire.",
+   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc",
+   "general": true
   },
   {
-   "ruta": "web/revision/revision-tanda-03-impresion/arte/h2-a.webp",
+   "ruta": "web/revision/revision-tanda-03-impresion/h2-a.webp",
    "carta": "h2",
    "nombre": "Lamento",
-   "familia": "Mazo del ánima",
+   "familia": "Habilidades de evidencia",
    "tipos": [
-    "anima",
     "habilidad"
    ],
-   "muestra": "Cuarto concreto: sala de música con piano y biombo, sin arcos.",
-   "sha256": "7663c0bf7af618ebda35834f4c69b6a683764df069ab053d3a695dba2bc2972b"
+   "muestra": "Cuarto concreto: sala de música con piano y biombo.",
+   "sha256": "5084414937bc0c6c3a4144d9f7694e19ba4b03223dee43494f60e3f3943b611d"
+  },
+  {
+   "ruta": "web/revision/dictado-casona-04/ev0-a.webp",
+   "carta": "ev0",
+   "nombre": "Bajo cero",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "Bajo cero: el vaho y la escarcha se leen de inmediato.",
+   "sha256": "09b3e01398c09380fb94935fce26fb84438c69eb1a9d3ba5195a7dc5724051b2"
   },
   {
    "ruta": "web/ediciones/03/frentes/ev6.webp",
@@ -68,63 +201,183 @@
    "tipos": [
     "evidencia"
    ],
-   "muestra": "El indicio de cerca, puerta de una sola bisagra, color concreto.",
+   "muestra": "Sutil: el indicio entra bajo la puerta.",
    "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
   },
   {
-   "ruta": "web/revision/retoques-tanda-03-ronda-2/arte/ev1-c.webp",
-   "carta": "ev1",
-   "nombre": "Huellas de ceniza",
+   "ruta": "web/ediciones/03/frentes/ev2.webp",
+   "carta": "ev2",
+   "nombre": "Susurros",
    "familia": "Evidencias",
    "tipos": [
     "evidencia"
    ],
-   "muestra": "Huellas reconocibles y planas sobre el piso, ceniza agrupada con brillo suave.",
-   "sha256": "adcd723897888aa1f6bfb481cd77feb0096423e69403f0c54655fba12760e025"
+   "muestra": "Susurros: el indicio sale de la grabadora.",
+   "sha256": "157ee11ac6ed23518f4cacb7d73389bf2221eaf2645b829b5594962e05f13a31"
   },
   {
-   "ruta": "web/revision/retoques-04/id_mulata-a.webp",
-   "carta": "id_mulata",
-   "nombre": "La Mulata de Córdoba",
+   "ruta": "web/mesa/cartas/ev5.webp",
+   "carta": "ev5",
+   "nombre": "Marcas en el espejo",
+   "familia": "Evidencias",
+   "tipos": [
+    "evidencia"
+   ],
+   "muestra": "La marca en el espejo, de cerca.",
+   "sha256": "fba54be27340867c5930ce7dd82a2e71d1961e310e5134d6d4e8449d2cd393c2",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/id_charro.webp",
+   "carta": "id_charro",
+   "nombre": "Charro Negro",
    "familia": "Identidades",
    "tipos": [
     "identidad"
    ],
-   "muestra": "Ánima sola con su tono de piel propio, en su celda.",
-   "sha256": "f5fa3b806928e60407780db30a197fbeefb688e907a954e7c3679d1668763777"
+   "muestra": "Ánima sola con su caballo, de noche.",
+   "sha256": "cea6fcb65fc9112306a99aadc72d87060e4453a2f95f60e049ac73083a70d95d",
+   "no_copiar": "la arcada del fondo"
   },
   {
-   "ruta": "web/revision/dictado-casona-06/id_bruja-a.webp",
-   "carta": "id_bruja",
-   "nombre": "La Bruja",
+   "ruta": "web/ediciones/03/frentes/id_aparecido.webp",
+   "carta": "id_aparecido",
+   "nombre": "Aparecido",
    "familia": "Identidades",
    "tipos": [
     "identidad"
    ],
-   "muestra": "Ánima sola en un cuarto concreto: hierbas colgadas, olla y fogón; sin arcos.",
-   "sha256": "9477faee068990e115cdc8566969f440e9c80cf11d0e93ff1f3963eafdd2cb7d"
+   "muestra": "Ánima sola en el umbral, rostro simple.",
+   "sha256": "fc9215ba99cbb09acd52db36fc76df8c04069551d26aaa54b1a934662417ccc8"
   },
   {
-   "ruta": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+   "ruta": "web/revision/retoques-tanda-03/id_demonio-a.webp",
+   "carta": "id_demonio",
+   "nombre": "Demonio",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Ánima apenas sugerida bajo la escalera.",
+   "sha256": "d823ed7f9ab79cb6cccf7654969efc0c22dff7dfb44b268bad9b8bc5828ff7ad"
+  },
+  {
+   "ruta": "web/revision/revision-tanda-03-impresion-ronda-2/id_chocarrero-a.webp",
+   "carta": "id_chocarrero",
+   "nombre": "El Espíritu Chocarrero",
+   "familia": "Identidades",
+   "tipos": [
+    "identidad"
+   ],
+   "muestra": "Una de las favoritas de Jonathan: movimiento y objetos en el aire.",
+   "sha256": "e3143325a5038c87fd0a3270df14352df20c35364db1042a7ec1cc93953e0c7f"
+  },
+  {
+   "ruta": "web/mesa/cartas/es_charro.webp",
+   "carta": "es_charro",
+   "nombre": "Trato con el diablo",
+   "familia": "Espantos",
+   "tipos": [
+    "espanto"
+   ],
+   "muestra": "Monocromo carmín, solo el ánima y el pacto que arde.",
+   "sha256": "f570c9391d4941810dd8b0878180bd0a6e0b5874afa542beec25af60b8653e0b",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/es_yohualtepuztli.webp",
    "carta": "es_yohualtepuztli",
    "nombre": "Hacha nocturna",
    "familia": "Espantos",
    "tipos": [
     "espanto"
    ],
-   "muestra": "Monocromo carmín, solo el ánima, exterior sin arcos.",
-   "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
+   "muestra": "Monocromo carmín, solo el ánima, exterior.",
+   "sha256": "3b622c0d600559d56e929cf84ad5f3b271b6585596e0265d5d0e09eb39ecbbfe"
   },
   {
-   "ruta": "web/revision/retoques-locales-02/es_uaychivo-a.webp",
-   "carta": "es_uaychivo",
-   "nombre": "Mirada de cabra",
+   "ruta": "web/mesa/cartas/es_cucuy.webp",
+   "carta": "es_cucuy",
+   "nombre": "Desde la penumbra",
    "familia": "Espantos",
    "tipos": [
     "espanto"
    ],
-   "muestra": "Monocromo carmín y negro, la amenaza del ánima en primer plano.",
-   "sha256": "05b2a8b755c226b117475d469da18924b4a3d25ab120c9734b64f8e5c4e8d492"
+   "muestra": "Monocromo carmín y sombra; amenaza desde la penumbra.",
+   "sha256": "53e5a060ec5eff94d6758d1509f62dc1f5ee46fece9c801d16cc52de9e1d1752",
+   "no_copiar": "las guirnaldas de papel picado y los arcos"
+  },
+  {
+   "ruta": "web/revision/montaje-01/rol_curandero-a.webp",
+   "carta": "rol_curandero",
+   "nombre": "El curandero",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigador con su identidad y su piel.",
+   "sha256": "5a1f389bb86a3f665699b620065eb7fe694b39b6b69e88f51571f31ec298a1e8",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/revision/guardaespaldas-tanda-03/rol_guardaespaldas-b.webp",
+   "carta": "rol_guardaespaldas",
+   "nombre": "El guardaespaldas",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigador con su identidad y su piel, en acción.",
+   "sha256": "79af289867eabc0c3766bf1b183fe2c82fafe2dcc993fa2851aafe8fd9be890a",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/revision/montaje-01/rol_sensitivo-a.webp",
+   "carta": "rol_sensitivo",
+   "nombre": "El sensitivo",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigador con su identidad y su piel.",
+   "sha256": "7aeca65c7d7c6d1c95b75ff9270bb63b8f8ba9eb5c460f7ce549c38e11fddf31",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/revision/montaje-01/rol_devota-a.webp",
+   "carta": "rol_devota",
+   "nombre": "La devota",
+   "familia": "Roles",
+   "tipos": [
+    "rol"
+   ],
+   "muestra": "Investigadora con su identidad y su piel.",
+   "sha256": "bfefbe59ab6408939e1a84cd2a5a03c0313bf04bca23d0081fb753785ddb1924",
+   "no_copiar": "los arcos y el vitral del fondo"
+  },
+  {
+   "ruta": "web/revision/velar-tanda-03/rol_velar-a.webp",
+   "carta": "rol_velar",
+   "nombre": "Velar",
+   "familia": "Cartas de espíritu",
+   "tipos": [
+    "espiritu"
+   ],
+   "muestra": "Espíritu translúcido del investigador.",
+   "sha256": "abbbd29b78ef5aa77ff1a538c8a98e309f16fadaac62bc029eb3af894ffcd3a7",
+   "no_copiar": "los arcos del fondo"
+  },
+  {
+   "ruta": "web/mesa/cartas/rol_manifestar.webp",
+   "carta": "rol_manifestar",
+   "nombre": "Manifestar",
+   "familia": "Cartas de espíritu",
+   "tipos": [
+    "espiritu"
+   ],
+   "muestra": "Espíritu translúcido del investigador.",
+   "sha256": "e1986f19717568512766998e84333988cf0309ec479a7776fcf68aa940042b27",
+   "no_copiar": "los arcos del fondo"
   }
  ],
  "historial": [

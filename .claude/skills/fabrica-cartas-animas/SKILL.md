@@ -15,7 +15,7 @@ Distinguir el encargo antes de generar. **Propuesta nueva:** resolver la escena 
 - **El papel picado es técnica, no utilería:** calados en telas y cerámica; nada de guirnaldas colgadas de fondo.
 - **Personas según el mazo:** en acciones del ánima y habilidades, un modelo simplificado «en blanco» (persona genérica sin la identidad de ningún investigador, como en Presencia o Cacería); en cartas de investigador, el investigador con su tono de piel real tomado de su retrato.
 - **Sin velo amarillo**, fondos de color concreto sin degradados, rostros simples y materiales agrupados en formas grandes.
-- Adjuntar las **dos cartas de punto de estilo de la familia** (`guias/punto-de-estilo.json`, campo `tipos`) y pegar el párrafo de punto de estilo **y** el de la Tanda 03.
+- Adjuntar las **cartas de punto de estilo de la familia** (`guias/punto-de-estilo.json`, campo `tipos`; respetar su `no_copiar`) y pegar el párrafo de punto de estilo **y** el de la Tanda 03.
 
 Antes de todo, leer las [reglas por familia](referencias/familias.md). Son indicaciones del autor y prevalecen sobre fichas y guiones anteriores. En resumen:
 

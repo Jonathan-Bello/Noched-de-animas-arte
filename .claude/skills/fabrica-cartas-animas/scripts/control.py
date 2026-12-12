@@ -92,13 +92,13 @@ def plantilla(p):
 
 
 def punto_de_estilo(tipo=None):
-    """Anclas de estilo de la familia de la carta (campo «tipos»); si ninguna coincide, todas."""
+    """Anclas de estilo de la familia de la carta (campo «tipos»); si ninguna coincide, las «general»."""
     p = R / PUNTO
     if not p.is_file():
         return None
     refs = json.loads(p.read_text(encoding="utf-8"))["referencias"]
     propias = [x["ruta"] for x in refs if tipo and tipo in x.get("tipos", [])]
-    return propias or [x["ruta"] for x in refs]
+    return propias or [x["ruta"] for x in refs if x.get("general")] or [x["ruta"] for x in refs]
 
 
 def comprobar_retoque(variante, resultado):

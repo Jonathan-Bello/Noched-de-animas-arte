@@ -39,7 +39,7 @@ Jonathan confirmó (11-dic-2026) que Escalofrío, Presencia y Cacería ya cumple
 
 ## 5. Referencias de acabado
 
-Las cartas de `guias/punto-de-estilo.json` se cambiaron el 11-dic-2026 por frentes de la Tanda 03 sin arcos, **dos por familia**: Respirar hondo y Limpia con huevo (investigadores), Lluvia de objetos y Lamento (mazo del ánima), Olor a azufre y Huellas de ceniza (evidencias), La Mulata de Córdoba y La Bruja (identidades), Hacha nocturna y Mirada de cabra (Espantos). Cada encargo adjunta solo las dos de su familia (`control.py` las elige por el tipo de carta). Travesura, La Llorona y Espejo de mano dejaron de adjuntarse porque sus arcos empujaban al estilo anterior.
+Las cartas de `guias/punto-de-estilo.json` se cambiaron el 11-dic-2026 por **las favoritas de Jonathan en cada una de las diez familias**, al menos dos por familia (lista en [estilo-simple.md](estilo-simple.md)). Cada encargo adjunta solo las de su familia (`control.py` las elige por el tipo de carta; las familias sin anclas usan las marcadas «general»). Donde una ancla tiene arcos o papel picado colgado, `no_copiar` lo dice: de ella se toma el acabado, no el escenario. Travesura, La Llorona y Espejo de mano dejaron de adjuntarse.
 
 ## Párrafo para el prompt (pegar después del párrafo de punto de estilo)
 

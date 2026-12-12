@@ -226,7 +226,8 @@ class Fabrica:
         punto = R / "guias/punto-de-estilo.json"
         for x in (json.loads(punto.read_text(encoding="utf-8"))["referencias"] if punto.is_file() else []):
             if tipo in x.get("tipos", []) and x.get("carta") != cid:
-                add(x["ruta"], "acabado de la familia", f"«{x['nombre']}», punto de estilo de la Tanda 03: {x['muestra']}")
+                nota = f" No copiar {x['no_copiar']}." if x.get("no_copiar") else ""
+                add(x["ruta"], "acabado de la familia", f"«{x['nombre']}», punto de estilo de la Tanda 03: {x['muestra']}{nota}")
                 n = 3
         for o in self.desc.values():
             if o["tipo"] in tipos and o["estado"] == "conservar" and o["id"] != cid and o["id_arte"] and n < 3:
