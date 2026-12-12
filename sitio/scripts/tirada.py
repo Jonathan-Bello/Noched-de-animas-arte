@@ -111,9 +111,9 @@ def planificar(edicion, corduras, cantidad_cordura, ruta_recurso):
             continue
         frente = ruta_recurso("frentes", c["id"], c["frente"])
         vuelta = ruta_recurso("reversos", c["reverso"], reversos[c["reverso"]])
-        piezas.extend([(frente, vuelta, False)] * c["cantidad"])
+        piezas.extend([(frente, vuelta)] * c["cantidad"])
     retratos = cycle(corduras)
-    piezas.extend((*next(retratos), False) for _ in range(cantidad_cordura))
+    piezas.extend(next(retratos) for _ in range(cantidad_cordura))
     if len(piezas) != edicion["totales"]["piezas"]:
         raise ValueError("El total de la tirada no coincide con el manifiesto")
     return [piezas[n:n + POR_HOJA] for n in range(0, len(piezas), POR_HOJA)]
