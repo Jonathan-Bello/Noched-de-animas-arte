@@ -13,7 +13,7 @@ Distinguir el encargo antes de generar. **Propuesta nueva:** resolver la escena 
 
 - **Fondos en un lugar concreto, sin arcos ni pilares genéricos.** Elegir el cuarto (`guias/espacios-casona.json`) y escribirlo en el guion.
 - **El papel picado es técnica, no utilería:** calados en telas y cerámica; nada de guirnaldas colgadas de fondo.
-- **Personas según el mazo:** en acciones del ánima y habilidades, un modelo humano simplificado en blanco, genérico; en cartas de investigador, el investigador con su tono de piel real tomado de su retrato.
+- **Personas según el mazo:** en acciones del ánima y habilidades, un modelo simplificado «en blanco» (persona genérica sin la identidad de ningún investigador, como en Presencia o Cacería); en cartas de investigador, el investigador con su tono de piel real tomado de su retrato.
 - **Sin velo amarillo**, fondos de color concreto sin degradados, rostros simples y materiales agrupados en formas grandes.
 - Pegar en cada encargo el párrafo de punto de estilo **y** el de la Tanda 03.
 

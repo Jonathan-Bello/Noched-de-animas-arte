@@ -25,7 +25,7 @@ Jonathan votó el estilo general y la composición de cada tipo de carta en el l
 | Reacciones | **El investigador y su gesto**, emoción reconocible y amable | Le encanta. |
 | Apoyos | Como herramientas: el remedio protagoniza | Son casi herramientas; siguen el estándar de las herramientas. |
 | Objetos | **Retrato del objeto**, centrado | Predomina el elemento central; en uso solo si el concepto lo pide. |
-| Acciones del ánima y habilidades | **El investigador vive el efecto**, como modelo humano simplificado en blanco (Tanda 03) | En los efectos se ve lo que le pasa al investigador. |
+| Acciones del ánima y habilidades | **El investigador vive el efecto**, como modelo simplificado «en blanco», sin identidad (Tanda 03) | En los efectos se ve lo que le pasa al investigador. |
 | Identidades | **Cuerpo entero en su lugar** | Prefiere el retrato de cuerpo entero. |
 | Espantos | **El ánima domina**, encuadre cerrado (el plano medio con la casa también vale) | A se usa más; ambas sirven. |
 | Evidencias | **El indicio de cerca** | Lo importante es que se vea el indicio. |
@@ -61,7 +61,7 @@ Jonathan votó el estilo general y la composición de cada tipo de carta en el l
 
 ## Acciones del ánima y habilidades
 
-Cuando el efecto le pasa a una persona, se dibuja un **modelo humano simplificado en blanco**: figura genérica en crema y blanco, teñida por la familia de color, sin piel propia ni rasgos de un investigador concreto, como en Travesura y Lluvia de objetos. Las cartas antiguas con investigadores a color (Presencia, Cacería) se quedan como están. Antes de rehacer una carta aprobada, confirmar con Jonathan qué no le gusta de la actual.
+Cuando el efecto le pasa a una persona, se dibuja un **modelo simplificado «en blanco»**: una persona genérica que no es ningún investigador concreto, con rasgos simples y ropa en los colores de la escena, sin los rasgos que identifican a un personaje. Así están Escalofrío, Presencia, Cacería, Travesura y Lluvia de objetos. «En blanco» significa sin identidad, no pintado de blanco. Antes de rehacer una carta aprobada, confirmar con Jonathan qué no le gusta de la actual.
 
 ## Lo que el filtro no ve
 

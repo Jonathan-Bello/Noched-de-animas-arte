@@ -60,7 +60,7 @@ def revisar(card_id, tipo, texto):
                    "y su soporte visible")
     if familia(card_id, tipo) in MAZO_ANIMA and NOMBRADOS.search(texto):
         obs.append(f"persona «{NOMBRADOS.search(texto).group(0)}» en carta del mazo del ánima: dibujar un modelo "
-                   "humano simplificado en blanco, genérico, sin identidad ni tono de piel")
+                   "simplificado «en blanco»: persona genérica, sin la identidad ni los rasgos de un investigador")
     if REPLICA.search(texto):
         obs.append(f"réplica «{REPLICA.search(texto).group(0)}»: proponer una escena nueva de la misma leyenda")
     return obs

@@ -21,11 +21,11 @@ Si un encargo produce **arcos genéricos, papel picado colgado sin motivo o pers
 
 | Mazo de la carta | Cómo se dibuja una persona | Ejemplos aprobados |
 |---|---|---|
-| **Mazo del ánima** (acciones del ánima y habilidades) | **Modelo humano simplificado en blanco**: figura genérica en crema y blanco, teñida por la familia de color de la escena. Sin tono de piel propio ni rasgos o vestuario que identifiquen a un investigador concreto. Representa a «cualquier investigador», porque el efecto le pasa a cualquiera. | Travesura (`a03`), Lluvia de objetos (`h04`) |
+| **Mazo del ánima** (acciones del ánima y habilidades) | **Modelo simplificado «en blanco»**: una persona genérica que no es ningún investigador concreto. Rasgos simples, ropa sencilla de época y colores de la escena, sin los rasgos que identifican a Inés, Rafael, Tomás, Amalia o el Padre Mateo (la flor naranja de Inés, el chaleco verde de Rafael, el sarape de Tomás, el rebozo de Amalia, el abrigo del Padre). Representa a «cualquier investigador», porque el efecto le pasa a cualquiera. «En blanco» significa sin identidad, no pintado de blanco. | Escalofrío, Presencia, Cacería, Travesura (`a03`), Lluvia de objetos (`h04`) |
 | **Mazo de investigadores** (herramientas, apoyos, reacciones, objetos) y roles | **El investigador con su identidad**, incluido **su tono de piel real**, tomado de su retrato aprobado (`fabrica/PERSONAJES.md`, `fabrica/CONTINUIDAD.md`). Adjuntar el retrato o el recorte de su mano. La luz de la escena colorea el ambiente, pero no blanquea ni amarillea la piel. | Respirar hondo (Rafael), Limpia con huevo («la piel coincide con Amalia») |
 | **Identidades y Espantos** | Solo el ánima, con su propio tono (la Mulata de Córdoba es afrodescendiente). Nadie más. | La Mulata de Córdoba (Edición 03) |
 
-Las cartas antiguas del mazo del ánima que muestran investigadores a color (Presencia, Cacería) quedan como están; las escenas nuevas usan el modelo blanco.
+Jonathan confirmó (11-dic-2026) que Escalofrío, Presencia y Cacería ya cumplen esta regla: no se rehacen.
 
 ## 4. Color y acabado
 
@@ -45,6 +45,6 @@ Las anclas de `guias/punto-de-estilo.json` siguen dando el grano y las capas del
 
 ```text
 Estilo vigente (Tanda 03): la escena ocurre en un lugar concreto [LUGAR y sus dos anclas]; no dibujes arcos, pilares ni columnas genéricos, ni guirnaldas de papel picado colgadas: el papel picado está solo en la técnica de recorte y en los calados de telas y cerámica. De las cartas de estilo adjuntas toma solo el acabado de papel, no su escenario. Una familia de color dominante, sin velo amarillo; fondos de color concreto, sin degradados ni halos. Rostros con formas simples. Materiales como tierra, ceniza o escarcha agrupados en formas grandes.
-[Mazo del ánima] Si aparece una persona, es un modelo humano simplificado en blanco y crema, genérico, sin tono de piel ni rasgos de un personaje concreto.
+[Mazo del ánima] Si aparece una persona, es una figura simplificada y genérica que no es ningún investigador concreto: rasgos simples, ropa sencilla en los colores de la escena, sin la flor naranja de Inés, el chaleco verde de Rafael, el sarape de Tomás, el rebozo de Amalia ni el abrigo del Padre Mateo.
 [Mazo de investigadores] El investigador conserva su identidad y su tono de piel del retrato adjunto; la luz no la blanquea ni la amarillea.
 ```

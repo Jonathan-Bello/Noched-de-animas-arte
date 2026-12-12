@@ -36,7 +36,7 @@
     "espacio": "Perspectiva ilustrada con planos espaciales coherentes, superposición clara y profundidad por escala/tono. Rejas separadas de personajes; ventanas con vano y exterior comprensible.",
     "fantasmas": "Ver Escalofrío, El Guardián, Ronda nocturna y El espíritu. Translucidez por capas de tono y transparencia de partes del fondo a través de la figura, preservando anatomía y expresión. Sin aura brillante, recorte blanco opaco ni desenfoque fotográfico.",
     "fondo_tanda_03": "Cada escena ocurre en un lugar concreto con su ID de guias/espacios-casona.json y dos anclas del cuarto. Sin arcos, pilares ni columnas genéricos; solo si el lugar los tiene y se ven desde el encuadre.",
-    "personas_tanda_03": "Mazo del ánima (acciones y habilidades): persona como modelo humano simplificado en blanco y crema, genérico, sin tono de piel ni rasgos de un investigador. Mazo de investigadores y roles: el investigador con su identidad y su tono de piel del retrato aprobado. Identidades y Espantos: solo el ánima con su tono propio."
+    "personas_tanda_03": "Mazo del ánima (acciones y habilidades): persona como modelo simplificado «en blanco», es decir genérico y sin la identidad ni los rasgos de un investigador concreto, con ropa en los colores de la escena (Escalofrío, Presencia, Cacería, Travesura, Lluvia de objetos). Mazo de investigadores y roles: el investigador con su identidad y su tono de piel del retrato aprobado. Identidades y Espantos: solo el ánima con su tono propio."
   },
   "familias": {
     "herramientas_objetos": {
