@@ -9,14 +9,18 @@
 
 Pasamos de un extremo al otro porque el estilo estaba descrito con adjetivos. **Desde ahora manda la imagen, no la descripción.** Las cartas que Jonathan marque como «en el punto» en la página de calibración (`calibracion-estilo-01`) se adjuntan a **todo** encargo, sean de la familia que sean, además de las referencias de la carta. Este texto solo explica qué tienen esas cartas.
 
-## Anclas elegidas (28-nov-2026)
+## Anclas vigentes (11-dic-2026)
+
+Desde la Tanda 03 las cartas de punto de estilo son **Respirar hondo, Olor a azufre, Lluvia de objetos, Limpia con huevo, Lamento, Tlahuelpuchi y Hacha nocturna** (`guias/punto-de-estilo.json`). Jonathan conservó las tres primeras y pidió completar con frentes sin arcos. Cada una muestra una regla: piel real del investigador (Respirar hondo, Limpia), modelo «en blanco» del mazo del ánima (Lluvia), cuarto concreto (Lamento, Tlahuelpuchi), indicio de cerca (Olor a azufre) y Espanto carmín (Hacha nocturna). Lo que sigue sobre papel, grano y capas sigue vigente.
+
+## Anclas anteriores (28-nov-2026, retiradas)
 
 En la calibración Jonathan marcó **Travesura (a03), La Llorona (id01) y Espejo de mano (i06)**, todas como `guias/punto-de-estilo.json`. Las tres comparten:
 
 - **Una familia de color dominante** que tiñe toda la escena: vino y magenta en Travesura y en el Espejo, petróleo y azul noche en la Llorona. Encima van acentos de crema, ámbar de vela y cempasúchil. No es un arcoíris de objetos de colores distintos.
 - **Papel con grano moteado** en todas las capas, como de impresión artesanal, con sombreado suave dentro de cada capa. No es pintura lisa ni vector.
 - **Calados de encaje y de flor** en ropa, velos, manteles y cerámica. Es el adorno que más se repite. El papel picado está en la técnica, no colgado de fondo (Tanda 03).
-- **Escenario en varios planos**, en el lugar concreto que pide la escena, sin arcos genéricos (Tanda 03). Travesura y Espejo de mano tienen arcos: de ellas se toma el acabado, no el escenario. El espacio continúa hasta cada borde y el contraste conduce al sujeto.
+- **Escenario en varios planos**, en el lugar concreto que pide la escena, sin arcos genéricos (Tanda 03). Travesura y Espejo de mano tienen arcos; por eso dejaron de ser anclas. El espacio continúa hasta cada borde y el contraste conduce al sujeto.
 - **Figuras simplificadas**: rasgos suaves, siluetas claras y expresión legible. No son realistas ni de caricatura plana.
 
 ## Qué tienen las cartas aprobadas
@@ -35,13 +39,13 @@ Cada límite se revisa en las dos direcciones. Si la imagen cae en cualquiera de
 
 ## Referencias reproducibles del papel
 
-Adjuntar las mismas imágenes de `guias/punto-de-estilo.json` y señalar zonas en ellas. En **Travesura** comparar el guinda de la pared con los morrales. En **La Llorona** comparar el azul en sombra del agua con los pliegues del velo. En **Espejo de mano** mirar el magenta de los arcos y las sombras de la manga. Revisar al 100 % y nuevamente a tamaño de carta. Para un retoque, la zona vecina del máster manda sobre estas referencias.
+Adjuntar las mismas imágenes de `guias/punto-de-estilo.json` y señalar zonas en ellas. En **Limpia con huevo** comparar el verde del muro con el rebozo calado. En **Lamento** mirar el guinda del piso y la madera del piano. En **Hacha nocturna** comparar las capas carmín del monte con la tela de la figura. Revisar al 100 % y nuevamente a tamaño de carta. Para un retoque, la zona vecina del máster manda sobre estas referencias.
 
 El acabado combina moteado fino de tinta, tonos medios dentro de cada capa y sombras cortas donde las capas se tocan. Conservar esos tres rasgos aun cuando se reduzca el número de objetos o se limpie el fondo. Un archivo de textura genérica superpuesto a todo el dibujo no reproduce las sombras del recorte ni las variaciones de tinta del mazo.
 
 ## Párrafo para el prompt (pegar tal cual en cada encargo)
 
 ```text
-Estilo: papel recortado como en los adjuntos Travesura, La Llorona y Espejo de mano. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Prohibir el velo amarillo generalizado que altere la paleta, los blancos o los tonos de piel establecidos. Revisar toda imagen con predominio amarillo antes de publicar. El oro, la luz ámbar de una fuente visible y el cempasúchil pueden aparecer como acentos localizados.
+Estilo: papel recortado como en los adjuntos de punto de estilo (Respirar hondo, Olor a azufre, Lluvia de objetos, Limpia con huevo, Lamento, Tlahuelpuchi y Hacha nocturna); toma su acabado, no su composición. Modela el volumen con cantos, sombras cortas de contacto y tonos medios dentro de las capas. Integra grano fino y moteado de tinta visible al ampliar, incluso en sombras, muros y superficies lisas. Conserva la riqueza de papel aunque haya pocos objetos. Usa una familia cromática y acentos de luz según la escena. Prohibir el velo amarillo generalizado que altere la paleta, los blancos o los tonos de piel establecidos. Revisar toda imagen con predominio amarillo antes de publicar. El oro, la luz ámbar de una fuente visible y el cempasúchil pueden aparecer como acentos localizados.
 Dibuja el escenario completo hasta los cuatro bordes, con formas y textura que continúen naturalmente. Centra la lectura y baja el contraste cerca de los bordes. Resuelve el lugar en planos de profundidad y usa ornamentos solo cuando correspondan. Entrega una ilustración que funcione sola, sin marco ni franjas para texto.
 ```

@@ -1,24 +1,80 @@
 {
- "descripcion": "Cartas que el autor marcó «en el punto» de estilo. Van adjuntas en todo encargo de ilustración (control.py lo exige).",
- "origen": "fabrica/tirajes/calibracion-estilo-01/seleccion.json",
+ "descripcion": "Cartas de punto de estilo de la Tanda 03 (11-dic-2026): Jonathan conservó Respirar hondo, Olor a azufre y Lluvia de objetos y pidió a Claude completar con frentes sin arcos. Van adjuntas en todo encargo de ilustración (control.py lo exige). Se toma de ellas el acabado y las reglas que muestra cada una, no su composición.",
+ "origen": "Indicación de Jonathan del 11-dic-2026; frentes oficiales de web/ediciones/03.json",
  "referencias": [
   {
-   "ruta": "web/miniaturas/a03@2x.webp",
-   "carta": "a03",
-   "nombre": "Travesura",
-   "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024"
+   "ruta": "web/revision/fondos-casona-01/resp-b.webp",
+   "carta": "resp",
+   "nombre": "Respirar hondo",
+   "muestra": "Mazo de investigadores: Rafael con su tono de piel real, en el patio concreto.",
+   "sha256": "42250730cb6b15155a08fcda2b57f2d727189d77325a1d91eb7b56f582d4aadc"
   },
   {
-   "ruta": "web/miniaturas/id01@2x.webp",
-   "carta": "id01",
-   "nombre": "La Llorona",
-   "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922"
+   "ruta": "web/ediciones/03/frentes/ev6.webp",
+   "carta": "ev6",
+   "nombre": "Olor a azufre",
+   "muestra": "Evidencia: el indicio de cerca, puerta de una sola bisagra, color concreto.",
+   "sha256": "41001631c89a28dfbff589f1bf247cc80e80f146387329af23732d79fb68ab10"
   },
   {
-   "ruta": "web/miniaturas/i06@2x.webp",
-   "carta": "i06",
-   "nombre": "Espejo de mano",
-   "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f"
+   "ruta": "web/miniaturas/h04@2x.webp",
+   "carta": "h3",
+   "nombre": "Lluvia de objetos",
+   "muestra": "Mazo del ánima: personas como modelo simplificado «en blanco», genérico.",
+   "sha256": "7c00b91fe1ef463a44118148a08407092bc45e11a756ad152fb171919a79accc"
+  },
+  {
+   "ruta": "web/revision/retoques-tanda-03-ronda-2/arte/limpia-a.webp",
+   "carta": "limpia",
+   "nombre": "Limpia con huevo",
+   "muestra": "Investigadora con su piel (Amalia), rostro simple, verde dominante sin velo amarillo.",
+   "sha256": "7357ccdcdaa270f3e81bf5c5ab84d3758d3cfcea8712555ff67aab9f9193f4a7"
+  },
+  {
+   "ruta": "web/revision/revision-tanda-03-impresion/arte/h2-a.webp",
+   "carta": "h2",
+   "nombre": "Lamento",
+   "muestra": "Cuarto concreto: sala de música con piano y biombo, sin arcos.",
+   "sha256": "7663c0bf7af618ebda35834f4c69b6a683764df069ab053d3a695dba2bc2972b"
+  },
+  {
+   "ruta": "web/ediciones/03/frentes/id_tlahuelpuchi.webp",
+   "carta": "id_tlahuelpuchi",
+   "nombre": "Tlahuelpuchi",
+   "muestra": "Ánima sola en la cocina: vigas y horno continuos, techo sin papel picado.",
+   "sha256": "8975f34db3ee7fc12f57d6d7c83de4566a95e57855ccda84c945854a0d83d8d0"
+  },
+  {
+   "ruta": "web/revision/retoques-locales-01/es_yohualtepuztli-a.webp",
+   "carta": "es_yohualtepuztli",
+   "nombre": "Hacha nocturna",
+   "muestra": "Espanto en monocromo carmín, solo el ánima, exterior sin arcos.",
+   "sha256": "6746fe489da99e11bf8195f8ef51ff507a5d511bbc26506010f2b3239ae4b087"
+  }
+ ],
+ "historial": [
+  {
+   "retiradas": [
+    {
+     "ruta": "web/miniaturas/a03@2x.webp",
+     "carta": "a03",
+     "nombre": "Travesura",
+     "sha256": "c86fc3558f9ef134ccd785bcc9423091359d728ba49b6c2046ca6a74caea4024"
+    },
+    {
+     "ruta": "web/miniaturas/id01@2x.webp",
+     "carta": "id01",
+     "nombre": "La Llorona",
+     "sha256": "3a3c939dbcdef862e963372da2d5334114610331aa5c3e9ff1cea0f8a6105922"
+    },
+    {
+     "ruta": "web/miniaturas/i06@2x.webp",
+     "carta": "i06",
+     "nombre": "Espejo de mano",
+     "sha256": "8620c028ec44c01aaae694eade33a76ae52b747c67b976394e2f83719948353f"
+    }
+   ],
+   "motivo": "Travesura y Espejo de mano tienen arcos de fondo y empujaban al estilo anterior. Reemplazadas por frentes de la Tanda 03 (11-dic-2026)."
   }
  ]
 }

@@ -39,7 +39,7 @@ Jonathan confirmó (11-dic-2026) que Escalofrío, Presencia y Cacería ya cumple
 
 ## 5. Referencias de acabado
 
-Las anclas de `guias/punto-de-estilo.json` siguen dando el grano y las capas del papel, pero **Travesura y Espejo de mano tienen arcos de fondo**: de ellas se toma solo el acabado, nunca el escenario. Para el fondo, adjuntar un frente de la Edición 03 sin arcos y de la misma familia, por ejemplo Detector EMF (`web/ediciones/03/frentes/t4.webp`), Grabadora (`t2.webp`), Lluvia de objetos (`web/miniaturas/h04@2x.webp`) o La Mulata de Córdoba (`id_mulata.webp`).
+Las cartas de `guias/punto-de-estilo.json` se cambiaron el 11-dic-2026 por frentes de la Tanda 03 sin arcos: Respirar hondo, Olor a azufre, Lluvia de objetos (conservadas por Jonathan), Limpia con huevo, Lamento, Tlahuelpuchi y Hacha nocturna. Travesura, La Llorona y Espejo de mano dejaron de adjuntarse porque sus arcos empujaban al estilo anterior. Para el fondo de una escena, adjuntar además un frente de la Edición 03 de la misma familia y sin arcos.
 
 ## Párrafo para el prompt (pegar después del párrafo de punto de estilo)
 
