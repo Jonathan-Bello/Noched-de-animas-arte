@@ -4,7 +4,7 @@
   "commit_arte": "2214977469bcf22196548ad4afd30a3242ef0af9",
   "juego": {
     "repositorio": "Jonathan-Bello/NOCHE-DE-ANIMAS",
-    "commit": "a832d3ab1ede2c6559e41ab601fd10bb13b8cd8c"
+    "commit": "c5619d2a88d8ad974675a1d6f9cf132200d5ba2b"
   },
   "cartas": [
     {
@@ -391,54 +391,6 @@
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       },
       "estado": "frente_de_mesa_conservado"
-    },
-    {
-      "id": "radio",
-      "nombre": "Radio",
-      "tipo": "objeto",
-      "mazo": "investigadores",
-      "cantidad": 2,
-      "reverso": "back01",
-      "expansion": "objetos",
-      "uso": "Pasa 1 carta de tu mano a otro investigador vivo.",
-      "frente": {
-        "archivo": "web/revision/dictado-casona-05/radio-a.webp",
-        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
-        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
-      },
-      "estado": "frente_aprobado",
-      "seleccion": {
-        "lote": "dictado-casona-05",
-        "opcion": "a",
-        "sha256": "30e3b19502d677dff10d4415b3f0f2a1a8a3f29f49de224a860b59438339fe81",
-        "evidencia": "Dictado 05. Nota del autor «aprobada», aplicada a la única propuesta nueva del lote."
-      }
-    },
-    {
-      "id": "tablilla",
-      "nombre": "Tablilla espiritista",
-      "tipo": "objeto",
-      "mazo": "investigadores",
-      "cantidad": 1,
-      "reverso": "back01",
-      "expansion": "objetos",
-      "uso": "Elige a un espíritu: desde ahora puede hablar con normalidad.",
-      "frente": {
-        "archivo": "web/ediciones/03/frentes/tablilla.webp",
-        "sha256": "f2454573701b54eadd743583e25d8bee2f50205c09c15a228748367a31f6fc7d"
-      },
-      "estado": "frente_aprobado",
-      "ilustracion": {
-        "archivo": "web/revision/retoques-06/tablilla-a.webp",
-        "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
-        "commit": "8c70b2a95cf9157ee43fda0871393c51bf0d7dd8"
-      },
-      "seleccion": {
-        "lote": "dictado-casona-02",
-        "opcion": "original",
-        "sha256": "25ffb1ba014455eaac218de4d02be3c8d05e385d9f56d33d1053ab0929931f2b",
-        "evidencia": "Todas esas que me dijiste pendientes, estan confimadas."
-      }
     },
     {
       "id": "mano",
@@ -2573,6 +2525,166 @@
       },
       "estado": "provisional_conservado",
       "nota": "Contraste confirmado por el autor. Icono de Cacería elevado 1 mm junto al 4. Pendiente de comprobar el clip en una tarjeta física."
+    },
+    {
+      "id": "rasgo_rencorosa",
+      "nombre": "Rencorosa",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Primer golpe",
+      "uso": "Cada vez que muere un investigador, los dem�s pierden 2 de cordura y el �nima roba 1 carta.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_rencorosa.webp",
+        "sha256": "053ec3e643cd0e706a4737723f188c5ee6078fc313b9ea2f11f2a1c6abc6750b"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_rencorosa.webp",
+        "sha256": "3b91810b3bf034318e71c0d3bc0a0070a756f451a72b8fb1f4c64a6d53a619ad"
+      }
+    },
+    {
+      "id": "rasgo_sombria",
+      "nombre": "Sombr�a",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Primer golpe",
+      "uso": "La primera muerte: como Rencorosa. Despu�s, la siguiente cacer�a que alcance a alguien (aunque se salve) hace perder 2 de cordura a los dem�s. Una vez.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_sombria.webp",
+        "sha256": "06bb6f637304b40312b667521cbb7718bcf1081dc58e17f319416b5cf5db1946"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_sombria.webp",
+        "sha256": "f2e785be01accbc4443fe4042a81648a8c6d772e40692ae28de191364b635a97"
+      }
+    },
+    {
+      "id": "rasgo_implacable",
+      "nombre": "Implacable",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Segunda evidencia",
+      "uso": "Al confirmarse la 2.� evidencia todos pierden 3. Desde el siguiente turno del �nima, al final de cada turno suyo todos pierden 1.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_implacable.webp",
+        "sha256": "028954221717b16b9aeae6c778ba99504c11f09ff5ed4f701762280217ed3a7c"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_implacable.webp",
+        "sha256": "3f8f02f1ed7360e81891652dc456c88b623b17e84cb75f94a144baaf9a4dbabb"
+      }
+    },
+    {
+      "id": "rasgo_cazadora",
+      "nombre": "Cazadora",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Segunda evidencia",
+      "uso": "Al confirmarse la 2.� evidencia todos pierden 3. En el siguiente turno del �nima lanza una Cacer�a gratis contra el m�s d�bil a su alcance.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_cazadora.webp",
+        "sha256": "04b4bcc5b4a56b1c48e51980468dc8cc2a806b79d0d1d209cbc102f7bfdaf39e"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_cazadora.webp",
+        "sha256": "c792ce3c2c179a5ce708f29b9e2f3e1d40bc3b709707884200c9dd40c902a064"
+      }
+    },
+    {
+      "id": "rasgo_paciente",
+      "nombre": "Paciente",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Reloj",
+      "uso": "El primer �Nada� descarta 2 cartas del mazo de investigadores; cada �Nada� posterior, otras 2.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_paciente.webp",
+        "sha256": "5e1a3ec265429633b9288fb74d221a132f7aaaeb3dd0c14c0e47576f0ba070e8"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_paciente.webp",
+        "sha256": "402cb40f0b8d1cf17a7dbed4273869e0bc2fca3783b02bfcc8f456ec4dd044b6"
+      }
+    },
+    {
+      "id": "rasgo_constante",
+      "nombre": "Constante",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Reloj",
+      "uso": "El primer �Nada� descarta 2 cartas del mazo de investigadores. Despu�s, cada 2 turnos del �nima se descarta 1 carta.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_constante.webp",
+        "sha256": "5f6dca63142df0b0c4a39c756d8b47660c7c59388c7bd09720db5f73313c8567"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_constante.webp",
+        "sha256": "7fc3d2436f3a2388cafcb8421d2cdc1594f4d5c974500356f5f01ee62786b8f0"
+      }
+    },
+    {
+      "id": "rasgo_enganosa",
+      "nombre": "Enga�osa",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Falsedades",
+      "uso": "2 habilidades falsas m�s en el mazo del �nima. Cada habilidad que se revela cuesta 1 de cordura a todos.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_enganosa.webp",
+        "sha256": "a5f93f1f0ef7a25d8cb32883ebbae466c4d86d6c3353ac4516c7569a30f5b71d"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_enganosa.webp",
+        "sha256": "7c1210b2e5db6a877ab65a14f73ce45e90e08902e87bc71fa504bc61017411ea"
+      }
+    },
+    {
+      "id": "rasgo_mimico",
+      "nombre": "M�mico",
+      "tipo": "rasgo",
+      "mazo": "rasgos",
+      "cantidad": 1,
+      "reverso": "rasgo_reverso",
+      "expansion": "rasgos",
+      "familia_rasgo": "Falsedades",
+      "uso": "Una 4.� evidencia falsa guardada en un sobre: si la buscan y el dado da �S��, el �nima responde �S�� y cuenta como confirmada.",
+      "estado": "ilustracion_aprobada_montada",
+      "frente": {
+        "archivo": "web/ediciones/03/frentes/rasgo_mimico.webp",
+        "sha256": "09b5ad121f23c7eefcdbc6e85a9b1a354fb3cc45f1681b34bb5ff7ff542c7ac3"
+      },
+      "ilustracion": {
+        "archivo": "web/miniaturas/rasgos-v7/rasgo_mimico.webp",
+        "sha256": "d5dcf6353e6f7019c1aaa4155c99e5ec52a6a0b32b6694d3a93a0c6f76f582ac"
+      }
     }
   ],
   "reversos": [
@@ -2737,6 +2849,14 @@
         "sha256": "2266b741ea161dd71b89c6ee2856d981c22c714ce9bcb9c9c5f72c4f7b45da37",
         "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
       }
+    },
+    {
+      "id": "rasgo_reverso",
+      "nombre": "Rasgos del �nima",
+      "arte": {
+        "archivo": "web/revision/rasgos-v7/rasgo_reverso.webp",
+        "sha256": "e484401a26de528c1094b77ddac78ae691f7e815875d1464fb0f3d1d340bc891"
+      }
     }
   ],
   "reglamento": {
@@ -2745,17 +2865,17 @@
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
   "totales": {
-    "frentes": 111,
-    "piezas": 169,
+    "frentes": 117,
+    "piezas": 174,
     "animas": 21,
-    "reversos": 18
+    "reversos": 19
   },
   "estilos_reglamento": {
     "archivo": "web/mesa/consulta.css",
     "sha256": "dbe6ba246d52b995dec0e8f1295b9bf40803f3275f9fbb8fffb3ab5495a7b3a6",
     "commit": "911b69ab2c24a1a9bc49f967d0934a6655fe121e"
   },
-  "revision_arte": 20,
+  "revision_arte": 21,
   "estado_editorial": "oficial",
   "referencia_por_identificar": "Duende del archivo"
 }

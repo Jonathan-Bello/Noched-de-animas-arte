@@ -57,7 +57,13 @@ const catalogoPublico = {
 };
 mkdirSync(join(PUBLIC, "fabrica"), { recursive: true });
 writeFileSync(join(PUBLIC, rutaCatalogo), JSON.stringify(catalogoPublico) + "\n");
-execFileSync("python3", [join(SITIO, "scripts/ediciones.py")], { stdio: "inherit" });
+const edicion03 = JSON.parse(readFileSync(join(REPO, "web/ediciones/03.json"), "utf8"));
+const rasgos = edicion03.cartas.filter((carta) => carta.tipo === "rasgo");
+if (rasgos.length > 0 && (rasgos.length !== 8 || !edicion03.reversos.some((reverso) => reverso.id === "rasgo_reverso"))) {
+  throw new Error("La edición v7 requiere los ocho rasgos y su reverso común");
+}
+const imprimir03 = rasgos.length === 8 ? ["--imprimir-edicion-03"] : [];
+execFileSync("python3", [join(SITIO, "scripts/ediciones.py"), ...imprimir03], { stdio: "inherit" });
 generarAvanceRevision(REPO, join(PUBLIC, "web/revision/avance.json"));
 // Marco común (cabecera, menú y pie): hoja independiente y la fuente de títulos.
 cpSync(join(SITIO, "src/estaticos/marco.css"), join(PUBLIC, "marco.css"));
