@@ -1,5 +1,7 @@
 # El punto de estilo del mazo
 
+> **Actualización del 11-dic-2026:** el estilo de la Tanda 03 manda sobre esta página donde choquen (fondos sin arcos, papel picado solo como técnica, personas según el mazo, sin velo amarillo). Ver [estilo-tanda-03.md](estilo-tanda-03.md) y pegar también su párrafo en cada encargo.
+
 ## Historial
 
 - **Intento 1 de prueba-01** (28-nov-2026): rechazado por demasiado realista. Tenía volumen pintado, cuero con poros, costuras y remaches, aparatos de catálogo y un espacio con perspectiva real.
@@ -13,8 +15,8 @@ En la calibración Jonathan marcó **Travesura (a03), La Llorona (id01) y Espejo
 
 - **Una familia de color dominante** que tiñe toda la escena: vino y magenta en Travesura y en el Espejo, petróleo y azul noche en la Llorona. Encima van acentos de crema, ámbar de vela y cempasúchil. No es un arcoíris de objetos de colores distintos.
 - **Papel con grano moteado** en todas las capas, como de impresión artesanal, con sombreado suave dentro de cada capa. No es pintura lisa ni vector.
-- **Calados de encaje y de flor** en ropa, velos, marcos y papel picado. Es el adorno que más se repite.
-- **Escenario en varios planos**, en el lugar que pide la escena. El espacio continúa hasta cada borde y el contraste conduce al sujeto.
+- **Calados de encaje y de flor** en ropa, velos, manteles y cerámica. Es el adorno que más se repite. El papel picado está en la técnica, no colgado de fondo (Tanda 03).
+- **Escenario en varios planos**, en el lugar concreto que pide la escena, sin arcos genéricos (Tanda 03). Travesura y Espejo de mano tienen arcos: de ellas se toma el acabado, no el escenario. El espacio continúa hasta cada borde y el contraste conduce al sujeto.
 - **Figuras simplificadas**: rasgos suaves, siluetas claras y expresión legible. No son realistas ni de caricatura plana.
 
 ## Qué tienen las cartas aprobadas

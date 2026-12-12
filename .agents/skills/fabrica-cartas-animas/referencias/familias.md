@@ -17,7 +17,7 @@ De 65 elecciones, Jonathan conservó el original en 47 y eligió una propuesta e
 
 Jonathan votó el estilo general y la composición de cada tipo de carta en el lote `estilo-01`. Estas elecciones mandan sobre las secciones de familia de abajo cuando chocan.
 
-**Estilo general: A, Papel recortado cálido** (C, Cuento ilustrado de noche, quedó segundo). Capas de papel recortado con contorno por cambio de tinta en café oscuro y grano fino. Paleta acotada a seis tintas (petróleo, crema, cempasúchil, ámbar, guinda y morado) con una sola luz cálida por escena. Fondo de arcos en dos planos sencillos para que el sujeto respire. Rostros de rasgos suaves y expresión serena. Nada realista: Jonathan rechazó la propuesta votada del Apagón por verse «muy realista».
+**Estilo general: A, Papel recortado cálido** (C, Cuento ilustrado de noche, quedó segundo). Capas de papel recortado con contorno por cambio de tinta en café oscuro y grano fino. Paleta acotada a seis tintas (petróleo, crema, cempasúchil, ámbar, guinda y morado) con una sola luz cálida por escena. ~~Fondo de arcos en dos planos sencillos~~ (retirado el 11-dic-2026: ahora cada escena va en un lugar concreto, sin arcos genéricos; ver [estilo de la Tanda 03](estilo-tanda-03.md)). Rostros de rasgos suaves y expresión serena. Nada realista: Jonathan rechazó la propuesta votada del Apagón por verse «muy realista».
 
 | Familia | Composición elegida | Lo que dijo Jonathan |
 |---|---|---|
@@ -25,7 +25,7 @@ Jonathan votó el estilo general y la composición de cada tipo de carta en el l
 | Reacciones | **El investigador y su gesto**, emoción reconocible y amable | Le encanta. |
 | Apoyos | Como herramientas: el remedio protagoniza | Son casi herramientas; siguen el estándar de las herramientas. |
 | Objetos | **Retrato del objeto**, centrado | Predomina el elemento central; en uso solo si el concepto lo pide. |
-| Acciones del ánima y habilidades | **El investigador vive el efecto** | En los efectos se ve lo que le pasa al investigador. |
+| Acciones del ánima y habilidades | **El investigador vive el efecto**, como modelo humano simplificado en blanco (Tanda 03) | En los efectos se ve lo que le pasa al investigador. |
 | Identidades | **Cuerpo entero en su lugar** | Prefiere el retrato de cuerpo entero. |
 | Espantos | **El ánima domina**, encuadre cerrado (el plano medio con la casa también vale) | A se usa más; ambas sirven. |
 | Evidencias | **El indicio de cerca** | Lo importante es que se vea el indicio. |
@@ -56,12 +56,12 @@ Jonathan votó el estilo general y la composición de cada tipo de carta en el l
 ## Herramientas, objetos, apoyos y evidencias
 
 - **Protagonista:** el aparato, el objeto o el indicio. Las escenas elegidas lo muestran solo (Grabadora C, Lámpara UV B, Termómetro B) o con una mano (Ruda A, Tablilla A, Mano del mono C, Espejo de plata A, Apagón C).
-- **Investigadores:** como mucho una mano o un antebrazo, identificables por la manga de `fabrica/PERSONAJES.md`. Un investigador completo solo si la acción es suya (Esconderse).
+- **Investigadores:** como mucho una mano o un antebrazo, identificables por la manga y **el tono de piel** de su retrato aprobado (`fabrica/PERSONAJES.md`). Un investigador completo solo si la acción es suya (Esconderse), siempre con su piel real.
 - **Paleta:** la del ilustrador (`guias/ESTILO_DE_CARTAS.md`).
 
 ## Acciones del ánima y habilidades
 
-Las cartas aprobadas sí muestran a un investigador sufriendo el efecto (Escalofrío, Acecho, Presencia). En este tiraje Jonathan conservó casi todos los originales: antes de rehacer una, confirmar con él qué no le gusta de la actual.
+Cuando el efecto le pasa a una persona, se dibuja un **modelo humano simplificado en blanco**: figura genérica en crema y blanco, teñida por la familia de color, sin piel propia ni rasgos de un investigador concreto, como en Travesura y Lluvia de objetos. Las cartas antiguas con investigadores a color (Presencia, Cacería) se quedan como están. Antes de rehacer una carta aprobada, confirmar con Jonathan qué no le gusta de la actual.
 
 ## Lo que el filtro no ve
 

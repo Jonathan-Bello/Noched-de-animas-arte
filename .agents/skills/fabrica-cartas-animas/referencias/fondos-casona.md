@@ -4,11 +4,13 @@ Consultar el [registro de espacios del juego 3D](../../../../guias/espacios-caso
 
 ## Antes de generar
 
+**Fondo por defecto (Tanda 03):** un cuarto concreto con su ID y dos anclas. Ya no hay fondo de arcos genérico: arcos, pilares o columnas solo si el lugar los tiene y se ven desde ese encuadre. Ninguna guirnalda de papel picado por defecto.
+
 Completar `fondo` de cada variante del control y pasar estos datos al encargo:
 
 - **Ubicación.** Usar el ID del plano en `espacio` para escenas de casona. Para exteriores ajenos al mapa, recuerdos y visiones, escribir el lugar concreto y su respaldo narrativo en `evidencia`. Usar `base_elegida` solo para un retoque que conserva el fondo exacto de la imagen indicada por el autor y citar la base en `evidencia`.
 - **Encuadre.** Decir desde qué lado se ve la acción, qué muro o umbral queda atrás y dónde se apoyan los objetos. Incluir solo los vanos que caben en ese ángulo.
-- **Anclas.** Elegir dos señales que distingan el cuarto, como la mesa de lectura y el librero en la biblioteca, o el fogón y el fregadero en la cocina. El papel picado requiere un soporte explicable y una razón para estar ahí.
+- **Anclas.** Elegir dos señales que distingan el cuarto, como la mesa de lectura y el librero en la biblioteca, o el fogón y el fregadero en la cocina. El papel picado colgado no se usa como relleno: solo si la escena lo explica (una ofrenda, una fiesta) y con soporte visible.
 - **Paleta y luz.** Especificar color dominante, tonos secundarios, materiales y fuente de luz. Indicar desde dónde llega y qué superficies alcanza. Enmarcar el tema con menos contraste y detalle secundario hacia los bordes.
 - **Profundidad.** Fijar primer plano, plano medio y fondo según lo que el encuadre permita. Continuar superficies, sombras y grano hasta los cuatro bordes. En una edición, seguir perspectiva, tirada de luz y textura de la zona protegida.
 
