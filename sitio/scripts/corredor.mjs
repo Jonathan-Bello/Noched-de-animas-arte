@@ -7,12 +7,15 @@ const familias = {
   objeto: "Objetos malditos", anima: "Acciones del ánima", habilidad: "Habilidades",
   identidad: "Identidades", espanto: "Espantos", evidencia: "Evidencias",
   rol: "Roles", espiritu: "Espíritus", marcador: "Marcadores",
-  consulta: "Consultas de íconos", reglas: "Reglas",
+  consulta: "Consultas de íconos", reglas: "Reglas", rasgo: "Rasgos del ánima",
 };
 
 export function generarCorredor(repo, destino, avance, pendientes) {
   const leer = (ruta) => JSON.parse(readFileSync(join(repo, ruta), "utf8"));
   const catalogo = leer("fabrica/catalogo_juego.json").cartas;
+  const montajes = new Map(leer("web/ediciones/03.json").cartas
+    .filter(carta => carta.tipo === "rasgo")
+    .map(carta => [carta.id, {...carta.frente, estado: "Ilustración aprobada, montada en carta"}]));
   const aprobaciones = new Map();
   for (const registro of leer("catalogo/aprobaciones.json").registros) {
     if (registro.estado !== "aprobado") continue;
@@ -30,7 +33,7 @@ export function generarCorredor(repo, destino, avance, pendientes) {
   const grupos = new Map(Object.entries(familias).map(([tipo, nombre]) => [tipo, {tipo, nombre, cartas: []}]));
   for (const carta of catalogo) {
     const { id, nombre, tipo, id_arte } = carta;
-    if (tipo === "componente") continue;
+    if (tipo === "componente" || (tipo === "rasgo" && !montajes.has(id))) continue;
     const voto = avance.estados[id];
     const lotePendiente = avance.rondaPendiente.lote;
     const rondaPendiente = lotes.get(lotePendiente)?.get(id);
@@ -41,7 +44,7 @@ export function generarCorredor(repo, destino, avance, pendientes) {
     ].find(archivo => archivo && existsSync(join(repo, archivo)));
     const estadoVigente = carta.estado_arte === "aprobado" ? "Carta aprobada"
       : carta.estado_arte === "aprobado_sin_marco" ? "Ilustración aprobada" : "Versión vigente";
-    const version = aprobaciones.get(id)
+    const version = montajes.get(id) ?? aprobaciones.get(id)
       ?? (rondaPendiente?.a?.archivo && pendientes.has(id)
         ? {...rondaPendiente.a, lote: lotePendiente, opcion: "a", estado: "Retoque por revisar"} : null)
       ?? (elegida?.archivo
