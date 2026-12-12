@@ -39,7 +39,7 @@ Jonathan confirmó (11-dic-2026) que Escalofrío, Presencia y Cacería ya cumple
 
 ## 5. Referencias de acabado
 
-Las anclas de `guias/punto-de-estilo.json` siguen dando el grano y las capas del papel, pero **Travesura y Espejo de mano tienen arcos de fondo**: de ellas se toma solo el acabado, nunca el escenario. Para el fondo, adjuntar un frente de la Edición 03 sin arcos y de la misma familia, por ejemplo Detector EMF (`web/ediciones/03/frentes/t4.webp`), Grabadora (`t2.webp`), Lluvia de objetos (`h5.webp`) o La Mulata de Córdoba (`id_mulata.webp`).
+Las anclas de `guias/punto-de-estilo.json` siguen dando el grano y las capas del papel, pero **Travesura y Espejo de mano tienen arcos de fondo**: de ellas se toma solo el acabado, nunca el escenario. Para el fondo, adjuntar un frente de la Edición 03 sin arcos y de la misma familia, por ejemplo Detector EMF (`web/ediciones/03/frentes/t4.webp`), Grabadora (`t2.webp`), Lluvia de objetos (`web/miniaturas/h04@2x.webp`) o La Mulata de Córdoba (`id_mulata.webp`).
 
 ## Párrafo para el prompt (pegar después del párrafo de punto de estilo)
 
