@@ -1,6 +1,6 @@
 # Cartas del juego
 
-Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `c5619d2`). No editar a mano.
+Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `52245aa`). No editar a mano.
 
 **117 caras distintas · 174 cartas físicas.**
 
@@ -144,7 +144,7 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `c5619d2`)
 | `rol_velar` | — | Velar *(testigos)* | 4 | `espiritu_reverso` | Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado. | 🟡 Candidato |
 | `rol_manifestar` | — | Manifestar *(testigos)* | 4 | `espiritu_reverso` | Carta de espíritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta. | 🟡 Arte aprobado, falta carta |
 
-## Rasgos del ánima (v7, en prueba)
+## Rasgos del ánima (v7)
 
 | Id juego | Id arte | Carta | Copias | Reverso | Qué hace | Arte |
 |---|---|---|---|---|---|---|
