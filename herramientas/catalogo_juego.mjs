@@ -59,7 +59,7 @@ for (const [k, v] of Object.entries(D.ROLES)) {
 }
 for (const k of ["rol_velar", "rol_manifestar"]) add({ id: k, nombre: k === "rol_velar" ? "Velar" : "Manifestar", tipo: "espiritu", mazo: "espiritus", cantidad: 4, reverso: "espiritu_reverso", expansion: "testigos", uso: TEXTO[k],
   id_arte: null, estado_arte: k === "rol_manifestar" ? "aprobado_sin_marco" : "candidato", nota: k === "rol_manifestar" ? "Arte original aprobado (extras_aprobados.manifestar_original); falta registrar la carta terminada." : "Valorar Velar actual o la alternativa v10 (PENDIENTES.md)." });
-// Rasgos del ánima (v7, en prueba): solo con 3 o 4 investigadores; el ánima toma uno al azar y no dice su nombre.
+// Rasgos del ánima (v7): solo con 3 o 4 investigadores; el ánima toma uno al azar y no dice su nombre.
 if (D.RASGOS_CARTAS) for (const [k, v] of Object.entries(D.RASGOS_CARTAS)) add({ id: `rasgo_${k}`, nombre: v.nombre, tipo: "rasgo", mazo: "rasgos", cantidad: 1, reverso: "rasgo_reverso", expansion: "rasgos", familia_rasgo: v.familia, uso: v.texto,
   id_arte: null, estado_arte: "falta", nota: "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md" });
 // Consulta y reglas (dos caras)
@@ -82,7 +82,7 @@ writeFileSync(join(R, "fabrica/catalogo_juego.json"), JSON.stringify(out, null, 
 
 // Tabla legible
 const E = { aprobado: "✅ Aprobado", aprobado_sin_marco: "🟡 Arte aprobado, falta carta", candidato: "🟡 Candidato", requiere_correccion: "🔴 Rehacer", falta: "⬜ Falta" };
-const MAZOS = [["investigadores", "Mazo de investigadores"], ["anima", "Mazo del ánima"], ["identidades", "Identidades de las ánimas"], ["espantos", "Espantos"], ["evidencias", "Cartas de evidencia"], ["roles", "Roles (Los testigos de la casona)"], ["espiritus", "Cartas de espíritu"], ["rasgos", "Rasgos del ánima (v7, en prueba)"], ["consulta", "Consulta y reglas"], ["componentes", "Componentes"]];
+const MAZOS = [["investigadores", "Mazo de investigadores"], ["anima", "Mazo del ánima"], ["identidades", "Identidades de las ánimas"], ["espantos", "Espantos"], ["evidencias", "Cartas de evidencia"], ["roles", "Roles (Los testigos de la casona)"], ["espiritus", "Cartas de espíritu"], ["rasgos", "Rasgos del ánima (v7)"], ["consulta", "Consulta y reglas"], ["componentes", "Componentes"]];
 let md = `# Cartas del juego\n\nGenerado con \`herramientas/catalogo_juego.mjs\` desde el juego (commit \`${commitJuego.slice(0, 7)}\`). No editar a mano.\n\n**${cartas.length} caras distintas · ${total} cartas físicas.**\n\n`;
 const cuenta = {}; for (const c of cartas) cuenta[c.estado_arte] = (cuenta[c.estado_arte] ?? 0) + 1;
 md += "| Estado del arte | Caras |\n|---|---|\n" + Object.entries(cuenta).map(([k, v]) => `| ${E[k]} | ${v} |`).join("\n") + "\n\n";
