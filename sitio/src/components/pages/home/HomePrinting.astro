@@ -5,13 +5,82 @@ import prepress from "@data/prepress.json";
 
 <WikiSection id="imprenta" title="Archivos de impresión">
   <p>Corte de 58 × 88 mm, 3 mm de sangrado por lado y CMYK FOGRA39 como perfil de prueba.</p>
-  <div id="descargas" class="mt-6 grid gap-6 sm:grid-cols-2">
+  <print-downloads id="descargas" class="mt-6 grid gap-6 sm:grid-cols-2">
     {prepress.descargas.map((file) => (
-      <article>
+      <article data-file={file.file}>
         <h3>{file.name}</h3>
         <p>{file.description}</p>
-        <p class="meta">Descarga pública pendiente de publicación.</p>
+        <p class="meta" data-pending>
+          Descarga pública pendiente de publicación.
+        </p>
+        <a data-link hidden>
+          Descargar PDF
+        </a>
       </article>
     ))}
-  </div>
+  </print-downloads>
 </WikiSection>
+
+<script>
+  const REPO = "Jonathan-Bello/Noched-de-animas-arte";
+
+  interface Release {
+    assets: { name: string; state: string; browser_download_url: string }[];
+  }
+
+  // Los PDF se publican como archivos de una Release de GitHub: al subirlos, el enlace aparece solo.
+  class PrintDownloads extends HTMLElement {
+    connectedCallback() {
+      void this.showPublished();
+    }
+
+    private async showPublished() {
+      try {
+        const response = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=20`);
+        if (!response.ok) return;
+        const releases: Release[] = await response.json();
+        const published = new Map<string, string>();
+        for (const asset of releases.flatMap((release) => release.assets)) {
+          const isPdf = asset.name.toLowerCase().endsWith(".pdf");
+          if (asset.state !== "uploaded" || !isPdf || published.has(asset.name)) continue;
+          if (
+            asset.browser_download_url.startsWith(`https://github.com/${REPO}/releases/download/`)
+          ) {
+            published.set(asset.name, asset.browser_download_url);
+          }
+        }
+        this.querySelectorAll<HTMLElement>("[data-file]").forEach((article) => {
+          const href = published.get(article.dataset.file ?? "");
+          if (href) this.showLink(article, href);
+          published.delete(article.dataset.file ?? "");
+        });
+        published.forEach((href, name) => this.addFile(name, href));
+      } catch {
+        // Sin conexión con GitHub se conserva el aviso de pendiente.
+      }
+    }
+
+    private showLink(article: HTMLElement, href: string) {
+      const link = article.querySelector<HTMLAnchorElement>("[data-link]");
+      if (!link) return;
+      link.href = href;
+      link.hidden = false;
+      article.querySelector("[data-pending]")?.remove();
+    }
+
+    private addFile(name: string, href: string) {
+      const template = this.querySelector("[data-file]");
+      if (!template) return;
+      const article = template.cloneNode(true) as HTMLElement;
+      article.dataset.file = name;
+      article.querySelector("h3")!.textContent = name;
+      article.querySelector("p")!.textContent = "PDF publicado en el repositorio de arte.";
+      this.append(article);
+      this.showLink(article, href);
+    }
+  }
+
+  if (!customElements.get("print-downloads")) {
+    customElements.define("print-downloads", PrintDownloads);
+  }
+</script>
