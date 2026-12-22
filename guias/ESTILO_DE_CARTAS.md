@@ -28,7 +28,7 @@ Para nuevos bocetos, decidir primero dónde se reconoce el acontecimiento: las m
 
 **Artes que el autor quiere modificar** — Termómetro, Objetos movidos, El Guardián del Entierro, Tarot y El espíritu. Su registro de entrega se conserva como histórico. El Espejo de obsidiana sí continúa como referencia.
 
-Las rutas actuales de cada referencia están en el canon o en el [inventario de originales](../catalogo/inventario.json). La [galería de aprobaciones y candidatos](../aprobados.html) permite contrastar versiones. Los manifiestos de la guía del [14 de noviembre](../historial/2026-11-14/Guia_Artistica_Noche_de_Animas.json) y del [16 de noviembre](../historial/2026-11-16/Guia_Artistica_Noche_de_Animas.json) conservan la procedencia de las referencias.
+Las rutas actuales de cada referencia están en el canon o en el [inventario de originales](../catalogo/inventario.json). La [galería de aprobaciones y candidatos](https://jonathan-bello.github.io/Noched-de-animas-arte/aprobados.html) permite contrastar versiones. Los manifiestos de la guía del [14 de noviembre](../historial/2026-11-14/Guia_Artistica_Noche_de_Animas.json) y del [16 de noviembre](../historial/2026-11-16/Guia_Artistica_Noche_de_Animas.json) conservan la procedencia de las referencias.
 
 ## Encabezado e iconos
 
@@ -63,4 +63,4 @@ Consultar [el significado y uso de cada pictograma](../iconos/cartas/README.md) 
 
 ## Identidad del sitio público
 
-Todas las páginas del archivo enlazan archivo.css y comparten cabecera y navegación. Usar fondo tinta #171117, panel #231922, texto crema #F7E6C7, acento oro #EAB870 y separadores #554035. Los títulos editoriales usan Georgia y los controles la sans del sistema. Las muestras de tipografía y los colores semánticos de cartas conservan sus valores propios. La guía importada original es una instantánea histórica; el catálogo visible de iconos se consulta en [la edición vigente](../iconos/cartas/sistema-vigente.html).
+El sitio es el proyecto Astro de [`sitio/`](../sitio/README.md): los colores y las tipografías se definen una sola vez en `sitio/src/styles/global.css` y todas las páginas comparten `Layout.astro`. Usar fondo tinta #171117, panel #231922, texto crema #F7E6C7, acento oro #EAB870 y separadores #554035. Los títulos usan DejaVu Serif Condensed, las entradas y leyendas Liberation Serif y los controles la sans del sistema. Las muestras de tipografía y los colores semánticos de cartas conservan sus valores propios. La guía importada original es una instantánea histórica; el catálogo visible de iconos se consulta en [la edición vigente](https://jonathan-bello.github.io/Noched-de-animas-arte/iconos/cartas/sistema-vigente.html).
