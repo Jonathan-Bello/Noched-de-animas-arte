@@ -1,68 +1,23 @@
 ---
-import Wiki from "../layouts/Wiki.astro";
-import WikiHistoria from "../components/WikiHistoria.astro";
-import { wiki, biblioteca, llorona } from "../lib/wiki";
-import { roles } from "../lib/personajes";
-import { url } from "../lib/url";
-import preprensa from "../../../archivo-publico.json";
+import Layout from "@layouts/Layout.astro";
+import HomeBanner from "@components/pages/home/HomeBanner.astro";
+import HomeUniverse from "@components/pages/home/HomeUniverse.astro";
+import HomeExplore from "@components/pages/home/HomeExplore.astro";
+import HomePrinting from "@components/pages/home/HomePrinting.astro";
+import HomeHistory from "@components/pages/home/HomeHistory.astro";
 ---
-<Wiki titulo="Archivo de la casona" descripcion="El universo, los personajes y las leyendas de Noche de Ánimas." actual="inicio">
-  <div class="wiki-ancho">
-    <header class="wiki-portada" id="inicio">
-      <div>
-        <p class="wiki-rotulo">Archivo de la casona</p>
-        <h1>Noche de<br />Ánimas</h1>
-        <p class="wiki-entrada">Es noche de muertos. En una casona, los investigadores reúnen indicios y un ánima aguarda entre las sombras.</p>
-        <div class="wiki-enlaces"><a class="wiki-boton" href={url(wiki.anima)}>Conocer a las 21 ánimas <span aria-hidden="true">→</span></a><a href={url("juego.html")}>Cómo se juega</a></div>
-      </div>
-      <figure class="wiki-portada-ilustracion">
-        <img src={url("web/miniaturas/id01@2x.webp")} width="580" height="880" alt="Carta de La Llorona, junto al agua bajo la luna" fetchpriority="high" decoding="async" />
-        <figcaption>La Llorona · Carta de identidad</figcaption>
-      </figure>
-    </header>
-    <section class="wiki-bloque wiki-doble" id="universo">
-      <div><p class="wiki-rotulo">Universo</p><h2>La noche de la casona</h2></div>
-      <div>
-        <p>La casona es el escenario ficticio del proyecto. Sus veladoras, flores y ofrendas evocan las fiestas indígenas dedicadas a los muertos que documenta la UNESCO, donde distintas comunidades celebran el regreso temporal de familiares fallecidos.</p>
-        <p>En Puebla, Huaquechula es un ejemplo regional por sus altares dedicados a los difuntos. <a href="https://chapultepec.cultura.gob.mx/detalle-actividad.php?id=340179">INAH · Altares de Huaquechula</a> · <a href="https://ich.unesco.org/es/RL/dia-de-muertos-00054">UNESCO · Las fiestas indígenas dedicadas a los muertos</a></p>
-      </div>
-    </section>
-    <section class="wiki-bloque" aria-labelledby="explorar">
-      <h2 id="explorar">Desde el archivo</h2>
-      <div class="wiki-doble wiki-destacados">
-        <article>
-          <a href={url("personajes.html")}><img src={url(roles[0].vista)} alt={`Ilustración de ${roles[0].nombre}`} loading="lazy" decoding="async" /></a>
-          <p class="wiki-rotulo">Elenco</p><h3><a href={url("personajes.html")}>Investigadores y roles</a></h3>
-        </article>
-        <article>
-          <a href={url("animas/llorona.html")}><img src={url(llorona.concepto.miniatura)} width={llorona.concepto.ancho} height={llorona.concepto.alto} alt="Hoja conceptual de La Llorona" loading="lazy" decoding="async" /></a>
-          <p class="wiki-rotulo">Bestiario</p><h3><a href={url("animas/llorona.html")}>La Llorona</a></h3>
-        </article>
-      </div>
-      <dl class="wiki-directorio">
-        <div><dt><a href={url("cartas.html")}>Juego de cartas</a></dt><dd>Mazo, ilustraciones y recursos de mesa.</dd></div>
-        <div><dt><a href={biblioteca.enlaces.juego_3d}>Videojuego 3D</a></dt><dd>Explora la casona en el videojuego.</dd></div>
-        <div><dt><a href={url("archivo-3d.html")}>Biblioteca 3D</a></dt><dd>Hojas visuales y modelos estáticos de consulta.</dd></div>
-        <div><dt><a href={url(wiki.diseno)}>Sistema de diseño</a></dt><dd>Paleta, tipografía, cartas y navegación del archivo.</dd></div>
-        <div><dt><a href={url("personajes.html")}>Elenco completo</a></dt><dd>Investigadores y roles del juego.</dd></div>
-        <div><dt><a href={url("produccion.html")}>Producción</a></dt><dd>Piezas en revisión.</dd></div>
-        <div><dt><a href={url("colaborar.html")}>Cómo colaborar</a></dt><dd>Guía para entregar propuestas de arte.</dd></div>
-      </dl>
-    </section>
-    <section class="wiki-bloque" id="imprenta">
-      <h2>Archivos de impresión</h2>
-      <p>Corte de 58 × 88 mm, 3 mm de sangrado por lado y CMYK FOGRA39 como perfil de prueba.</p>
-      <div id="descargas">
-        {preprensa.descargas.map((archivo) => (
-          <article>
-            <h3>{archivo.name}</h3>
-            <p>{archivo.description}</p>
-            <p>Descarga pública pendiente de publicación.</p>
-          </article>
-        ))}
-      </div>
-    </section>
-    <script src={url("archivo.js")} is:inline></script>
-    <section class="wiki-bloque" id="historial"><h2>Historial del archivo</h2><WikiHistoria /></section>
+
+<Layout
+  title="Archivo de la casona"
+  description="El universo, los personajes y las leyendas de Noche de Ánimas."
+  section="inicio"
+  wiki
+>
+  <HomeBanner />
+  <div class="container-wiki">
+    <HomeUniverse />
+    <HomeExplore />
+    <HomePrinting />
+    <HomeHistory />
   </div>
-</Wiki>
+</Layout>

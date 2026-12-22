@@ -1,0 +1,32 @@
+---
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import type { Investigador } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  person: Investigador;
+}
+
+const { person } = Astro.props;
+---
+
+<WikiHeader
+  parent={{ label: "Personajes", href: url("personajes.html") }}
+  eyebrow="Investigadores"
+  title={person.nombre}
+>
+  {person.protagonista && <p class="meta">Protagonista visual</p>}
+  <p class="lead">{person.rasgos}.</p>
+  <figure slot="media" class="w-[min(70%,16rem)] md:w-auto">
+    <img
+      src={url(person.retrato)}
+      alt={`Retrato de referencia de ${person.nombre}`}
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      transition:name={`portrait-${person.id}`}
+      class="border-linea shadow-carta w-full border"
+    />
+    <figcaption class="mt-2">Retrato de referencia</figcaption>
+  </figure>
+</WikiHeader>

@@ -1,0 +1,117 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import Archive3dItem from "./Archive3dItem.astro";
+import { archiveGroups, archiveTotal } from "@lib/archive3d";
+---
+
+<archive-catalog class="block">
+  <label class="grid max-w-xl gap-2">
+    Buscar por nombre, cabello, ropa o rasgo
+    <input
+      data-search
+      type="search"
+      class="field"
+      placeholder="Alex, trenza, sarape, morado…"
+      autocomplete="off"
+    />
+  </label>
+  <p data-count role="status" class="meta my-4">
+    {archiveTotal} fichas disponibles.
+  </p>
+  {archiveGroups.map(({ id, title, intro, items }) => (
+    <WikiSection id={id} title={title}>
+      <p>{intro}</p>
+      <div class="mt-8 grid gap-x-8 gap-y-12 md:grid-cols-2">
+        {items.map((item) => (
+          <Archive3dItem item={item} />
+        ))}
+      </div>
+    </WikiSection>
+  ))}
+  <dialog
+    data-viewer
+    aria-labelledby="visor-titulo"
+    class="border-linea bg-noche text-crema m-auto max-h-[92dvh] w-[min(1000px,94vw)] rounded-lg border p-4 backdrop:bg-black/80"
+  >
+    <div class="flex items-center justify-between gap-4">
+      <h2 id="visor-titulo" data-viewer-title class="mb-0 text-2xl">
+        Modelo 3D
+      </h2>
+      <form method="dialog">
+        <button class="border-oro bg-superficie cursor-pointer border p-2.5">Cerrar ✕</button>
+      </form>
+    </div>
+    <p data-viewer-status role="status" class="text-sm empty:hidden">
+      Cargando…
+    </p>
+    <div data-viewer-canvas class="h-[min(56dvh,560px)] touch-none"></div>
+    <p class="text-sm">
+      Arrastra para girar. Pellizca o usa la rueda para acercarte. Modelo estático de consulta.
+    </p>
+  </dialog>
+</archive-catalog>
+
+<script>
+  import { normalize } from "@utils/text";
+
+  class ArchiveCatalog extends HTMLElement {
+    private closeModel?: () => void;
+
+    connectedCallback() {
+      this.find<HTMLInputElement>("search").addEventListener("input", this.onSearch);
+      this.addEventListener("click", this.onClick);
+      this.dialog.addEventListener("close", this.onClose);
+    }
+
+    disconnectedCallback() {
+      this.removeEventListener("click", this.onClick);
+      this.onClose();
+    }
+
+    private find<T extends HTMLElement = HTMLElement>(name: string) {
+      return this.querySelector<T>(`[data-${name}]`)!;
+    }
+    private get dialog() {
+      return this.find<HTMLDialogElement>("viewer");
+    }
+
+    private onSearch = (event: Event) => {
+      const query = normalize((event.target as HTMLInputElement).value);
+      const items = [...this.querySelectorAll<HTMLElement>("[data-text]")];
+      items.forEach((item) => (item.hidden = !item.dataset.text!.includes(query)));
+      const visible = items.filter((item) => !item.hidden).length;
+      this.find("count").textContent = `${visible} de ${items.length} fichas.`;
+    };
+
+    private onClose = () => {
+      this.closeModel?.();
+      this.closeModel = undefined;
+    };
+
+    private onClick = async (event: Event) => {
+      const button = (event.target as Element).closest<HTMLElement>("[data-model]");
+      if (!button) return;
+      const status = this.find("viewer-status");
+      this.onClose();
+      this.find("viewer-title").textContent = button.dataset.name!;
+      status.textContent = "Cargando modelo…";
+      this.dialog.showModal();
+      try {
+        // Three.js solo se descarga al abrir el primer modelo.
+        const { openModel } = await import("@utils/modelViewer");
+        if (!this.dialog.open) return;
+        const viewer = openModel(this.find("viewer-canvas"), button.dataset.model!);
+        this.closeModel = viewer.close;
+        await viewer.ready;
+        status.textContent = "";
+      } catch {
+        status.textContent =
+          "No se pudo cargar el modelo. Descarga el GLB desde su ficha para consultarlo.";
+      }
+    };
+  }
+
+  if (!customElements.get("archive-catalog")) {
+    customElements.define("archive-catalog", ArchiveCatalog);
+  }
+</script>

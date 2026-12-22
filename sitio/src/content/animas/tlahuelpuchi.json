@@ -1,0 +1,42 @@
+{
+  "region": "Tlaxcala y centro-sur de México",
+  "raiz": "Indígena del altiplano",
+  "entrada": "Junto al fogón quedaron dos piernas sin dueña.",
+  "origen": [
+    "En el Tlaxcala rural se cree en brujas que se transforman en animales para chupar la sangre de bebés dormidos, entre la medianoche y la madrugada.",
+    "El antropólogo Hugo Nutini documentó estas creencias y cómo cambiaron en una generación. Se dice que de noche se ven como luces o bolas de fuego en los árboles."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Bloodsucking Witchcraft: An Epistemological Study of Anthropomorphic Supernaturalism in Rural Tlaxcala",
+      "autor": "Hugo G. Nutini",
+      "anio": "1993",
+      "tipo": "académica",
+      "url": "https://digitalcommons.usf.edu/kip_monographs/438"
+    },
+    {
+      "titulo": "Tlahuelpuchis, las vampiras tlaxcaltecas",
+      "autor": "México Desconocido",
+      "tipo": "divulgación",
+      "url": "https://www.mexicodesconocido.com.mx/la-leyenda-de-las-tlahuelpuchis-las-terribles-vampiras-de-tlaxcala.html"
+    }
+  ],
+  "aspecto": "Un guajolote de ojos rojos que deja sus piernas humanas junto al fogón.",
+  "variantes": [
+    {
+      "titulo": "Tlaxcala rural",
+      "texto": "La etnografía de Hugo Nutini estudia un conjunto de creencias sobre brujería nocturna y ataques a bebés, junto con la manera en que los vecinos interpretaban señales y atribuían responsabilidades. La lectura pertenece a su contexto histórico y social.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Animal y luz nocturna",
+      "texto": "Las versiones divulgadas describen tanto la transformación animal como luces que anuncian el vuelo. Se puede comparar ese motivo luminoso con las brujas de Veracruz sin tratar ambas figuras como idénticas.",
+      "fuentes": [1, 2]
+    }
+  ],
+  "juego": {
+    "identidad": "La silueta nocturna y la amenaza que cambia de forma concentran la lectura de esta identidad. La baraja adopta el motivo del perseguidor que busca a quien está en desventaja.",
+    "espanto": "Vuelo de sangre empieza por el investigador de menor cordura y avanza hacia los demás blancos vulnerables. La Ruda y el Copal dan un papel concreto a dos protecciones de la ficción."
+  },
+  "relacionadas": ["bruja", "nahual"]
+}

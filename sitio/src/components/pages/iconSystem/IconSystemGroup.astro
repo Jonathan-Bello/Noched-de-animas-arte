@@ -1,0 +1,32 @@
+---
+import CardIcon from "@components/icons/CardIcon.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { IconGroupWithIcons } from "@lib/icons";
+
+interface Props {
+  group: IconGroupWithIcons;
+}
+
+const { id, name, intro, background, ink, icons } = Astro.props.group;
+---
+
+<WikiSection id={id} title={name}>
+  <p>{intro}</p>
+  <ul class="mt-4 grid grid-cols-[repeat(auto-fill,minmax(min(100%,17rem),1fr))] gap-3">
+    {icons.map((icon) => (
+      <li class="panel flex items-start gap-3.5 p-3.5">
+        <span
+          class="grid size-15 shrink-0 place-items-center rounded-xl"
+          style={`background:${background};color:${ink}`}
+        >
+          <CardIcon id={icon.id} class="size-11" />
+        </span>
+        <div class="min-w-0">
+          <h3 class="mb-0 text-base">{icon.nombre}</h3>
+          <p class="text-sm">{icon.significado_y_uso}</p>
+          <p class="meta mt-1 text-xs">{icon.representacion}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

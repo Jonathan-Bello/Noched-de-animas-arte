@@ -1,0 +1,15 @@
+---
+import { GAME_MODES } from "@data/game";
+---
+
+<section id="modos" class="container-page">
+  <h2>Modos de juego</h2>
+  <div class="mt-6 grid gap-4 md:grid-cols-2">
+    {GAME_MODES.map(({ title, text }) => (
+      <div class="panel">
+        <h3>{title}</h3>
+        <p class="meta mt-2">{text}</p>
+      </div>
+    ))}
+  </div>
+</section>

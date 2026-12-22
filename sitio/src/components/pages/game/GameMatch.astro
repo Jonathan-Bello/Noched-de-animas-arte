@@ -1,0 +1,27 @@
+---
+import CardFigure from "@components/cards/CardFigure.astro";
+import { GAME_STEPS } from "@data/game";
+import { cartaPorId, imagenDe } from "@lib/catalog";
+
+const steps = GAME_STEPS.map((step) => ({ ...step, card: cartaPorId(step.card) }));
+---
+
+<section id="partida" class="container-page py-12 sm:py-16">
+  <h2>La partida</h2>
+  <ol class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    {steps.map(({ card, title, text }, index) => (
+      <li class="panel flex flex-col gap-3">
+        <h3>
+          <span class="text-oro">{index + 1}.</span> {title}
+        </h3>
+        <CardFigure
+          src={imagenDe(card)}
+          alt={`Carta: ${card.nombre}`}
+          width={120}
+          caption={card.nombre}
+        />
+        <p class="meta">{text}</p>
+      </li>
+    ))}
+  </ol>
+</section>

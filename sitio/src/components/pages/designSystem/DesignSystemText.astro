@@ -1,0 +1,26 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { WRITING_RULES } from "@data/designSystem";
+---
+
+<WikiSection id="texto" title="Tipografía y redacción" aliases={["tipo"]}>
+  <div class="border-cempasuchil mb-5 border-l-2 pl-5">
+    <p class="font-title text-[clamp(1.5rem,4vw,2.75rem)] leading-[1.1] font-bold">
+      Espejo de obsidiana
+    </p>
+    <p class="meta mb-5">
+      DejaVu Serif Condensed Bold · nombre de carta, 12.6–13 pt ·{" "}
+      <a href="https://dejavu-fonts.github.io/License.html">licencia</a>
+    </p>
+    <p class="font-legend text-[1.4rem] leading-[1.4] italic">Mi reflejo tiró primero.</p>
+    <p class="meta">
+      Liberation Serif Italic · leyenda, 6.8–7 pt ·{" "}
+      <a href="https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE">
+        SIL OFL 1.1
+      </a>
+    </p>
+  </div>
+  <DataList items={WRITING_RULES} />
+  <p class="meta mt-3">Fuente: skill disenar-carta-animas, sección «Redacción».</p>
+</WikiSection>

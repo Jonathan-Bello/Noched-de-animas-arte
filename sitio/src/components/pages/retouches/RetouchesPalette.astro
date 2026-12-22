@@ -1,0 +1,23 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import plan from "@data/retouches.json";
+---
+
+<WikiSection id="paleta-evidencias" title="Paleta de evidencias">
+  <p>
+    El color identifica el indicio. Se aplica a la escena como acento, manteniendo legible el
+    entorno.
+  </p>
+  <ul class="mt-3">
+    {plan.paleta.map(({ hex, nombre, tono, estado }) => (
+      <li>
+        <span
+          aria-hidden="true"
+          class="inline-block size-[0.85em] rounded-xs"
+          style={`background:${hex}`}
+        />{" "}
+        <strong>{nombre}</strong> · {tono} · {estado}
+      </li>
+    ))}
+  </ul>
+</WikiSection>

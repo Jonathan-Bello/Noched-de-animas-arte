@@ -1,0 +1,56 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import { FINISH_EXAMPLES } from "@data/designSystem";
+import { url } from "@utils/url";
+
+const examples = FINISH_EXAMPLES.map(({ id, name, note }) => ({
+  name,
+  note,
+  images: [
+    {
+      src: url(`web/miniaturas/${id}.webp`),
+      alt: `${name}, frente aprobado`,
+      caption: "Sí · aprobado",
+      captionClass: "text-aprobado",
+    },
+    {
+      src: url(`web/plantillas/${id}-historico.webp`),
+      alt: `${name}, estudio anterior`,
+      caption: "No · estudio anterior",
+      captionClass: "text-rehacer",
+    },
+  ],
+}));
+---
+
+<WikiSection id="acabado" title="Sí y no del acabado">
+  <p>
+    Cinco frentes aprobados junto al estudio anterior. Las observaciones vienen de los perfiles de
+    rediseño de la guía artística.
+  </p>
+  <div class="mt-4 grid grid-cols-[repeat(auto-fit,minmax(min(100%,17rem),1fr))] gap-6">
+    {examples.map(({ name, note, images }) => (
+      <article class="bg-superficie p-4">
+        <h3 class="text-lg">{name}</h3>
+        <div class="grid grid-cols-2 gap-2.5">
+          {images.map(({ src, alt, caption, captionClass }) => (
+            <figure>
+              <img
+                src={src}
+                width="290"
+                height="440"
+                alt={alt}
+                loading="lazy"
+                class="h-auto w-full rounded"
+              />
+              <figcaption class="mt-1.5">
+                <span class:list={["text-xs font-bold", captionClass]}>{caption}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        <p class="meta mt-3">{note}</p>
+      </article>
+    ))}
+  </div>
+</WikiSection>

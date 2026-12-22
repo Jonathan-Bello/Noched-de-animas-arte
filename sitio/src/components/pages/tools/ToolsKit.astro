@@ -1,0 +1,54 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import ToolsCard from "./ToolsCard.astro";
+import concepts from "@data/toolConcepts.json";
+import { frontOf, kit } from "@lib/tools";
+import { url } from "@utils/url";
+
+const proposal = concepts.kit_propuesto;
+---
+
+<WikiSection id="kit" title={kit.nombre}>
+  <ToolsCard name={kit.nombre} image={frontOf(kit)}>
+    <p>{kit.uso}</p>
+    <p>
+      El kit reúne versiones sencillas que los investigadores llevan en un mismo maletín. Un
+      instrumento dedicado busca su propia evidencia y tiene un umbral de detección más bajo.
+    </p>
+    <p>
+      La idea parte de los{" "}
+      <a href={concepts.fuente_inspiracion} target="_blank" rel="noopener noreferrer">
+        niveles de equipo de Phasmophobia
+      </a>
+      . En Noche de Ánimas, la diferencia se ve en el diseño del aparato y en las reglas de la
+      carta.
+    </p>
+    <h3 class="mt-5">Propuesta de actualización del maletín</h3>
+    <figure class="mt-3 mb-5 max-w-104">
+      <a href={url(proposal.archivo)}>
+        <img
+          src={url(proposal.archivo)}
+          alt={proposal.alt}
+          width={proposal.ancho}
+          height={proposal.alto}
+          loading="lazy"
+          decoding="async"
+          class="w-full rounded-lg"
+        />
+      </a>
+      <figcaption class="mt-1.5">
+        Propuesta en el patio central de la casona · Pendiente de aprobación
+      </figcaption>
+    </figure>
+    <DataList items={proposal.bandejas.map(([term, description]) => ({ term, description }))} />
+    <p class="mt-4">
+      La fuente de cantera, el piso de mosaico y el corredor ubican el maletín en el patio central.
+      El borde y las patas de la mesa muestran dónde descansa.
+    </p>
+    <p>
+      Inés saca el instrumento que corresponde al indicio. Para buscar pisadas, el frasco de{" "}
+      <a href="#ceniza">ceniza</a> y la <a href="#t1">UV</a> se muestran como un par.
+    </p>
+  </ToolsCard>
+</WikiSection>

@@ -1,0 +1,28 @@
+---
+import CardFigure from "@components/cards/CardFigure.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Investigador } from "@lib/characters";
+
+interface Props {
+  person: Investigador;
+}
+
+const { apariciones } = Astro.props.person;
+---
+
+<WikiSection id="cartas" title="Cartas donde aparece">
+  <p class="meta">Apariciones verificadas en los frentes de la edición 03.</p>
+  {!apariciones.length && <p>Apariciones de esta revisión por verificar.</p>}
+  <ul class="mt-3 flex flex-wrap gap-4">
+    {apariciones.map(({ nombre, nota, imagen }) => (
+      <li>
+        <CardFigure
+          src={imagen}
+          alt={nombre}
+          width={140}
+          caption={nota ? `${nombre} · ${nota}` : nombre}
+        />
+      </li>
+    ))}
+  </ul>
+</WikiSection>

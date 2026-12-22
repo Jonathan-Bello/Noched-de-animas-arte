@@ -1,0 +1,47 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import { animas, type Anima } from "@lib/animas";
+import { url } from "@utils/url";
+
+interface Props {
+  anima: Anima;
+}
+
+const { lore } = Astro.props.anima;
+const related = lore.relacionadas.map((id) => {
+  const match = animas.find((anima) => anima.id === id);
+  if (!match) throw new Error(`Ánima relacionada desconocida: ${id}`);
+  return match;
+});
+---
+
+<WikiSection id="origen" title="Origen y leyenda">
+  {lore.origen.map((paragraph) => (
+    <p>{paragraph}</p>
+  ))}
+  <h3 class="mt-9">Versiones y lugares</h3>
+  {lore.variantes.map((variant) => (
+    <div class="my-5">
+      <h4 class="font-bold">{variant.titulo}</h4>
+      <p>{variant.texto}</p>
+      <p class="meta">
+        {variant.fuentes.map((number, index) => (
+          <>
+            {index > 0 && " · "}
+            <a href={`#fuente-${number}`} class="underline">
+              [{number}] {lore.fuentes[number - 1].titulo}
+            </a>
+          </>
+        ))}
+      </p>
+    </div>
+  ))}
+  <h3 class="mt-9">Ánimas relacionadas</h3>
+  <ul>
+    {related.map((anima) => (
+      <li>
+        <a href={url(`animas/${anima.id}.html#origen`)}>{anima.nombre}</a>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

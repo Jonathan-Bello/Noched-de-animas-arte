@@ -1,0 +1,29 @@
+---
+interface Props {
+  image: string;
+  name: string;
+  alt?: string;
+  quantity?: number;
+  label?: string;
+  /** Ilustración sin marco. */
+  looseArt?: string;
+}
+
+const { image, name, alt = name, quantity, label, looseArt } = Astro.props;
+---
+
+<li>
+  <a href={image}>
+    <img src={image} alt={alt} width="580" height="880" loading="lazy" class="w-full" />
+  </a>
+  <p class="mt-1 text-sm">
+    {name}
+    {quantity && ` · ×${quantity}`}
+  </p>
+  {looseArt && (
+    <a class="text-sm" href={looseArt} aria-label={`Arte de ${name} sin marco`}>
+      Ver arte solo
+    </a>
+  )}
+  {label && <p class="text-oro text-xs">{label}</p>}
+</li>

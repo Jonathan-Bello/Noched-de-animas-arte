@@ -1,10 +1,28 @@
 ---
-import Base from "../layouts/Base.astro";
-import { url } from "../lib/url";
-import contenido from "../components/RevisionContenido.inc?raw";
+import Layout from "@layouts/Layout.astro";
+import ReviewSelector from "@components/pages/review/ReviewSelector.astro";
+import ReviewHallway from "@components/pages/review/ReviewHallway.astro";
 ---
-<Base titulo="Comparar ilustraciones" descripcion="Compara las propuestas de cada carta y exporta tu selección.">
-  <link rel="stylesheet" href={url("revision.css")} />
-  <div class="revision" set:html={contenido} />
-  <script is:inline type="module" src={url("revision.js")}></script>
-</Base>
+
+<Layout
+  title="Comparar ilustraciones"
+  description="Compara las propuestas de cada carta y exporta tu selección."
+  section="taller"
+>
+  <ReviewSelector />
+  <ReviewHallway />
+</Layout>
+
+<script>
+  import { onPageLoad } from "@utils/onPageLoad";
+
+  // revision.html muestra el comparador; revision.html?vista=corredor, el corredor por familias.
+  onPageLoad(() => {
+    const views = document.querySelectorAll<HTMLElement>("[data-review-view]");
+    if (!views.length) return;
+    const current =
+      new URLSearchParams(location.search).get("vista") === "corredor" ? "corredor" : "lote";
+    views.forEach((view) => (view.hidden = view.dataset.reviewView !== current));
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  });
+</script>

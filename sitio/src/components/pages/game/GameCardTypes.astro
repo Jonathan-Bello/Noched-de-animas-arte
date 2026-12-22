@@ -1,0 +1,43 @@
+---
+import CardFigure from "@components/cards/CardFigure.astro";
+import { cartas, imagenDe, imagenReverso, reversos, TIPOS } from "@lib/catalog";
+
+const types = TIPOS.map((type) => {
+  const example = cartas.find((card) => card.tipo === type.id && imagenDe(card));
+  return { ...type, example, back: reversos.find((back) => back.id === example?.reverso) };
+});
+---
+
+<section id="tipos" class="container-page py-12 sm:py-16">
+  <h2>Tipos de carta</h2>
+  <p class="text-tenue mt-3 max-w-2xl">
+    La cara cuenta la acción o el personaje; el reverso dice de qué mazo es. Todas las cartas de un
+    mazo comparten reverso.
+  </p>
+  <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {types.map(({ nombre, que, example, back }) => (
+      <li class="panel">
+        <h3>{nombre}</h3>
+        <p class="meta mt-1">{que}</p>
+        {example && (
+          <div class="mt-4 flex gap-3">
+            <CardFigure
+              src={imagenDe(example)}
+              alt={`Ejemplo: ${example.nombre}`}
+              width={100}
+              caption={example.nombre}
+            />
+            {back && (
+              <CardFigure
+                src={imagenReverso(back)}
+                alt={`Reverso de ${nombre.toLowerCase()}`}
+                width={100}
+                caption={`Reverso · ${back.id}`}
+              />
+            )}
+          </div>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>

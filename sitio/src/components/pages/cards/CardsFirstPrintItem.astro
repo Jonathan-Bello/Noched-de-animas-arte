@@ -1,0 +1,91 @@
+---
+import PrintView from "@components/cards/PrintView.astro";
+import { nombreCategoria } from "@lib/cardCatalog";
+import { rutaHistorial } from "@lib/cardHistory";
+import { catalogoOriginal, oficial, primera, recursoEdicion, tercera } from "@lib/editions";
+import { normalize } from "@utils/text";
+
+interface Props {
+  card: (typeof primera.cartas)[number];
+}
+
+const { card } = Astro.props;
+const current = tercera.cartas.find(({ id }) => id === card.id);
+const currentImage =
+  current && recursoEdicion(oficial, "frentes", current.id, current.frente.archivo);
+const printPage = (page: number) => `${catalogoOriginal}#page=${page}`;
+const DEMO_COMMITS = "https://github.com/Jonathan-Bello/NOCHE-DE-ANIMAS/commit";
+---
+
+<li
+  hidden
+  data-card-edition="01"
+  data-type={card.tipo}
+  data-text={normalize(
+    `${card.nombre} ${current?.nombre ?? ""} ${card.id} ${nombreCategoria(card.tipo)}`,
+  )}
+>
+  <button
+    type="button"
+    class="group w-full cursor-pointer text-left"
+    data-open-card
+    aria-haspopup="dialog"
+  >
+    <PrintView
+      view={card.vista}
+      class="shadow-lg shadow-black/40 transition group-hover:-translate-y-1"
+    />
+    <span class="font-title text-crema group-hover:text-oro mt-2 block text-sm">{card.nombre}</span>
+  </button>
+  <template>
+    <h2 class="mt-1 mb-2">{card.nombre}</h2>
+    <a class="mb-4 inline-block text-sm underline" href={rutaHistorial(card.id)}>
+      Ver historial de esta carta
+    </a>
+    <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
+      <figure>
+        <a
+          href={printPage(card.pagina)}
+          aria-label={`Ampliar ${card.nombre} en el PDF de imprenta`}
+        >
+          <PrintView view={card.vista} />
+        </a>
+        <figcaption class="mt-2 text-sm">01 · {card.nombre}</figcaption>
+      </figure>
+      {current && (
+        <figure>
+          <a href={currentImage} aria-label={`Ampliar ${current.nombre} de la edición 03`}>
+            <img src={currentImage} alt="" width="232" height="352" class="w-full rounded-md" />
+          </a>
+          <figcaption class="mt-2 text-sm">03 · {current.nombre}</figcaption>
+        </figure>
+      )}
+      {card.vista_reverso && card.reverso && (
+        <figure>
+          <a
+            href={printPage(card.reverso)}
+            aria-label={`Ampliar el reverso de ${card.nombre} en el PDF de imprenta`}
+          >
+            <PrintView view={card.vista_reverso} />
+          </a>
+          <figcaption class="mt-2 text-sm">01 · Reverso</figcaption>
+        </figure>
+      )}
+    </div>
+    {card.id === "es_anima" && (
+      <p class="meta mt-4">
+        El Espanto del Ánima en pena figura como Cadenas en la primera tirada. La{" "}
+        <a href={`${DEMO_COMMITS}/44e7c4d2ed288a16f6b0369abc7598a79ce39678`}>
+          actualización de la demo del 15 de noviembre
+        </a>{" "}
+        cambió su nombre y su frente a Penitencia. Ese mismo día, el{" "}
+        <a href={`${DEMO_COMMITS}/15574c781d7f08cfe392556b2c320dc3bd8fda3c`}>reglamento v5</a>{" "}
+        cambió también su efecto.
+      </p>
+    )}
+    <p class="meta mt-4">
+      Página {card.pagina}
+      {card.reverso && ` · Reverso en la página ${card.reverso}`} del PDF de imprenta.
+    </p>
+  </template>
+</li>

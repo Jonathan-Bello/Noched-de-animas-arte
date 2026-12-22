@@ -1,15 +1,7 @@
 ---
-import { url } from "../lib/url";
-const destino = url("sistema-de-diseno.html");
+import Redirect from "@layouts/Redirect.astro";
 ---
-<!doctype html>
-<html lang="es-MX">
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="refresh" content={`0; url=${destino}`} />
-    <link rel="canonical" href={destino} />
-    <title>Sistema de diseño · Noche de Ánimas</title>
-    <script is:inline define:vars={{ destino }}>location.replace(destino + location.hash);</script>
-  </head>
-  <body><p>La guía editorial ahora es parte del <a href={destino}>Sistema de diseño</a>.</p></body>
-</html>
+
+<Redirect title="Sistema de diseño" to="sistema-de-diseno.html">
+  La guía editorial ahora es parte del sistema de diseño.
+</Redirect>

@@ -1,0 +1,38 @@
+---
+// Miniatura de una carta con su proporción de 58 × 88.
+import { url } from "@utils/url";
+
+interface Props {
+  src: string | null;
+  alt: string;
+  /** Ancho en px de la miniatura mostrada. */
+  width?: number;
+  caption?: string;
+}
+
+const { src, alt, width = 145, caption } = Astro.props;
+const height = Math.round((width * 88) / 58);
+---
+
+<figure class="max-w-full shrink-0" style={`width:${width}px`}>
+  {src ? (
+    <img
+      src={url(src)}
+      alt={alt}
+      width={width}
+      height={height}
+      loading="lazy"
+      decoding="async"
+      class="aspect-[58/88] w-full rounded-md object-cover shadow-lg shadow-black/40"
+    />
+  ) : (
+    <div
+      class="border-linea text-tenue grid aspect-[58/88] w-full place-items-center rounded-md border border-dashed text-center text-xs"
+      role="img"
+      aria-label={`${alt}: sin arte todavía`}
+    >
+      Sin arte todavía
+    </div>
+  )}
+  {caption && <figcaption class="text-tenue mt-1.5 text-xs">{caption}</figcaption>}
+</figure>

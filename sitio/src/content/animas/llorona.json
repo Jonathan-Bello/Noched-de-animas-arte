@@ -1,0 +1,50 @@
+{
+  "region": "Centro de México; variantes en todo el país",
+  "raiz": "Tradición oral mestiza",
+  "entrada": "Un lamento junto al agua. Cada lugar recuerda el suyo.",
+  "origen": [
+    "En relatos recogidos en México, una mujer que se lamenta aparece cerca del agua: barrancas, lagos, ríos y pozos. La historia cambia conforme circula entre comunidades.",
+    "Los estudios comparativos registran lugares de aparición tan distintos como el lago de Xochimilco, en Ciudad de México, y el río Zahuapan, en Tlaxcala."
+  ],
+  "fuentes": [
+    {
+      "titulo": "La Llorona: entre el mito, la memoria y el agua",
+      "autor": "UNAM Global (entrevista a Angélica Galicia Gordillo)",
+      "tipo": "divulgación académica",
+      "url": "https://unamglobal.unam.mx/global_revista/la-llorona-unam-mito-memoria-xochimilco/"
+    },
+    {
+      "titulo": "La Llorona: estudio comparativo",
+      "autor": "Fernando Horcasitas y Douglas Butterworth",
+      "medio": "Tlalocan",
+      "tipo": "académica",
+      "url": "https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/download/327/325#page=1"
+    },
+    {
+      "titulo": "Textos narrativos tradicionales del Valle de San Francisco",
+      "autor": "El Colegio de San Luis",
+      "medio": "Repositorio institucional",
+      "anio": "",
+      "tipo": "Recopilación regional",
+      "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/323/3/Textos%20narrativos%20tradicionales%20del%20Valle%20de%20San%20Francisco%20motivos%2C%20temas%2C%20t%C3%B3picos%20y%20fronteras%20gen%C3%A9ricas.pdf#page=55"
+    }
+  ],
+  "aspecto": "Su carta la pone de espaldas, con el velo hasta el agua.",
+  "variantes": [
+    {
+      "titulo": "Xochimilco y Tlaxcala",
+      "texto": "Los canales de Xochimilco sitúan el lamento en un paisaje lacustre. En la comparación de Horcasitas y Butterworth también aparece el Zahuapan, en Tlaxcala, y una versión sitúa el ahogamiento en la bahía de Veracruz. Cambia el lugar incluso cuando se conserva el motivo de la mujer que llora.",
+      "fuentes": [1, 2]
+    },
+    {
+      "titulo": "Valle de San Francisco",
+      "texto": "La recopilación de El Colegio de San Luis documenta un relato que acerca la Llorona a otra figura, La Planchada. Es un ejemplo de cómo la tradición oral mezcla motivos de personajes que la baraja presenta por separado.",
+      "fuentes": [3]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad retiene la figura reconocible por el lamento. En la casona, esa presencia puede percibirse desde lejos y tiene sentido que su primera señal se lea como una intrusión sonora.",
+    "espanto": "Llanto eterno convierte un lamento que alcanza a todos en una pérdida colectiva antes de la cacería. El orden del efecto deja que la voz debilite al grupo antes del peligro directo."
+  },
+  "relacionadas": ["planchada", "aparecido"]
+}

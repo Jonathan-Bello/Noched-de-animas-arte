@@ -1,0 +1,72 @@
+---
+import EditionCard from "./EditionCard.astro";
+import { esReedicion, oficial, recursoEdicion, type Edicion } from "@lib/editions";
+import { investigadores } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  edition: Edicion;
+  editionKey: string;
+}
+
+const { edition, editionKey } = Astro.props;
+const isOfficial = editionKey === oficial;
+const ART_LABEL = "Arte de la edición 03";
+
+const decks = [...new Set(edition.cartas.map(({ mazo }) => mazo))].map((deck) => ({
+  name: deck === "rasgos" ? "Rasgos del ánima" : deck,
+  cards: edition.cartas.filter(({ mazo }) => mazo === deck),
+}));
+const hasLooseArt = (type: string) => isOfficial && type !== "consulta" && type !== "componente";
+
+const gridClass = "mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7";
+---
+
+<section id="mazos">
+  {decks.map(({ name, cards }) => (
+    <details class="panel mt-4">
+      <summary class="capitalize">{name}</summary>
+      <ul class={gridClass}>
+        {cards.map((card) => (
+          <EditionCard
+            image={recursoEdicion(editionKey, "frentes", card.id, card.frente.archivo)}
+            name={card.nombre}
+            quantity={card.cantidad}
+            label={isOfficial ? ART_LABEL + (esReedicion(card) ? " · Reedición" : "") : undefined}
+            looseArt={
+              hasLooseArt(card.tipo)
+                ? url(`web/ediciones/${editionKey}/recursos/arte/${card.id}.webp`)
+                : undefined
+            }
+          />
+        ))}
+      </ul>
+    </details>
+  ))}
+  {isOfficial && (
+    <details class="panel mt-4">
+      <summary>Cordura con retrato</summary>
+      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-5">
+        {investigadores.map(({ id, nombre }) => (
+          <EditionCard
+            image={url(`web/ediciones/${editionKey}/recursos/cordura/${id}.svg`)}
+            name={nombre}
+            alt={`Cordura de ${nombre}`}
+          />
+        ))}
+      </ul>
+    </details>
+  )}
+  <details class="panel mt-4">
+    <summary>Reversos</summary>
+    <ul class={gridClass}>
+      {edition.reversos.map(({ id, nombre, arte }) => (
+        <EditionCard
+          image={recursoEdicion(editionKey, "reversos", id, arte.archivo)}
+          name={nombre}
+          label={isOfficial ? ART_LABEL : undefined}
+        />
+      ))}
+    </ul>
+  </details>
+</section>

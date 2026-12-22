@@ -1,0 +1,29 @@
+---
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import { bannerCards } from "@lib/designSystem";
+import { url } from "@utils/url";
+---
+
+<WikiHeader
+  eyebrow="Guía del mazo"
+  title="Sistema de diseño"
+  intro="Papel recortado, tinta y luz de veladora. Esta guía reúne lo que debe cumplir cada carta y lo que exigen las dos skills que las producen."
+>
+  <ul
+    slot="media"
+    class="flex justify-self-start md:justify-self-end"
+    aria-label="Cartas que marcan el punto de estilo"
+  >
+    {bannerCards.map(({ ruta, nombre }, index) => (
+      <li class="-ml-8 w-26 first:ml-0 md:w-34" style={`transform:rotate(${(index - 1) * 5}deg)`}>
+        <img
+          src={url(ruta)}
+          width="290"
+          height="440"
+          alt={`${nombre}, carta del punto de estilo`}
+          class="shadow-carta h-auto w-full rounded-md"
+        />
+      </li>
+    ))}
+  </ul>
+</WikiHeader>

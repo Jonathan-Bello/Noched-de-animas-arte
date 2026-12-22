@@ -1,0 +1,37 @@
+---
+import GalleryCard from "@components/cards/GalleryCard.astro";
+import SectionIntro from "@components/ui/SectionIntro.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { EMBLEMA_TEXTO, emblemaImagen, roles } from "@lib/characters";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="roles">
+  <SectionIntro title="Roles · Los testigos de la casona">
+    Cada investigador puede llevar un rol con un poder propio. Los roles están inspirados en
+    personas reales que dieron su permiso; cada ficha dice quién inspiró el rol.
+  </SectionIntro>
+  <ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,12.5rem),1fr))] gap-5">
+    {roles.map((role) => (
+      <li id={`rol-${role.id}`}>
+        <GalleryCard
+          href={url(`roles/${role.id}.html`)}
+          image={url(role.vista)}
+          alt={`Ilustración de ${role.nombre}`}
+          name={role.nombre}
+          transitionName={`role-${role.id}`}
+        >
+          <img
+            slot="icon"
+            src={url(emblemaImagen(role.emblema))}
+            alt={`Emblema ${EMBLEMA_TEXTO[role.emblema]}`}
+            width="22"
+            height="22"
+            class="size-5.5 object-contain"
+          />
+          <span class="meta">Inspirado en {role.persona}</span>
+        </GalleryCard>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

@@ -1,0 +1,36 @@
+---
+import PowerText from "@components/ui/PowerText.astro";
+import { estadoFrente, frenteVigente, imagenCarta } from "@lib/animas";
+import type { CartaJuego } from "@lib/catalog";
+import { url } from "@utils/url";
+
+interface Props {
+  card: CartaJuego;
+  /** Cómo se adaptó la leyenda a este Espanto. */
+  adaptation: string;
+}
+
+const { card, adaptation } = Astro.props;
+const image = url(imagenCarta(card));
+---
+
+<div class="border-linea my-6 grid items-start gap-6 border-t border-dashed pt-5 sm:grid-cols-[minmax(0,1fr)_minmax(8rem,13rem)]">
+  <div>
+    <h3>Espanto: {card.nombre}</h3>
+    <PowerText variant="fright">{frenteVigente(card).uso}</PowerText>
+    <p>{adaptation}</p>
+    <p class="meta">Edición 03 · {estadoFrente(card)}</p>
+    {card.umbral && <p class="meta">Umbral de cacería: {card.umbral} o menos.</p>}
+  </div>
+  <a href={image} class="w-full max-w-52">
+    <img
+      src={image}
+      alt={`Carta del Espanto ${card.nombre}`}
+      width="290"
+      height="440"
+      loading="lazy"
+      decoding="async"
+      class="w-full"
+    />
+  </a>
+</div>

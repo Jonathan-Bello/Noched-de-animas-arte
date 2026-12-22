@@ -1,0 +1,67 @@
+---
+import CardsItemDetail from "./CardsItemDetail.astro";
+import { nombreCategoria, type FichaCarta } from "@lib/cardCatalog";
+import { rutaHistorial } from "@lib/cardHistory";
+import { esFrenteOficial, oficial } from "@lib/editions";
+import { normalize } from "@utils/text";
+
+interface Props {
+  card: FichaCarta;
+}
+
+const { card } = Astro.props;
+const isOfficial = card.edicion === oficial;
+const artLabel =
+  (esFrenteOficial(card.edicion, card.estado ?? "")
+    ? "Frente oficial · Tanda 03"
+    : `Arte de la edición ${card.edicion}`) + (card.reedicion ? " · Reedición" : "");
+
+const pending = card.revision
+  ? "Retoque pendiente"
+  : card.estado === "provisional_conservado"
+    ? "Provisional"
+    : card.estado === "frente_por_confirmar"
+      ? "Versión por confirmar"
+      : undefined;
+---
+
+<li
+  hidden={!isOfficial}
+  data-card-edition={card.edicion}
+  data-type={card.tipo}
+  data-status={card.revision ? "revision_abierta" : card.estado}
+  data-reissue={String(card.reedicion)}
+  data-text={normalize(`${card.nombre} ${card.id} ${card.tipo} ${nombreCategoria(card.tipo)}`)}
+>
+  <button
+    type="button"
+    class="group w-full cursor-pointer text-left"
+    data-open-card
+    aria-haspopup="dialog"
+  >
+    <img
+      src={card.imagen}
+      alt=""
+      width="145"
+      height="220"
+      loading="lazy"
+      decoding="async"
+      class="aspect-[58/88] w-full rounded-md object-contain shadow-lg shadow-black/40 transition group-hover:-translate-y-1"
+    />
+    <span class="font-title text-crema group-hover:text-oro mt-2 block text-sm">{card.nombre}</span>
+    <span class:list={["block text-xs", isOfficial ? "text-oro" : "text-tenue"]}>{artLabel}</span>
+    {pending && <span class="text-tenue block text-xs">{pending}</span>}
+  </button>
+  {card.tipo !== "reverso" && (
+    <a
+      class="text-tenue mt-1 inline-block text-xs underline"
+      href={rutaHistorial(card.id)}
+      aria-label={`Historial de ${card.nombre}`}
+    >
+      Historial
+    </a>
+  )}
+  <template>
+    <CardsItemDetail card={card} artLabel={artLabel} />
+  </template>
+</li>

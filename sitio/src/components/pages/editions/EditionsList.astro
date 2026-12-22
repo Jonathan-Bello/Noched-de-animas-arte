@@ -1,0 +1,77 @@
+---
+import {
+  catalogoOriginal,
+  catalogoVisualHistorico,
+  esReedicion,
+  primera,
+  segunda,
+  tercera,
+  tituloEdicionActual,
+} from "@lib/editions";
+import { url } from "@utils/url";
+
+const { frentes, piezas, reversos, animas } = tercera.totales;
+const reissued = tercera.cartas.filter(esReedicion).length;
+
+const editions = [
+  {
+    title: "01 · Primera tirada",
+    text: `${primera.animas.length} ánimas con sus Espantos, ${primera.impresion.frentes} diseños de frente y ${primera.impresion.consultas} fichas de consulta.`,
+    links: [
+      {
+        href: url("cartas.html?edicion=01"),
+        label: "Ver y comparar las cartas de la primera tirada",
+      },
+      { href: catalogoOriginal, label: "Abrir PDF de imprenta" },
+      { href: catalogoVisualHistorico, label: "Ver el catálogo visual histórico" },
+    ],
+    animas: primera.animas,
+  },
+  {
+    title: "02 · Tanda anterior",
+    text: `La baraja de mesa previa al cierre, con ${segunda.totales.animas} ánimas.`,
+    links: [
+      { href: url("cartas.html?edicion=02"), label: "Buscar cartas y reversos" },
+      {
+        href: url("web/ediciones/noche-de-animas-edicion-02.zip"),
+        label: "Descargar edición 02 (ZIP)",
+      },
+    ],
+  },
+  {
+    title: `03 · ${tituloEdicionActual}`,
+    text: `${animas} ánimas y ${reissued} frentes actualizados respecto a la tanda anterior. Incluye ${frentes} diseños, ${piezas} piezas por cantidad y ${reversos} diseños de reverso.`,
+    links: [
+      { href: url("cartas.html"), label: "Buscar cartas y reversos" },
+      {
+        href: url("web/ediciones/noche-de-animas-edicion-03.zip"),
+        label: "Descargar edición 03 (ZIP)",
+      },
+    ],
+  },
+];
+---
+
+<section id="ediciones" class="container-page grid gap-4 py-12 sm:py-16 md:grid-cols-3">
+  {editions.map(({ title, text, links, animas }) => (
+    <article class="panel">
+      <h2 class="text-xl sm:text-xl">{title}</h2>
+      <p class="meta mt-2">{text}</p>
+      <div class="mt-3 flex flex-col gap-2">
+        {links.map(({ href, label }) => (
+          <a href={href}>{label}</a>
+        ))}
+      </div>
+      {animas && (
+        <details class="mt-3 text-sm">
+          <summary>Ver las {animas.length} ánimas</summary>
+          <ul class="mt-2 list-disc pl-5">
+            {animas.map((name) => (
+              <li>{name}</li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </article>
+  ))}
+</section>

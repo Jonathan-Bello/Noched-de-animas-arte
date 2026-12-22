@@ -1,0 +1,27 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Investigador } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  person: Investigador;
+}
+
+const { nombre, espiritu } = Astro.props.person;
+---
+
+<WikiSection id="espiritu" title="Como espíritu">
+  <div class="grid items-start gap-6 sm:grid-cols-[minmax(0,1fr)_minmax(8rem,13rem)]">
+    <p>
+      Si muere durante la partida, {nombre} sigue jugando como espíritu: la misma figura en tonos
+      azul y verde traslúcidos, con sus objetos propios.
+    </p>
+    <img
+      src={url(espiritu)}
+      alt={`${nombre} como espíritu`}
+      loading="lazy"
+      decoding="async"
+      class="border-linea shadow-carta w-full max-w-52 border"
+    />
+  </div>
+</WikiSection>

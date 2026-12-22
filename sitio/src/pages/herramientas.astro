@@ -1,214 +1,42 @@
 ---
-import Wiki from "../layouts/Wiki.astro";
-import WikiIndice from "../components/WikiIndice.astro";
-import Carta from "../components/Carta.astro";
-import DetalleHerramienta from "../components/DetalleHerramienta.astro";
-import conceptos from "../data/herramientas-concepto.json";
-import { oficial, rutaRecursoEdicion, tercera } from "../lib/ediciones";
-import { url } from "../lib/url";
+import Layout from "@layouts/Layout.astro";
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import WikiArticle from "@components/ui/WikiArticle.astro";
+import ToolsKit from "@components/pages/tools/ToolsKit.astro";
+import ToolsReferences from "@components/pages/tools/ToolsReferences.astro";
+import ToolsItem from "@components/pages/tools/ToolsItem.astro";
+import ToolsAsh from "@components/pages/tools/ToolsAsh.astro";
+import { kit, tools } from "@lib/tools";
+import { url } from "@utils/url";
 
-const porId = new Map(tercera.cartas.map(c => [c.id, c]));
-const kit = porId.get("kit")!;
-const frente = (c: typeof kit) => rutaRecursoEdicion(oficial, "frentes", c.id, c.frente.archivo);
-const fichas = conceptos.fichas.map(f => {
-  const carta = porId.get(f.id);
-  if (!carta || carta.tipo !== "herramienta") throw new Error(`Herramienta desconocida: ${f.id}`);
-  const basica = f.propuesta ?? { archivo: frente(kit), ancho: 580, alto: 880, recorte: f.recorte_kit };
-  if (!basica.recorte) throw new Error(`Falta la referencia básica de ${f.id}`);
-  return { ...f, carta, basica: { ...basica, recorte: basica.recorte } };
-});
-const ceniza = conceptos.ceniza;
-const kitPropuesto = conceptos.kit_propuesto;
-const evidenciaCeniza = porId.get("ev1")!;
-const acecho = porId.get("h1")!;
-const secciones = [{ id: "kit", nombre: kit.nombre }, { id: "arte-conceptual", nombre: "Referencias de diseño" },
-  ...fichas.map(f => ({ id: f.id, nombre: f.carta.nombre })), { id: "ceniza", nombre: ceniza.nombre }];
+const sections = [
+  { id: "kit", name: kit.nombre },
+  { id: "arte-conceptual", name: "Referencias de diseño" },
+  ...tools.map(({ id, card }) => ({ id, name: card.nombre })),
+  { id: "ceniza", name: "Ceniza" },
+];
 ---
-<Wiki titulo="Herramientas" descripcion="Diseño y función de las herramientas de Noche de Ánimas, con sus equivalentes del kit de campo." actual="cartas">
-  <div class="wiki-ancho">
-    <header class="wiki-entrada-ficha">
-      <p class="wiki-rotulo"><a href={url("cartas.html")}>Cartas</a> / Herramientas</p>
-      <h1>Herramientas</h1>
-      <p class="wiki-entrada">El equipo de los investigadores, desde el maletín básico hasta los instrumentos dedicados.</p>
-    </header>
-    <div class="wiki-articulo">
-      <WikiIndice secciones={secciones} />
-      <div class="wiki-texto">
-        <section class="wiki-bloque" id="kit">
-          <h2>{kit.nombre}</h2>
-          <div class="equipo-ficha">
-            <a href={url(frente(kit))} class="equipo-carta" aria-label="Ver carta completa del Kit de campo">
-              <Carta src={frente(kit)} alt={kit.nombre} ancho={280} />
-            </a>
-            <div>
-              <p>{kit.uso}</p>
-              <p>El kit reúne versiones sencillas que los investigadores llevan en un mismo maletín. Un instrumento dedicado busca su propia evidencia y tiene un umbral de detección más bajo.</p>
-              <p>La idea parte de los <a href={conceptos.fuente_inspiracion} target="_blank" rel="noopener noreferrer">niveles de equipo de Phasmophobia</a>. En Noche de Ánimas, la diferencia se ve en el diseño del aparato y en las reglas de la carta.</p>
-              <h3 class="mt-5">Propuesta de actualización del maletín</h3>
-              <figure class="equipo-kit-propuesto">
-                <a href={url(kitPropuesto.archivo)}>
-                  <img src={url(kitPropuesto.archivo)} alt={kitPropuesto.alt} width={kitPropuesto.ancho} height={kitPropuesto.alto}
-                    loading="lazy" decoding="async" class="w-full rounded-lg" />
-                </a>
-                <figcaption class="wiki-meta">Propuesta en el patio central de la casona · Pendiente de aprobación</figcaption>
-              </figure>
-              <dl class="wiki-directorio">
-                {kitPropuesto.bandejas.map(([nombre, equipo]) => <div><dt>{nombre}</dt><dd>{equipo}</dd></div>)}
-              </dl>
-              <p>La fuente de cantera, el piso de mosaico y el corredor ubican el maletín en el patio central. El borde y las patas de la mesa muestran dónde descansa.</p>
-              <p>Inés saca el instrumento que corresponde al indicio. Para buscar pisadas, el frasco de <a href="#ceniza">ceniza</a> y la <a href="#t1">UV</a> se muestran como un par.</p>
-            </div>
-          </div>
-        </section>
-        <section class="wiki-bloque" id="arte-conceptual">
-          <h2>Referencias de diseño</h2>
-          <p>Cada ficha usa el frente de la edición 03. Abre la carta para verla a tamaño completo. Los detalles del termómetro, la lámpara UV, la grabadora y el detector EMF salen directamente de la ilustración del <a href="#kit">Kit de campo</a>, elegida en <a href={url(kit.frente.archivo)}>Dictado Casona 06</a>.</p>
-          <p>Compara las formas y los controles que deben repetirse al volver a ilustrar un aparato. Cada ficha indica qué rasgo aporta el objeto real. Las propuestas básicas de cámara, espejo y sensor de gases están pendientes de aprobación.</p>
-        </section>
-        {fichas.map(f => <section class="wiki-bloque" id={f.id}>
-          <h2>{f.carta.nombre}</h2>
-          <div class="equipo-ficha">
-            <a href={url(frente(f.carta))} class="equipo-carta" aria-label={`Ver carta completa de ${f.carta.nombre}`}>
-              <Carta src={frente(f.carta)} alt={f.carta.nombre} ancho={280} />
-            </a>
-            <div>
-              <dl class="wiki-directorio">
-                <div><dt>Origen del instrumento de la carta</dt><dd>{f.origen}</dd></div>
-                <div><dt>En juego</dt><dd>{f.carta.uso}</dd></div>
-              </dl>
-              <h3 class="mt-5">Comparativa de diseño</h3>
-              <div class="equipo-comparativa">
-                <DetalleHerramienta archivo={frente(f.carta)} ancho={580} alto={880} recorte={f.recorte_dedicado}
-                  titulo={f.carta.nombre} pie="Detalle del frente vigente" />
-                <DetalleHerramienta {...f.basica} titulo={f.nombre_kit}
-                  pie={f.propuesta ? "Propuesta de versión básica" : "Detalle del Kit de campo"} />
-              </div>
-              <dl class="wiki-directorio">
-                <div><dt>Origen del modelo básico</dt><dd>{f.origen_kit}</dd></div>
-                <div><dt>Continuidad entre cartas</dt><dd>{f.continuidad}</dd></div>
-              </dl>
-              <h3 class="mt-5">Cómo se usa</h3>
-              <div class="equipo-uso">
-                <DetalleHerramienta {...f.uso_visual.ilustracion} titulo={f.uso_visual.titulo}
-                  pie={f.uso_visual.descripcion} />
-              </div>
-              {f.id === "t1" && <p><a href="#ceniza">Ver la preparación de la ceniza</a>.</p>}
-              <h3 class="mt-5">Uso real e investigación paranormal</h3>
-              <p>{f.investigacion.real}</p>
-              <p>{f.investigacion.tradicion}</p>
-              <p class="wiki-meta"><a class="equipo-enlace" href={f.investigacion.fuente} target="_blank" rel="noopener noreferrer">
-                {f.investigacion.titulo} <span aria-hidden="true">↗</span>
-              </a></p>
-              <h3 class="mt-5">Referencias reales</h3>
-              <ul class="equipo-referencias">
-                {f.referencias.map(r => <li>
-                  {r.imagen && <a href={r.fuente} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-                    <img src={r.imagen.url} alt="" loading="lazy" decoding="async" />
-                  </a>}
-                  <div>
-                    {r.modelo && <strong class="equipo-modelo">{r.modelo}</strong>}
-                    <a class="equipo-enlace" href={r.fuente} target="_blank" rel="noopener noreferrer">
-                      {r.titulo} <span aria-hidden="true">↗</span>
-                    </a>
-                    <p>{r.rasgo}</p>
-                    {r.imagen && <p class="wiki-meta">
-                      {r.imagen.credito} · {r.imagen.url_licencia ? <a href={r.imagen.url_licencia} target="_blank" rel="noopener noreferrer">{r.imagen.licencia}</a> : r.imagen.licencia}
-                    </p>}
-                  </div>
-                </li>)}
-              </ul>
-            </div>
-          </div>
-        </section>)}
-        <section class="wiki-bloque" id="ceniza">
-          <h2>{ceniza.nombre}</h2>
-          <div class="equipo-ficha">
-            <a href={url(frente(evidenciaCeniza))} class="equipo-carta" aria-label={`Ver carta completa de ${evidenciaCeniza.nombre}`}>
-              <Carta src={frente(evidenciaCeniza)} alt={evidenciaCeniza.nombre} ancho={280} />
-            </a>
-            <div>
-              <p>{ceniza.tipo}</p>
-              <dl class="wiki-directorio">
-                <div><dt>Continuidad entre cartas</dt><dd>{ceniza.aparato}</dd></div>
-                <div><dt>Uso real e interpretación</dt><dd>{ceniza.real}</dd></div>
-              </dl>
-              <p class="wiki-meta"><a class="equipo-enlace" href={ceniza.fuente} target="_blank" rel="noopener noreferrer">Manual de luz UV en el examen de rastros <span aria-hidden="true">↗</span></a> · <a class="equipo-enlace" href={ceniza.rastroFuente} target="_blank" rel="noopener noreferrer">Registro de huellas con relieve <span aria-hidden="true">↗</span></a></p>
-              <h3 class="mt-5">Cómo se usa</h3>
-              <div class="equipo-uso">
-                <DetalleHerramienta {...ceniza.uso_visual.ilustracion} titulo={ceniza.uso_visual.titulo} pie={ceniza.uso_visual.descripcion} />
-              </div>
-              <p>Consulta la <a href="#t1">lámpara UV</a> para ver el paso de inspección y <a href={url(frente(acecho))}>Acecho</a> para ver la ceniza en escena.</p>
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
-  </div>
-</Wiki>
 
-<style>
-  .equipo-ficha {
-    display: grid;
-    grid-template-columns: clamp(13rem, 34%, 17.5rem) minmax(0, 1fr);
-    gap: 1.25rem;
-    align-items: start;
-  }
-  .equipo-carta {
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-  }
-  .equipo-carta :global(figure) {
-    max-width: 100%;
-  }
-  @media (max-width: 620px) {
-    .equipo-ficha {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1rem;
-    }
-    .equipo-carta {
-      justify-self: center;
-    }
-  }
-  .equipo-kit-propuesto, .equipo-uso {
-    max-width: 26rem;
-    margin: 0.75rem 0 1.25rem;
-  }
-  .equipo-comparativa {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-    margin: 0.75rem 0 1.25rem;
-  }
-  .equipo-referencias {
-    margin: 0.75rem 0 0;
-    padding: 0;
-    list-style: none;
-  }
-  .equipo-referencias li {
-    display: flex;
-    align-items: start;
-    gap: 0.85rem;
-    padding-block: 0.65rem;
-    border-top: 1px solid var(--color-linea);
-  }
-  .equipo-referencias img {
-    width: clamp(4rem, 13vw, 7rem);
-    height: 6rem;
-    object-fit: contain;
-    border-radius: 0.25rem;
-    background: var(--color-fondo);
-  }
-  .equipo-modelo {
-    display: block;
-    margin-bottom: 0.2rem;
-  }
-  .equipo-enlace {
-    color: var(--color-crema);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-  }
-  .equipo-referencias p {
-    margin-block: 0.25rem 0;
-  }
-</style>
+<Layout
+  title="Herramientas"
+  description="Diseño y función de las herramientas de Noche de Ánimas, con sus equivalentes del kit de campo."
+  section="cartas"
+  wiki
+>
+  <div class="container-wiki">
+    <WikiHeader
+      parent={{ label: "Cartas", href: url("cartas.html") }}
+      eyebrow="Herramientas"
+      title="Herramientas"
+      intro="El equipo de los investigadores, desde el maletín básico hasta los instrumentos dedicados."
+    />
+    <WikiArticle sections={sections}>
+      <ToolsKit />
+      <ToolsReferences />
+      {tools.map((tool) => (
+        <ToolsItem tool={tool} />
+      ))}
+      <ToolsAsh />
+    </WikiArticle>
+  </div>
+</Layout>

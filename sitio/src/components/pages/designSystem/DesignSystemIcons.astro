@@ -1,0 +1,33 @@
+---
+import CardIcon from "@components/icons/CardIcon.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { ICON_GROUPS } from "@data/icons";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="iconos" title="Íconos">
+  <p>
+    El emblema identifica la familia; el pictograma comunica una acción o una evidencia. La retícula
+    es de 24 × 24, con trazos y huecos de al menos 1,8 unidades, y cada símbolo se comprueba a 5 mm.
+  </p>
+  <ul class="my-4 grid grid-cols-[repeat(auto-fit,minmax(min(100%,9rem),1fr))] gap-3">
+    {ICON_GROUPS.map(({ name, background, ink, sample }) => (
+      <li
+        class="flex flex-col gap-1 rounded-md p-3.5"
+        style={`background:${background};color:${ink}`}
+      >
+        <CardIcon id={sample} class="size-10" />
+        <strong>{name}</strong>
+        <span class="font-mono text-xs">
+          {background} / {ink}
+        </span>
+      </li>
+    ))}
+  </ul>
+  <p class="meta">
+    Pares de fondo y tinta del sistema original. La ilustración conserva su propia paleta.
+  </p>
+  <p>
+    <a href={url("iconos/cartas/sistema-vigente.html")}>Abrir el vocabulario completo de íconos</a>
+  </p>
+</WikiSection>

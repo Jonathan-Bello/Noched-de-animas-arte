@@ -1,0 +1,44 @@
+{
+  "region": "Todo México",
+  "raiz": "Mesoamericana y europea",
+  "entrada": "De noche se ve una bola de fuego sobre los árboles.",
+  "origen": [
+    "En la tradición oral las brujas comparten relatos con los nahuales: se transforman, vuelan como bolas de fuego y atacan de noche.",
+    "La figura mezcla la brujería perseguida por la Inquisición en la Nueva España con creencias indígenas sobre la transformación."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz (sección «Brujas, nahuales y bolas de fuego»)",
+      "autor": "Adriana Guillén Ortiz",
+      "anio": "2016",
+      "tipo": "académica",
+      "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+    },
+    {
+      "titulo": "Las luces del cerro de Patagalana: fuegos fatuos, brujas y tesoros enterrados",
+      "autor": "Jorge Luis Torres Magallón",
+      "medio": "Revista de Literaturas Populares XVIII-1",
+      "anio": "2018",
+      "tipo": "académica",
+      "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7091/1/Populares_33_2018_Torres_115-135.pdf"
+    }
+  ],
+  "aspecto": "Una anciana de rebozo guinda con un ojo de venado colgado.",
+  "variantes": [
+    {
+      "titulo": "Coatepec, Veracruz",
+      "texto": "La tradición oral estudiada en Coatepec entrelaza brujas, nahuales y luces nocturnas. La bola de fuego funciona como un indicio narrativo que distintas personas pueden interpretar de manera diferente.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Cerro de Patagalana",
+      "texto": "Torres Magallón compara materiales orales, literarios e inquisitoriales en los que las luces se relacionan tanto con brujas como con tesoros ocultos. La misma señal cambia de sentido según quién la cuente.",
+      "fuentes": [2]
+    }
+  ],
+  "juego": {
+    "identidad": "La figura de la Bruja combina señales nocturnas y transformación para volver visible una amenaza que en los relatos suele anunciarse de manera indirecta.",
+    "espanto": "Aquelarre primero fija la atención en un investigador y lo debilita. Después abre la cacería a los demás, como si el rito empezara con un blanco y terminara por involucrar a toda la mesa."
+  },
+  "relacionadas": ["tlahuelpuchi", "guardian"]
+}

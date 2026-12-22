@@ -1,0 +1,72 @@
+---
+import ColorSwatches from "@components/ui/ColorSwatches.astro";
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { CARD_BACKS, CARD_MEASURES, TITLE_BANDS } from "@data/designSystem";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="carta" title="Anatomía y medidas" aliases={["cartas"]}>
+  <div class="grid items-start gap-6 sm:grid-cols-[minmax(0,1fr)_minmax(8rem,13rem)]">
+    <div>
+      <p>
+        El encabezado reúne el emblema de familia y el título. El marco ornamental contiene la
+        escena. El panel inferior toca el marco, deja aire a los lados, redondea sus esquinas
+        superiores y lleva solo la leyenda.
+      </p>
+      <DataList items={CARD_MEASURES} />
+      <p class="meta mt-3">
+        A 300 ppp. Proporciones medidas en Espejo de obsidiana (O08); las ediciones nuevas ajustan
+        sus paneles dentro de la zona segura.
+      </p>
+      <p>
+        <a href={url("web/plantillas/carta-base.svg")} download>
+          Plantilla SVG en capas
+        </a>{" "}
+        ·{" "}
+        <a href={url("web/plantillas/carta-base.png")} download>
+          Plantilla PNG
+        </a>
+      </p>
+    </div>
+    <figure class="w-full max-w-52">
+      <img
+        src={url("web/plantillas/carta-base.svg")}
+        width="290"
+        height="440"
+        alt="Diagrama del frente con sangrado, corte, zona segura y tres bandas"
+        class="h-auto w-full"
+      />
+      <figcaption class="mt-2">
+        El perímetro blanco marca el corte; la línea discontinua, la zona segura.
+      </figcaption>
+    </figure>
+  </div>
+  <h3 class="mt-6">Entrega de ilustración</h3>
+  <p>
+    PNG vertical 2:3 de al menos 1024 × 1536 px,{" "}
+    <strong>sin marco, título, ícono ni leyenda</strong>. El escenario continúa hasta los cuatro
+    bordes y baja de contraste cerca de ellos. Manos, rostro y elementos narrativos quedan dentro
+    del corte. Nombre de archivo: <code>&lt;id-del-juego&gt;__v&lt;n&gt;.png</code>.
+  </p>
+  <h3 class="mt-6">Franjas de título</h3>
+  <p class="mb-3">Color dominante del encabezado de una carta aprobada de cada tipo.</p>
+  <ColorSwatches colors={TITLE_BANDS} compact />
+  <h3 class="mt-6">Reversos</h3>
+  <ul class="grid grid-cols-[repeat(auto-fit,minmax(6.5rem,1fr))] gap-4">
+    {CARD_BACKS.map(({ id, deck, motif }) => (
+      <li class="flex flex-col text-sm">
+        <img
+          src={url(`web/miniaturas/${id}.webp`)}
+          width="290"
+          height="440"
+          alt={`Reverso de ${deck}: ${motif}`}
+          loading="lazy"
+          class="mb-1.5 h-auto w-full rounded"
+        />
+        <strong>{deck}</strong>
+        <span class="meta">{motif}</span>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

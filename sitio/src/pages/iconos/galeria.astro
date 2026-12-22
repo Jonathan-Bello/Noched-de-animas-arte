@@ -1,0 +1,30 @@
+---
+import Layout from "@layouts/Layout.astro";
+import PageHeader from "@components/ui/PageHeader.astro";
+import IconArchiveCatalog from "@components/pages/iconArchive/IconArchiveCatalog.astro";
+import manifest from "@repo/iconos/manifest.json";
+import { REPOSITORY } from "@data/navigation";
+import { url } from "@utils/url";
+
+const { demo_2d, familias_roles, hud_3d_conceptual } = manifest.sistemas;
+---
+
+<Layout
+  title="Archivo de íconos"
+  description="Archivo histórico de símbolos de la demo, familias de roles y conceptos de interfaz."
+  section="taller"
+>
+  <PageHeader
+    title="Archivo de íconos"
+    intro={`${demo_2d} demo · ${familias_roles} familias · ${hud_3d_conceptual} conceptos 3D. Significados documentados; usos editoriales señalados en la guía.`}
+  >
+    <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+      <a href={url("iconos/cartas/sistema-vigente.html")}>
+        Consultar los pictogramas vigentes de las cartas
+      </a>
+      <a href={`${REPOSITORY}/blob/main/iconos/README.md`}>Guía completa</a>
+      <a href={url("iconos/manifest.json")}>Manifiesto con rutas y hashes</a>
+    </p>
+  </PageHeader>
+  <IconArchiveCatalog />
+</Layout>

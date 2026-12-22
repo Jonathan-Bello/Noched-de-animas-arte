@@ -1,0 +1,25 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import { biblioteca } from "@lib/archive";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="criterios" title="Cómo leer este archivo">
+  <p>{biblioteca.criterio}</p>
+  <p>
+    Las hojas de referencia conservan sus originales. Los modelos son copias estáticas de consulta;
+    el juego mantiene su propio sistema de animación. Este archivo no contiene fotografías
+    personales.
+  </p>
+  <p>
+    Las biografías ficticias de los personajes y las historias documentadas de las leyendas se
+    desarrollarán en la siguiente etapa. Se distinguirán de las personas reales y de las
+    adaptaciones del proyecto.
+  </p>
+  <p>
+    <a href={url("catalogo/archivo-3d.json")} download>
+      Descargar catálogo público y procedencias (JSON)
+    </a>{" "}
+    · <a href={biblioteca.enlaces.juego_3d}>Abrir videojuego 3D ↗</a>
+  </p>
+</WikiSection>

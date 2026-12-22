@@ -1,0 +1,41 @@
+---
+import Tag from "@components/ui/Tag.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Anima } from "@lib/animas";
+
+interface Props {
+  anima: Anima;
+}
+
+const { fuentes } = Astro.props.anima.lore;
+---
+
+<WikiSection id="fuentes" title="Fuentes">
+  {fuentes.length ? (
+    <ol class="mb-4 grid gap-4 pl-5">
+      {fuentes.map((source, index) => (
+        <li id={`fuente-${index + 1}`} class="grid gap-0.5">
+          <a href={source.url}>
+            [{index + 1}] {source.titulo}
+          </a>
+          <span class="meta">
+            {source.autor}
+            {source.medio && (
+              <>
+                , <i>{source.medio}</i>
+              </>
+            )}
+            {source.anio && ` (${source.anio})`}.
+          </span>
+          <Tag>{source.tipo}</Tag>
+        </li>
+      ))}
+    </ol>
+  ) : (
+    <p class="meta">Fuente pendiente de verificar.</p>
+  )}
+  <p class="meta">
+    Las notas del origen remiten a estas referencias. La sección de juego explica la adaptación de
+    la casona.
+  </p>
+</WikiSection>

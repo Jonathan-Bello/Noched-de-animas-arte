@@ -1,0 +1,42 @@
+---
+import Layout from "@layouts/Layout.astro";
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import WikiArticle from "@components/ui/WikiArticle.astro";
+import IconSystemRules from "@components/pages/iconSystem/IconSystemRules.astro";
+import IconSystemGroup from "@components/pages/iconSystem/IconSystemGroup.astro";
+import IconSystemScale from "@components/pages/iconSystem/IconSystemScale.astro";
+import IconSystemExamples from "@components/pages/iconSystem/IconSystemExamples.astro";
+import { iconGroups } from "@lib/icons";
+import { url } from "@utils/url";
+
+const sections = [
+  { id: "reglas", name: "Cómo se dibujan y se leen" },
+  ...iconGroups.map(({ id, name }) => ({ id, name })),
+  { id: "tamano", name: "Prueba de tamaño" },
+  { id: "ejemplos", name: "Cartas solo con íconos" },
+];
+---
+
+<Layout
+  title="Sistema de íconos"
+  description="Identifica las evidencias y aprende a leer las bandas de acciones de las cartas."
+  section="diseno"
+  wiki
+>
+  <div class="container-wiki">
+    <WikiHeader
+      parent={{ label: "Sistema de diseño", href: url("sistema-de-diseno.html#iconos") }}
+      eyebrow="Íconos"
+      title="Sistema de íconos"
+      intro="Un alfabeto visual para todas las cartas, dibujado en silueta llena, que es lo único que aguanta los 5 mm que mide un ícono impreso. Con estos íconos una carta dice lo que hace sin un renglón de texto."
+    />
+    <WikiArticle sections={sections}>
+      <IconSystemRules />
+      {iconGroups.map((group) => (
+        <IconSystemGroup group={group} />
+      ))}
+      <IconSystemScale />
+      <IconSystemExamples />
+    </WikiArticle>
+  </div>
+</Layout>

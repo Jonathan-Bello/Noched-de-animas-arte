@@ -1,0 +1,26 @@
+---
+import history from "@data/artHistory.json";
+---
+
+<section id="entregas" class="container-page py-12">
+  <h2>Entregas históricas</h2>
+  <p class="text-tenue mt-2 mb-4">
+    Abre una colección para consultar sus piezas y su estado histórico.
+  </p>
+  <div class="space-y-2">
+    {history.deliveries.map(({ title, pieces }) => (
+      <details class="panel py-3">
+        <summary>
+          {title} ({pieces.length})
+        </summary>
+        <ul class="text-tenue mt-3 list-disc pl-5 text-sm">
+          {pieces.map(({ name, status }) => (
+            <li>
+              {name} · {status}
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))}
+  </div>
+</section>

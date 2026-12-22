@@ -1,0 +1,19 @@
+---
+import ImageCard from "@components/cards/ImageCard.astro";
+import history from "@data/artHistory.json";
+import { url } from "@utils/url";
+---
+
+<section id="redisenos" class="container-page pt-12">
+  <h2>Rediseños incorporados al mazo</h2>
+  <div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
+    {history.redesigns.map(([id, name]) => (
+      <ImageCard
+        href={url(`web/miniaturas/${id}@2x.webp`)}
+        image={url(`web/miniaturas/${id}.webp`)}
+        alt={name}
+        caption={`${id} · ${name}`}
+      />
+    ))}
+  </div>
+</section>

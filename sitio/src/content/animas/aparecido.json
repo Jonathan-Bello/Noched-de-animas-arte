@@ -1,0 +1,44 @@
+{
+  "region": "Pueblos y caminos de todo México",
+  "raiz": "Tradición oral mestiza",
+  "entrada": "Un difunto conocido, en el camino de siempre.",
+  "origen": [
+    "La tradición oral llama aparecidos a los muertos que se dejan ver u oír en pueblos y caminos. Los relatos distinguen apariciones sonoras (pasos, voces) y visuales.",
+    "Suelen ser personas reconocibles para quien las ve, y su regreso tiene un motivo pendiente."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz",
+      "autor": "Adriana Guillén Ortiz",
+      "medio": "Tesis, San Luis Potosí",
+      "anio": "2016",
+      "tipo": "académica",
+      "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+    },
+    {
+      "titulo": "Tesoros, diablos y aparecidos: relatos orales tradicionales",
+      "autor": "Berenice Araceli Granados Vázquez",
+      "medio": "Tesis, FFyL UNAM",
+      "tipo": "recopilación oral",
+      "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000650152/3/0650152_A1.pdf"
+    }
+  ],
+  "aspecto": "Un anciano de bigote blanco y sombrero de palma.",
+  "variantes": [
+    {
+      "titulo": "Coatepec, Veracruz",
+      "texto": "Adriana Guillén Ortiz estudia cómo los sitios concretos de Coatepec se vuelven reconocibles en la tradición oral sobrenatural. El entorno importa porque el encuentro suele recordarse como algo que pasó en un camino, una casa o un lugar del pueblo.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Apariciones y asuntos pendientes",
+      "texto": "La recopilación de tesoros, diablos y aparecidos permite comparar el regreso del muerto con otros encuentros que se cuentan en caminos o cerca de riquezas escondidas. Reconocer al difunto y preguntarse por qué vuelve son motivos que no requieren un aspecto monstruoso.",
+      "fuentes": [2]
+    }
+  ],
+  "juego": {
+    "identidad": "El sombrero, las puertas y la figura reconocible hacen que el encuentro ocurra en un umbral. La identidad se sostiene en el regreso de alguien que parece familiar.",
+    "espanto": "Aparición final estrecha la respuesta a un solo recurso, el Rosario. Esa decisión convierte la irrupción del difunto en una prueba inmediata para quienes habían confiado en otras defensas."
+  },
+  "relacionadas": ["anima", "guardian"]
+}

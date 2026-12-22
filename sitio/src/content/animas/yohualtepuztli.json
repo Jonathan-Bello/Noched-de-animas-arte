@@ -1,0 +1,43 @@
+{
+  "region": "Altiplano central (mexicas)",
+  "raiz": "Prehispánica, registrada por Sahagún",
+  "entrada": "En el camino suenan hachazos y nadie corta leña.",
+  "origen": [
+    "El yohualtepuztli, «hacha nocturna», es una de las apariciones nocturnas de Tezcatlipoca que fray Bernardino de Sahagún registró en el libro V de la Historia general, dedicado a los agüeros.",
+    "Se anunciaba con un sonido de hacha en la noche y era un hombre sin cabeza con el pecho abierto. Quien se atrevía a arrancarle el corazón podía pedirle un don; los nahuas leían estas apariciones como anuncios del destino."
+  ],
+  "fuentes": [
+    {
+      "titulo": "El miedo a las «apariciones nocturnas» de Tezcatlipoca",
+      "autor": "Nemian Navarro",
+      "medio": "Estudios de Cultura Náhuatl 70",
+      "anio": "2025",
+      "tipo": "académica",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/78734"
+    },
+    {
+      "titulo": "Hacha Nocturna, una leyenda prehispánica",
+      "autor": "México Desconocido",
+      "tipo": "divulgación",
+      "url": "https://www.mexicodesconocido.com.mx/leyenda-hacha-nocturna.html"
+    }
+  ],
+  "aspecto": "Hombre sin cabeza con el pecho encendido en rojo.",
+  "variantes": [
+    {
+      "titulo": "Agüeros nahuas del centro de México",
+      "texto": "El Libro V de la obra de Sahagún reunió agüeros asociados, entre otros seres, a Tezcatlipoca. El análisis de Nemian Navarro sitúa las apariciones nocturnas en un marco de miedo y destino que va más allá del susto.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Retos durante el encuentro",
+      "texto": "El relato divulgado del hacha nocturna pone primero el ruido y después el cuerpo que lo produce. Afrontarlo permite negociar o pedir un don en algunas versiones. El juego toma esa prueba y cambia su consecuencia.",
+      "fuentes": [2]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad traduce el ruido nocturno en una silueta que inquieta por el pecho abierto. La aparición no depende de dibujar un hacha literal en la mano.",
+    "espanto": "Hacha nocturna bloquea dos defensas habituales. El Ultraje ofrece un enfrentamiento que cuesta la vida del investigador y detiene el Espanto para los demás, una inversión del desafío del corazón en el relato."
+  },
+  "relacionadas": ["cihuateteo", "cucuy"]
+}

@@ -1,0 +1,30 @@
+---
+interface Props {
+  colors: { name: string; hex: string; use?: string; source?: string }[];
+  compact?: boolean;
+}
+
+const { colors, compact = false } = Astro.props;
+---
+
+<ul
+  class:list={[
+    "mb-4 grid gap-3",
+    compact
+      ? "grid-cols-[repeat(auto-fit,minmax(min(100%,7rem),1fr))]"
+      : "grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))]",
+  ]}
+>
+  {colors.map(({ name, hex, use, source }) => (
+    <li class="flex flex-col items-start text-sm">
+      <span
+        class:list={["border-linea mb-1.5 block w-full border", compact ? "h-7" : "h-11"]}
+        style={`background:${hex}`}
+        aria-hidden="true"
+      />
+      <strong>{name}</strong>
+      {use && <span class="meta my-0.5 text-xs">{use}</span>}
+      <code class="text-xs">{source ? `${hex} · ${source}` : hex}</code>
+    </li>
+  ))}
+</ul>

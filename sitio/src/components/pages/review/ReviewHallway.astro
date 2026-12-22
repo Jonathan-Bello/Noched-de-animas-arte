@@ -1,0 +1,225 @@
+---
+// Corredor del mazo: todas las cartas por familia, con notas que se guardan en el navegador.
+import Button from "@components/ui/Button.astro";
+import { hallway } from "@lib/review";
+import { url } from "@utils/url";
+---
+
+<review-hallway
+  id="corredor"
+  data-review-view="corredor"
+  class="container-page block py-12 sm:py-16"
+  hidden
+>
+  <h1>Corredor del mazo</h1>
+  <p class="my-4">
+    <a href={url("revision.html")}>Comparar propuestas por lote</a>
+  </p>
+  <p>
+    {hallway.total} cartas en {hallway.familias.length} familias. Abre una carta para verla en
+    grande y anotar un detalle.
+  </p>
+  <p data-notice role="status"></p>
+  <div class="my-5 flex flex-wrap items-center gap-2.5">
+    <Button variant="outline" data-copy disabled>
+      Copiar JSON
+    </Button>
+    <Button variant="outline" data-download disabled>
+      Descargar notas
+    </Button>
+    <span data-count></span>
+    <textarea
+      data-copy-fallback
+      readonly
+      hidden
+      rows="6"
+      class="field w-full"
+      aria-label="JSON de las notas para copiar"
+    ></textarea>
+  </div>
+  <nav aria-label="Familias de cartas" class="flex flex-wrap gap-2.5">
+    {hallway.familias.map(({ tipo, nombre, cartas }) => (
+      <a href={`#familia-${tipo}`} class="border-linea rounded-md border px-2.5 py-1.5">
+        {nombre} ({cartas.length})
+      </a>
+    ))}
+  </nav>
+  {hallway.familias.map(({ tipo, nombre, cartas }) => (
+    <section id={`familia-${tipo}`} class="mt-8">
+      <h2>{nombre}</h2>
+      <ul class="mt-4 grid grid-cols-[repeat(auto-fill,minmax(min(8rem,100%),1fr))] gap-3">
+        {cartas.map((card) => (
+          <li>
+            <button
+              type="button"
+              data-card={JSON.stringify(card)}
+              data-image={url(`${card.archivo}?v=${card.sha256.slice(0, 10)}`)}
+              class="border-linea bg-superficie hover:border-oro grid h-full w-full cursor-pointer content-start gap-1.5 rounded-md border p-2.5 text-left"
+            >
+              <img
+                src={url(card.miniatura)}
+                alt=""
+                width="232"
+                height="352"
+                loading="lazy"
+                decoding="async"
+                class="bg-noche aspect-2/3 w-full rounded object-contain"
+              />
+              <strong>{card.nombre}</strong>
+              <span data-status class="text-tenue text-[0.82rem]">
+                {card.estado}
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <dialog
+    data-dialog
+    aria-labelledby="corredor-carta-titulo"
+    class="border-linea bg-noche text-crema m-auto max-h-[90dvh] w-[min(42rem,100%-2rem)] overflow-auto rounded-xl border p-4 backdrop:bg-black/80"
+  >
+    <form method="dialog" class="float-right">
+      <button class="border-linea bg-superficie cursor-pointer rounded-md border p-2.5">
+        Cerrar
+      </button>
+    </form>
+    <h2 id="corredor-carta-titulo" data-card-name></h2>
+    <p data-card-status class="meta"></p>
+    <img data-card-image alt="" class="mx-auto my-4 max-h-[68dvh] w-auto max-w-full" />
+    <a data-card-batch href={url("revision.html")}>
+      Comparar en su lote
+    </a>
+    <label class="mt-4 grid gap-1.5">
+      Nota de esta versión
+      <textarea
+        data-note
+        rows="4"
+        class="field"
+        placeholder="¿Qué detalle quieres pulir?"
+      ></textarea>
+    </label>
+    <p data-saved role="status" class="meta mt-2"></p>
+  </dialog>
+</review-hallway>
+
+<script>
+  import type { HallwayCard } from "@lib/review";
+  import { copyJson, downloadJson } from "@utils/exportJson";
+
+  const STORAGE_KEY = "animas.corredor.notas.v1";
+  type Note = Pick<HallwayCard, "id" | "nombre" | "sha256" | "archivo" | "lote" | "opcion"> & {
+    nota: string;
+  };
+
+  class ReviewHallway extends HTMLElement {
+    private notes = new Map<string, Note>();
+    private current?: HTMLElement;
+
+    connectedCallback() {
+      try {
+        this.notes = new Map(JSON.parse(localStorage.getItem(STORAGE_KEY) ?? "[]"));
+      } catch {
+        this.notify("El navegador no pudo recuperar las notas guardadas.");
+      }
+      this.addEventListener("click", this.onCardClick);
+      this.find("note").addEventListener("input", this.onNote);
+      this.find("copy").addEventListener("click", this.copy);
+      this.find("download").addEventListener("click", () =>
+        downloadJson(this.toJson(), "notas-corredor.json"),
+      );
+      this.querySelectorAll<HTMLElement>("[data-card]").forEach((button) =>
+        this.updateStatus(button),
+      );
+      this.updateControls();
+    }
+
+    disconnectedCallback() {
+      this.removeEventListener("click", this.onCardClick);
+    }
+
+    private find<T extends HTMLElement = HTMLElement>(name: string, root: ParentNode = this) {
+      return root.querySelector<T>(`[data-${name}]`)!;
+    }
+    private notify(message: string) {
+      this.find("notice").textContent = message;
+    }
+    private cardOf(button: HTMLElement): HallwayCard {
+      return JSON.parse(button.dataset.card!);
+    }
+    private noteKey({ id, sha256 }: HallwayCard) {
+      return `${id}:${sha256}`;
+    }
+
+    private toJson() {
+      return JSON.stringify(
+        { version: 1, vista: "corredor", notas: [...this.notes.values()] },
+        null,
+        2,
+      );
+    }
+
+    private updateControls() {
+      this.find<HTMLButtonElement>("copy").disabled = !this.notes.size;
+      this.find<HTMLButtonElement>("download").disabled = !this.notes.size;
+      this.find("count").textContent = `${this.notes.size} con nota`;
+    }
+
+    private updateStatus(button: HTMLElement) {
+      const card = this.cardOf(button);
+      const hasNote = this.notes.has(this.noteKey(card));
+      this.find("status", button).textContent = card.estado + (hasNote ? " · Con nota" : "");
+    }
+
+    private onCardClick = (event: Event) => {
+      const button = (event.target as Element).closest<HTMLElement>("[data-card]");
+      if (!button) return;
+      this.current = button;
+      const card = this.cardOf(button);
+      this.find("card-name").textContent = card.nombre;
+      this.find("card-status").textContent = card.estado;
+      this.find<HTMLImageElement>("card-image").src = button.dataset.image!;
+      const link = this.find<HTMLAnchorElement>("card-batch");
+      link.hidden = !card.lote;
+      link.search = card.lote ? `?lote=${encodeURIComponent(card.lote)}` : "";
+      this.find<HTMLTextAreaElement>("note").value = this.notes.get(this.noteKey(card))?.nota ?? "";
+      this.find("saved").textContent = "";
+      this.find<HTMLDialogElement>("dialog").showModal();
+    };
+
+    private onNote = (event: Event) => {
+      if (!this.current) return;
+      const nota = (event.target as HTMLTextAreaElement).value.trim();
+      const card = this.cardOf(this.current);
+      const { id, nombre, sha256, archivo, lote, opcion } = card;
+      const key = this.noteKey(card);
+      if (nota) this.notes.set(key, { id, nombre, sha256, archivo, lote, opcion, nota });
+      else this.notes.delete(key);
+      this.updateStatus(this.current);
+      this.updateControls();
+      const saved = this.find("saved");
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...this.notes]));
+        saved.textContent = nota ? "Nota guardada en este navegador." : "Nota borrada.";
+      } catch {
+        saved.textContent =
+          "El navegador no permite guardar la nota. Puedes copiarla antes de cerrar la página.";
+      }
+    };
+
+    private copy = async () => {
+      const copied = await copyJson(this.toJson(), this.find<HTMLTextAreaElement>("copy-fallback"));
+      this.notify(
+        copied
+          ? "JSON copiado. Pégalo en el chat."
+          : "Copia el JSON seleccionado y pégalo en el chat.",
+      );
+    };
+  }
+
+  if (!customElements.get("review-hallway")) {
+    customElements.define("review-hallway", ReviewHallway);
+  }
+</script>

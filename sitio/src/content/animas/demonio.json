@@ -1,0 +1,37 @@
+{
+  "region": "Todo México",
+  "raiz": "Católica, mezclada con creencias locales",
+  "entrada": "Nunca entra completo. Basta con lo que se alcanza a ver.",
+  "origen": [
+    "En leyendas y cuentos mexicanos el diablo cambia de forma: galán que ofrece construir un puente a cambio de un alma, catrín tahúr que gana apuestas a un borracho, venado o charro.",
+    "La constante es el trato: concede algo y cobra con el alma."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Constantes y variantes en las formas de representación del diablo en leyendas y cuentos mexicanos",
+      "autor": "Donají Cuéllar Escamilla",
+      "medio": "Conciliábulo sobrenatural, El Colegio de San Luis",
+      "anio": "2020",
+      "tipo": "académica",
+      "url": "https://www.uv.mx/personal/dcuellar/files/2021/08/Cap_17-Constantes-y-variantes-del-diablo.pdf"
+    }
+  ],
+  "aspecto": "Solo se ven dos ojos rojos y cuernos insinuados.",
+  "variantes": [
+    {
+      "titulo": "Adaptación en México",
+      "texto": "El diablo de la tradición cristiana se vuelve local en relatos que lo insertan en oficios, poblados y apuestas. El repertorio mexicano documentado incluye un seductor, un tahúr y figuras animales, con apariciones reconocibles por lo que ofrecen y por lo que exigen.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Del aspecto humano a la figura animal",
+      "texto": "La variedad de formas permite que el peligro se descubra solo cuando la negociación ya comenzó. El charro aparece como una forma posible de ese mismo motivo en algunos relatos, mientras que la baraja les da identidades y efectos propios.",
+      "fuentes": [1]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad elige el Demonio como amenaza directa. La escalera y la oscuridad construyen un lugar de aparición dentro de la casona.",
+    "espanto": "Infierno lleva la amenaza al grupo completo y anula el Copal. Es una regla de escalada del juego que vuelve insuficiente una defensa habitual."
+  },
+  "relacionadas": ["charro", "uaychivo"]
+}

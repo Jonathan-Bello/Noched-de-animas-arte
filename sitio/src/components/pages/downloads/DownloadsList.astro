@@ -1,0 +1,62 @@
+---
+import { REPOSITORY } from "@data/navigation";
+import { totales } from "@lib/catalog";
+import { url } from "@utils/url";
+
+const titleClass = "text-xl sm:text-xl";
+const linksClass = "mt-3 flex flex-col gap-1 text-sm";
+---
+
+<section
+  id="recursos"
+  class="container-page grid gap-4 py-12 sm:py-16 md:grid-cols-2 lg:grid-cols-4"
+>
+  <div class="panel">
+    <h2 class={titleClass}>Referencias aprobadas</h2>
+    <p class="meta mt-2">
+      Paquete con las cartas aprobadas a 580 × 880 px y su manifiesto (id, nombre, tipo y reverso).
+      Se publica en las Releases del repositorio.
+    </p>
+    <p class={linksClass}>
+      <a href={`${REPOSITORY}/releases`}>Ver publicaciones</a>
+      <a href={`${REPOSITORY}/blob/main/README.md`}>Cómo se genera el paquete</a>
+    </p>
+  </div>
+  <div class="panel">
+    <h2 class={titleClass}>Plantillas</h2>
+    <p class="meta mt-2">
+      El PNG sirve de guía de encuadre; el SVG separa en capas corte, sangrado, zona segura, título,
+      leyenda e ilustración.
+    </p>
+    <p class={linksClass}>
+      <a href={url("web/plantillas/carta-base.png")}>Plantilla PNG · 756 × 1110 px</a>
+      <a href={url("web/plantillas/carta-base.svg")}>Plantilla SVG con capas</a>
+    </p>
+  </div>
+  <div class="panel">
+    <h2 class={titleClass}>Tipografías</h2>
+    <p class="meta mt-2">
+      Títulos: <b class="font-title text-crema">DejaVu Serif Condensed Bold</b>. Leyendas:{" "}
+      <span class="font-legend text-crema italic">Liberation Serif Italic</span>.
+    </p>
+    <p class={linksClass}>
+      <a href="https://dejavu-fonts.github.io/">DejaVu</a>
+      <a href="https://dejavu-fonts.github.io/License.html">Licencia de DejaVu</a>
+      <a href="https://github.com/liberationfonts/liberation-fonts">Liberation Fonts</a>
+      <a href="https://openfontlicense.org/open-font-license-official-text/">
+        Licencia SIL OFL 1.1
+      </a>
+      <a href={url("sistema-de-diseno.html#tipo")}>Ver las muestras</a>
+    </p>
+  </div>
+  <div class="panel">
+    <h2 class={titleClass}>Imprenta</h2>
+    <p class="meta mt-2">
+      El juego completo son {totales.cartas_impresas} cartas de 58 × 88 mm con 3 mm de sangrado. Los
+      archivos de impresión están en preparación.
+    </p>
+    <p class={linksClass}>
+      <a href={url("index.html#imprenta")}>Consultar los archivos de impresión</a>
+    </p>
+  </div>
+</section>

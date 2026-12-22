@@ -1,0 +1,14 @@
+---
+import PageHeader from "@components/ui/PageHeader.astro";
+import { url } from "@utils/url";
+---
+
+<PageHeader
+  title="Cartas"
+  intro="Consulta las cartas actuales y compara sus ilustraciones con las de las primeras ediciones."
+>
+  <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+    <a href={url("retoques-arte.html")}>Ver el plan de retoques por carta</a>
+    <a href={url("rasgos-del-anima.html")}>Rasgos del ánima · v7</a>
+  </p>
+</PageHeader>

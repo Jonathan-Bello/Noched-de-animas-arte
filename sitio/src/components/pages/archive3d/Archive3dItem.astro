@@ -1,0 +1,66 @@
+---
+import Button from "@components/ui/Button.astro";
+import Archive3dSheet from "./Archive3dSheet.astro";
+import Archive3dTraits from "./Archive3dTraits.astro";
+import { biblioteca } from "@lib/archive";
+import type { ArchiveItem } from "@lib/archive3d";
+import { megabytes, normalize } from "@utils/text";
+import { url } from "@utils/url";
+
+interface Props {
+  item: ArchiveItem;
+}
+
+const { item } = Astro.props;
+const searchText = normalize(
+  [
+    item.nombre,
+    item.silueta,
+    item.cabello,
+    item.rasgos,
+    item.descripcion,
+    ...Object.keys(item.paleta ?? {}),
+  ]
+    .filter(Boolean)
+    .join(" "),
+);
+---
+
+<article
+  id={`ficha-${item.id}`}
+  data-text={searchText}
+  class="border-guinda min-w-0 border-t-2 pt-4"
+>
+  <h3>{item.nombre}</h3>
+  <p class="meta">{item.modelo_estado ?? item.estado}</p>
+  <Archive3dSheet sheet={item.hoja_3d ?? item.concepto} />
+  <details class="border-linea border-b">
+    <summary class="text-oro py-4 font-semibold">Consultar ficha y referencias</summary>
+    <div class="pb-4">
+      {item.silueta && <Archive3dTraits item={item} />}
+      {item.descripcion && <p>{item.descripcion}</p>}
+      {item.nota && <p>{item.nota}</p>}
+      {item.estado_historia && <p>{item.estado_historia}</p>}
+      {item.referencia_arte_cartas && (
+        <p>
+          Referencia de archivo de cartas: <code>{item.referencia_arte_cartas}</code>. No cambia su
+          aprobación ni sus reglas.
+        </p>
+      )}
+      {item.modelo && (
+        <>
+          <h4 class="mt-6 mb-2 font-bold">Modelo integrado · consulta 3D</h4>
+          <p class="mb-3">{biblioteca.nota_modelos}</p>
+          <Button data-model={url(item.modelo.archivo)} data-name={item.nombre}>
+            Abrir modelo 3D
+          </Button>
+          <p class="mt-3">
+            <a href={url(item.modelo.archivo)} download>
+              Descargar GLB · {megabytes(item.modelo.bytes, 2)} MB
+            </a>
+          </p>
+        </>
+      )}
+    </div>
+  </details>
+</article>

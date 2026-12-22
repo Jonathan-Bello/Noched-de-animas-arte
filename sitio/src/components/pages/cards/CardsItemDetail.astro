@@ -1,0 +1,74 @@
+---
+import type { FichaCarta } from "@lib/cardCatalog";
+import { rutaHistorial } from "@lib/cardHistory";
+import { estadosEdicion } from "@lib/editions";
+import { url } from "@utils/url";
+
+interface Props {
+  card: FichaCarta;
+  artLabel: string;
+}
+
+const { card, artLabel } = Astro.props;
+const { revision, seleccion } = card;
+const images = [
+  { src: card.imagen, alt: card.nombre },
+  ...(card.imagenReverso ? [{ src: card.imagenReverso, alt: `Reverso de ${card.nombre}` }] : []),
+];
+const optionName = (option: string) =>
+  option === "original" ? "Original" : `Opción ${option.toUpperCase()}`;
+---
+
+<div class="grid gap-5 sm:grid-cols-[220px_1fr]">
+  <div class="grid grid-cols-2 content-start gap-3 sm:grid-cols-1">
+    {images.map(({ src, alt }) => (
+      <a href={src} aria-label={`Ampliar ${alt}`}>
+        <img src={src} alt={alt} width="220" height="334" class="w-full rounded-md" />
+      </a>
+    ))}
+  </div>
+  <div class="min-w-0">
+    <p class="eyebrow">{artLabel}</p>
+    <h2 class="mt-1">{card.nombre}</h2>
+    {card.tipo !== "reverso" && (
+      <a class="mt-2 inline-block text-sm underline" href={rutaHistorial(card.id)}>
+        Ver historial de esta carta
+      </a>
+    )}
+    {card.estado && !revision && <p class="meta mt-2">{estadosEdicion[card.estado]}</p>}
+    {revision && (
+      <div class="meta mt-2">
+        <p>{revision.nota}</p>
+        {revision.opciones && (
+          <ul class="mt-2 space-y-1">
+            {revision.opciones.map(({ archivo, lote, opcion }) => (
+              <li>
+                <a href={url(archivo)}>
+                  {lote} · {optionName(opcion)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    )}
+    {seleccion && (
+      <p class="mt-2 text-sm">
+        <a href={url(`revision.html?lote=${seleccion.lote}`)}>
+          {seleccion.lote} · {optionName(seleccion.opcion)}
+        </a>
+      </p>
+    )}
+    {!revision && card.estado === "frente_por_confirmar" && card.nota && (
+      <p class="meta mt-2">{card.nota}</p>
+    )}
+    <dl class="mt-4 space-y-2 text-sm">
+      {card.datos.map(({ nombre, valor }) => (
+        <div>
+          <dt class="text-tenue">{nombre}</dt>
+          <dd>{valor}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</div>

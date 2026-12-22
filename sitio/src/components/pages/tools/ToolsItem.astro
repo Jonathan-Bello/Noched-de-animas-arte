@@ -1,0 +1,70 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import ToolsCard from "./ToolsCard.astro";
+import ToolsDetail from "./ToolsDetail.astro";
+import ToolsLink from "./ToolsLink.astro";
+import ToolsRealReferences from "./ToolsRealReferences.astro";
+import { frontOf, type Tool } from "@lib/tools";
+
+interface Props {
+  tool: Tool;
+}
+
+const { tool } = Astro.props;
+const { card, basic, uso_visual: usage, investigacion: research } = tool;
+const front = frontOf(card);
+---
+
+<WikiSection id={tool.id} title={card.nombre}>
+  <ToolsCard name={card.nombre} image={front}>
+    <DataList
+      items={[
+        { term: "Origen del instrumento de la carta", description: tool.origen },
+        { term: "En juego", description: card.uso },
+      ]}
+    />
+    <h3 class="mt-5">Comparativa de diseño</h3>
+    <div class="mt-3 mb-5 grid grid-cols-2 gap-3">
+      <ToolsDetail
+        archivo={front}
+        ancho={580}
+        alto={880}
+        recorte={tool.recorte_dedicado}
+        title={card.nombre}
+        caption="Detalle del frente vigente"
+      />
+      <ToolsDetail
+        archivo={basic.archivo}
+        ancho={basic.ancho}
+        alto={basic.alto}
+        recorte={basic.recorte}
+        title={tool.nombre_kit}
+        caption={tool.propuesta ? "Propuesta de versión básica" : "Detalle del Kit de campo"}
+      />
+    </div>
+    <DataList
+      items={[
+        { term: "Origen del modelo básico", description: tool.origen_kit },
+        { term: "Continuidad entre cartas", description: tool.continuidad },
+      ]}
+    />
+    <h3 class="mt-5">Cómo se usa</h3>
+    <div class="mt-3 mb-5 max-w-104">
+      <ToolsDetail {...usage.ilustracion} title={usage.titulo} caption={usage.descripcion} />
+    </div>
+    {tool.id === "t1" && (
+      <p>
+        <a href="#ceniza">Ver la preparación de la ceniza</a>.
+      </p>
+    )}
+    <h3 class="mt-5">Uso real e investigación paranormal</h3>
+    <p>{research.real}</p>
+    <p>{research.tradicion}</p>
+    <p class="meta">
+      <ToolsLink href={research.fuente}>{research.titulo}</ToolsLink>
+    </p>
+    <h3 class="mt-5">Referencias reales</h3>
+    <ToolsRealReferences references={tool.referencias} />
+  </ToolsCard>
+</WikiSection>

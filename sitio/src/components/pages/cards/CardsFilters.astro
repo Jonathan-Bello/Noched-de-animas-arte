@@ -1,0 +1,68 @@
+---
+import { categorias, edicionesConsultables } from "@lib/cardCatalog";
+import { esReedicion, oficial, primera, tercera } from "@lib/editions";
+import { url } from "@utils/url";
+
+const reissued = tercera.cartas.filter(esReedicion).length;
+const hasRetouches = tercera.cartas.some((card) => "revision" in card);
+const labelClass = "text-tenue flex min-w-0 flex-col gap-1 text-sm";
+---
+
+<div class="flex flex-wrap items-end gap-4">
+  <label class={labelClass}>
+    Edición
+    <select data-edition class="field">
+      {edicionesConsultables.map(({ clave, titulo }) => (
+        <option value={clave} selected={clave === oficial}>
+          {clave} · {titulo}
+        </option>
+      ))}
+      <option value="01">01 · {primera.titulo}</option>
+    </select>
+  </label>
+  <label class:list={[labelClass, "min-w-40 flex-1"]}>
+    Buscar carta
+    <input
+      data-search
+      type="search"
+      placeholder="Nombre, código o categoría"
+      autocomplete="off"
+      class="field"
+    />
+  </label>
+  <label data-art-filter class={labelClass}>
+    Arte de la edición
+    <select data-art-status class="field">
+      <option value="">Todo el arte seleccionado</option>
+      <option value="reedicion">Reediciones · {reissued}</option>
+      <option value="aprobado">Arte aprobado</option>
+      <option value="provisional_conservado">Provisionales</option>
+      {hasRetouches && <option value="revision_abierta">Retoques pendientes</option>}
+      <option value="frente_por_confirmar">Versión por confirmar</option>
+    </select>
+  </label>
+</div>
+<div class="mt-4 flex flex-wrap gap-4 text-sm">
+  {edicionesConsultables.map(({ clave }) => (
+    <a
+      data-edition-download={clave}
+      hidden={clave !== oficial}
+      href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}
+    >
+      Descargar edición {clave} (ZIP)
+    </a>
+  ))}
+  <a href={url("ediciones.html")}>Historial de ediciones</a>
+  <a href={url("herramientas.html")}>Wiki de herramientas</a>
+  <a href={url("revision.html")}>Comparar propuestas de ilustración</a>
+</div>
+<div data-categories class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Categorías">
+  <button type="button" data-category="" aria-pressed="true" class="chip">
+    Todas
+  </button>
+  {categorias.map(({ id, nombre }) => (
+    <button type="button" data-category={id} aria-pressed="false" class="chip">
+      {nombre}
+    </button>
+  ))}
+</div>

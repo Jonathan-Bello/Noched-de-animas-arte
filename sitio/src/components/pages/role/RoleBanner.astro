@@ -1,0 +1,43 @@
+---
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import { EMBLEMA_TEXTO, emblemaImagen, type Rol } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  role: Rol;
+}
+
+const { role } = Astro.props;
+---
+
+<WikiHeader
+  parent={{ label: "Personajes", href: url("personajes.html#roles") }}
+  eyebrow="Roles"
+  title={role.nombre}
+  intro={`Inspirado en ${role.persona}.`}
+>
+  <p class="text-tenue mt-4 flex items-center gap-2">
+    <img
+      src={url(emblemaImagen(role.emblema))}
+      alt=""
+      width="28"
+      height="28"
+      class="size-6 object-contain"
+    />
+    Emblema de familia: {EMBLEMA_TEXTO[role.emblema]}
+  </p>
+  <figure slot="media" class="w-[min(70%,16rem)] md:w-auto">
+    <a href={url(role.ilustracion)}>
+      <img
+        src={url(role.vista)}
+        alt={`Ilustración aprobada de ${role.nombre}`}
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        transition:name={`role-${role.id}`}
+        class="border-linea shadow-carta w-full border"
+      />
+    </a>
+    <figcaption class="mt-2">{role.escena}</figcaption>
+  </figure>
+</WikiHeader>

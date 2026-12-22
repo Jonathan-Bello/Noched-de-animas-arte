@@ -1,0 +1,40 @@
+---
+import GalleryCard from "@components/cards/GalleryCard.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { animas, imagenCarta } from "@lib/animas";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="galeria">
+  <ul
+    class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,11rem),1fr))] gap-x-5 gap-y-7"
+    aria-label="Ánimas"
+  >
+    {animas.map((anima) => (
+      <li>
+        <GalleryCard
+          href={url(`animas/${anima.id}.html`)}
+          image={url(imagenCarta(anima.identidad))}
+          alt={`Carta de ${anima.nombre}`}
+          name={anima.nombre}
+          transitionName={`anima-${anima.id}`}
+          shape="card"
+        >
+          <span class="meta">{anima.lore.region}</span>
+          <span class="flex gap-1.5">
+            {anima.evidencias.map(({ nombre, icono }) => (
+              <img
+                src={url(icono)}
+                alt={nombre}
+                title={nombre}
+                width="18"
+                height="18"
+                class="size-4.5 rounded-full bg-[#dcede9] p-0.5"
+              />
+            ))}
+          </span>
+        </GalleryCard>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

@@ -1,0 +1,37 @@
+{
+  "region": "Mesoamérica; muy vivo en la zona maya",
+  "raiz": "Medicina tradicional indígena",
+  "entrada": "Olía a monte quemado y las flores amanecieron negras.",
+  "origen": [
+    "Los «malos vientos» (k'aak'as iik' en maya) son padecimientos que se atribuyen a vientos nocivos que golpean o entran al cuerpo de personas vulnerables.",
+    "En testimonios etnográficos se relaciona con determinados lugares, momentos y entidades. Algunos relatos y prácticas locales mencionan limpias, rezos o plantas. Son prácticas y explicaciones culturales recogidas en la investigación."
+  ],
+  "fuentes": [
+    {
+      "titulo": "El «mal viento» entre los mayas de Yucatán: etnografía y etnobotánica médica de una enfermedad popular",
+      "autor": "Ginni Noelia Ku Kinil",
+      "medio": "Tesis de maestría, UNAM",
+      "anio": "2022",
+      "tipo": "académica",
+      "url": "https://repositorio.unam.mx/contenidos/3645912"
+    }
+  ],
+  "aspecto": "Un viento verde que toma forma de rostro y marchita lo que toca.",
+  "variantes": [
+    {
+      "titulo": "Registros en Yucatán",
+      "texto": "La etnografía de Ginni Noelia Ku Kinil estudia cómo distintas personas explican el mal viento y qué lugares, momentos y agentes relacionan con él. Su interés es documentar un padecimiento popular y la forma en que cada comunidad lo entiende.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Del lugar al cuerpo",
+      "texto": "En algunos relatos importa el sitio por donde se pasa. En otros, el momento del encuentro o la condición de la persona que recibe el aire. La variedad explica por qué el juego toma el motivo de un ambiente que cambia, sin darle una biografía tradicional a una criatura única.",
+      "fuentes": [1]
+    }
+  ],
+  "juego": {
+    "identidad": "La baraja personifica una amenaza que en la etnografía se puede sentir antes de identificarla. Bajo cero, Luces parpadeantes y Marcas en el espejo dejan leer su paso como un cambio de frío, iluminación y reflejo.",
+    "espanto": "Soplo del mal viento restringe las defensas al Rosario, la Ruda y el Copal. Esas opciones reúnen motivos de resguardo ritual del universo del juego. Sus efectos pertenecen a la baraja."
+  },
+  "relacionadas": ["chaneque", "guardian"]
+}

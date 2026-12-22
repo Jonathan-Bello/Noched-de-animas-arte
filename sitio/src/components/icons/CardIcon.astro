@@ -1,0 +1,48 @@
+---
+// Pictograma de las cartas, leído de iconos/cartas/svg. Hereda el color del texto.
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
+interface Props {
+  id: string;
+  /** Tacha el ícono: «esto no sirve». */
+  struck?: boolean;
+  class?: string;
+}
+
+const { id, struck = false, class: className } = Astro.props;
+const svg = readFileSync(join(process.cwd(), "..", "iconos/cartas/svg", `${id}.svg`), "utf8");
+---
+
+<span class:list={["relative inline-block shrink-0", className]} aria-hidden="true">
+  <Fragment set:html={svg} />
+  {struck && (
+    <svg viewBox="0 0 24 24" class="absolute inset-0">
+      <rect
+        x="1.1"
+        y="9.8"
+        width="21.8"
+        height="4.4"
+        rx="2.2"
+        transform="rotate(-45 12 12)"
+        class="fill-noche-profunda"
+      />
+      <rect
+        x="2.4"
+        y="10.8"
+        width="19.2"
+        height="2.4"
+        rx="1.2"
+        transform="rotate(-45 12 12)"
+        fill="currentColor"
+      />
+    </svg>
+  )}
+</span>
+
+<style>
+  span :global(svg) {
+    width: 100%;
+    height: 100%;
+  }
+</style>

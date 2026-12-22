@@ -1,0 +1,32 @@
+---
+import type { Sheet } from "@lib/archive3d";
+import { megabytes } from "@utils/text";
+import { url } from "@utils/url";
+
+interface Props {
+  sheet: Sheet;
+}
+
+const { sheet } = Astro.props;
+---
+
+<figure class="my-4">
+  <a href={url(sheet.vista)} target="_blank" rel="noopener">
+    <img
+      src={url(sheet.miniatura)}
+      width={sheet.ancho}
+      height={sheet.alto}
+      alt={sheet.titulo}
+      loading="lazy"
+      decoding="async"
+      class="bg-superficie h-auto w-full"
+    />
+  </a>
+  <figcaption class="mt-2">
+    <strong class="text-crema">{sheet.titulo}</strong>
+    <p class="my-2">{sheet.estado}</p>
+    <a href={url(sheet.original)} download>
+      Descargar PNG original · {megabytes(sheet.bytes)} MB
+    </a>
+  </figcaption>
+</figure>

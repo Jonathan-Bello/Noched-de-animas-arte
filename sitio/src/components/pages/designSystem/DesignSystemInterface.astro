@@ -1,0 +1,15 @@
+---
+import ColorSwatches from "@components/ui/ColorSwatches.astro";
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { INTERFACE_COLORS, INTERFACE_RULES } from "@data/designSystem";
+---
+
+<WikiSection id="interfaz" title="Interfaz del sitio" aliases={["navegacion", "estados"]}>
+  <p class="mb-4">
+    La interfaz da espacio a las ilustraciones: fondo de noche, texto crema y oro para lo que se
+    puede tocar. Texto normal con contraste de 4.5:1 o más.
+  </p>
+  <ColorSwatches colors={INTERFACE_COLORS} compact />
+  <DataList items={INTERFACE_RULES} />
+</WikiSection>

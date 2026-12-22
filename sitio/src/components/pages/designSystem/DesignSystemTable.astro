@@ -1,0 +1,47 @@
+---
+// Tabla leída de la skill. La primera celda de cada fila es su encabezado.
+import { enLinea } from "@lib/designSystem";
+
+interface Props {
+  columns: string[];
+  rows: string[][];
+  /** Columna que se destaca como la opción correcta. */
+  highlight?: number;
+  /** Columna con citas textuales. */
+  quote?: number;
+}
+
+const { columns, rows, highlight, quote } = Astro.props;
+const cellClass = "border-linea border-b px-3 py-2.5 text-start align-top";
+---
+
+<div class="my-5 overflow-x-auto">
+  <table class="w-full min-w-160 border-collapse text-sm">
+    <thead>
+      <tr>
+        {columns.map((column) => (
+          <th scope="col" class:list={[cellClass, "text-oro text-xs tracking-[0.12em] uppercase"]}>
+            {column}
+          </th>
+        ))}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(([heading, ...cells]) => (
+        <tr>
+          <th scope="row" class:list={[cellClass, "font-bold"]} set:html={enLinea(heading)} />
+          {cells.map((cell, index) => (
+            <td
+              class:list={[
+                cellClass,
+                index + 1 === highlight ? "bg-aprobado/7" : "text-tenue",
+                index + 1 === quote && "italic",
+              ]}
+              set:html={enLinea(cell)}
+            />
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

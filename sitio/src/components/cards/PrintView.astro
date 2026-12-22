@@ -1,0 +1,20 @@
+---
+// Carta de la primera tirada, recortada de su hoja de imprenta de 4 × 4.
+import { posicionVista, type VistaImpresion } from "@lib/editions";
+
+interface Props {
+  view: VistaImpresion;
+  class?: string;
+}
+
+const { view, class: className } = Astro.props;
+---
+
+<span
+  class:list={[
+    "block aspect-[232/352] w-full rounded-md bg-size-[400%_400%] bg-no-repeat",
+    className,
+  ]}
+  style={posicionVista(view)}
+  aria-hidden="true"
+></span>

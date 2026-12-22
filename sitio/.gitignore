@@ -1,7 +1,12 @@
 node_modules/
 dist/
 .astro/
-# public/ se genera con scripts/preparar.mjs a partir del repositorio
-public/
+.env
 
-publicacion/
+# Copias que genera scripts/preparar.mjs a partir del repositorio
+public/web/
+public/iconos/
+public/objetos/
+public/catalogo/
+public/archivo/
+public/fabrica/

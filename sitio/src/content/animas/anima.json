@@ -1,0 +1,37 @@
+{
+  "region": "Toda la Nueva España; vivo en el Día de Muertos",
+  "raiz": "Católica novohispana",
+  "entrada": "Vuelve de noche a pedir lo que le deben: una misa, una oración.",
+  "origen": [
+    "En la Nueva España se contaban apariciones de ánimas del purgatorio que buscaban de noche a sus deudos para pedirles sufragios: misas y oraciones que las liberaran.",
+    "Si los parientes no cumplían, las ánimas insistían, a veces con violencia. La Iglesia promovía misas e indulgencias por ellas."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Apariciones de ánimas del purgatorio",
+      "autor": "Gisela von Wobeser",
+      "medio": "Apariciones de seres celestiales y demoniacos en la Nueva España, UNAM-IIH",
+      "anio": "2016",
+      "tipo": "académica",
+      "url": "https://ru.historicas.unam.mx/bitstream/20.500.12525/410/2/670_R_04_animas.pdf"
+    }
+  ],
+  "aspecto": "Lleva una vela apagada entre las manos.",
+  "variantes": [
+    {
+      "titulo": "Nueva España",
+      "texto": "Los expedientes y relatos reunidos por Gisela von Wobeser incluyen ánimas que regresan a pedir sufragios. La aparición vuelve visible una obligación pendiente de quienes siguen vivos, con la oración como forma de responder.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Entre aviso y exigencia",
+      "texto": "Una visita puede leerse como petición de ayuda o como amenaza cuando la obligación no se atiende. Ese contraste distingue el ánima que busca descanso de un monstruo que persigue por instinto.",
+      "fuentes": [1]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad representa un muerto retenido por una deuda espiritual. Su apariencia penitente remite a la dificultad de conseguir descanso.",
+    "espanto": "Penitencia pone esa obligación en manos del grupo. Cada Rosario entregado cuesta un recurso, mientras que quienes no lo tienen sufren la pérdida de cordura antes de que empiece la cacería."
+  },
+  "relacionadas": ["aparecido", "guardian"]
+}

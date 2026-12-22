@@ -1,0 +1,19 @@
+---
+interface Props {
+  id?: string;
+  title?: string;
+  /** Anclas antiguas que todavía deben llegar a esta sección. */
+  aliases?: string[];
+  class?: string;
+}
+
+const { id, title, aliases = [], class: className } = Astro.props;
+---
+
+<section id={id} class:list={["border-linea border-t py-[clamp(1.7rem,4.5vw,3.8rem)]", className]}>
+  {aliases.map((alias) => (
+    <span id={alias} class="block" aria-hidden="true" />
+  ))}
+  {title && <h2>{title}</h2>}
+  <slot />
+</section>

@@ -1,56 +1,34 @@
 ---
-import Base from "../../layouts/Base.astro";
-import Encabezado from "../../components/Encabezado.astro";
-import { url } from "../../lib/url";
-import { esReedicion, oficial, recursoEdicion, segunda, tercera, tituloEdicionActual } from "../../lib/ediciones";
+import Layout from "@layouts/Layout.astro";
+import PageHeader from "@components/ui/PageHeader.astro";
+import EditionLinks from "@components/pages/edition/EditionLinks.astro";
+import EditionDecks from "@components/pages/edition/EditionDecks.astro";
+import { oficial, segunda, tercera, tituloEdicionActual } from "@lib/editions";
 
 export function getStaticPaths() {
-  return [{params:{edicion:"02"}, props:{edicion:segunda}}, {params:{edicion:"03"}, props:{edicion:tercera}}];
+  return [
+    { params: { edicion: "02" }, props: { edition: segunda } },
+    { params: { edicion: "03" }, props: { edition: tercera } },
+  ];
 }
-const { edicion } = Astro.props;
-const clave = String(edicion.numero).padStart(2, "0");
-const titulo = clave === oficial ? tituloEdicionActual : edicion.titulo;
-const recurso = (lado: "frentes" | "reversos", id: string, archivo: string) => recursoEdicion(clave, lado, id, archivo);
-const provisional = edicion.cartas.filter(c => "estado" in c && c.estado === "provisional_conservado");
-const tipos = [...new Set(edicion.cartas.map(c => c.mazo))];
+
+const { edition } = Astro.props;
+const key = Astro.params.edicion;
+const title = `Edición ${key} · ${key === oficial ? tituloEdicionActual : edition.titulo}`;
+const { frentes, piezas, reversos } = edition.totales;
 ---
-<Base titulo={`Edición ${clave} · ${titulo}`} descripcion="Frentes y reversos de esta edición de la baraja." actual="cartas">
-  <Encabezado titulo={`Edición ${clave} · ${titulo}`} entrada={`${edicion.totales.frentes} diseños de frente, ${edicion.totales.piezas} piezas físicas incluyendo cordura, y ${edicion.totales.reversos} diseños de reverso.`} />
-  <section class="contenedor seccion">
-    <div class="flex flex-wrap gap-4">
-      <a href={url(`cartas.html?edicion=${clave}`)}>Buscar en esta edición</a>
-      <a href={url("ediciones.html")}>Ver las tres ediciones</a>
-      {clave === oficial && <a href={url("web/ediciones/noche-de-animas-edicion-03-tabloide.pdf")}>Abrir PDF en tabloide</a>}
-      {clave === oficial && <a href={url("rasgos-del-anima.html")}>Rasgos del ánima · v7</a>}
-      {clave !== oficial && <a href={url(`web/ediciones/noche-de-animas-edicion-${clave}.zip`)}>Descargar ZIP para jugar</a>}
-      <a href={url(`web/ediciones/${clave}.json`)}>Ver manifiesto</a>
-      {clave === oficial && <a href={url("retoques-arte.html")}>Revisión de arte</a>}
-    </div>
-    {provisional.length > 0 && <p class="mt-4 text-tenue">Provisionales conservados en esta edición: {provisional.map(c => c.nombre).join(", ")}.</p>}
-    <p class="mt-4 text-sm text-tenue">Las identidades y los Espantos revelan información de juego.</p>
-    {tipos.map(mazo => <details class="mt-4 tarjeta"><summary class="capitalize">{mazo === "rasgos" ? "Rasgos del ánima" : mazo}</summary>
-      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
-        {edicion.cartas.filter(c => c.mazo === mazo).map(c => <li>
-          <a href={recurso("frentes",c.id,c.frente.archivo)}><img src={recurso("frentes",c.id,c.frente.archivo)} alt={c.nombre} loading="lazy" width="580" height="880" /></a>
-          <p class="mt-1 text-sm">{c.nombre} · ×{c.cantidad}</p>
-          {clave === oficial && c.tipo !== "consulta" && c.tipo !== "componente" && <a class="text-sm" href={url(`web/ediciones/${clave}/recursos/arte/${c.id}.webp`)} aria-label={`Arte de ${c.nombre} sin marco`}>Ver arte solo</a>}
-          {clave === oficial && <p class="text-xs text-oro">Arte de la edición 03{esReedicion(c) && " · Reedición"}</p>}
-        </li>)}
-      </ul>
-    </details>)}
-    {clave === oficial && <details class="mt-4 tarjeta">
-      <summary>Cordura con retrato</summary>
-      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-5">
-        {[["ines", "Inés"], ["rafael", "Rafael"], ["tomas", "Tomás"], ["amalia", "Amalia"], ["mateo", "Padre Mateo"]].map(([id, nombre]) => {
-          const archivo = url(`web/ediciones/${clave}/recursos/cordura/${id}.svg`);
-          return <li><a href={archivo}><img src={archivo} alt={`Cordura de ${nombre}`} width="64" height="94" loading="lazy" class="w-full" />{nombre}</a></li>;
-        })}
-      </ul>
-    </details>}
-    <details class="mt-4 tarjeta"><summary>Reversos</summary>
-      <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
-        {edicion.reversos.map(r => <li><a href={recurso("reversos",r.id,r.arte.archivo)}><img src={recurso("reversos",r.id,r.arte.archivo)} alt={r.nombre} loading="lazy" width="580" height="880" /></a><p class="mt-1 text-sm">{r.nombre}</p>{clave === oficial && <p class="text-xs text-oro">Arte de la edición 03</p>}</li>)}
-      </ul>
-    </details>
-  </section>
-</Base>
+
+<Layout
+  title={title}
+  description={`Frentes y reversos de la edición ${key} de la baraja de Noche de Ánimas.`}
+  section="cartas"
+>
+  <PageHeader
+    title={title}
+    intro={`${frentes} diseños de frente, ${piezas} piezas físicas incluyendo cordura, y ${reversos} diseños de reverso.`}
+  />
+  <div class="container-page py-12 sm:py-16">
+    <EditionLinks edition={edition} editionKey={key} />
+    <EditionDecks edition={edition} editionKey={key} />
+  </div>
+</Layout>

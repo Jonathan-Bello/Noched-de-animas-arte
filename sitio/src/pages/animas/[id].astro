@@ -1,127 +1,59 @@
 ---
-import Wiki from "../../layouts/Wiki.astro";
-import WikiIndice from "../../components/WikiIndice.astro";
-import { animas, estadoFrente, frenteVigente, imagenCarta } from "../../lib/animas";
-import { url } from "../../lib/url";
+import Layout from "@layouts/Layout.astro";
+import Game3dCallout from "@components/ui/Game3dCallout.astro";
+import WikiArticle from "@components/ui/WikiArticle.astro";
+import AnimaBanner from "@components/pages/anima/AnimaBanner.astro";
+import AnimaInGame from "@components/pages/anima/AnimaInGame.astro";
+import AnimaOrigin from "@components/pages/anima/AnimaOrigin.astro";
+import AnimaSources from "@components/pages/anima/AnimaSources.astro";
+import AnimaNeighbors from "@components/pages/anima/AnimaNeighbors.astro";
+import { animas } from "@lib/animas";
+import { url } from "@utils/url";
 
 export function getStaticPaths() {
-  return animas.map((a, i) => ({ params: { id: a.id }, props: { a, anterior: animas.at(i - 1)!, siguiente: animas[(i + 1) % animas.length] } }));
+  return animas.map((anima, index) => ({
+    params: { id: anima.id },
+    props: {
+      anima,
+      previous: animas.at(index - 1)!,
+      next: animas[(index + 1) % animas.length],
+    },
+  }));
 }
-const { a, anterior, siguiente } = Astro.props;
-const relacionadas = a.lore.relacionadas.map(id => {
-  const ficha = animas.find(anima => anima.id === id);
-  if (!ficha) throw new Error(`Ánima relacionada desconocida: ${id}`);
-  return ficha;
-});
-const secciones = [
-  { id: "carta", nombre: "En el juego" },
-  { id: "origen", nombre: "Origen y leyenda" },
-  { id: "fuentes", nombre: "Fuentes" },
-  ...(a.forma3d ? [{ id: "videojuego", nombre: "En el videojuego 3D" }] : []),
+
+const { anima, previous, next } = Astro.props;
+const sections = [
+  { id: "carta", name: "En el juego" },
+  { id: "origen", name: "Origen y leyenda" },
+  { id: "fuentes", name: "Fuentes" },
+  ...(anima.forma3d ? [{ id: "videojuego", name: "En el videojuego 3D" }] : []),
 ];
 ---
-<Wiki titulo={a.nombre} descripcion={`${a.nombre}: la leyenda, su origen (${a.lore.raiz}) y su carta en Noche de Ánimas.`} actual="animas">
-  <div class="wiki-ancho">
-    <header class="wiki-entrada-ficha wiki-ficha-cabeza">
-      <div>
-        <p class="wiki-rotulo"><a href={url("animas.html")}>Ánimas</a> / {a.numero.toString().padStart(2, "0")}</p>
-        <h1>{a.nombre}</h1>
-        <p class="wiki-entrada">{a.lore.entrada}</p>
-        <dl class="wiki-datos">
-          <div><dt>Región</dt><dd>{a.lore.region}</dd></div>
-          <div><dt>Raíz</dt><dd>{a.lore.raiz}</dd></div>
-        </dl>
-      </div>
-      <figure class="wiki-carta-grande">
-        <a href={url(imagenCarta(a.identidad))}><img src={url(imagenCarta(a.identidad))} alt={`Carta de identidad de ${a.nombre}`} width="580" height="880" decoding="async" fetchpriority="high" style={`view-transition-name: anima-${a.id}`} /></a>
-        <figcaption>Identidad · Edición 03 · {estadoFrente(a.identidad)}</figcaption>
-      </figure>
-    </header>
-    <div class="wiki-articulo">
-      <WikiIndice secciones={secciones} />
-      <div class="wiki-texto">
-        <section class="wiki-bloque" id="carta">
-          <h2>En el juego</h2>
-          {a.leyenda && <blockquote>«{a.leyenda}»</blockquote>}
-          <p class="wiki-meta">Leyenda del catálogo.</p>
-          <h3>Qué representa la identidad</h3>
-          <p>{a.lore.juego.identidad}</p>
-          <h3>Evidencias que deja</h3>
-          <ul class="wiki-evidencias">
-            {a.evidencias.map((e) => <li><img src={url(e.icono)} alt="" width="28" height="28" />{e.nombre}</li>)}
-          </ul>
-          {a.espanto && (
-            <div class="wiki-carta-con-texto wiki-espanto">
-              <div>
-                <h3>Espanto: {a.espanto.nombre}</h3>
-                <p class="wiki-poder">{frenteVigente(a.espanto).uso}</p>
-                <p>{a.lore.juego.espanto}</p>
-                <p class="wiki-meta">Edición 03 · {estadoFrente(a.espanto)}</p>
-                {a.espanto.umbral && <p class="wiki-meta">Umbral de cacería: {a.espanto.umbral} o menos.</p>}
-              </div>
-              <figure class="wiki-carta"><a href={url(imagenCarta(a.espanto))}><img src={url(imagenCarta(a.espanto))} alt={`Carta del Espanto ${a.espanto.nombre}`} width="290" height="440" loading="lazy" decoding="async" /></a></figure>
-            </div>
-          )}
-          {a.rasgos && (
-            <>
-              <h3>Cómo se dibuja</h3>
-              <dl class="wiki-directorio">
-                <div><dt>Rasgos fijos</dt><dd>{a.rasgos}</dd></div>
-                {a.paleta && <div><dt>Paleta de su identidad</dt><dd>{a.paleta}</dd></div>}
-              </dl>
-              <p class="wiki-meta">El Espanto repite a la misma figura, en monocromo carmín.</p>
-            </>
-          )}
-        </section>
-        <section class="wiki-bloque" id="origen">
-          <h2>Origen y leyenda</h2>
-          {a.lore.origen.map((p) => <p>{p}</p>)}
-          <h3>Versiones y lugares</h3>
-          {a.lore.variantes.map(v => <div class="anima-variante">
-            <h4>{v.titulo}</h4>
-            <p>{v.texto}</p>
-            <p class="wiki-meta">
-              {v.fuentes.map((n, i) => <>{i > 0 && " · "}<a href={`#fuente-${n}`} aria-label={`Fuente ${n}: ${a.lore.fuentes[n - 1].titulo}`}>[{n}] {a.lore.fuentes[n - 1].titulo}</a></>)}
-            </p>
-          </div>)}
-          <h3>Ánimas relacionadas</h3>
-          <ul>{relacionadas.map(anima => <li><a href={url(`animas/${anima.id}.html#origen`)}>{anima.nombre}</a></li>)}</ul>
-        </section>
-        <section class="wiki-bloque" id="fuentes">
-          <h2>Fuentes</h2>
-          {a.lore.fuentes.length ? (
-            <ol class="wiki-fuentes">
-              {a.lore.fuentes.map((f, i) => (
-                <li id={`fuente-${i + 1}`}>
-                  <a href={f.url} target="_blank" rel="noopener noreferrer">[{i + 1}] {f.titulo}</a>
-                  <span>{f.autor}{f.medio && <>, <i>{f.medio}</i></>}{f.anio && <> ({f.anio})</>}.</span>
-                  <span class="wiki-etiqueta">{f.tipo}</span>
-                </li>
-              ))}
-            </ol>
-          ) : <p class="wiki-meta">Fuente pendiente de verificar.</p>}
-          <p class="wiki-meta">Las notas del origen remiten a estas referencias. La sección de juego explica la adaptación de la casona.</p>
-        </section>
-        {a.forma3d && (
-          <section class="wiki-bloque wiki-derivado" id="videojuego">
-            <p class="wiki-rotulo">Videojuego 3D</p>
-            <h2>En el videojuego 3D</h2>
-            <p>El concepto de su forma verdadera en 3D parte de esta carta.</p>
-            <p><a href={url(`archivo-3d.html#ficha-${a.forma3d.id}`)}>Ver «{a.forma3d.nombre}» en el archivo 3D</a></p>
-          </section>
-        )}
-        <nav class="wiki-vecinos" aria-label="Otras ánimas">
-          <a href={url(`animas/${anterior.id}.html`)} rel="prev">← {anterior.nombre}</a>
-          <a href={url(`animas/${siguiente.id}.html`)} rel="next">{siguiente.nombre} →</a>
-        </nav>
-      </div>
-    </div>
-  </div>
-</Wiki>
 
-<style>
-  .anima-variante { margin-block: 1.25rem; }
-  .anima-variante h4 { margin: 0; font-weight: 700; }
-  .anima-variante a { text-decoration: underline; }
-  .wiki-fuentes li { scroll-margin-top: 7rem; }
-</style>
+<Layout
+  title={anima.nombre}
+  description={`${anima.nombre}: la leyenda, su origen (${anima.lore.raiz}) y su carta en Noche de Ánimas.`}
+  section="animas"
+  wiki
+>
+  <div class="container-wiki">
+    <AnimaBanner anima={anima} />
+    <WikiArticle sections={sections}>
+      <AnimaInGame anima={anima} />
+      <AnimaOrigin anima={anima} />
+      <AnimaSources anima={anima} />
+      {anima.forma3d && (
+        <Game3dCallout
+          id="videojuego"
+          title="En el videojuego 3D"
+          text="El concepto de su forma verdadera en 3D parte de esta carta."
+          link={{
+            label: `Ver «${anima.forma3d.nombre}» en el archivo 3D`,
+            href: url(`archivo-3d.html#ficha-${anima.forma3d.id}`),
+          }}
+        />
+      )}
+      <AnimaNeighbors previous={previous} next={next} />
+    </WikiArticle>
+  </div>
+</Layout>

@@ -1,0 +1,17 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import prepress from "@data/prepress.json";
+---
+
+<WikiSection id="imprenta" title="Archivos de impresión">
+  <p>Corte de 58 × 88 mm, 3 mm de sangrado por lado y CMYK FOGRA39 como perfil de prueba.</p>
+  <div id="descargas" class="mt-6 grid gap-6 sm:grid-cols-2">
+    {prepress.descargas.map((file) => (
+      <article>
+        <h3>{file.name}</h3>
+        <p>{file.description}</p>
+        <p class="meta">Descarga pública pendiente de publicación.</p>
+      </article>
+    ))}
+  </div>
+</WikiSection>

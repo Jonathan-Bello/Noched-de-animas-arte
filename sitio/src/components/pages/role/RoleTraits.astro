@@ -1,0 +1,32 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { roles, type Rol } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  role: Rol;
+}
+
+const { role } = Astro.props;
+const samePerson = roles.filter(({ persona, id }) => persona === role.persona && id !== role.id);
+---
+
+<WikiSection id="rasgos" title="Rasgos fijos">
+  <DataList
+    items={[
+      { term: "Inspirado en", description: role.persona },
+      { term: "Rasgos", description: role.rasgos },
+      { term: "Vestuario y objetos", description: role.vestuario },
+    ]}
+  />
+  {samePerson.map((other) => (
+    <p class="mt-3">
+      {role.persona} también inspira <a href={url(`roles/${other.id}.html`)}>{other.nombre}</a>.
+    </p>
+  ))}
+  <p class="meta mt-3">
+    Los roles solo aparecen en su propia carta de rol. La persona que lo inspira dio permiso para su
+    ilustración.
+  </p>
+</WikiSection>

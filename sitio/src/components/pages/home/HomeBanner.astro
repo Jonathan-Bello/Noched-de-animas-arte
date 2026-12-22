@@ -1,0 +1,58 @@
+---
+import Button from "@components/ui/Button.astro";
+import { url } from "@utils/url";
+---
+
+<section id="inicio" class="banner">
+  <div class="container-wiki grid items-center gap-[clamp(1.5rem,5vw,5rem)] py-[clamp(1.6rem,6vw,6.5rem)] sm:grid-cols-[minmax(0,1fr)_minmax(0,0.78fr)]">
+    <div>
+      <p class="eyebrow">Archivo de la casona</p>
+      <h1 class="text-[clamp(3.15rem,9.1vw,8.6rem)] leading-[0.97]">
+        Noche de
+        <br />
+        Ánimas
+      </h1>
+      <p class="lead">
+        Es noche de muertos. En una casona, los investigadores reúnen indicios y un ánima aguarda
+        entre las sombras.
+      </p>
+      <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2.5">
+        <Button href={url("animas.html")}>
+          Conocer a las 21 ánimas <span aria-hidden="true">→</span>
+        </Button>
+        <a href={url("juego.html")}>Cómo se juega</a>
+      </div>
+    </div>
+    <figure class="outline-linea mx-auto mt-5 w-[min(56%,15rem)] outline-1 outline-offset-8 sm:mt-0 sm:w-[min(82%,21rem)]">
+      <img
+        src={url("web/miniaturas/id01@2x.webp")}
+        width="580"
+        height="880"
+        alt="Carta de La Llorona, junto al agua bajo la luna"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        class="h-auto w-full shadow-2xl"
+      />
+      <figcaption class="mt-2.5 text-center">La Llorona · Carta de identidad</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+  .banner {
+    background:
+      radial-gradient(
+        ellipse at 5% 90%,
+        color-mix(in srgb, var(--color-guinda) 48%, transparent),
+        transparent 51%
+      ),
+      radial-gradient(ellipse at 75% 50%, var(--color-petroleo), transparent 57%);
+  }
+
+  @media (width < 40rem) {
+    .banner {
+      background: radial-gradient(ellipse at 75% 74%, var(--color-petroleo), transparent 60%);
+    }
+  }
+</style>

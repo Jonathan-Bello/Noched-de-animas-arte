@@ -1,0 +1,51 @@
+{
+  "region": "Península de Yucatán",
+  "raiz": "Maya yucateca",
+  "entrada": "Alguien cantaba bajo la ceiba.",
+  "origen": [
+    "La leyenda opone a dos mujeres: Xkeban, de amores libres y buen corazón, y Utz-Colel, virtuosa en apariencia pero orgullosa. De la tumba de Xkeban nació la flor xtabentún; Utz-Colel volvió como la Xtabay.",
+    "Aparece de noche junto a ceibas, cenotes y caminos, y atrae a los hombres hasta perderlos."
+  ],
+  "fuentes": [
+    {
+      "titulo": "La leyenda de la Xtabay: un relato de origen maya",
+      "autor": "Cultura Genial",
+      "tipo": "divulgación",
+      "url": "https://www.culturagenial.com/es/leyenda-de-la-xtabay/"
+    },
+    {
+      "titulo": "Del Biguidibela a la Xabentún",
+      "autor": "INPI",
+      "medio": "Recopilación de leyendas sobre flora y fauna",
+      "anio": "",
+      "tipo": "Recopilación",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/830843/Libro-Breve-recopilacion-leyendas-indigenas-flora-fauna-INPI.pdf#page=46"
+    },
+    {
+      "titulo": "La Xtabay",
+      "autor": "Portal Académico CCH",
+      "medio": "UNAM",
+      "anio": "",
+      "tipo": "Versión de la leyenda",
+      "url": "https://portalacademico.cch.unam.mx/materiales/al/cont/tall/tlriid/tlriid1/reconstruyeHistoria/img/laXtabay.pdf"
+    }
+  ],
+  "aspecto": "Mujer maya de cabello negro con flores, bajo la ceiba.",
+  "variantes": [
+    {
+      "titulo": "La flor y las dos mujeres",
+      "texto": "El relato recogido por el INPI contrapone la reputación pública de dos mujeres con su conducta hacia otras personas. La flor asociada a Xkeban sirve para distinguir la fortuna de cada una después de su muerte.",
+      "fuentes": [2]
+    },
+    {
+      "titulo": "La aparición y el camino",
+      "texto": "En la versión difundida por el CCH, Utz-Colel regresa como una figura capaz de enamorar y perder a los hombres. Los episodios de la planta y de la aparición se pueden contar juntos o destacar por separado.",
+      "fuentes": [1, 3]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad retiene la figura que llama desde la vegetación y usa la ceiba como señal visual del encuentro. El juego concentra la atención en la atracción antes del ataque.",
+    "espanto": "Canto de la ceiba vuelve más fuerte el efecto inicial mientras haya más investigadores vivos. El coste de cordura hace que reunir más gente no baste para proteger al grupo antes de cazar."
+  },
+  "relacionadas": ["matlacihuatl", "uaychivo"]
+}

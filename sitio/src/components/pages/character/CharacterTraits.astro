@@ -1,0 +1,24 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Investigador } from "@lib/characters";
+
+interface Props {
+  person: Investigador;
+}
+
+const { person } = Astro.props;
+---
+
+<WikiSection id="rasgos" title="Rasgos fijos">
+  <DataList
+    items={[
+      { term: "Rasgos", description: person.rasgos },
+      { term: "Vestuario", description: person.vestuario },
+      { term: "Objetos propios", description: person.objetos },
+    ]}
+  />
+  <p class="meta mt-3">
+    Estos rasgos no cambian entre cartas. Fuente: biblia de personajes del taller de arte.
+  </p>
+</WikiSection>

@@ -1,0 +1,58 @@
+---
+import ColorSwatches from "@components/ui/ColorSwatches.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { DECK_INKS, FRIGHT_SAMPLES } from "@data/designSystem";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="paleta" title="Paleta del mazo" aliases={["color"]}>
+  <p>
+    Seis tintas y una sola luz cálida por escena. Una familia de color domina la carta y las demás
+    aparecen como acentos: no es un arcoíris de objetos.
+  </p>
+  <div class="mt-4">
+    <ColorSwatches colors={DECK_INKS} />
+  </div>
+  <p class="meta">
+    Muestras medidas en sRGB sobre la carta indicada. El magenta <code>#B12149</code> de Espejo de
+    mano es una variante del guinda.
+  </p>
+
+  <div class="border-magenta my-8 grid items-start gap-6 border-l-3 bg-linear-120 from-[#58001733] to-transparent p-5 sm:grid-cols-[minmax(0,1fr)_minmax(8rem,13rem)]">
+    <div>
+      <h3>Espantos: monocromo carmín</h3>
+      <p>
+        Rojo carmín, guinda y negro dominan. Crema, oro y ámbar entran solo como luz: fuego, velas,
+        ojos u ornamento. <strong>Sin petróleo, azul ni verde</strong>, aunque la identidad de esa
+        ánima los use.
+      </p>
+      <p class="meta">
+        Medido en los Espantos aprobados: el carmín ocupa la mediana del 75 % de la imagen y los
+        tonos fríos el 0 %. Excepción aprobada: Juego del monte, en selva verde.{" "}
+        <code>scripts/paleta_familia.py</code> lo comprueba antes de publicar.
+      </p>
+    </div>
+    <div class="flex">
+      {FRIGHT_SAMPLES.map((id) => (
+        <img
+          src={url(`web/miniaturas/${id}.webp`)}
+          width="290"
+          height="440"
+          alt=""
+          loading="lazy"
+          class="shadow-carta -ml-10 h-auto w-24 rounded first:ml-0"
+        />
+      ))}
+    </div>
+  </div>
+  <h3>Identidades</h3>
+  <p>
+    Cada identidad tiene su propia paleta, registrada en <code>fabrica/PERSONAJES.md</code>. No se
+    impone un promedio: la ficha de cada <a href={url("animas.html")}>ánima</a> muestra la suya.
+  </p>
+  <h3 class="mt-5">Sin velo amarillo</h3>
+  <p>
+    Un tinte amarillo general altera blancos, pieles y la paleta de la carta. El oro, el ámbar de
+    una fuente visible y el cempasúchil sí valen como acentos localizados.
+  </p>
+</WikiSection>

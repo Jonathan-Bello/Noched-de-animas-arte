@@ -1,0 +1,23 @@
+---
+// Aviso de lo que existe en el videojuego 3D, que se deriva de las cartas.
+interface Props {
+  id?: string;
+  title?: string;
+  text: string;
+  link: { label: string; href: string };
+}
+
+const { id, title, text, link } = Astro.props;
+---
+
+<section
+  id={id}
+  class="border-petroleo-claro/40 bg-petroleo/20 my-8 border border-dashed px-6 py-5"
+>
+  <p class="eyebrow text-petroleo-claro">Videojuego 3D</p>
+  {title && <h2>{title}</h2>}
+  <p>{text}</p>
+  <p>
+    <a href={link.href}>{link.label}</a>
+  </p>
+</section>

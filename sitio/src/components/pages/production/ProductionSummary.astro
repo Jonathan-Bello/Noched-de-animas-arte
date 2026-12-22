@@ -1,0 +1,23 @@
+---
+import StatusBadge from "@components/ui/StatusBadge.astro";
+import { cartas, ESTADOS, type EstadoArte } from "@lib/catalog";
+
+const totals = (Object.keys(ESTADOS) as EstadoArte[])
+  .map((status) => ({
+    status,
+    total: cartas.filter(({ estado_arte }) => estado_arte === status).length,
+  }))
+  .filter(({ total }) => total);
+---
+
+<section id="estado" class="container-page py-12 sm:py-16">
+  <h2>Estado del mazo</h2>
+  <ul class="mt-6 flex flex-wrap gap-3">
+    {totals.map(({ status, total }) => (
+      <li class="panel flex items-center gap-3 py-3">
+        <span class="font-title text-2xl">{total}</span>
+        <StatusBadge status={status} />
+      </li>
+    ))}
+  </ul>
+</section>

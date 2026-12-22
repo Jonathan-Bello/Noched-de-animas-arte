@@ -1,0 +1,28 @@
+---
+import Button from "@components/ui/Button.astro";
+import StatusBadge from "@components/ui/StatusBadge.astro";
+import production from "@data/production.json";
+import { reversos } from "@lib/catalog";
+import { url } from "@utils/url";
+
+const pending = reversos.filter(({ estado_arte }) => estado_arte !== "aprobado");
+---
+
+<section id="reversos" class="container-page py-12 sm:py-16">
+  <h2>Reversos pendientes</h2>
+  <ul class="mt-6 grid gap-4 sm:grid-cols-3">
+    {pending.map(({ id, nombre, estado_arte }) => (
+      <li class="panel">
+        <div class="flex flex-wrap items-center gap-2">
+          <StatusBadge status={estado_arte} />
+          <code>{id}</code>
+        </div>
+        <h3 class="mt-2">{nombre}</h3>
+        <p class="meta mt-1">{production.reversos.necesita}</p>
+      </li>
+    ))}
+  </ul>
+  <Button href={url("colaborar.html")} class="mt-8">
+    Cómo entregar una ilustración
+  </Button>
+</section>

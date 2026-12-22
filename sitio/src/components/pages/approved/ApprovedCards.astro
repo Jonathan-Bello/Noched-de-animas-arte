@@ -1,0 +1,23 @@
+---
+import ImageCard from "@components/cards/ImageCard.astro";
+import Button from "@components/ui/Button.astro";
+import canon from "@repo/catalogo/canon.cartas.json";
+import { url } from "@utils/url";
+---
+
+<section id="aprobadas" class="container-page py-8 sm:py-12">
+  <p class="flex flex-wrap items-center gap-4">
+    <Button href={url("cartas.html?edicion=aprobadas")}>Buscar en las fichas aprobadas</Button>
+    <a href={url("personajes.html#roles")}>Ver las ocho ilustraciones de rol aprobadas</a>
+  </p>
+  <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+    {canon.base.cartas.map(({ id, nombre }) => (
+      <ImageCard
+        href={url(`web/miniaturas/${id}@2x.webp`)}
+        image={url(`web/miniaturas/${id}.webp`)}
+        alt={nombre}
+        caption={`${id} · ${nombre}`}
+      />
+    ))}
+  </div>
+</section>

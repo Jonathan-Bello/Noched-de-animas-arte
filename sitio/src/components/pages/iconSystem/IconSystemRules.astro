@@ -1,0 +1,15 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import { ICON_RULES } from "@data/icons";
+---
+
+<WikiSection id="reglas" title="Cómo se dibujan y se leen">
+  <dl class="space-y-4">
+    {ICON_RULES.map(({ title, text }) => (
+      <div>
+        <dt class="font-bold">{title}</dt>
+        <dd class="text-tenue max-w-[68ch]" set:html={text} />
+      </div>
+    ))}
+  </dl>
+</WikiSection>

@@ -1,0 +1,41 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Investigador } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  person: Investigador;
+}
+
+const { nombre, concepto } = Astro.props.person;
+---
+
+{concepto && (
+  <WikiSection id="concepto" title="Arte conceptual">
+    <figure>
+      <a href={url(concepto.vista)}>
+        <img
+          src={url(concepto.vista)}
+          alt={`Hoja conceptual de ${nombre} del archivo 3D`}
+          width={concepto.ancho}
+          height={concepto.alto}
+          loading="lazy"
+          class="w-full rounded-lg"
+        />
+      </a>
+      <figcaption>
+        Hoja conceptual del videojuego 3D usada como referencia del investigador.
+      </figcaption>
+    </figure>
+    <DataList
+      items={[
+        { term: "Silueta", description: concepto.silueta },
+        { term: "Rasgos visibles en la hoja", description: concepto.rasgos },
+      ]}
+    />
+    <p class="mt-3">
+      Al llevarlo a una ilustración nueva, coteja esta hoja con los rasgos fijos de las cartas.
+    </p>
+  </WikiSection>
+)}

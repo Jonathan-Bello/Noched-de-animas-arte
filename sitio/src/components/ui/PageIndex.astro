@@ -1,0 +1,39 @@
+---
+interface Props {
+  sections: { id: string; name: string }[];
+}
+
+const { sections } = Astro.props;
+const listClass = "grid gap-1 pt-2";
+const linkClass =
+  "border-linea text-tenue hover:border-oro hover:text-crema block border-l py-1 pl-2.5 text-[0.9rem]";
+---
+
+<aside class="border-linea border-t py-3.5 lg:sticky lg:top-23 lg:self-start lg:border-0 lg:py-0">
+  <nav aria-label="En esta página" class="hidden lg:block">
+    <p class="font-bold">En esta página</p>
+    <ul class={listClass}>
+      {sections.map(({ id, name }) => (
+        <li>
+          <a href={`#${id}`} class={linkClass}>
+            {name}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+  <details class="lg:hidden">
+    <summary class="font-bold">En esta página</summary>
+    <nav aria-label="En esta página">
+      <ul class={listClass}>
+        {sections.map(({ id, name }) => (
+          <li>
+            <a href={`#${id}`} class={linkClass}>
+              {name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </details>
+</aside>

@@ -1,0 +1,39 @@
+---
+// Detalle recortado de una ilustración; recorte = [x, y, ancho, alto] en px del original.
+import { url } from "@utils/url";
+
+interface Props {
+  archivo: string;
+  ancho: number;
+  alto: number;
+  recorte: number[];
+  title: string;
+  caption: string;
+}
+
+const { archivo, ancho, alto, recorte, title, caption } = Astro.props;
+const [x, y, width, height] = recorte;
+const frameStyle = `aspect-ratio:${width}/${height};width:${Math.min(100, (width / height) * 100)}%`;
+const imageStyle = `width:${(ancho / width) * 100}%;left:${(-x / width) * 100}%;top:${(-y / height) * 100}%`;
+---
+
+<figure>
+  <div class="bg-superficie-alta grid aspect-square place-items-center overflow-hidden rounded-md">
+    <div class="relative overflow-hidden" style={frameStyle}>
+      <img
+        src={url(archivo)}
+        alt={title}
+        width={ancho}
+        height={alto}
+        style={imageStyle}
+        loading="lazy"
+        decoding="async"
+        class="absolute h-auto max-w-none"
+      />
+    </div>
+  </div>
+  <figcaption class="mt-1.5 grid gap-0.5">
+    <strong class="text-crema text-base">{title}</strong>
+    <span>{caption}</span>
+  </figcaption>
+</figure>

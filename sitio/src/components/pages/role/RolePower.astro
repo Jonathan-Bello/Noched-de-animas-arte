@@ -1,0 +1,16 @@
+---
+import PowerText from "@components/ui/PowerText.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Rol } from "@lib/characters";
+
+interface Props {
+  role: Rol;
+}
+
+const { poder } = Astro.props.role;
+---
+
+<WikiSection id="poder" title="Poder en el juego">
+  {poder ? <PowerText>{poder}</PowerText> : <p class="meta">Poder por definir en el catálogo.</p>}
+  <p class="meta">Expansión Los testigos de la casona. El texto sale del catálogo del juego.</p>
+</WikiSection>

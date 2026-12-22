@@ -1,72 +1,31 @@
 ---
-import Wiki from "../layouts/Wiki.astro";
-import Carta from "../components/Carta.astro";
-import { investigadores, roles, espiritus, emblemaImagen, EMBLEMA_TEXTO, distincion } from "../lib/personajes";
-import { imagenDe } from "../lib/datos";
-import { url } from "../lib/url";
+import Layout from "@layouts/Layout.astro";
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import Game3dCallout from "@components/ui/Game3dCallout.astro";
+import CharactersInvestigators from "@components/pages/characters/CharactersInvestigators.astro";
+import CharactersRoles from "@components/pages/characters/CharactersRoles.astro";
+import CharactersSpirits from "@components/pages/characters/CharactersSpirits.astro";
+import { url } from "@utils/url";
 ---
-<Wiki titulo="Personajes" descripcion="Los cinco investigadores y los ocho roles de Noche de Ánimas: rasgos, cartas e ilustraciones." actual="personajes">
-  <div class="wiki-ancho">
-    <header class="wiki-entrada-ficha">
-      <p class="wiki-rotulo">Elenco de la casona</p>
-      <h1>Personajes</h1>
-      <p class="wiki-entrada">Inés y Rafael llevan el papel principal en las nuevas ilustraciones. Tomás, Amalia y el Padre Mateo completan el equipo.</p>
-    </header>
 
-    <section class="wiki-bloque" id="investigadores" aria-labelledby="t-investigadores">
-      <div class="wiki-seccion-cabeza">
-        <h2 id="t-investigadores">Investigadores</h2>
-        <p>Aparecen en las cartas del juego base: herramientas, reacciones, evidencias y efectos del ánima. {distincion}</p>
-      </div>
-      <ul class="wiki-galeria wiki-galeria-retratos">
-        {investigadores.map((p) => (
-          <li>
-            <a href={url(`personajes/${p.id}.html`)}>
-              <img src={url(p.retrato)} alt={`Retrato de ${p.nombre}`} loading="lazy" decoding="async" style={`view-transition-name: retrato-${p.id}`} />
-              <span class="wiki-galeria-nombre">{p.nombre}</span>
-              <span class="wiki-meta">{p.protagonista && "Protagonista visual · "}{p.apariciones.length} {p.apariciones.length === 1 ? "aparición verificada" : "apariciones verificadas"}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-
-    <section class="wiki-bloque" id="roles" aria-labelledby="t-roles">
-      <div class="wiki-seccion-cabeza">
-        <h2 id="t-roles">Roles · Los testigos de la casona</h2>
-        <p>Cada investigador puede llevar un rol con un poder propio. Los roles están inspirados en personas reales que dieron su permiso; cada ficha dice quién inspiró el rol.</p>
-      </div>
-      <ul class="wiki-galeria">
-        {roles.map((r) => (
-          <li id={`rol-${r.id}`}>
-            <a href={url(`roles/${r.id}.html`)}>
-              <img src={url(r.vista)} alt={`Ilustración de ${r.nombre}`} loading="lazy" decoding="async" style={`view-transition-name: rol-${r.id}`} />
-              <span class="wiki-galeria-nombre"><img class="wiki-emblema" src={url(emblemaImagen(r.emblema))} alt={`Emblema ${EMBLEMA_TEXTO[r.emblema]}`} width="22" height="22" />{r.nombre}</span>
-              <span class="wiki-meta">Inspirado en {r.persona}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-
-    <section class="wiki-bloque" id="espiritus" aria-labelledby="t-espiritus">
-      <div class="wiki-seccion-cabeza">
-        <h2 id="t-espiritus">Espíritus</h2>
-        <p>Cuando un investigador muere sigue jugando como espíritu: la misma figura en azul y verde traslúcidos, con sus objetos propios.</p>
-      </div>
-      <ul class="wiki-galeria wiki-galeria-espiritus">
-        {espiritus.map((c) => (
-          <li class="wiki-galeria-texto">
-            <Carta src={imagenDe(c)} alt={c.nombre} ancho={160} />
-            <div><span class="wiki-galeria-nombre">{c.nombre}</span><p class="wiki-meta">{c.uso}</p></div>
-          </li>
-        ))}
-      </ul>
-    </section>
-
-    <aside class="wiki-derivado">
-      <p class="wiki-rotulo">Videojuego 3D</p>
-      <p>El elenco también tiene modelos en el videojuego 3D, hechos a partir de estas cartas. <a href={url("archivo-3d.html")}>Ver el elenco 3D</a></p>
-    </aside>
+<Layout
+  title="Personajes"
+  description="Los cinco investigadores y los ocho roles de Noche de Ánimas: rasgos, cartas e ilustraciones."
+  section="personajes"
+  wiki
+>
+  <div class="container-wiki">
+    <WikiHeader
+      eyebrow="Elenco de la casona"
+      title="Personajes"
+      intro="Inés y Rafael llevan el papel principal en las nuevas ilustraciones. Tomás, Amalia y el Padre Mateo completan el equipo."
+    />
+    <CharactersInvestigators />
+    <CharactersRoles />
+    <CharactersSpirits />
+    <Game3dCallout
+      text="El elenco también tiene modelos en el videojuego 3D, hechos a partir de estas cartas."
+      link={{ label: "Ver el elenco 3D", href: url("archivo-3d.html") }}
+    />
   </div>
-</Wiki>
+</Layout>

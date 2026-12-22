@@ -1,0 +1,60 @@
+---
+import ToolsLink from "./ToolsLink.astro";
+import type { Tool } from "@lib/tools";
+
+interface Reference {
+  titulo: string;
+  fuente: string;
+  rasgo: string;
+  modelo?: string;
+  imagen?: { url: string; credito: string; licencia: string; url_licencia?: string | null } | null;
+}
+
+interface Props {
+  references: Tool["referencias"];
+}
+
+const references = Astro.props.references as Reference[];
+---
+
+<ul class="mt-3">
+  {references.map(({ titulo, fuente, rasgo, modelo, imagen }) => (
+    <li class="border-linea flex items-start gap-3.5 border-t py-2.5">
+      {imagen && (
+        <a
+          href={fuente}
+          target="_blank"
+          rel="noopener noreferrer"
+          tabindex="-1"
+          aria-hidden="true"
+          class="shrink-0"
+        >
+          <img
+            src={imagen.url}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            class="bg-superficie h-24 w-[clamp(4rem,13vw,7rem)] rounded object-contain"
+          />
+        </a>
+      )}
+      <div class="min-w-0">
+        {modelo && <strong class="mb-1 block">{modelo}</strong>}
+        <ToolsLink href={fuente}>{titulo}</ToolsLink>
+        <p class="mt-1">{rasgo}</p>
+        {imagen && (
+          <p class="meta">
+            {imagen.credito} ·{" "}
+            {imagen.url_licencia ? (
+              <a href={imagen.url_licencia} target="_blank" rel="noopener noreferrer">
+                {imagen.licencia}
+              </a>
+            ) : (
+              imagen.licencia
+            )}
+          </p>
+        )}
+      </div>
+    </li>
+  ))}
+</ul>
