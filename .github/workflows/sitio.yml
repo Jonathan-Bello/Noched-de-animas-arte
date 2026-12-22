@@ -5,9 +5,9 @@ name: Sitio
 on:
   push:
     branches: [main]
-    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "fabrica/PERSONAJES.md", "guias/punto-de-estilo.json", ".agents/skills/fabrica-cartas-animas/referencias/**", "*.html", "archivo.*", ".github/workflows/sitio.yml"]
+    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "fabrica/PERSONAJES.md", "guias/punto-de-estilo.json", ".agents/skills/fabrica-cartas-animas/referencias/**", "objetos/**/*.svg", "herramientas/revisar_sitio.py", ".github/workflows/sitio.yml"]
   pull_request:
-    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "fabrica/PERSONAJES.md", "guias/punto-de-estilo.json", ".agents/skills/fabrica-cartas-animas/referencias/**", "*.html", "archivo.*", ".github/workflows/sitio.yml"]
+    paths: ["sitio/**", "web/**", "iconos/**", "catalogo/**", "fabrica/catalogo_juego.json", "fabrica/PERSONAJES.md", "guias/punto-de-estilo.json", ".agents/skills/fabrica-cartas-animas/referencias/**", "objetos/**/*.svg", "herramientas/revisar_sitio.py", ".github/workflows/sitio.yml"]
   workflow_dispatch:
 
 permissions:
@@ -31,22 +31,22 @@ jobs:
           lfs: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version-file: sitio/.nvmrc
+          cache: npm
+          cache-dependency-path: sitio/package-lock.json
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python -m pip install -r requirements.txt
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
+      - run: npm run format:check
       - run: npm run build
-      - run: node scripts/empaquetar-publicacion.mjs
-        env:
-          SITIO_ASTRO: ${{ vars.SITIO_ASTRO }}
+      - run: npm run enlaces
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: sitio/publicacion
+          path: sitio/dist
 
   publicar:
-    # Source: GitHub Actions. Sin SITIO_ASTRO se conserva el sitio actual y se añade solo el archivo 3D.
     if: github.event_name != 'pull_request'
     needs: compilar
     runs-on: ubuntu-latest

@@ -3,18 +3,34 @@
   "private": true,
   "type": "module",
   "description": "Sitio público del archivo de arte de Noche de Ánimas (Astro + Tailwind).",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "avance": "node scripts/avance-revision.mjs",
     "preparar": "node scripts/preparar.mjs",
     "dev": "npm run preparar && astro dev",
-    "build": "npm run preparar && astro build",
+    "check": "astro check",
+    "build": "npm run preparar && astro check && astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "enlaces": "python3 ../herramientas/revisar_sitio.py --raiz dist --base /Noched-de-animas-arte",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.1.0",
-    "astro": "^5.7.0",
-    "tailwindcss": "^4.1.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "tailwindcss": "^4.3.5",
     "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^22.0.0",
+    "@types/three": "0.160.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript": "^6.0.3"
   }
 }

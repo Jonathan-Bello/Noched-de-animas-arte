@@ -1,0 +1,43 @@
+{
+  "region": "Sur de México y Centroamérica",
+  "raiz": "Mesoamericana y colonial",
+  "entrada": "Detrás de mí, las cadenas seguían mi paso.",
+  "origen": [
+    "El Cadejo es un perro sobrenatural de la tradición centroamericana. Se aparece de noche a caminantes y puede perseguirlos, amenazarlos o acompañarlos hasta el final de un trayecto.",
+    "El carácter cambia según la versión. El estudio que compara a Miguel Ángel Asturias y Manlio Argueta permite observar esas dos vertientes sin fijar un solo comportamiento para cada país."
+  ],
+  "fuentes": [
+    {
+      "titulo": "El mito del Cadejo en obras escogidas de Miguel Ángel Asturias y Manlio Argueta",
+      "autor": "Lois Marie Jaeck",
+      "medio": "Ciencia Ergo Sum 12 (3)",
+      "anio": "2005",
+      "tipo": "académica",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/5167088.pdf"
+    },
+    {
+      "titulo": "Espectros, brujos en forma de can y otras leyendas de perros",
+      "autor": "Chilango",
+      "tipo": "periodística",
+      "url": "https://www.chilango.com/ocio/leyendas-de-perros-en-cdmx/"
+    }
+  ],
+  "aspecto": "Un perro negro enorme de ojos rojos que arrastra cadenas.",
+  "variantes": [
+    {
+      "titulo": "Guatemala y El Salvador",
+      "texto": "El análisis de obras de Asturias y Argueta permite comparar al Cadejo que causa daño y al que protege a un vulnerable. Las dos lecturas literarias remiten a una figura centroamericana que cambia de papel según quién la denomina y cuenta.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Espectros caninos en México",
+      "texto": "Los relatos mexicanos de perros sobrenaturales ofrecen un paralelo por su forma y sus apariciones nocturnas. Sus nombres, orígenes y funciones pueden ser distintos al Cadejo de Centroamérica.",
+      "fuentes": [2]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad selecciona la vertiente amenazante del perro nocturno. Las cadenas hacen visible el vínculo forzado que el Espanto impone a dos investigadores.",
+    "espanto": "Arrastre de cadenas une a quienes tienen más y menos cordura. El peligro de arrastrar al otro consigo es una invención mecánica del juego. En Duelo cambia la regla para conservar una amenaza con menos jugadores."
+  },
+  "relacionadas": ["nahual", "anima"]
+}

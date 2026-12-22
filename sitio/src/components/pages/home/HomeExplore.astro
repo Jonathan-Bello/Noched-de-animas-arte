@@ -1,0 +1,81 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { biblioteca, llorona } from "@lib/archive";
+import { roles } from "@lib/characters";
+import { url } from "@utils/url";
+
+const featured = [
+  {
+    href: url("personajes.html"),
+    image: url(roles[0].vista),
+    alt: `Ilustración de ${roles[0].nombre}`,
+    eyebrow: "Elenco",
+    title: "Investigadores y roles",
+  },
+  {
+    href: url("animas/llorona.html"),
+    image: url(llorona.concepto.miniatura),
+    alt: "Hoja conceptual de La Llorona",
+    eyebrow: "Bestiario",
+    title: "La Llorona",
+  },
+];
+
+const directory = [
+  {
+    term: "Juego de cartas",
+    href: url("cartas.html"),
+    description: "Mazo, ilustraciones y recursos de mesa.",
+  },
+  {
+    term: "Videojuego 3D",
+    href: biblioteca.enlaces.juego_3d,
+    description: "Explora la casona en el videojuego.",
+  },
+  {
+    term: "Biblioteca 3D",
+    href: url("archivo-3d.html"),
+    description: "Hojas visuales y modelos estáticos de consulta.",
+  },
+  {
+    term: "Sistema de diseño",
+    href: url("sistema-de-diseno.html"),
+    description: "Paleta, tipografía, cartas y navegación del archivo.",
+  },
+  {
+    term: "Elenco completo",
+    href: url("personajes.html"),
+    description: "Investigadores y roles del juego.",
+  },
+  { term: "Producción", href: url("produccion.html"), description: "Piezas en revisión." },
+  {
+    term: "Cómo colaborar",
+    href: url("colaborar.html"),
+    description: "Guía para entregar propuestas de arte.",
+  },
+];
+---
+
+<WikiSection id="explorar" title="Desde el archivo">
+  <div class="my-7 grid items-end gap-[clamp(1.15rem,4vw,3rem)] sm:grid-cols-2">
+    {featured.map(({ href, image, alt, eyebrow, title }) => (
+      <article>
+        <a href={href}>
+          <img
+            src={image}
+            alt={alt}
+            loading="lazy"
+            decoding="async"
+            class="border-guinda w-full border-b-4"
+          />
+        </a>
+        <p class="eyebrow mt-2.5 mb-1">{eyebrow}</p>
+        <h3>
+          <a href={href}>{title}</a>
+        </h3>
+      </article>
+    ))}
+  </div>
+  <DataList items={directory} />
+</WikiSection>

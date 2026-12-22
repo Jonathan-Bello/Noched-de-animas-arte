@@ -1,15 +1,8 @@
 ---
-// La ficha de Alex se sustituyó por las fichas de sus roles. Se conserva la ruta para no romper enlaces.
-import { url } from "../../lib/url";
-const destino = url("roles/curandero.html");
+// La ficha de Alex se sustituyó por las fichas de sus roles.
+import Redirect from "@layouts/Redirect.astro";
 ---
-<!doctype html>
-<html lang="es-MX">
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="refresh" content={`0; url=${destino}`} />
-    <link rel="canonical" href={destino} />
-    <title>Alex · Noche de Ánimas</title>
-  </head>
-  <body><p>Alex inspira dos roles: <a href={destino}>El Curandero</a> y <a href={url("roles/sensitivo.html")}>El Sensitivo</a>.</p></body>
-</html>
+
+<Redirect title="Alex" to="roles/curandero.html">
+  Alex inspira a El Curandero y El Sensitivo.
+</Redirect>

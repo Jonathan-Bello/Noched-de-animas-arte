@@ -1,0 +1,24 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import DesignSystemTable from "./DesignSystemTable.astro";
+import { FAMILY_RULES } from "@data/designSystem";
+import { composiciones, SKILL_URL } from "@lib/designSystem";
+---
+
+<WikiSection id="familias" title="Composición por familia">
+  <p>
+    Jonathan votó el encuadre de cada tipo de carta en el lote estilo-01. Estas elecciones mandan
+    cuando chocan con fichas o guiones anteriores.
+  </p>
+  <DesignSystemTable
+    columns={["Familia", "Composición elegida", "Lo que dijo Jonathan"]}
+    rows={composiciones}
+    quote={2}
+  />
+  <h3>Reglas para todas las familias</h3>
+  <DataList items={FAMILY_RULES} />
+  <p class="meta mt-3">
+    Fuente: <a href={`${SKILL_URL}/referencias/familias.md`}>referencias/familias.md</a>.
+  </p>
+</WikiSection>

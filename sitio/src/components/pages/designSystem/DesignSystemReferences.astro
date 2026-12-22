@@ -1,0 +1,54 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import artReferences from "@data/artReferences.json";
+import { oficial, recursoEdicion, tercera } from "@lib/editions";
+import { url } from "@utils/url";
+
+const references = artReferences.map((reference) => {
+  const card = tercera.cartas.find(({ id }) => id === reference.id);
+  if (!card) throw new Error(`Referencia de arte desconocida: ${reference.id}`);
+  const image =
+    "referencia" in reference && reference.referencia
+      ? url(reference.referencia)
+      : recursoEdicion(oficial, "frentes", card.id, card.frente.archivo);
+  return { ...reference, name: card.nombre, image };
+});
+---
+
+<WikiSection
+  id="referencias"
+  title="Referencias por familia"
+  aliases={["seleccion", "referencias-arte"]}
+>
+  <p>
+    Como referencia de acabado se usan cartas aprobadas <strong>de la misma familia</strong>, nunca
+    un bloque común para todo un lote. A tamaño de juego deben leerse primero el objeto, el
+    personaje o el efecto; en ampliación se revisan el grano, los bordes y la continuidad del fondo.
+  </p>
+  <div class="my-5 grid grid-cols-[repeat(auto-fit,minmax(min(100%,19rem),1fr))] gap-5">
+    {references.map(({ familia, name, image, criterio, fuente }) => (
+      <article class="grid grid-cols-[6.5rem_minmax(0,1fr)] items-start gap-4">
+        <a href={image}>
+          <img
+            src={image}
+            alt={name}
+            width="160"
+            height="243"
+            loading="lazy"
+            class="h-auto w-full rounded"
+          />
+        </a>
+        <div>
+          <p class="eyebrow">{familia}</p>
+          <h3 class="mt-1 text-lg">{name}</h3>
+          <p class="text-sm">{criterio}</p>
+          <p class="meta mt-1.5">{fuente}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+  <p>
+    <a href={url("herramientas.html")}>Continuidad de herramientas</a> ·{" "}
+    <a href={url("personajes.html")}>Referencias del elenco</a>
+  </p>
+</WikiSection>

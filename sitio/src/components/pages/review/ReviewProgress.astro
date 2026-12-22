@@ -1,0 +1,63 @@
+---
+import { progress, PROPOSAL_STATUS } from "@lib/review";
+
+const { total, conteos, grupos, problematicas, casos, rondaPendiente } = progress;
+const statuses = Object.keys(PROPOSAL_STATUS) as (keyof typeof PROPOSAL_STATUS)[];
+
+const counts = [
+  `${total} cartas distintas`,
+  `${conteos.aprobadas} aprobadas`,
+  `${conteos.arte} con arte aprobado pendiente de montaje`,
+  ...statuses.map((status) => `${conteos[status]} ${PROPOSAL_STATUS[status].toLowerCase()}`),
+].join(" · ");
+
+const groups = [
+  ...(rondaPendiente?.cartas.length
+    ? [
+        {
+          title: `${rondaPendiente.cartas.length} cartas por votar en ${rondaPendiente.lote}`,
+          cards: rondaPendiente.cartas,
+        },
+      ]
+    : []),
+  ...statuses.map((status) => ({ title: PROPOSAL_STATUS[status], cards: grupos[status] })),
+];
+const titleClass = "mt-5 mb-2 text-lg sm:text-lg";
+---
+
+<details class="panel my-5 py-3">
+  <summary class="font-bold">Avance del mazo e historial de propuestas</summary>
+  <p class="mt-3">{counts}</p>
+  <p class="meta my-3">
+    El estado del arte oficial y el de las alternativas se cuentan por separado. «Sin propuesta
+    fuerte» incluye cartas sin candidatos y rondas en las que se conservó el original o el ajuste
+    quedó sin resolver.
+  </p>
+  {groups.map(({ title, cards }) => (
+    <details class="py-1">
+      <summary>{title}</summary>
+      <p class="text-tenue">{cards.join(" · ") || "Ninguna"}</p>
+    </details>
+  ))}
+  <h2 class={titleClass}>Cartas con más rondas sin cambio de arte</h2>
+  <p class="meta mb-2">
+    Se cuenta cada ronda documentada en la que se eligió el original o se descartaron todas las
+    opciones. La última selección visual válida determina el estado de cada propuesta.
+  </p>
+  <ol class="list-decimal pl-5">
+    {problematicas.slice(0, 12).map(({ nombre, conservaciones, rondas }) => (
+      <li>
+        {nombre}: {conservaciones} de {rondas} rondas conservaron el original o descartaron las
+        opciones
+      </li>
+    ))}
+  </ol>
+  <h2 class={titleClass}>Problemas que se repiten</h2>
+  <ul class="list-disc pl-5">
+    {casos.map(([problem, cards]) => (
+      <li>
+        {problem} ({cards.length}): {cards.join(", ")}
+      </li>
+    ))}
+  </ul>
+</details>

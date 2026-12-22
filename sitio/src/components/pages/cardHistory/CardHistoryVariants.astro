@@ -1,0 +1,60 @@
+---
+import type { historialCarta } from "@lib/cardHistory";
+import { url } from "@utils/url";
+
+interface Props {
+  name: string;
+  variants: ReturnType<typeof historialCarta>["variantes"];
+}
+
+const { name, variants } = Astro.props;
+---
+
+<section id="pruebas" class="container-page py-12">
+  <h2>Pruebas y retoques</h2>
+  {variants.length ? (
+    <ol class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+      {variants.map((variant) => (
+        <li class="panel">
+          <a href={variant.archivo}>
+            <img
+              src={variant.archivo}
+              alt={`${name} · ${variant.nombre} · ${variant.lote}`}
+              width="232"
+              height="352"
+              loading="lazy"
+              decoding="async"
+              class="aspect-[58/88] w-full rounded-md object-contain"
+            />
+          </a>
+          <p class="text-oro mt-2 text-sm">{variant.estado}</p>
+          <p class="text-sm">{variant.nombre}</p>
+          <p class="text-tenue text-xs break-words">
+            <a href={url(`revision.html?lote=${encodeURIComponent(variant.lote)}`)}>
+              {variant.lote}
+            </a>
+            {variant.fecha && (
+              <>
+                {" "}
+                · <time datetime={variant.fecha}>{variant.fecha}</time>
+              </>
+            )}
+          </p>
+          {variant.nota && <p class="text-tenue mt-2 text-xs">{variant.nota}</p>}
+          {variant.hoja && (
+            <a class="mt-2 block text-xs underline" href={variant.hoja}>
+              Ver comparación
+            </a>
+          )}
+          {variant.maestro && (
+            <a class="mt-2 block text-xs underline" href={variant.maestro}>
+              Abrir arte en resolución completa
+            </a>
+          )}
+        </li>
+      ))}
+    </ol>
+  ) : (
+    <p class="meta mt-3">Esta carta todavía no tiene propuestas registradas.</p>
+  )}
+</section>

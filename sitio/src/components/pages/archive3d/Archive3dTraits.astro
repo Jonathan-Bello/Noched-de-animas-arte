@@ -1,0 +1,52 @@
+---
+import Archive3dSheet from "./Archive3dSheet.astro";
+import type { ArchiveItem } from "@lib/archive3d";
+
+interface Props {
+  item: ArchiveItem;
+}
+
+const { item } = Astro.props;
+const PALETTE_LABELS: Record<string, string> = {
+  skin: "Piel",
+  hair: "Cabello",
+  shirt: "Prenda superior",
+  bottom: "Prenda inferior",
+  embroidery: "Bordado",
+  makeupRed: "Maquillaje rojo",
+  makeupWine: "Maquillaje vino",
+  acento_morado: "Acento morado",
+};
+const titleClass = "mt-6 mb-2 font-bold";
+---
+
+<h4 class={titleClass}>Silueta</h4>
+<p>{item.silueta}</p>
+<h4 class={titleClass}>Cabello y rasgos</h4>
+<p>{item.cabello}</p>
+<p>{item.rasgos}</p>
+<p>
+  <b>Escala de juego:</b> {item.escala_cm} cm. {item.nota_escala}
+</p>
+<h4 class={titleClass}>Paleta del modelo</h4>
+<ul class="flex flex-wrap gap-4">
+  {Object.entries(item.paleta ?? {}).map(([part, color]) => (
+    <li class="grid gap-1.5 text-sm">
+      <span class="border-tenue size-10 border" style={`background:${color}`} />
+      <code>{color}</code>
+      <small class="max-w-[12ch]">{PALETTE_LABELS[part] ?? part}</small>
+    </li>
+  ))}
+</ul>
+<p class="mt-3">Materiales mate, colores sólidos, sin acabado metálico.</p>
+<p>{item.estado_biografia}</p>
+<p>
+  <a href={item.fuente_diseno}>Consultar registro de diseño del videojuego ↗</a>
+</p>
+<h4 class={titleClass}>Concepto ilustrado</h4>
+<Archive3dSheet sheet={item.concepto} />
+<p class="meta">
+  El concepto ilustrado conserva rasgos faciales. El juego los abstrae y comunica la identidad
+  mediante cabello, ropa, proporciones y accesorios. La hoja v07 conserva el diseño aprobado; el GLB
+  registra las reparaciones posteriores de construcción.
+</p>

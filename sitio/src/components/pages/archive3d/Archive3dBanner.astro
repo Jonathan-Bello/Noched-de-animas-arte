@@ -1,0 +1,23 @@
+---
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import { biblioteca } from "@lib/archive";
+import { archiveGroups } from "@lib/archive3d";
+---
+
+<WikiHeader
+  eyebrow="Archivo visual · Juego 3D"
+  title="Los rostros de la casona"
+  intro="Identidad, silueta y memoria. Un lugar para consultar el arte de los investigadores y las presencias que habitan Noche de Ánimas."
+>
+  <p class="mt-4">{biblioteca.estilo_3d}</p>
+  <nav aria-label="En esta sección" class="my-6 flex flex-wrap gap-4">
+    {archiveGroups.map(({ id, link }) => (
+      <a href={`#${id}`}>{link}</a>
+    ))}
+    <a href="#criterios">Cómo leer el archivo</a>
+  </nav>
+  <p class="meta">
+    Incorporado el 5 de diciembre de 2026. Esta fecha registra el archivo, no una nueva aprobación
+    artística.
+  </p>
+</WikiHeader>

@@ -1,32 +1,14 @@
 @import "tailwindcss";
 
-/* Fuentes de las cartas (ver src/assets/fuentes/LICENCIAS.md) */
-@font-face {
-  font-family: "Titulo Carta";
-  src: url("../assets/fuentes/DejaVuSerifCondensed-Bold.woff") format("woff");
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Leyenda Carta";
-  src: url("../assets/fuentes/LiberationSerif-Italic.woff") format("woff");
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Leyenda Carta";
-  src: url("../assets/fuentes/LiberationSerif-Regular.woff") format("woff");
-  font-style: normal;
-  font-display: swap;
+@theme inline {
+  --font-title: var(--font-dejavu);
+  --font-legend: var(--font-liberation);
 }
 
-/* Tokens del sitio. Los colores de interfaz vienen del sitio anterior (archivo.css);
-   la paleta de ilustración, medida sobre las cartas (ver src/pages/sistema-de-diseno.astro). */
 @theme {
-  --font-titulo: "Titulo Carta", "DejaVu Serif Condensed", Georgia, serif;
-  --font-leyenda: "Leyenda Carta", "Liberation Serif", Georgia, serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
+  /* Interfaz */
   --color-noche: #171117;
   --color-noche-profunda: #100a10;
   --color-superficie: #231922;
@@ -35,22 +17,23 @@
   --color-crema: #f7e6c7;
   --color-tenue: #c3aa93;
   --color-oro: #eab870;
-  --color-vino: #653529;
 
-  /* Paleta de ilustración del mazo */
+  /* Paleta de ilustración del mazo, medida sobre las cartas */
   --color-petroleo: #2a5055;
+  --color-petroleo-claro: #8fc3c0;
   --color-crema-carta: #f1dbac;
   --color-cempasuchil: #ee7129;
-  --color-ambar: #d8954b;
   --color-guinda: #712236;
   --color-magenta: #b12149;
-  --color-morado: #5e3c53;
+  --color-carmin: #c0283a;
 
   /* Estados del arte */
   --color-aprobado: #7fbf8f;
   --color-revision: #eab870;
   --color-rehacer: #e0707a;
   --color-falta: #9a8a96;
+
+  --shadow-carta: 0 0.8rem 2rem #100a10b0;
 }
 
 @layer base {
@@ -58,34 +41,107 @@
     color-scheme: dark;
     scroll-behavior: smooth;
   }
+
   @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
+    html {
+      scroll-behavior: auto;
+    }
   }
+
   body {
-    @apply bg-noche text-crema font-sans antialiased leading-relaxed;
+    @apply bg-noche font-sans leading-relaxed text-crema antialiased;
   }
-  h1, h2, h3 {
-    @apply font-titulo text-crema text-balance;
-    letter-spacing: -0.01em;
-    line-height: 1.1;
+
+  h1,
+  h2,
+  h3 {
+    @apply font-title leading-[1.1] tracking-[-0.01em] text-balance text-crema;
   }
-  /* Jerarquía fija: el título de página siempre es el más grande. */
-  h1 { @apply text-4xl sm:text-5xl; }
-  h2 { @apply text-2xl sm:text-3xl; }
-  h3 { @apply text-lg sm:text-xl; }
-  a { @apply text-oro underline-offset-4 hover:underline; }
-  :focus-visible { @apply outline-2 outline-offset-2 outline-oro; }
-  code { @apply font-mono text-[0.85em] text-tenue break-all; }
+
+  h1 {
+    @apply text-4xl sm:text-5xl;
+  }
+
+  h2 {
+    @apply text-2xl sm:text-3xl;
+  }
+
+  h3 {
+    @apply text-lg sm:text-xl;
+  }
+
+  a {
+    @apply text-oro underline-offset-4 hover:underline;
+  }
+
+  summary {
+    @apply cursor-pointer;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-oro;
+  }
+
+  code {
+    @apply font-mono text-[0.85em] break-all text-tenue;
+  }
+
+  /* Texto corrido de la wiki: fichas, portada y sistema de diseño (<Layout wiki>). */
+  .wiki h1 {
+    @apply mt-2 mb-4 text-[clamp(2.65rem,7vw,6.4rem)];
+  }
+
+  .wiki h2 {
+    @apply mb-4 text-[clamp(1.8rem,3.3vw,3.2rem)];
+  }
+
+  .wiki h3 {
+    @apply mb-2 text-[clamp(1.18rem,2vw,1.65rem)];
+  }
+
+  .wiki p {
+    @apply max-w-[68ch];
+  }
+
+  .wiki p + p {
+    @apply mt-3;
+  }
+
+  .wiki figcaption {
+    @apply text-sm text-tenue;
+  }
 }
 
-@layer components {
-  .contenedor { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
-  .seccion { @apply py-12 sm:py-16; }
-  .antetitulo { @apply text-xs font-semibold uppercase tracking-[0.18em] text-oro; }
-  .tarjeta { @apply rounded-xl border border-linea bg-superficie p-5; }
-  .boton { @apply inline-flex items-center gap-2 rounded-lg bg-oro px-4 py-2.5 font-semibold text-noche no-underline hover:no-underline hover:brightness-110; }
-  .leyenda { @apply font-leyenda italic text-tenue; }
-  .prosa p + p { @apply mt-3; }
-  .prosa ul { @apply mt-2 list-disc space-y-1 pl-5; }
-  .prosa ol { @apply mt-2 list-decimal space-y-1 pl-5; }
+/* Anchos de página */
+@utility container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+}
+
+@utility container-wiki {
+  @apply mx-auto w-full max-w-[83rem] px-[clamp(1rem,4vw,3.5rem)];
+}
+
+/* Piezas de texto y superficie que se repiten en todo el sitio */
+@utility eyebrow {
+  @apply text-xs font-bold tracking-[0.16em] text-oro uppercase;
+}
+
+@utility meta {
+  @apply text-sm text-tenue;
+}
+
+@utility lead {
+  @apply font-legend text-[clamp(1.24rem,2.4vw,1.63rem)] leading-[1.4] text-crema;
+}
+
+@utility panel {
+  @apply rounded-xl border border-linea bg-superficie p-5;
+}
+
+@utility field {
+  @apply rounded-lg border border-linea bg-superficie px-3 py-2 text-crema placeholder:text-tenue/60;
+}
+
+@utility chip {
+  @apply cursor-pointer rounded-full border border-linea bg-superficie px-3 py-1.5 text-sm text-crema hover:border-oro aria-pressed:border-oro aria-pressed:bg-oro aria-pressed:text-noche;
 }

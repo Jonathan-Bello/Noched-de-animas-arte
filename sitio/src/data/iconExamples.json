@@ -1,0 +1,319 @@
+[
+  {
+    "name": "Termómetro",
+    "band": [
+      {
+        "icon": "pierdes-cordura"
+      },
+      "1",
+      "·",
+      {
+        "icon": "tirada-de-dado"
+      },
+      "4+",
+      "·",
+      {
+        "icon": "bajo-cero"
+      }
+    ],
+    "reading": "Pagas 1 de cordura, tiras el dado y con 4 o más confirmas Bajo cero."
+  },
+  {
+    "name": "Kit de campo",
+    "band": [
+      {
+        "icon": "evidencia-a-elegir"
+      },
+      "·",
+      {
+        "icon": "pierdes-cordura"
+      },
+      "1",
+      "·",
+      {
+        "icon": "tirada-de-dado"
+      },
+      "5+"
+    ],
+    "reading": "Eliges la evidencia, pagas 1 de cordura y confirmas solo con 5 o 6."
+  },
+  {
+    "name": "Té de tila",
+    "band": [
+      {
+        "icon": "ganas-cordura"
+      },
+      "2"
+    ],
+    "reading": "Recuperas 2 de cordura."
+  },
+  {
+    "name": "Respirar hondo",
+    "band": [
+      {
+        "icon": "ganas-cordura"
+      },
+      "1",
+      "·",
+      {
+        "icon": "robas-carta"
+      },
+      "1"
+    ],
+    "reading": "Recuperas 1 de cordura y robas 1 carta."
+  },
+  {
+    "name": "Rosario",
+    "band": [
+      {
+        "icon": "reaccion"
+      },
+      "·",
+      {
+        "icon": "caceria",
+        "struck": true
+      }
+    ],
+    "reading": "Reacción: cancela la cacería que viene hacia ti."
+  },
+  {
+    "name": "Esconderse",
+    "band": [
+      {
+        "icon": "reaccion"
+      },
+      "·",
+      {
+        "icon": "caceria",
+        "struck": true
+      },
+      "·",
+      {
+        "icon": "herramienta",
+        "struck": true
+      },
+      {
+        "icon": "ronda"
+      }
+    ],
+    "reading": "Cancela la cacería, pero tu siguiente turno no usas herramientas."
+  },
+  {
+    "name": "Ultraje espiritual",
+    "band": [
+      {
+        "icon": "reaccion"
+      },
+      "·",
+      {
+        "icon": "caceria",
+        "struck": true
+      },
+      "·",
+      {
+        "icon": "espanto"
+      },
+      {
+        "icon": "robas-carta"
+      },
+      "1"
+    ],
+    "reading": "Cancela la cacería, pero el ánima roba 1 carta."
+  },
+  {
+    "name": "Ruda",
+    "band": [
+      {
+        "icon": "protegido"
+      },
+      "·",
+      {
+        "icon": "ronda"
+      }
+    ],
+    "reading": "Hasta tu siguiente turno el ánima no puede elegirte ni cazarte."
+  },
+  {
+    "name": "Copal",
+    "band": [
+      {
+        "icon": "reaccion"
+      },
+      "·",
+      {
+        "icon": "mazo",
+        "struck": true
+      }
+    ],
+    "reading": "Reacción: cancela una carta del ánima."
+  },
+  {
+    "name": "Escalofrío",
+    "band": [
+      {
+        "icon": "todos"
+      },
+      "·",
+      {
+        "icon": "pierdes-cordura"
+      },
+      "1"
+    ],
+    "reading": "Todos los investigadores pierden 1 de cordura."
+  },
+  {
+    "name": "Manifestación",
+    "band": [
+      {
+        "icon": "un-investigador"
+      },
+      "·",
+      {
+        "icon": "pierdes-cordura"
+      },
+      "2"
+    ],
+    "reading": "Elige a un investigador: pierde 2 de cordura."
+  },
+  {
+    "name": "Portazo",
+    "band": [
+      {
+        "icon": "todos"
+      },
+      "·",
+      {
+        "icon": "descarte-al-azar"
+      },
+      "1"
+    ],
+    "reading": "Cada investigador descarta 1 carta al azar."
+  },
+  {
+    "name": "Posesión demoníaca",
+    "band": [
+      {
+        "icon": "un-investigador"
+      },
+      "·",
+      {
+        "icon": "descartas-la-mano"
+      }
+    ],
+    "reading": "Elige a un investigador: descarta todo su equipo."
+  },
+  {
+    "name": "Interferencia",
+    "band": [
+      {
+        "icon": "reaccion"
+      },
+      "·",
+      {
+        "icon": "herramienta",
+        "struck": true
+      },
+      "·",
+      {
+        "icon": "pierdes-cordura"
+      },
+      "1"
+    ],
+    "reading": "Reacción: la herramienta falla y pierdes la cordura que pagaste."
+  },
+  {
+    "name": "Presencia",
+    "band": [
+      {
+        "icon": "robas-carta"
+      },
+      "2"
+    ],
+    "reading": "El ánima roba 2 cartas."
+  },
+  {
+    "name": "Cacería",
+    "band": [
+      {
+        "icon": "caceria"
+      },
+      "4−"
+    ],
+    "reading": "Caza a un investigador con 4 o menos de cordura."
+  },
+  {
+    "name": "Cacería total",
+    "band": [
+      {
+        "icon": "caceria-colectiva"
+      },
+      "4−"
+    ],
+    "reading": "Caza a todos los investigadores con 4 o menos."
+  },
+  {
+    "name": "Helada · habilidad",
+    "band": [
+      {
+        "icon": "caceria"
+      },
+      "4−",
+      "·",
+      {
+        "icon": "esconderse",
+        "struck": true
+      },
+      "·",
+      {
+        "icon": "pista"
+      },
+      {
+        "icon": "bajo-cero"
+      }
+    ],
+    "reading": "Caza con 4 o menos, Esconderse no sirve y deja pista de Bajo cero."
+  },
+  {
+    "name": "La red · Espanto",
+    "band": [
+      {
+        "icon": "todos"
+      },
+      {
+        "icon": "descarte-al-azar"
+      },
+      "1",
+      "·",
+      {
+        "icon": "caceria-colectiva"
+      },
+      "5−",
+      "·",
+      {
+        "icon": "tachado"
+      }
+    ],
+    "reading": "Descarte de 1 al azar, cacería a todos con 5 o menos, y el Rosario no sirve."
+  },
+  {
+    "name": "Alba",
+    "band": [
+      {
+        "icon": "el-alba"
+      },
+      "·",
+      {
+        "icon": "caceria"
+      },
+      "·",
+      {
+        "icon": "evidencia-confirmada"
+      },
+      "1",
+      {
+        "icon": "acusacion"
+      }
+    ],
+    "reading": "Cacería gratis del ánima y después la acusación final con 1 confirmada."
+  }
+]

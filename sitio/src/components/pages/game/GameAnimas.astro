@@ -1,0 +1,55 @@
+---
+import CardFigure from "@components/cards/CardFigure.astro";
+import EvidenceTag from "@components/ui/EvidenceTag.astro";
+import { cartaPorId, cartas, imagenDe, leyendaDe } from "@lib/catalog";
+
+const animas = cartas
+  .filter((card) => card.tipo === "identidad")
+  .map((identity) => ({
+    identity,
+    fright: cartaPorId(identity.id.replace(/^id_/, "es_")),
+    legend: leyendaDe(identity),
+  }));
+---
+
+<section id="animas" class="container-page py-12 sm:py-16">
+  <h2>Las 21 ánimas</h2>
+  <p class="text-tenue mt-3 max-w-2xl">
+    Cada ánima tiene una identidad, sus tres evidencias y un Espanto propio. La frase en cursiva es
+    la leyenda impresa en su carta.
+  </p>
+  <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {animas.map(({ identity, fright, legend }) => (
+      <li class="panel flex flex-col gap-3">
+        <h3>{identity.nombre}</h3>
+        <div class="flex gap-3">
+          <CardFigure
+            src={imagenDe(identity)}
+            alt={`Identidad: ${identity.nombre}`}
+            width={110}
+            caption="Identidad"
+          />
+          <CardFigure
+            src={imagenDe(fright)}
+            alt={`Espanto: ${fright.nombre}`}
+            width={110}
+            caption={`Espanto · ${fright.nombre}`}
+          />
+        </div>
+        <p class="flex flex-wrap gap-1.5">
+          {identity.evidencias?.map((name) => (
+            <EvidenceTag name={name} />
+          ))}
+        </p>
+        <p class="text-sm">
+          <b>{fright.nombre}.</b> <span class="text-tenue">{fright.uso}</span>
+        </p>
+        {legend && (
+          <blockquote class="border-oro font-legend text-tenue border-l-2 pl-3 text-sm italic">
+            {legend}
+          </blockquote>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>

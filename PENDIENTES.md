@@ -24,6 +24,6 @@ Consulta el [plan vigente de retoques por carta](https://jonathan-bello.github.i
 
 ## Evolución del sitio
 
-Migración futura a Astro con Tailwind CSS. Mantener las URL públicas, las vistas locales y los enlaces de descarga durante la transición.
+Todo el sitio se compila con Astro y Tailwind CSS desde `sitio/`. Las URL públicas y los enlaces de descarga se mantienen.
 
 - [x] Ocho ilustraciones de roles aprobadas. El registro vigente identifica cada archivo por SHA-256.

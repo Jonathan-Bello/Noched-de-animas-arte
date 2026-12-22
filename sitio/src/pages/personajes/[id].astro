@@ -1,83 +1,50 @@
 ---
-import Wiki from "../../layouts/Wiki.astro";
-import WikiIndice from "../../components/WikiIndice.astro";
-import Carta from "../../components/Carta.astro";
-import { investigadores } from "../../lib/personajes";
-import { url } from "../../lib/url";
+import Layout from "@layouts/Layout.astro";
+import Game3dCallout from "@components/ui/Game3dCallout.astro";
+import WikiArticle from "@components/ui/WikiArticle.astro";
+import CharacterBanner from "@components/pages/character/CharacterBanner.astro";
+import CharacterTraits from "@components/pages/character/CharacterTraits.astro";
+import CharacterConcept from "@components/pages/character/CharacterConcept.astro";
+import CharacterCards from "@components/pages/character/CharacterCards.astro";
+import CharacterSpirit from "@components/pages/character/CharacterSpirit.astro";
+import { investigadores } from "@lib/characters";
+import { url } from "@utils/url";
 
 export function getStaticPaths() {
-  return investigadores.map((p) => ({ params: { id: p.id }, props: { p } }));
+  return investigadores.map((person) => ({ params: { id: person.id }, props: { person } }));
 }
-const { p } = Astro.props;
-const secciones = [
-  { id: "rasgos", nombre: "Rasgos fijos" },
-  ...(p.concepto ? [{ id: "concepto", nombre: "Arte conceptual" }] : []),
-  { id: "cartas", nombre: "Cartas donde aparece" },
-  { id: "espiritu", nombre: "Como espíritu" },
-  ...(p.en3d ? [{ id: "videojuego", nombre: "En el videojuego 3D" }] : []),
+
+const { person } = Astro.props;
+const sections = [
+  { id: "rasgos", name: "Rasgos fijos" },
+  ...(person.concepto ? [{ id: "concepto", name: "Arte conceptual" }] : []),
+  { id: "cartas", name: "Cartas donde aparece" },
+  { id: "espiritu", name: "Como espíritu" },
+  ...(person.en3d ? [{ id: "videojuego", name: "En el videojuego 3D" }] : []),
 ];
 ---
-<Wiki titulo={p.nombre} descripcion={`${p.nombre}, investigador de Noche de Ánimas: rasgos, vestuario y cartas donde aparece.`} actual="personajes">
-  <div class="wiki-ancho">
-    <header class="wiki-entrada-ficha wiki-ficha-cabeza">
-      <div>
-        <p class="wiki-rotulo"><a href={url("personajes.html")}>Personajes</a> / Investigadores</p>
-        <h1>{p.nombre}</h1>
-        {p.protagonista && <p class="wiki-meta">Protagonista visual</p>}
-        <p class="wiki-entrada">{p.rasgos}.</p>
-      </div>
-      <figure class="wiki-retrato"><img src={url(p.retrato)} alt={`Retrato de referencia de ${p.nombre}`} decoding="async" fetchpriority="high" style={`view-transition-name: retrato-${p.id}`} /><figcaption>Retrato de referencia</figcaption></figure>
-    </header>
-    <div class="wiki-articulo">
-      <WikiIndice secciones={secciones} />
-      <div class="wiki-texto">
-        <section class="wiki-bloque" id="rasgos">
-          <h2>Rasgos fijos</h2>
-          <dl class="wiki-directorio">
-            <div><dt>Rasgos</dt><dd>{p.rasgos}</dd></div>
-            <div><dt>Vestuario</dt><dd>{p.vestuario}</dd></div>
-            <div><dt>Objetos propios</dt><dd>{p.objetos}</dd></div>
-          </dl>
-          <p class="wiki-meta">Estos rasgos no cambian entre cartas. Fuente: biblia de personajes del taller de arte.</p>
-        </section>
-        {p.concepto && <section class="wiki-bloque" id="concepto">
-          <h2>Arte conceptual</h2>
-          <figure>
-            <a href={url(p.concepto.vista)}><img src={url(p.concepto.vista)} alt={`Hoja conceptual de ${p.nombre} del archivo 3D`} width={p.concepto.ancho} height={p.concepto.alto} loading="lazy" class="w-full rounded-lg" /></a>
-            <figcaption class="wiki-meta">Hoja conceptual del videojuego 3D usada como referencia del investigador.</figcaption>
-          </figure>
-          <dl class="wiki-directorio">
-            <div><dt>Silueta</dt><dd>{p.concepto.silueta}</dd></div>
-            <div><dt>Rasgos visibles en la hoja</dt><dd>{p.concepto.rasgos}</dd></div>
-          </dl>
-          <p>Al llevarlo a una ilustración nueva, coteja esta hoja con los rasgos fijos de las cartas.</p>
-        </section>}
-        <section class="wiki-bloque" id="cartas">
-          <h2>Cartas donde aparece</h2>
-          <p class="wiki-meta">Apariciones verificadas en los frentes de la edición 03.</p>
-          {!p.apariciones.length && <p>Apariciones de esta revisión por verificar.</p>}
-          <ul class="wiki-cartas">
-            {p.apariciones.map((a) => (
-              <li><Carta src={a.imagen ?? null} alt={a.nombre} ancho={140} pie={a.nota ? `${a.nombre} · ${a.nota}` : a.nombre} /></li>
-            ))}
-          </ul>
-        </section>
-        <section class="wiki-bloque" id="espiritu">
-          <h2>Como espíritu</h2>
-          <div class="wiki-carta-con-texto">
-            <p>Si muere durante la partida, {p.nombre} sigue jugando como espíritu: la misma figura en tonos azul y verde traslúcidos, con sus objetos propios.</p>
-            <figure class="wiki-retrato"><img src={url(p.espiritu)} alt={`${p.nombre} como espíritu`} loading="lazy" decoding="async" /></figure>
-          </div>
-        </section>
-        {p.en3d && (
-          <section class="wiki-bloque wiki-derivado" id="videojuego">
-            <p class="wiki-rotulo">Videojuego 3D</p>
-            <h2>En el videojuego 3D</h2>
-            <p>El modelo 3D se hizo a partir de esta carta: conserva la silueta, el cabello y el vestuario.</p>
-            <p><a href={url(p.en3d)}>Ver la ficha 3D de {p.nombre}</a></p>
-          </section>
-        )}
-      </div>
-    </div>
+
+<Layout
+  title={person.nombre}
+  description={`${person.nombre}, investigador de Noche de Ánimas: rasgos, vestuario y cartas donde aparece.`}
+  section="personajes"
+  wiki
+>
+  <div class="container-wiki">
+    <CharacterBanner person={person} />
+    <WikiArticle sections={sections}>
+      <CharacterTraits person={person} />
+      <CharacterConcept person={person} />
+      <CharacterCards person={person} />
+      <CharacterSpirit person={person} />
+      {person.en3d && (
+        <Game3dCallout
+          id="videojuego"
+          title="En el videojuego 3D"
+          text="El modelo 3D se hizo a partir de esta carta: conserva la silueta, el cabello y el vestuario."
+          link={{ label: `Ver la ficha 3D de ${person.nombre}`, href: url(person.en3d) }}
+        />
+      )}
+    </WikiArticle>
   </div>
-</Wiki>
+</Layout>

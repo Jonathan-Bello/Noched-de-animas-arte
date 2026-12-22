@@ -9,7 +9,7 @@ Todo el trabajo nuevo pasa por [`fabrica/`](fabrica/README.md): qué cartas tien
 
 ## Iconos
 
-[Sistema de cartas: significado y usos](iconos/cartas/README.md) · [Colecciones históricas](iconos/README.md) · [Galería de 37 iconos](iconos/galeria.html) · [Manifiesto](iconos/manifest.json). Evidencias, defensas, tipos, UI, familias de cartas y referencias conceptuales del HUD 3D.
+[Sistema de cartas: significado y usos](iconos/cartas/README.md) · [Colecciones históricas](iconos/README.md) · [Galería de 37 iconos](https://jonathan-bello.github.io/Noched-de-animas-arte/iconos/galeria.html) · [Manifiesto](iconos/manifest.json). Evidencias, defensas, tipos, UI, familias de cartas y referencias conceptuales del HUD 3D.
 
 ## Qué usar
 
@@ -17,8 +17,8 @@ Todo el trabajo nuevo pasa por [`fabrica/`](fabrica/README.md): qué cartas tien
 - `catalogo/aprobaciones.json`: evidencia y alcance (identidad, escena o carta); las entregas posteriores no son aprobadas automáticamente.
 - `catalogo/inventario.json`: cada archivo conservado, origen local, versión, fechas observadas y duplicados por contenido.
 - `historial/`: entregas agrupadas por fecha y colección; los binarios se guardan una sola vez en `objetos/`.
-- `CRONOLOGIA.md`, `catalogo/evolucion.json` y `galeria.html`: evolución y revisión visual.
-- `aprobados.html`: cartas finales y roles pendientes lado a lado.
+- `CRONOLOGIA.md`, `catalogo/evolucion.json` y el [Historial de arte](https://jonathan-bello.github.io/Noched-de-animas-arte/galeria.html): evolución y revisión visual.
+- [Cartas aprobadas](https://jonathan-bello.github.io/Noched-de-animas-arte/aprobados.html) en el sitio. El código del sitio está en [`sitio/`](sitio/README.md).
 - `catalogo/seleccion_roles.json`: candidatos v09 para revisar, sin promoverlos al canon.
 - `PENDIENTES.md`: pentagrama, Vigía y decisiones que faltan.
 

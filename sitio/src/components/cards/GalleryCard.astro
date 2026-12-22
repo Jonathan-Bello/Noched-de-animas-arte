@@ -1,0 +1,41 @@
+---
+// Imagen con nombre que lleva a una ficha: personajes, roles y ánimas.
+interface Props {
+  href: string;
+  image: string;
+  alt: string;
+  name: string;
+  /** Nombre único para que la imagen viaje de la galería a su ficha. */
+  transitionName: string;
+  shape?: "portrait" | "square" | "card";
+}
+
+const { href, image, alt, name, transitionName, shape = "portrait" } = Astro.props;
+
+const shapeClass = {
+  portrait:
+    "border-linea bg-superficie group-hover:border-oro aspect-4/5 border object-cover object-top",
+  square:
+    "border-linea bg-superficie group-hover:border-oro aspect-square border object-cover object-top",
+  card: "shadow-carta aspect-[58/88] rounded-md object-contain",
+}[shape];
+---
+
+<a href={href} class="group text-crema grid gap-1.5 no-underline hover:no-underline">
+  <img
+    src={image}
+    alt={alt}
+    loading="lazy"
+    decoding="async"
+    transition:name={transitionName}
+    class:list={[
+      "w-full transition duration-150 group-hover:-translate-y-0.5 motion-reduce:transition-none",
+      shapeClass,
+    ]}
+  />
+  <span class="font-title group-hover:text-oro flex items-center gap-2 text-lg leading-tight font-bold">
+    <slot name="icon" />
+    {name}
+  </span>
+  <slot />
+</a>

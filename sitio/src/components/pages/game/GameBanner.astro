@@ -1,0 +1,34 @@
+---
+import PageHeader from "@components/ui/PageHeader.astro";
+import { url } from "@utils/url";
+
+const tableLinks = [
+  { href: url("web/mesa/index.html"), label: "Jugar en el navegador" },
+  { href: url("web/mesa/libreta.html"), label: "Libreta de investigación" },
+  { href: url("web/mesa/reglamento.html"), label: "Reglamento v5" },
+];
+const pageLinks = [
+  { href: "#partida", label: "La partida" },
+  { href: "#modos", label: "Modos" },
+  { href: "#tipos", label: "Tipos de carta" },
+  { href: "#evidencias", label: "Evidencias" },
+  { href: "#animas", label: "Las 21 ánimas" },
+];
+---
+
+<PageHeader
+  eyebrow="Para ilustrar hay que entender"
+  title="El juego"
+  intro="Un ánima contra uno a cuatro investigadores. Cada carta cumple una función en la partida; esta página explica cuál."
+>
+  <nav aria-label="Mesa y consultas" class="mt-6 flex flex-wrap gap-x-5 gap-y-2">
+    {tableLinks.map(({ href, label }) => (
+      <a href={href}>{label}</a>
+    ))}
+  </nav>
+  <nav aria-label="En esta página" class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+    {pageLinks.map(({ href, label }) => (
+      <a href={href}>{label}</a>
+    ))}
+  </nav>
+</PageHeader>

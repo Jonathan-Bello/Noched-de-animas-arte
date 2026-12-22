@@ -1,0 +1,36 @@
+---
+// Encabezado de las páginas de la wiki. Con slot "media" se divide en dos columnas.
+interface Props {
+  title: string;
+  intro?: string;
+  eyebrow?: string;
+  /** Página a la que vuelve la miga de pan. */
+  parent?: { label: string; href: string };
+}
+
+const { title, intro, eyebrow, parent } = Astro.props;
+const hasMedia = Astro.slots.has("media");
+---
+
+<header
+  class:list={[
+    "py-[clamp(2rem,6vw,5rem)]",
+    hasMedia &&
+      "grid items-center gap-[clamp(1.5rem,5vw,5rem)] md:grid-cols-[minmax(0,1.3fr)_minmax(12rem,0.7fr)]",
+  ]}
+>
+  <div>
+    <p class="eyebrow">
+      {parent && (
+        <>
+          <a href={parent.href}>{parent.label}</a> /{" "}
+        </>
+      )}
+      {eyebrow}
+    </p>
+    <h1>{title}</h1>
+    {intro && <p class="lead">{intro}</p>}
+    <slot />
+  </div>
+  <slot name="media" />
+</header>

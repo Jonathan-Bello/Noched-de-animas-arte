@@ -1,0 +1,44 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import EvidenceTag from "@components/ui/EvidenceTag.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import AnimaFright from "./AnimaFright.astro";
+import type { Anima } from "@lib/animas";
+
+interface Props {
+  anima: Anima;
+}
+
+const { anima } = Astro.props;
+const drawing = [
+  { term: "Rasgos fijos", description: anima.rasgos },
+  ...(anima.paleta ? [{ term: "Paleta de su identidad", description: anima.paleta }] : []),
+];
+---
+
+<WikiSection id="carta" title="En el juego">
+  {anima.leyenda && (
+    <blockquote class="border-cempasuchil font-legend my-4 border-l-3 pl-3 text-xl leading-[1.4] italic">
+      «{anima.leyenda}»
+    </blockquote>
+  )}
+  <p class="meta">Leyenda del catálogo.</p>
+  <h3 class="mt-9">Qué representa la identidad</h3>
+  <p>{anima.lore.juego.identidad}</p>
+  <h3 class="mt-9">Evidencias que deja</h3>
+  <ul class="mt-3 mb-6 flex flex-wrap gap-2">
+    {anima.evidencias.map(({ nombre }) => (
+      <li>
+        <EvidenceTag name={nombre} size="md" />
+      </li>
+    ))}
+  </ul>
+  {anima.espanto && <AnimaFright card={anima.espanto} adaptation={anima.lore.juego.espanto} />}
+  {anima.rasgos && (
+    <>
+      <h3 class="mt-9">Cómo se dibuja</h3>
+      <DataList items={drawing} />
+      <p class="meta mt-3">El Espanto repite a la misma figura, en monocromo carmín.</p>
+    </>
+  )}
+</WikiSection>

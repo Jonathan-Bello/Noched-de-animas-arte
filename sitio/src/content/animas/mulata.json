@@ -1,0 +1,51 @@
+{
+  "region": "Córdoba, Veracruz",
+  "raiz": "Leyenda novohispana (siglo XVII)",
+  "entrada": "En la pared de la celda quedó un barco, y nadie adentro.",
+  "origen": [
+    "Se cuenta que en Córdoba, en el siglo XVII, una mujer conocida por sus remedios fue acusada de brujería y llevada ante el Santo Oficio.",
+    "Mientras esperaba su juicio dibujó con carbón un barco en la pared de su celda, subió a él y desapareció ante el carcelero."
+  ],
+  "fuentes": [
+    {
+      "titulo": "La mulata de Córdoba: la fascinante leyenda mexicana",
+      "autor": "Cultura Genial",
+      "tipo": "divulgación",
+      "url": "https://www.culturagenial.com/es/la-mulata-de-cordoba/"
+    },
+    {
+      "titulo": "La Mulata de Córdoba",
+      "autor": "INAH",
+      "medio": "Fortaleza de San Juan de Ulúa",
+      "anio": "",
+      "tipo": "Versión divulgativa institucional",
+      "url": "https://www.sanjuandeulua.inah.gob.mx/leyendas-de-la-fortaleza/la-mulata-de-cordoba"
+    },
+    {
+      "titulo": "¿Quién era la Mulata de Córdoba?",
+      "autor": "Consulado de México en San Pedro Sula",
+      "medio": "SRE",
+      "anio": "",
+      "tipo": "Versión divulgativa",
+      "url": "https://consulmex.sre.gob.mx/sanpedrosula/images/pdf/boletines/Boletin22.pdf#page=7"
+    }
+  ],
+  "aspecto": "Mujer de pañuelo rojo que dibuja barcos con carbón.",
+  "variantes": [
+    {
+      "titulo": "Córdoba y San Juan de Ulúa",
+      "texto": "La versión divulgada en la fortaleza conserva la acusación, el encierro y el dibujo del barco con carbón. En ella, la fuga deja al carcelero solo frente a lo inesperado.",
+      "fuentes": [2]
+    },
+    {
+      "titulo": "El nombre y la fuga",
+      "texto": "El relato publicado por la SRE le da el nombre de Soledad. El dibujo del barco es el punto que comparten las versiones citadas, mientras el nombre y las circunstancias cambian. El tema de la acusación debe leerse en el contexto colonial del relato.",
+      "fuentes": [2, 3]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad destaca el control de la mujer sobre su propia salida. El motivo del barco convierte la pared que la encierra en el lugar desde donde escapa.",
+    "espanto": "El barco en la pared hace circular las manos antes de la cacería. Como el dibujo que cambia las reglas del encierro, el Espanto altera de golpe los recursos que cada persona creía tener."
+  },
+  "relacionadas": ["bruja", "aparecido"]
+}

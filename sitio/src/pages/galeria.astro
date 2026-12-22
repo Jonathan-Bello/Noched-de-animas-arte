@@ -1,0 +1,21 @@
+---
+import Layout from "@layouts/Layout.astro";
+import PageHeader from "@components/ui/PageHeader.astro";
+import ArtHistoryNews from "@components/pages/artHistory/ArtHistoryNews.astro";
+import ArtHistoryRedesigns from "@components/pages/artHistory/ArtHistoryRedesigns.astro";
+import ArtHistoryDeliveries from "@components/pages/artHistory/ArtHistoryDeliveries.astro";
+---
+
+<Layout
+  title="Historial de arte"
+  description="Novedades, rediseños y entregas históricas del arte de Noche de Ánimas."
+  section="taller"
+>
+  <PageHeader
+    title="Historial de arte"
+    intro="Las fechas de aprobación corresponden al alcance documentado de cada pieza. Una identidad aprobada puede tener escenas todavía en revisión."
+  />
+  <ArtHistoryNews />
+  <ArtHistoryRedesigns />
+  <ArtHistoryDeliveries />
+</Layout>

@@ -1,0 +1,43 @@
+{
+  "region": "Península de Yucatán",
+  "raiz": "Maya yucateca (wáay: brujo que se transforma)",
+  "entrada": "En el camino me cerró el paso algo con cuernos de chivo.",
+  "origen": [
+    "El wáay chivo es un brujo que se transforma en una criatura negra, mitad chivo y mitad demonio, de ojos brillantes, que asusta a los viajeros en el camino.",
+    "Un relato de Sacalum cuenta que, herido por un perro y por hierbas, huyó dejando un rastro de sangre hasta su casa, donde murió con forma humana."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Maya legend: Huay Chivo",
+      "autor": "Yucatán Today",
+      "tipo": "divulgación",
+      "url": "https://yucatantoday.com/en/maya-legend-huay-chivo"
+    },
+    {
+      "titulo": "Estudio sobre figuras caprinas y el Way chivo",
+      "autor": "Universidad Autónoma Benito Juárez de Oaxaca",
+      "medio": "Biblioteca digital",
+      "anio": "",
+      "tipo": "Referencia comparativa",
+      "url": "https://uabjo.slm.cloud/?a=book.main&d=true&id=8RATC3wBuGQNBlBvIfBI&tf=book#page=52"
+    }
+  ],
+  "aspecto": "Pelaje oscuro, cuernos curvos y pupilas de cabra.",
+  "variantes": [
+    {
+      "titulo": "Península de Yucatán",
+      "texto": "Fuentes regionales alternan las grafías Uay, Huay o Way. Los relatos escogidos lo describen como una persona que puede asumir forma caprina y convertirse en amenaza para quienes transitan de noche.",
+      "fuentes": [1, 2]
+    },
+    {
+      "titulo": "El relato de Sacalum y el pacto",
+      "texto": "La versión divulgativa da importancia al regreso de la criatura hacia una casa y a la forma humana. Otra lectura enfatiza el pacto y los rasgos caprinos o demoniacos. El motivo común es el cambio de forma, con explicaciones distintas según el relato.",
+      "fuentes": [1, 2]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad conserva los cuernos y la mirada de una criatura reconocible en la oscuridad. La baraja retiene un caso regional de transformación, con un diseño distinto del Nahual.",
+    "espanto": "Mirada de cabra fija a un investigador y restringe su defensa al Rosario, con la posibilidad de que otro lo proteja mediante Copal. La mirada se vuelve una amenaza individual antes de que el peligro alcance al grupo."
+  },
+  "relacionadas": ["nahual", "demonio"]
+}

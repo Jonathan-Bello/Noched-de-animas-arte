@@ -17,3 +17,6 @@ web/3d/** -filter -diff -merge -text
 
 # Frentes montados y congelados de las ediciones descargables.
 web/ediciones/[0-9][0-9]/frentes/*.webp -filter -diff -merge -text
+
+# Imagen para redes del sitio: se publica sin descargar LFS.
+sitio/public/og-default.jpg -filter -diff -merge -text

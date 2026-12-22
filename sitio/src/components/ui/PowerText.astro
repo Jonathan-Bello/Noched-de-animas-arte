@@ -1,0 +1,18 @@
+---
+// Texto de juego de una carta, destacado.
+interface Props {
+  variant?: "gold" | "fright";
+}
+
+const { variant = "gold" } = Astro.props;
+const borderClass = { gold: "border-oro", fright: "border-carmin" }[variant];
+---
+
+<p
+  class:list={[
+    "bg-superficie font-legend border-l-3 px-5 py-4 text-[1.2rem] leading-normal",
+    borderClass,
+  ]}
+>
+  <slot />
+</p>

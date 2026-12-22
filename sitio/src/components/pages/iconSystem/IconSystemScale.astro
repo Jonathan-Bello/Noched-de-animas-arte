@@ -1,0 +1,31 @@
+---
+import CardIcon from "@components/icons/CardIcon.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+
+const SAMPLES = ["caceria", "marcas-en-el-espejo"];
+const SIZES = [
+  { size: 58, label: "58 px · portada" },
+  { size: 34, label: "34 px · encabezado" },
+  { size: 26, label: "26 px · banda de la carta" },
+  { size: 18, label: "18 px ≈ 5 mm impreso" },
+];
+---
+
+<WikiSection id="tamano" title="Prueba de tamaño">
+  <p>
+    Los mismos dos íconos a los cuatro tamaños que tendrán impresos. El último equivale a 5 mm en la
+    carta; si se entiende ahí, funciona.
+  </p>
+  <div class="panel mt-4 flex flex-wrap items-end gap-8">
+    {SAMPLES.flatMap((id) =>
+      SIZES.map(({ size, label }) => (
+        <div class="grid justify-items-center gap-2">
+          <span style={`width:${size}px;height:${size}px`}>
+            <CardIcon id={id} class="size-full" />
+          </span>
+          <small class="text-tenue">{label}</small>
+        </div>
+      )),
+    )}
+  </div>
+</WikiSection>

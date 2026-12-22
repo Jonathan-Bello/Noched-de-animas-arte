@@ -1,0 +1,52 @@
+{
+  "region": "Mesoamérica; vivo en pueblos indígenas y mestizos",
+  "raiz": "Mesoamericana (náhuatl: nahualli)",
+  "entrada": "Un vecino de día. De noche, otra cosa camina en su lugar.",
+  "origen": [
+    "Nahualismo reúne varias concepciones mesoamericanas, entre ellas el vínculo con un compañero no humano y el poder de cambiar de forma. Las fuentes coloniales y el registro contemporáneo permiten distinguir esos relatos.",
+    "La palabra también se asociaba con el engaño y el disimulo: las fuentes dudan entre un disfraz y una transformación verdadera. La tradición oral actual sigue contando nahuales que roban o que pagan favores."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Nahualismo y poder: un viejo binomio mesoamericano",
+      "autor": "Federico Navarrete Linares",
+      "medio": "El héroe entre el mito y la historia, UNAM",
+      "anio": "2000",
+      "tipo": "académica",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/374/374_04_08_nahualismopoder.pdf"
+    },
+    {
+      "titulo": "Tesoros, diablos y aparecidos: relatos orales tradicionales",
+      "autor": "Berenice Araceli Granados Vázquez",
+      "medio": "Tesis, FFyL UNAM",
+      "tipo": "recopilación oral",
+      "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000650152/3/0650152_A1.pdf"
+    },
+    {
+      "titulo": "El nahualismo",
+      "autor": "Roberto Martínez González",
+      "medio": "Instituto de Investigaciones Antropológicas, UNAM",
+      "anio": "",
+      "tipo": "Estudio comparativo",
+      "url": "https://www.iia.unam.mx/publicacion/el-nahualismo"
+    }
+  ],
+  "aspecto": "Su carta muestra a un hombre de sarape cuya sombra tiene hocico.",
+  "variantes": [
+    {
+      "titulo": "Coesencia en Mesoamérica",
+      "texto": "El estudio comparativo de Martínez González distingue la relación con una entidad compañera de la facultad de cambiar de forma. Son ideas que pueden coincidir dentro de un relato. La palabra reúne usos que dependen de la comunidad y la época.",
+      "fuentes": [3]
+    },
+    {
+      "titulo": "Lecturas de la transformación",
+      "texto": "Entre los materiales coloniales y contemporáneos aparecen transformaciones que sirven para ejercer poder, ayudar o hacer daño. La comparación con el Uay Chivo muestra un caso regional concreto sin reducir todo el nahualismo a esa bestia.",
+      "fuentes": [1, 3]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad selecciona la transformación y la vuelve legible en una sola figura. La carta representa una versión amenazante del motivo, entre varias que existen en la tradición.",
+    "espanto": "La bestia lleva el cambio de forma a su punto de mayor amenaza. La cacería alcanza a todo el grupo con el umbral más amplio de la edición, como traducción del encuentro directo con la criatura."
+  },
+  "relacionadas": ["uaychivo", "tlahuelpuchi"]
+}

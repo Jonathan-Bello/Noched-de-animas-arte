@@ -1,0 +1,17 @@
+---
+// Cuerpo de una ficha: índice «En esta página» a un lado y las secciones al otro.
+import PageIndex from "./PageIndex.astro";
+
+interface Props {
+  sections: { id: string; name: string }[];
+}
+
+const { sections } = Astro.props;
+---
+
+<div class="gap-[clamp(1.5rem,5vw,5rem)] lg:grid lg:grid-cols-[minmax(9rem,12rem)_minmax(0,1fr)]">
+  <PageIndex sections={sections} />
+  <div>
+    <slot />
+  </div>
+</div>

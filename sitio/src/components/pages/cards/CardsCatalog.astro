@@ -1,0 +1,185 @@
+---
+import CardsFilters from "./CardsFilters.astro";
+import CardsFirstPrintItem from "./CardsFirstPrintItem.astro";
+import CardsItem from "./CardsItem.astro";
+import { fichas } from "@lib/cardCatalog";
+import { catalogoOriginal, oficial, primera, tercera } from "@lib/editions";
+---
+
+<card-catalog class="container-page block py-12 sm:py-16" data-official={oficial}>
+  <CardsFilters />
+  <p data-results role="status" class="meta mt-4">
+    {tercera.totales.frentes} cartas y {tercera.totales.reversos} reversos
+  </p>
+
+  <article data-first-print class="panel mt-4" hidden>
+    <h2>01 · Primera tirada</h2>
+    <p class="meta mt-2">
+      {primera.impresion.frentes} diseños de frente, {primera.animas.length} ánimas y sus Espantos,
+      sin roles. Abre una ficha para compararla con la edición 03.
+    </p>
+    <a class="mt-3 inline-block" href={catalogoOriginal}>
+      Abrir PDF de imprenta
+    </a>
+  </article>
+  {tercera.estado_editorial === "en_revision" && (
+    <p data-open-review class="meta mt-4">
+      La tanda 03 está en revisión. Falta identificar la ficha mencionada como «
+      {tercera.referencia_por_identificar}».
+    </p>
+  )}
+  <ul data-grid class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+    {primera.cartas.map((card) => (
+      <CardsFirstPrintItem card={card} />
+    ))}
+    {fichas.map((card) => (
+      <CardsItem card={card} />
+    ))}
+  </ul>
+
+  <dialog
+    data-dialog
+    aria-label="Detalle de la carta"
+    class="border-linea bg-superficie text-crema m-auto max-h-[calc(100dvh-2rem)] w-[min(44rem,calc(100vw-2rem))] overflow-auto rounded-2xl border p-6 backdrop:bg-black/70"
+  >
+    <form method="dialog" class="flex justify-end">
+      <button class="border-linea hover:border-oro cursor-pointer rounded-lg border px-3 py-1 text-sm">
+        Cerrar
+      </button>
+    </form>
+    <div data-dialog-body class="mt-2"></div>
+  </dialog>
+</card-catalog>
+
+<script>
+  import { normalize } from "@utils/text";
+
+  class CardCatalog extends HTMLElement {
+    private items: HTMLElement[] = [];
+    private type = "";
+
+    connectedCallback() {
+      this.items = [...this.querySelectorAll<HTMLElement>("[data-grid] > li")];
+      this.edition.addEventListener("change", this.onEditionChange);
+      this.artStatus.addEventListener("change", this.applyFilters);
+      this.find<HTMLInputElement>("search").addEventListener("input", this.applyFilters);
+      this.find("categories").addEventListener("click", this.onCategoryClick);
+      this.find("grid").addEventListener("click", this.openCard);
+      this.dialog.addEventListener("click", this.onBackdropClick);
+      window.addEventListener("popstate", this.readEdition);
+      // Al conectarse, ClientRouter todavía no ha cambiado la URL: hay que esperar para leer ?edicion=.
+      document.addEventListener("astro:page-load", this.readEdition, { once: true });
+    }
+
+    disconnectedCallback() {
+      window.removeEventListener("popstate", this.readEdition);
+      document.removeEventListener("astro:page-load", this.readEdition);
+    }
+
+    private find<T extends HTMLElement = HTMLElement>(name: string) {
+      return this.querySelector<T>(`[data-${name}]`)!;
+    }
+    private get edition() {
+      return this.find<HTMLSelectElement>("edition");
+    }
+    private get artStatus() {
+      return this.find<HTMLSelectElement>("art-status");
+    }
+    private get dialog() {
+      return this.find<HTMLDialogElement>("dialog");
+    }
+    private get official() {
+      return this.dataset.official!;
+    }
+
+    private matchesArt(item: HTMLElement, filter: string) {
+      const { reissue, status = "" } = item.dataset;
+      if (!filter) return true;
+      if (filter === "reedicion") return reissue === "true";
+      if (filter === "aprobado") {
+        return ["frente_aprobado", "ilustracion_aprobada_montada"].includes(status);
+      }
+      return status === filter;
+    }
+
+    private applyFilters = () => {
+      const query = normalize(this.find<HTMLInputElement>("search").value);
+      const edition = this.edition.value;
+      const isOfficial = edition === this.official;
+      const isFirst = edition === "01";
+      const artFilter = isOfficial ? this.artStatus.value : "";
+
+      this.find("first-print").hidden = !isFirst;
+      this.find("art-filter").hidden = !isOfficial;
+      const openReview = this.querySelector<HTMLElement>("[data-open-review]");
+      if (openReview) openReview.hidden = !isOfficial;
+      this.querySelectorAll<HTMLElement>("[data-category]").forEach((button) => {
+        button.hidden = isFirst && button.dataset.category === "reverso";
+        button.setAttribute("aria-pressed", String(button.dataset.category === this.type));
+      });
+      this.querySelectorAll<HTMLElement>("[data-edition-download]").forEach((link) => {
+        link.hidden = link.dataset.editionDownload !== edition;
+      });
+
+      let cards = 0;
+      let backs = 0;
+      for (const item of this.items) {
+        const visible =
+          item.dataset.cardEdition === edition &&
+          (!this.type || item.dataset.type === this.type) &&
+          this.matchesArt(item, artFilter) &&
+          item.dataset.text!.includes(query);
+        item.hidden = !visible;
+        if (!visible) continue;
+        if (item.dataset.type === "reverso") backs++;
+        else cards++;
+      }
+      const totals = [
+        cards && `${cards} ${cards === 1 ? "carta" : "cartas"}`,
+        backs && `${backs} ${backs === 1 ? "reverso" : "reversos"}`,
+      ];
+      this.find("results").textContent = totals.filter(Boolean).join(" y ") || "Sin resultados";
+    };
+
+    private readEdition = () => {
+      const edition = new URLSearchParams(location.search).get("edicion");
+      this.edition.value = edition === "01" || edition === "02" ? edition : this.official;
+      this.artStatus.value = edition === "aprobadas" ? "aprobado" : "";
+      this.applyFilters();
+    };
+
+    private onEditionChange = () => {
+      const current = new URL(location.href);
+      if (this.edition.value === this.official) current.searchParams.delete("edicion");
+      else current.searchParams.set("edicion", this.edition.value);
+      // Conserva el estado de ClientRouter para que «atrás» siga funcionando.
+      history.replaceState(history.state, "", current);
+      this.artStatus.value = "";
+      if (this.edition.value === "01" && this.type === "reverso") this.type = "";
+      this.applyFilters();
+    };
+
+    private onCategoryClick = (event: Event) => {
+      const button = (event.target as Element).closest<HTMLElement>("[data-category]");
+      if (!button) return;
+      this.type = button.dataset.category!;
+      this.applyFilters();
+    };
+
+    private openCard = (event: Event) => {
+      const button = (event.target as Element).closest("[data-open-card]");
+      const template = button?.parentElement?.querySelector("template");
+      if (!template) return;
+      this.find("dialog-body").replaceChildren(template.content.cloneNode(true));
+      this.dialog.showModal();
+    };
+
+    private onBackdropClick = (event: Event) => {
+      if (event.target === this.dialog) this.dialog.close();
+    };
+  }
+
+  if (!customElements.get("card-catalog")) {
+    customElements.define("card-catalog", CardCatalog);
+  }
+</script>

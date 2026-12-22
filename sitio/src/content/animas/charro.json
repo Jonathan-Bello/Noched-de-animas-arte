@@ -1,0 +1,50 @@
+{
+  "region": "Centro de México (Puebla, Tlaxcala, Veracruz)",
+  "raiz": "Tradición oral mestiza",
+  "entrada": "Ofrece monedas sin bajarse del caballo.",
+  "origen": [
+    "Un jinete vestido de charro negro ofrece oro a cambio del alma. En una versión fue un hombre endeudado que pactó con el diablo y, al morir, siguió cabalgando para cobrar almas codiciosas.",
+    "La tradición veracruzana lo cuenta como una forma del Demonio."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Personajes y espacios sobrenaturales en la tradición oral de Coatepec, Veracruz (relato «El Charro»)",
+      "autor": "Adriana Guillén Ortiz",
+      "anio": "2016",
+      "tipo": "académica",
+      "url": "https://colsan.repositorioinstitucional.mx/jspui/bitstream/1013/643/1/Personajes%20y%20espacios%20sobrenaturales%20en%20la%20tradici%c3%b3n%20oral%20de%20Coatepec%2c%20Veracruz.pdf"
+    },
+    {
+      "titulo": "Charro Negro",
+      "autor": "USC Digital Folklore Archives",
+      "tipo": "archivo de folclor",
+      "url": "https://folklore.usc.edu/charro-negro/"
+    },
+    {
+      "titulo": "Leyenda",
+      "autor": "Enciclopedia de la Literatura en México",
+      "medio": "Fundación para las Letras Mexicanas",
+      "anio": "",
+      "tipo": "Ejemplo de Jiquipilco",
+      "url": "https://www.elem.mx/genero/datos/20"
+    }
+  ],
+  "aspecto": "Traje de charro con botonadura de plata y caballo de ojos rojos.",
+  "variantes": [
+    {
+      "titulo": "Coatepec, Veracruz",
+      "texto": "El relato del Charro aparece entre las historias sobrenaturales recogidas en Coatepec. El caballo y el atuendo convierten al desconocido en una figura reconocible antes de descubrirse el peligro.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Jiquipilco, Estado de México",
+      "texto": "La Enciclopedia de la Literatura en México recoge un ejemplo situado en Jiquipilco. El jinete nocturno permanece como núcleo aunque cambien el sitio y los detalles de su aparición. Los relatos del trato añaden a esa figura la tentación de obtener un beneficio.",
+      "fuentes": [2, 3]
+    }
+  ],
+  "juego": {
+    "identidad": "El caballo y el atuendo negro dan identidad al jinete desde lejos. En la casona representa el peligro de un trato que parece favorable antes de que se cobre.",
+    "espanto": "Trato con el diablo le quita una carta a cada investigador y cierra el Ultraje como respuesta. La pérdida llega antes de la cacería, igual que el cobro que abre la parte más peligrosa del pacto."
+  },
+  "relacionadas": ["demonio", "uaychivo"]
+}

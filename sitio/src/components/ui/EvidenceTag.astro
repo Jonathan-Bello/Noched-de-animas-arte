@@ -1,0 +1,28 @@
+---
+import { iconoEvidencia } from "@lib/catalog";
+import { url } from "@utils/url";
+
+interface Props {
+  name: string;
+  size?: "sm" | "md";
+}
+
+const { name, size = "sm" } = Astro.props;
+const isSmall = size === "sm";
+---
+
+<span
+  class:list={[
+    "border-linea bg-superficie inline-flex items-center rounded-full border",
+    isSmall ? "gap-1.5 py-0.5 pr-2.5 pl-1 text-xs" : "gap-2 py-1 pr-3 pl-1.5 text-sm",
+  ]}
+>
+  <img
+    src={url(iconoEvidencia(name))}
+    alt=""
+    width="28"
+    height="28"
+    class:list={["rounded-full bg-[#dcede9] p-0.5", isSmall ? "size-5" : "size-7"]}
+  />
+  {name}
+</span>

@@ -1,0 +1,37 @@
+---
+import DataList from "@components/ui/DataList.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import ToolsCard from "./ToolsCard.astro";
+import ToolsDetail from "./ToolsDetail.astro";
+import ToolsLink from "./ToolsLink.astro";
+import concepts from "@data/toolConcepts.json";
+import { ashEvidence, frontOf, stalking } from "@lib/tools";
+import { url } from "@utils/url";
+
+const ash = concepts.ceniza;
+const usage = ash.uso_visual;
+---
+
+<WikiSection id="ceniza" title={ash.nombre}>
+  <ToolsCard name={ashEvidence.nombre} image={frontOf(ashEvidence)}>
+    <p>{ash.tipo}</p>
+    <DataList
+      items={[
+        { term: "Continuidad entre cartas", description: ash.aparato },
+        { term: "Uso real e interpretación", description: ash.real },
+      ]}
+    />
+    <p class="meta mt-3">
+      <ToolsLink href={ash.fuente}>Manual de luz UV en el examen de rastros</ToolsLink> ·{" "}
+      <ToolsLink href={ash.rastroFuente}>Registro de huellas con relieve</ToolsLink>
+    </p>
+    <h3 class="mt-5">Cómo se usa</h3>
+    <div class="mt-3 mb-5 max-w-104">
+      <ToolsDetail {...usage.ilustracion} title={usage.titulo} caption={usage.descripcion} />
+    </div>
+    <p>
+      Consulta la <a href="#t1">lámpara UV</a> para ver el paso de inspección y{" "}
+      <a href={url(frontOf(stalking))}>Acecho</a> para ver la ceniza en escena.
+    </p>
+  </ToolsCard>
+</WikiSection>

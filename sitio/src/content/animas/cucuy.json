@@ -1,0 +1,37 @@
+{
+  "region": "Península ibérica y mundo hispánico, incluido México",
+  "raiz": "Ibérica (el Coco)",
+  "entrada": "La puerta del ropero no estaba así cuando apagué la luz.",
+  "origen": [
+    "Las nanas hispánicas invocan al Coco como amenaza que se acerca cuando el niño no se duerme. Su aspecto queda abierto a la imaginación y el miedo se transmite al cantarlo sin precisar qué es.",
+    "Hay referencias ibéricas en la literatura del Siglo de Oro y un uso mexicano documentado en Sor Juana. El monstruo bajo la cama o dentro del ropero es una forma moderna de representar una amenaza que suele sentirse antes de verse."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Amor y miedo en las nanas de tradición hispánica",
+      "autor": "Biblioteca Virtual Miguel de Cervantes",
+      "medio": "Portal de literatura",
+      "anio": "",
+      "tipo": "Estudio de tradición oral",
+      "url": "https://www.cervantesvirtual.com/portales/portal_nacional_bolivia/obra-visor/amor-y-miedo-en-las-nanas-de-tradicion-hispanica/html/4d2ceae0-6bf0-4413-a79d-72bc6d2c5a40_2.html"
+    }
+  ],
+  "aspecto": "Cuerpo de jirones grises y dedos larguísimos; vive en el ropero.",
+  "variantes": [
+    {
+      "titulo": "Nanas de tradición hispánica",
+      "texto": "En las nanas, el Coco sirve para nombrar una amenaza que se acerca al niño si no duerme. La tradición literaria ibérica demuestra que el nombre circulaba antes de las versiones modernas del monstruo de oscuridad.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Recepción mexicana",
+      "texto": "Sor Juana menciona el miedo al coco en sus redondillas. El uso muestra que la figura ya era comprensible en el mundo novohispano sin tener que precisar su aspecto ni fijar un lugar único de origen.",
+      "fuentes": [1]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad deja buena parte de la figura en sombra para que la imaginación complete su forma. El nombre Cucuy acerca ese motivo a una forma familiar en el juego.",
+    "espanto": "Desde la penumbra vuelve a cazar al investigador con más cordura entre los elegibles. El segundo ataque convierte en amenaza la idea de que alguien aparentemente a salvo todavía puede ser elegido."
+  },
+  "relacionadas": ["chocarrero", "yohualtepuztli"]
+}

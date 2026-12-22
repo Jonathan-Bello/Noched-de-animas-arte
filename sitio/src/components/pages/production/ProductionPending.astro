@@ -1,0 +1,69 @@
+---
+import CardFigure from "@components/cards/CardFigure.astro";
+import Button from "@components/ui/Button.astro";
+import StatusBadge from "@components/ui/StatusBadge.astro";
+import { REPOSITORY } from "@data/navigation";
+import production from "@data/production.json";
+import { cartas, imagenDe, type CartaJuego } from "@lib/catalog";
+
+/** Lo que se sabe del encargo; "abierta" muestra el botón para tomar la pieza. */
+interface Brief {
+  brief?: string;
+  necesita?: string;
+  abierta?: boolean;
+}
+
+const byPiece: Record<string, Brief> = production.piezas;
+const byType: Record<string, Brief> = production.por_tipo;
+
+const issueUrl = ({ id, nombre }: CartaJuego) => {
+  const params = new URLSearchParams({
+    template: "propuesta-de-arte.yml",
+    carta: id,
+    title: `[Arte] ${nombre}`,
+  });
+  return `${REPOSITORY}/issues/new?${params}`;
+};
+
+const pending = cartas
+  .filter(({ estado_arte }) => estado_arte !== "aprobado")
+  .map((card) => ({ card, info: byPiece[card.id] ?? byType[card.tipo] ?? {} }));
+---
+
+<section id="pendientes" class="container-page">
+  <h2>Piezas pendientes</h2>
+  <ul class="mt-6 grid gap-4 md:grid-cols-2">
+    {pending.map(({ card, info }) => (
+      <li class="panel flex gap-4">
+        <CardFigure src={imagenDe(card)} alt={card.nombre} width={110} />
+        <div class="min-w-0 flex-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <StatusBadge status={card.estado_arte} />
+            <code>{card.id}</code>
+          </div>
+          <h3 class="mt-2">{card.nombre}</h3>
+          {card.uso && (
+            <p class="meta mt-1">
+              <b class="text-crema">En el juego.</b> {card.uso}
+            </p>
+          )}
+          {info.brief && (
+            <p class="meta mt-2">
+              <b class="text-crema">Brief.</b> {info.brief}
+            </p>
+          )}
+          {info.necesita && (
+            <p class="mt-2 text-sm">
+              <b>Se necesita:</b> {info.necesita}
+            </p>
+          )}
+          {info.abierta && (
+            <Button href={issueUrl(card)} size="sm" class="mt-3">
+              Tomar esta pieza
+            </Button>
+          )}
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>

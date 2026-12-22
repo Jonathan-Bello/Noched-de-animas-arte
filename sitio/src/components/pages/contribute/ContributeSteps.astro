@@ -1,0 +1,38 @@
+---
+import Button from "@components/ui/Button.astro";
+import { CONTRIBUTE_STEPS } from "@data/contribute";
+import { REPOSITORY } from "@data/navigation";
+import site from "@data/site.json";
+---
+
+<section id="pasos" class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[3fr_2fr]">
+  <div>
+    <h2>Pasos</h2>
+    <ol class="mt-6 space-y-4">
+      {CONTRIBUTE_STEPS.map((step, index) => (
+        <li class="flex gap-4">
+          <span class="bg-oro font-title text-noche grid size-8 shrink-0 place-items-center rounded-full">
+            {index + 1}
+          </span>
+          <p class="pt-1">{step}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+  <div class="space-y-4">
+    <div class="panel">
+      <h3>Entregar por GitHub</h3>
+      <p class="meta mt-2">
+        Abre un Issue con el id de la carta y adjunta la ilustración. La revisión se documenta en el
+        mismo hilo.
+      </p>
+      <Button href={`${REPOSITORY}/issues/new?template=propuesta-de-arte.yml`} class="mt-4">
+        Entregar una propuesta
+      </Button>
+    </div>
+    <div class="panel">
+      <h3>Otro contacto</h3>
+      <p class="meta mt-2">{site.contacto ?? "Por definir."}</p>
+    </div>
+  </div>
+</section>

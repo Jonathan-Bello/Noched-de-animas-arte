@@ -1,0 +1,36 @@
+---
+import GalleryCard from "@components/cards/GalleryCard.astro";
+import SectionIntro from "@components/ui/SectionIntro.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { distincion, investigadores } from "@lib/characters";
+import { url } from "@utils/url";
+
+const appearances = (total: number) =>
+  `${total} ${total === 1 ? "aparición verificada" : "apariciones verificadas"}`;
+---
+
+<WikiSection id="investigadores">
+  <SectionIntro title="Investigadores">
+    Aparecen en las cartas del juego base: herramientas, reacciones, evidencias y efectos del ánima.
+    {distincion}
+  </SectionIntro>
+  <ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,12.5rem),1fr))] gap-5">
+    {investigadores.map((person) => (
+      <li>
+        <GalleryCard
+          href={url(`personajes/${person.id}.html`)}
+          image={url(person.retrato)}
+          alt={`Retrato de ${person.nombre}`}
+          name={person.nombre}
+          transitionName={`portrait-${person.id}`}
+          shape="square"
+        >
+          <span class="meta">
+            {person.protagonista && "Protagonista visual · "}
+            {appearances(person.apariciones.length)}
+          </span>
+        </GalleryCard>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

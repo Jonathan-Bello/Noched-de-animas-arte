@@ -1,0 +1,30 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import DesignSystemTable from "./DesignSystemTable.astro";
+import { limites, parrafoEstilo, SKILL_URL, styleCards } from "@lib/designSystem";
+---
+
+<WikiSection id="estilo" title="Punto de estilo">
+  <p>
+    El estilo se ancla en imágenes, no en adjetivos. Jonathan eligió {styleCards.length} cartas de
+    la Tanda 03 como referencia, al menos dos por familia. Cada encargo adjunta las de la familia de
+    su carta y toma de ellas el acabado, no la composición.
+  </p>
+  <p>
+    Cada límite se revisa en las dos direcciones: una imagen puede fallar por demasiado realista o
+    por demasiado plana.
+  </p>
+  <DesignSystemTable
+    columns={["Límite", "En el punto", "Demasiado realista", "Demasiado plano"]}
+    rows={limites}
+    highlight={1}
+  />
+  <details class="bg-superficie my-4 px-4 py-3">
+    <summary class="text-oro">Párrafo de estilo que se pega en cada encargo</summary>
+    <pre class="mt-3 text-sm whitespace-pre-wrap">{parrafoEstilo}</pre>
+  </details>
+  <p class="meta">
+    Fuente: <a href={`${SKILL_URL}/referencias/estilo-simple.md`}>referencias/estilo-simple.md</a>{" "}
+    de la skill fabrica-cartas-animas.
+  </p>
+</WikiSection>

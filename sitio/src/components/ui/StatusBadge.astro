@@ -1,0 +1,18 @@
+---
+import { ESTADOS, type EstadoArte } from "@lib/catalog";
+
+interface Props {
+  status: EstadoArte;
+}
+
+const { text, class: statusClass } = ESTADOS[Astro.props.status];
+---
+
+<span
+  class:list={[
+    "inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset",
+    statusClass,
+  ]}
+>
+  {text}
+</span>

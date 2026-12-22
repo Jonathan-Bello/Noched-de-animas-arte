@@ -1,0 +1,395 @@
+---
+import Button from "@components/ui/Button.astro";
+import ReviewOptionTemplate from "./ReviewOptionTemplate.astro";
+import ReviewProgress from "./ReviewProgress.astro";
+import { reviewBatches } from "@lib/review";
+import { url } from "@utils/url";
+---
+
+<review-selector
+  id="comparar"
+  data-review-view="lote"
+  data-base={url()}
+  class="container-page block py-12 sm:py-16"
+>
+  <h1>Comparar ilustraciones</h1>
+  <p class="mt-4">
+    <a href="?vista=corredor">Ver corredor por familias</a>
+  </p>
+  <details class="panel my-5 py-3">
+    <summary class="font-bold">Lotes de revisión ({reviewBatches.length})</summary>
+    <nav aria-label="Lotes de revisión" class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+      {reviewBatches.map(({ lote, titulo, ruta }) => (
+        <a
+          href={`?lote=${encodeURIComponent(lote)}`}
+          data-batch={lote}
+          data-path={ruta}
+          class="aria-[current]:text-crema aria-[current]:font-bold"
+        >
+          {titulo}
+        </a>
+      ))}
+    </nav>
+  </details>
+  <p class="max-w-3xl">
+    Abre una ilustración para verla en grande. Elige la propuesta que conservarías o descarta la
+    ronda, y escribe por qué. El avance se guarda en este navegador.
+  </p>
+  <ReviewProgress />
+  <p data-notice role="status" class="my-4">
+    Cargando el lote…
+  </p>
+
+  <section data-viewer aria-label="Carta en revisión" hidden>
+    <div class="flex flex-wrap items-end gap-2.5">
+      <label class="grid max-w-full min-w-0 gap-1.5">
+        Carta <select data-card-select class="field max-w-full"></select>
+      </label>
+      <Button variant="outline" data-previous>
+        Anterior
+      </Button>
+      <Button variant="outline" data-next>
+        Siguiente
+      </Button>
+      <Button variant="outline" data-pending>
+        Ir a una pendiente
+      </Button>
+    </div>
+    <p data-progress-text class="mt-4"></p>
+    <progress
+      data-progress-bar
+      aria-label="Avance de la selección"
+      class="accent-oro h-2 w-full"
+    ></progress>
+    <p data-family class="meta mt-4"></p>
+    <h2 data-name class="my-1"></h2>
+    <p data-credit class="meta"></p>
+    <div
+      data-options
+      class="my-4 grid grid-cols-2 gap-[clamp(0.5rem,2vw,1.5rem)] md:grid-cols-3 md:data-[wide=true]:grid-cols-4"
+    ></div>
+    <label class="mt-5 grid gap-1.5">
+      ¿Qué te gustó y qué no? Puedes nombrar la opción (A, B, C, D u original). Se guarda con tu
+      selección.
+      <textarea
+        data-note
+        rows="3"
+        class="field"
+        placeholder="Ej.: B me gustó por la luz; C no, porque sale gente."
+      ></textarea>
+    </label>
+    <div class="mt-5 flex flex-wrap items-end gap-2.5">
+      <Button variant="outline" data-discard class="aria-pressed:border-oro">
+        Descartar todas las propuestas
+      </Button>
+      <Button variant="outline" data-download>
+        Descargar selección JSON
+      </Button>
+      <Button variant="outline" data-copy>
+        Copiar JSON
+      </Button>
+      <label class="grid max-w-full min-w-0 gap-1.5">
+        Recuperar selección JSON
+        <input data-import type="file" accept=".json,application/json" class="field max-w-full" />
+      </label>
+      <textarea
+        data-copy-fallback
+        readonly
+        rows="6"
+        hidden
+        class="field w-full"
+        aria-label="JSON de la selección para copiar"
+      ></textarea>
+    </div>
+  </section>
+  <ReviewOptionTemplate />
+</review-selector>
+
+<script>
+  import { copyJson, downloadJson } from "@utils/exportJson";
+  import {
+    cardKey,
+    optionsOf,
+    ReviewVotes,
+    type Choice,
+    type ReviewBatch,
+    type ReviewCard,
+  } from "@utils/reviewVotes";
+
+  class ReviewSelector extends HTMLElement {
+    private batch!: ReviewBatch;
+    private review!: ReviewVotes;
+    private position = 0;
+    private renderId = 0;
+
+    connectedCallback() {
+      // Al conectarse, ClientRouter todavía no ha cambiado la URL: hay que esperar para leer ?lote=.
+      document.addEventListener("astro:page-load", this.onPageLoad, { once: true });
+    }
+
+    disconnectedCallback() {
+      document.removeEventListener("astro:page-load", this.onPageLoad);
+    }
+
+    private onPageLoad = () => {
+      if (new URLSearchParams(location.search).get("vista") === "corredor") return;
+      this.start().catch((error: Error) => this.notify(error.message));
+    };
+
+    private find<T extends HTMLElement = HTMLElement>(name: string, root: ParentNode = this) {
+      return root.querySelector<T>(`[data-${name}]`)!;
+    }
+    private notify(message: string) {
+      this.find("notice").textContent = message;
+    }
+    private get card() {
+      return this.batch.cartas[this.position];
+    }
+    private asset(path: string) {
+      return this.dataset.base + path;
+    }
+
+    private async start() {
+      const requested = new URLSearchParams(location.search).get("lote");
+      const links = [...this.querySelectorAll<HTMLElement>("[data-batch]")];
+      const link = links.find(({ dataset }) => dataset.batch === requested) ?? links[0];
+      if (!link) throw new Error("El selector aún no tiene lotes.");
+      link.setAttribute("aria-current", "page");
+
+      const response = await fetch(this.asset(link.dataset.path!), { cache: "no-cache" });
+      if (!response.ok) throw new Error("No se pudo abrir el lote.");
+      this.batch = await response.json();
+      if (!this.batch.cartas?.length) {
+        throw new Error("Este lote todavía no tiene propuestas.");
+      }
+      this.notify(
+        requested && link.dataset.batch !== requested
+          ? `Se abrió ${link.dataset.batch} porque el lote solicitado no existe.`
+          : "",
+      );
+      this.review = new ReviewVotes(this.batch);
+      try {
+        this.review.restore();
+      } catch {
+        this.notify("No se pudo recuperar el avance local. Puedes importar una copia JSON.");
+      }
+      this.bindControls();
+      this.position = Math.max(
+        0,
+        this.batch.cartas.findIndex((card) => !this.review.votes.has(cardKey(card))),
+      );
+      this.find("options").dataset.wide = String(Boolean(this.batch.guionistas));
+      this.find("viewer").hidden = false;
+      this.render();
+    }
+
+    private bindControls() {
+      const select = this.find<HTMLSelectElement>("card-select");
+      this.batch.cartas.forEach(({ nombre }, index) => {
+        select.add(new Option(nombre, String(index)));
+      });
+      select.addEventListener("change", () => this.goTo(Number(select.value)));
+      const onClick = (name: string, action: () => void) =>
+        this.find(name).addEventListener("click", action);
+      onClick("previous", () => this.goTo(this.position - 1));
+      onClick("next", () => this.goTo(this.position + 1));
+      onClick("pending", this.goToPending);
+      onClick("discard", () => this.vote("ninguna"));
+      onClick("copy", this.copy);
+      onClick("download", () =>
+        downloadJson(this.review.toJson(), `seleccion-${this.batch.lote}.json`),
+      );
+      this.find("import").addEventListener("change", this.importFile);
+      this.find("note").addEventListener("input", (event) => {
+        const { value } = event.target as HTMLTextAreaElement;
+        this.review.write(this.review.notes, cardKey(this.card), value);
+        this.save();
+        this.updateExport();
+      });
+    }
+
+    private goTo(position: number) {
+      this.position = position;
+      this.render();
+    }
+
+    private goToPending = () => {
+      const { cartas } = this.batch;
+      const next = cartas
+        .map((_, step) => (this.position + step + 1) % cartas.length)
+        .find((index) => !this.review.votes.has(cardKey(cartas[index])));
+      this.goTo(next ?? this.position);
+    };
+
+    private vote(choice: Choice) {
+      this.review.votes.set(cardKey(this.card), choice);
+      const result =
+        choice === "ninguna" ? "ronda descartada." : `elegida ${choice.toUpperCase()}.`;
+      this.notify(`${this.card.nombre} · ${result} Escribe por qué y pasa a la siguiente.`);
+      this.save();
+      this.render();
+      const field =
+        choice === "original" ? "[data-reason-box]:not([hidden]) textarea" : "[data-note]";
+      this.querySelector<HTMLElement>(field)?.focus();
+    }
+
+    private save() {
+      try {
+        this.review.save();
+      } catch {
+        this.notify("Este navegador no puede guardar el avance. Descarga el JSON antes de salir.");
+      }
+    }
+
+    private copy = async () => {
+      const copied = await copyJson(
+        this.review.toJson(),
+        this.find<HTMLTextAreaElement>("copy-fallback"),
+      );
+      this.notify(
+        copied
+          ? "JSON copiado. Pégalo en el chat."
+          : "Selecciona el texto para copiarlo manualmente.",
+      );
+    };
+
+    private importFile = async (event: Event) => {
+      const input = event.target as HTMLInputElement;
+      const file = input.files?.[0];
+      if (!file) return;
+      try {
+        this.review.merge(await file.text());
+        this.notify("Selección recuperada.");
+        this.save();
+        this.goToPending();
+      } catch (error) {
+        this.notify((error as Error).message);
+      }
+      input.value = "";
+    };
+
+    private updateExport() {
+      this.find<HTMLButtonElement>("download").disabled = this.review.isEmpty;
+      this.find<HTMLButtonElement>("copy").disabled = this.review.isEmpty;
+      this.find("copy-fallback").hidden = true;
+    }
+
+    private get credit() {
+      if (this.batch.etapa === "guion") {
+        return "Propuestas en texto, antes de ilustrar. Elige la escena que mandarías a dibujar; la imagen es el arte actual.";
+      }
+      return this.batch.ilustrador
+        ? `Ilustraciones de ${this.batch.ilustrador}. La autoría indicada en cada opción corresponde a su descripción.`
+        : "";
+    }
+
+    private render() {
+      const { card, review } = this;
+      const { cartas } = this.batch;
+      const key = cardKey(card);
+      const options = optionsOf(card);
+      const renderId = ++this.renderId;
+
+      this.find<HTMLSelectElement>("card-select").value = String(this.position);
+      this.find("name").textContent = card.nombre;
+      this.find("family").textContent = card.familia;
+      this.find("credit").textContent = this.credit;
+      this.find("progress-text").textContent =
+        `${review.votes.size} de ${cartas.length} elecciones guardadas`;
+      const bar = this.find<HTMLProgressElement>("progress-bar");
+      bar.max = cartas.length;
+      bar.value = review.votes.size;
+      this.find<HTMLTextAreaElement>("note").value = review.notes.get(key) ?? "";
+      this.find<HTMLButtonElement>("previous").disabled = this.position === 0;
+      this.find<HTMLButtonElement>("next").disabled = this.position === cartas.length - 1;
+      this.find<HTMLButtonElement>("pending").disabled = review.isComplete;
+      this.updateExport();
+
+      const articles = options.map((choice) => this.renderOption(card, choice, options));
+      this.find("options").replaceChildren(...articles);
+
+      const discard = this.find<HTMLButtonElement>("discard");
+      discard.hidden = !options.some((choice) => choice !== "original");
+      discard.setAttribute("aria-pressed", String(review.votes.get(key) === "ninguna"));
+
+      // No se puede votar una imagen que todavía no se ve.
+      const images = articles.flatMap((article) => [...article.querySelectorAll("img")]);
+      const buttons = [
+        discard,
+        ...articles
+          .filter((article) => article.querySelector("img"))
+          .map((article) => this.find<HTMLButtonElement>("choose", article)),
+      ];
+      buttons.forEach((button) => (button.disabled = true));
+      Promise.all(images.map((image) => image.decode()))
+        .then(() => {
+          if (renderId === this.renderId) {
+            buttons.forEach((button) => (button.disabled = false));
+          }
+        })
+        .catch(() => {
+          if (renderId !== this.renderId) return;
+          this.notify(
+            "Falta cargar una imagen de esta carta. Recarga la página para revisar todas las opciones.",
+          );
+        });
+    }
+
+    private renderOption(card: ReviewCard, choice: Choice, options: Choice[]) {
+      const template = this.querySelector<HTMLTemplateElement>("[data-option-template]")!;
+      const article = (template.content.cloneNode(true) as DocumentFragment)
+        .firstElementChild as HTMLElement;
+      const option = card[choice]!;
+      const isOriginal = choice === "original";
+      const letter = choice.toUpperCase();
+      const author = option.etiqueta || this.batch.guionistas?.[choice];
+      const name = isOriginal ? "Original" : [letter, author].filter(Boolean).join(" · ");
+      const isChosen = this.review.votes.get(cardKey(card)) === choice;
+
+      this.find("option-name", article).textContent = name;
+      const button = this.find<HTMLButtonElement>("choose", article);
+      button.setAttribute("aria-pressed", String(isChosen));
+      if (isOriginal) {
+        button.textContent = isChosen ? "Original seleccionado" : "Conservar original";
+      } else {
+        button.textContent = `${isChosen ? "Seleccionada" : "Elegir"} ${letter}`;
+      }
+      button.addEventListener("click", () => this.vote(choice));
+
+      const zoom = this.find<HTMLAnchorElement>("zoom", article);
+      const script = this.find("script", article);
+      const description = this.find("description", article);
+      if (option.archivo) {
+        script.remove();
+        zoom.href = this.asset(option.archivo);
+        const image = zoom.querySelector("img")!;
+        image.alt = `${card.nombre} · ${name}`;
+        image.src = this.asset(card.miniaturas ?? option.archivo);
+        if (card.miniaturas) {
+          image.style.cssText = `position:absolute;max-width:none;object-fit:fill;width:${options.length * 100}%;left:${-options.indexOf(choice) * 100}%`;
+        }
+        if (option.descripcion) {
+          this.find("description-text", article).textContent = option.descripcion;
+        } else description.remove();
+      } else {
+        zoom.remove();
+        description.remove();
+        script.textContent = option.descripcion ?? "";
+      }
+
+      const reasonBox = this.find("reason-box", article);
+      reasonBox.hidden = !(isOriginal && isChosen);
+      const reason = reasonBox.querySelector("textarea")!;
+      reason.value = this.review.reasons.get(cardKey(card)) ?? "";
+      reason.addEventListener("input", () => {
+        this.review.write(this.review.reasons, cardKey(card), reason.value);
+        this.save();
+      });
+      return article;
+    }
+  }
+
+  if (!customElements.get("review-selector")) {
+    customElements.define("review-selector", ReviewSelector);
+  }
+</script>

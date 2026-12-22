@@ -1,0 +1,25 @@
+---
+import Tag from "@components/ui/Tag.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { WORKFLOW_STEPS } from "@data/designSystem";
+---
+
+<WikiSection id="flujo" title="De la idea a la carta">
+  <p>
+    Cada carta pasa por dos skills. La primera decide qué es la carta; la segunda produce su
+    ilustración. Las reglas de esta página se leen de esas skills al publicar el sitio, así que no
+    pueden contradecirse.
+  </p>
+  <ol class="mt-4 grid grid-cols-[repeat(auto-fit,minmax(min(100%,12rem),1fr))] gap-4">
+    {WORKFLOW_STEPS.map(({ title, skill, text }, index) => (
+      <li class="border-cempasuchil bg-superficie border-t-3 p-4">
+        <span class="text-oro mb-2 block font-mono text-xs font-bold" aria-hidden="true">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+        <strong class="mb-1.5 block">{title}</strong>
+        <Tag>{skill}</Tag>
+        <p class="meta mt-2">{text}</p>
+      </li>
+    ))}
+  </ol>
+</WikiSection>

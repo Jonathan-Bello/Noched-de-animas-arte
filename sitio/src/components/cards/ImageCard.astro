@@ -1,0 +1,26 @@
+---
+// Imagen con pie dentro de una cuadrícula; abre la versión grande.
+interface Props {
+  href: string;
+  image: string;
+  alt: string;
+  caption: string;
+}
+
+const { href, image, alt, caption } = Astro.props;
+---
+
+<figure>
+  <a href={href}>
+    <img
+      src={image}
+      alt={alt}
+      width="290"
+      height="440"
+      loading="lazy"
+      decoding="async"
+      class="aspect-[58/88] w-full rounded-md object-contain"
+    />
+  </a>
+  <figcaption class="mt-2 text-sm">{caption}</figcaption>
+</figure>

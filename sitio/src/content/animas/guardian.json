@@ -1,0 +1,37 @@
+{
+  "region": "Todo México",
+  "raiz": "Tradición oral sobre entierros",
+  "entrada": "Bajo la losa, algo cuenta monedas en la oscuridad.",
+  "origen": [
+    "En el repertorio oral, un «entierro» es un tesoro escondido. Las luces nocturnas se cuentan como señales de que puede haber algo oculto, junto con otras interpretaciones como la brujería.",
+    "La asociación del oro con un guardián individual es el punto de partida de la baraja. El estudio de Patagalana permite situar el motivo de las luces y los tesoros sin atribuir una biografía única al guardián."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Las luces del cerro de Patagalana: fuegos fatuos, brujas y tesoros enterrados",
+      "autor": "Jorge Luis Torres Magallón",
+      "medio": "Revista de Literaturas Populares XVIII-1",
+      "anio": "2018",
+      "tipo": "académica",
+      "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7091/1/Populares_33_2018_Torres_115-135.pdf"
+    }
+  ],
+  "aspecto": "Un anciano espectral de tono azulado con monedas de oro.",
+  "variantes": [
+    {
+      "titulo": "Patagalana",
+      "texto": "El estudio de Torres Magallón muestra cómo los fuegos fatuos se interpretan al lado de motivos como tesoros ocultos y brujería. Una luz nocturna puede anunciar riqueza y, al mismo tiempo, advertir del peligro de buscarla.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "El entierro como motivo narrativo",
+      "texto": "La carta reúne la idea del tesoro oculto con la de la presencia que reclama su custodia. En el material comparado, el foco puede estar en la señal luminosa, en el hallazgo o en el encuentro sobrenatural que lo rodea.",
+      "fuentes": [1]
+    }
+  ],
+  "juego": {
+    "identidad": "La nueva identidad da rasgos constantes al guardián y centra el conflicto en el oro custodiado. Susurros y objetos movidos ayudan a contar la presencia sin mostrarla siempre junto al tesoro.",
+    "espanto": "Maldición del entierro hace que cada investigador decida si paga con dos cartas para devolver el oro. Retenerlo expone a una cacería al margen de su cordura, como consecuencia de transgredir la custodia."
+  },
+  "relacionadas": ["bruja", "anima"]
+}

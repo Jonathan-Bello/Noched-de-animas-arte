@@ -1,0 +1,43 @@
+{
+  "region": "Veracruz, Tabasco y Chiapas",
+  "raiz": "Prehispánica (golfo de México)",
+  "entrada": "Algo pequeño esconde las cosas y se ríe.",
+  "origen": [
+    "Los chaneques son seres pequeños, parecidos a niños o duendes, que cuidan montes, manantiales y animales.",
+    "Esconden objetos, desorientan a los caminantes y, en algunas versiones, se llevan a los niños."
+  ],
+  "fuentes": [
+    {
+      "titulo": "La leyenda de los chaneques",
+      "autor": "Cultura Genial",
+      "tipo": "divulgación",
+      "url": "https://www.culturagenial.com/es/leyenda-de-los-chaneques/"
+    },
+    {
+      "titulo": "Formas comunicativas en rituales de curación en Calería, Veracruz",
+      "autor": "Universidad Veracruzana",
+      "medio": "Biblioteca Digital de Humanidades",
+      "anio": "",
+      "tipo": "Etnografía",
+      "url": "https://www.uv.mx/bdh/files/2014/01/Arano-rituales.pdf#page=92"
+    }
+  ],
+  "aspecto": "Orejas puntiagudas y ropa de hojas secas.",
+  "variantes": [
+    {
+      "titulo": "Los Tuxtlas, Veracruz",
+      "texto": "La investigación sobre rituales de curación en Calería recoge alusiones a los chaneques en el paisaje regional. Los relatos sobre el monte orientan el respeto a ciertos lugares y explican por qué un encuentro puede desorientar a quien pasa.",
+      "fuentes": [2]
+    },
+    {
+      "titulo": "Travesura y custodia",
+      "texto": "El repertorio divulgativo reúne motivos como perder objetos o apartarse del camino. El chaneque puede leerse como custodio del entorno y como figura traviesa, según el episodio.",
+      "fuentes": [1, 2]
+    }
+  ],
+  "juego": {
+    "identidad": "El tamaño del personaje y su relación con el monte hacen que la amenaza se entienda por la alteración del entorno más que por la fuerza física.",
+    "espanto": "Juego del monte reduce las manos a una sola carta al azar antes de la cacería. Perder la mayoría de los recursos recrea la desorientación y las pertenencias que desaparecen."
+  },
+  "relacionadas": ["chocarrero", "malaire"]
+}

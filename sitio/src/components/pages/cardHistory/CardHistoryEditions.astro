@@ -1,0 +1,47 @@
+---
+import PrintView from "@components/cards/PrintView.astro";
+import type { historialCarta } from "@lib/cardHistory";
+
+type History = ReturnType<typeof historialCarta>;
+
+interface Props {
+  firstPrint: History["primera"];
+  editions: History["ediciones"];
+}
+
+const { firstPrint, editions } = Astro.props;
+---
+
+<section id="ediciones" class="container-page pt-12">
+  <h2>Ediciones de la baraja</h2>
+  <ul class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+    {firstPrint && (
+      <li class="panel">
+        <a href={firstPrint.archivo} aria-label={`Ampliar ${firstPrint.nombre} en la edición 01`}>
+          <PrintView view={firstPrint.vista} />
+        </a>
+        <p class="mt-2 text-sm">Edición 01 · {firstPrint.nombre}</p>
+      </li>
+    )}
+    {editions.map((edition) => (
+      <li class="panel">
+        <a href={edition.archivo}>
+          <img
+            src={edition.archivo}
+            alt={`${edition.nombre}, edición ${edition.clave}`}
+            width="232"
+            height="352"
+            loading="lazy"
+            class="w-full rounded-md"
+          />
+        </a>
+        <p class="mt-2 text-sm">
+          Edición {edition.clave} · {edition.nombre}
+        </p>
+        {edition.frenteOficial && (
+          <p class="text-oro mt-1 text-xs">Frente oficial de la tanda 03</p>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>

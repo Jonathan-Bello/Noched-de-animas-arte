@@ -88,7 +88,7 @@ Los efectos, costes, condiciones y controles del HUD 3D deben definirse en su GD
 - `Noche_de_Animas_Roles_v04/montar_entrega.py` y `Noche_de_Animas_Roles_v09/manifest.json`.
 - `Arte_Produccion_3D_v02/LEEME_Claude.md` y archivos `06_interfaz/icono_*.png`.
 
-[Ver galería visual](galeria.html).
+[Ver galería visual](https://jonathan-bello.github.io/Noched-de-animas-arte/iconos/galeria.html).
 
 ## Dibujos compartidos detectados por hash
 

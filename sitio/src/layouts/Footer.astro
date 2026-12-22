@@ -1,0 +1,48 @@
+---
+import { REFERENCE_LINKS, REPOSITORY, WORKSHOP_LINKS } from "@data/navigation";
+import { url } from "@utils/url";
+
+const groups = [
+  { title: "Taller de arte", links: WORKSHOP_LINKS },
+  { title: "Consulta", links: REFERENCE_LINKS },
+];
+const linkClass = "text-tenue hover:text-crema inline-block py-1";
+---
+
+<footer class="border-linea bg-noche-profunda text-tenue mt-20 border-t pt-12 pb-14 text-sm">
+  <div class="container-wiki grid grid-cols-2 gap-8 md:grid-cols-[2fr_1fr_1fr]">
+    <div class="col-span-2 md:col-span-1">
+      <p class="font-title text-crema mb-2.5 text-xl font-bold">
+        <span class="text-oro mr-1" aria-hidden="true">
+          ✦
+        </span>{" "}
+        Noche de Ánimas
+      </p>
+      <p class="max-w-[42ch]">
+        Juego de cartas de ánimas y leyendas mexicanas. Las cartas son el origen; el videojuego 3D
+        se deriva de ellas.
+      </p>
+    </div>
+    {groups.map(({ title, links }) => (
+      <nav aria-label={title}>
+        <p class="eyebrow mb-2">{title}</p>
+        <ul class="grid gap-0.5">
+          {links.map((link) => (
+            <li>
+              <a href={url(link.path)} class={linkClass}>
+                {link.label}
+              </a>
+            </li>
+          ))}
+          {title === "Consulta" && (
+            <li>
+              <a href={REPOSITORY} class={linkClass}>
+                Repositorio ↗
+              </a>
+            </li>
+          )}
+        </ul>
+      </nav>
+    ))}
+  </div>
+</footer>

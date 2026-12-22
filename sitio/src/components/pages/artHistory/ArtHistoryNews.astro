@@ -1,0 +1,28 @@
+---
+import { ART_NEWS } from "@data/artNews";
+import { url } from "@utils/url";
+
+const formatDate = (date: string) =>
+  new Date(`${date}T00:00:00Z`).toLocaleDateString("es-MX", { dateStyle: "long", timeZone: "UTC" });
+---
+
+<section id="novedades" class="container-page pt-12">
+  <h2>Novedades</h2>
+  <ul class="mt-4 space-y-3">
+    {ART_NEWS.map(({ date, text, link }) => (
+      <li>
+        <time datetime={date} class="text-oro">
+          {formatDate(date)}
+        </time>{" "}
+        · {text}{" "}
+        {link && (
+          <a href={link.href.startsWith("https:") ? link.href : url(link.href)}>{link.label}</a>
+        )}
+      </li>
+    ))}
+  </ul>
+  <p class="meta mt-6">
+    También están documentados el arte sin marco de El Técnico con su asistente y la versión
+    original de Manifestar. Sus registros carecen de fecha exacta.
+  </p>
+</section>

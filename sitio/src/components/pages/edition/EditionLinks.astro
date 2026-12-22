@@ -1,0 +1,51 @@
+---
+import { oficial, type Edicion } from "@lib/editions";
+import { url } from "@utils/url";
+
+interface Props {
+  edition: Edicion;
+  editionKey: string;
+}
+
+const { edition, editionKey } = Astro.props;
+const isOfficial = editionKey === oficial;
+const provisional = edition.cartas.filter(
+  (card) => "estado" in card && card.estado === "provisional_conservado",
+);
+
+const links = [
+  { href: `cartas.html?edicion=${editionKey}`, label: "Buscar en esta edición" },
+  { href: "ediciones.html", label: "Ver las tres ediciones" },
+  ...(isOfficial
+    ? [
+        {
+          href: "web/ediciones/noche-de-animas-edicion-03-tabloide.pdf",
+          label: "Abrir PDF en tabloide",
+        },
+        { href: "rasgos-del-anima.html", label: "Rasgos del ánima · v7" },
+      ]
+    : [
+        {
+          href: `web/ediciones/noche-de-animas-edicion-${editionKey}.zip`,
+          label: "Descargar ZIP para jugar",
+        },
+      ]),
+  { href: `web/ediciones/${editionKey}.json`, label: "Ver manifiesto" },
+  ...(isOfficial ? [{ href: "retoques-arte.html", label: "Revisión de arte" }] : []),
+];
+---
+
+<section id="recursos">
+  <div class="flex flex-wrap gap-4">
+    {links.map(({ href, label }) => (
+      <a href={url(href)}>{label}</a>
+    ))}
+  </div>
+  {provisional.length > 0 && (
+    <p class="text-tenue mt-4">
+      Provisionales conservados en esta edición:{" "}
+      {provisional.map(({ nombre }) => nombre).join(", ")}.
+    </p>
+  )}
+  <p class="meta mt-4">Las identidades y los Espantos revelan información de juego.</p>
+</section>

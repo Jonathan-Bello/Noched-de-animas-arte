@@ -1,0 +1,25 @@
+---
+// Carta a la izquierda y explicación a la derecha.
+import CardFigure from "@components/cards/CardFigure.astro";
+import { url } from "@utils/url";
+
+interface Props {
+  name: string;
+  image: string;
+}
+
+const { name, image } = Astro.props;
+---
+
+<div class="grid items-start gap-4 sm:grid-cols-[clamp(13rem,34%,17.5rem)_minmax(0,1fr)] sm:gap-5">
+  <a
+    href={url(image)}
+    class="block w-fit max-w-full justify-self-center sm:justify-self-start"
+    aria-label={`Ver carta completa de ${name}`}
+  >
+    <CardFigure src={image} alt={name} width={280} />
+  </a>
+  <div class="min-w-0">
+    <slot />
+  </div>
+</div>

@@ -1,0 +1,43 @@
+{
+  "region": "Altiplano central y golfo (mexicas, totonacos)",
+  "raiz": "Prehispánica",
+  "entrada": "En el cruce de caminos lloran cinco mujeres.",
+  "origen": [
+    "Las cihuateteo eran mujeres muertas en su primer parto, honradas como diosas que acompañaban al Sol desde el mediodía hasta el ocaso.",
+    "En relatos mexicas se aparecen en cruces de caminos. Las representaciones del Golfo aportan un contexto visual distinto, como las figuras de barro conservadas en El Zapotal."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Las cihuateteo totonacas, mujeres divinizadas al morir en el parto",
+      "autor": "México Desconocido",
+      "tipo": "divulgación",
+      "url": "https://www.mexicodesconocido.com.mx/cihuateteo-totonacas.html"
+    },
+    {
+      "titulo": "Museo de Sitio El Zapotal",
+      "autor": "Secretaría de Cultura",
+      "medio": "Sistema de Información Cultural",
+      "anio": "",
+      "tipo": "Registro de museo",
+      "url": "https://sic.gob.mx/ficha.php?table=museo&table_id=134"
+    }
+  ],
+  "aspecto": "Mujer de rostro de calavera con flores en el cabello.",
+  "variantes": [
+    {
+      "titulo": "Centro de México",
+      "texto": "En el imaginario mexica, el cruce de caminos es un lugar de encuentro con estas figuras. La relación con la muerte en el parto y el recorrido del Sol explica su carácter sagrado y peligroso.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "El Zapotal, Veracruz",
+      "texto": "El museo de sitio conserva figuras de barro identificadas como Señoras de la Tierra. Es una referencia material que permite comparar la representación del Golfo con el motivo del cruce que usa la carta.",
+      "fuentes": [1, 2]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad usa el cruce como signo de una presencia que puede llegar desde más de una dirección. La escena se apoya en el lugar de encuentro, además de la figura.",
+    "espanto": "Encrucijada obliga a pasar por dos cacerías sucesivas. El regreso del peligro después del primer encuentro materializa la idea de tomar un camino y seguir dentro de su alcance."
+  },
+  "relacionadas": ["yohualtepuztli", "matlacihuatl"]
+}

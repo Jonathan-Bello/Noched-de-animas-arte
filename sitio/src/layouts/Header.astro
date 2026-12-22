@@ -1,0 +1,131 @@
+---
+import MenuIcon from "@components/icons/MenuIcon.astro";
+import CloseIcon from "@components/icons/CloseIcon.astro";
+import { GAME_3D_LINK, MAIN_LINKS, type NavSection } from "@data/navigation";
+import { url } from "@utils/url";
+
+interface Props {
+  section?: NavSection;
+}
+
+const { section } = Astro.props;
+
+const linkClass =
+  "flex min-h-11 items-center border-b-2 border-transparent text-base font-medium no-underline transition-colors duration-300 hover:no-underline lg:text-[0.9rem]";
+---
+
+<site-header
+  data-menu-open="false"
+  transition:name="site-header"
+  transition:animate="none"
+  class="border-linea bg-noche/95 fixed top-0 right-0 left-0 z-50 h-17 border-b backdrop-blur-sm"
+>
+  <div class="container-wiki relative flex h-full items-center justify-between gap-6">
+    <button
+      type="button"
+      data-menu-toggle
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="navigator-menu"
+      class="text-crema absolute z-10 cursor-pointer lg:hidden"
+    >
+      <MenuIcon class="size-8" data-icon-open />
+      <CloseIcon class="hidden size-8" data-icon-close />
+    </button>
+
+    <div class="flex w-full items-center justify-center lg:w-auto lg:justify-start">
+      <a
+        href={url("index.html")}
+        class="font-title text-crema text-lg font-bold whitespace-nowrap no-underline hover:no-underline lg:text-xl"
+      >
+        <span class="text-oro mr-1" aria-hidden="true">
+          ✦
+        </span>{" "}
+        Noche de Ánimas
+      </a>
+    </div>
+
+    <nav
+      id="navigator-menu"
+      data-menu
+      aria-label="Secciones"
+      class="border-linea bg-superficie invisible fixed -top-[100vh] right-0 left-0 max-h-[calc(100dvh-4.25rem)] overflow-y-auto border-b p-6 shadow-lg transition-[top,visibility] duration-300 ease-in-out motion-reduce:transition-none lg:visible lg:static lg:max-h-none lg:overflow-visible lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:transition-none"
+    >
+      <ul class="flex flex-col items-center gap-2 lg:flex-row lg:gap-7">
+        {MAIN_LINKS.map((link) => (
+          <li>
+            <a
+              href={url(link.path)}
+              data-nav-link
+              aria-current={link.section === section ? "page" : undefined}
+              class:list={[
+                linkClass,
+                "text-tenue hover:text-crema aria-[current=page]:border-oro aria-[current=page]:text-oro",
+              ]}
+            >
+              {link.label}
+            </a>
+          </li>
+        ))}
+        <li class="border-linea lg:border-l lg:pl-7">
+          <a
+            href={url(GAME_3D_LINK.path)}
+            data-nav-link
+            aria-current={section === GAME_3D_LINK.section ? "page" : undefined}
+            class:list={[
+              linkClass,
+              "text-petroleo-claro hover:text-crema aria-[current=page]:border-petroleo-claro",
+            ]}
+          >
+            {GAME_3D_LINK.label}
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</site-header>
+
+<script>
+  class SiteHeader extends HTMLElement {
+    connectedCallback() {
+      this.querySelector("[data-menu-toggle]")?.addEventListener("click", this.toggleMenu);
+      this.querySelectorAll("[data-nav-link]").forEach((link) =>
+        link.addEventListener("click", this.closeMenu),
+      );
+      this.addEventListener("keydown", this.onKeydown);
+      window.addEventListener("resize", this.onResize, { passive: true });
+    }
+
+    disconnectedCallback() {
+      window.removeEventListener("resize", this.onResize);
+    }
+
+    private setMenuOpen(open: boolean) {
+      this.dataset.menuOpen = String(open);
+      const menu = this.querySelector("[data-menu]");
+      menu?.classList.toggle("-top-[100vh]", !open);
+      menu?.classList.toggle("top-17", open);
+      menu?.classList.toggle("invisible", !open);
+      this.querySelector("[data-icon-open]")?.classList.toggle("hidden", open);
+      this.querySelector("[data-icon-close]")?.classList.toggle("hidden", !open);
+      const toggle = this.querySelector("[data-menu-toggle]");
+      toggle?.setAttribute("aria-expanded", String(open));
+      toggle?.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    }
+
+    private toggleMenu = () => this.setMenuOpen(this.dataset.menuOpen !== "true");
+    private closeMenu = () => this.setMenuOpen(false);
+
+    private onKeydown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") this.closeMenu();
+    };
+
+    private onResize = () => {
+      if (window.matchMedia("(min-width: 1024px)").matches) this.closeMenu();
+    };
+  }
+
+  if (!customElements.get("site-header")) {
+    customElements.define("site-header", SiteHeader);
+  }
+</script>

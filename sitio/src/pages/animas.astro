@@ -1,41 +1,19 @@
 ---
-import Wiki from "../layouts/Wiki.astro";
-import { animas, imagenCarta } from "../lib/animas";
-import { EVIDENCIAS, iconoEvidencia } from "../lib/datos";
-import { url } from "../lib/url";
+import Layout from "@layouts/Layout.astro";
+import AnimasBanner from "@components/pages/animas/AnimasBanner.astro";
+import AnimasEvidence from "@components/pages/animas/AnimasEvidence.astro";
+import AnimasGallery from "@components/pages/animas/AnimasGallery.astro";
 ---
-<Wiki titulo="Ánimas" descripcion="Las 21 ánimas de Noche de Ánimas: su leyenda, su origen y las fuentes que la inspiran." actual="animas">
-  <div class="wiki-ancho">
-    <header class="wiki-entrada-ficha">
-      <p class="wiki-rotulo">Bestiario de la casona</p>
-      <h1>Las 21 ánimas</h1>
-      <p class="wiki-entrada">Consulta las cartas de la edición 03, las variantes de las leyendas y cómo las adaptamos a los Espantos.</p>
-      <p><a href={url("retoques-arte.html")}>Consultar el plan de retoques de la edición 03</a></p>
-    </header>
-    <section class="wiki-bloque" aria-labelledby="t-evidencias">
-      <div class="wiki-seccion-cabeza">
-        <h2 id="t-evidencias">Siete evidencias</h2>
-        <p>Cada ánima deja tres de las siete evidencias. Ninguna combinación se repite, y cada par de evidencias aparece en exactamente tres ánimas: por eso se puede deducir quién es.</p>
-      </div>
-      <ul class="wiki-evidencias">
-        {EVIDENCIAS.map((e) => <li><img src={url(iconoEvidencia(e))} alt="" width="28" height="28" />{e}</li>)}
-      </ul>
-    </section>
-    <section class="wiki-bloque" aria-label="Ánimas">
-      <ul class="wiki-galeria wiki-galeria-cartas">
-        {animas.map((a) => (
-          <li>
-            <a href={url(`animas/${a.id}.html`)}>
-              <img src={url(imagenCarta(a.identidad))} alt={`Carta de ${a.nombre}`} loading="lazy" decoding="async" style={`view-transition-name: anima-${a.id}`} />
-              <span class="wiki-galeria-nombre">{a.nombre}</span>
-              <span class="wiki-meta">{a.lore.region}</span>
-              <span class="wiki-evidencias-mini" aria-label={`Evidencias: ${a.evidencias.map((e) => e.nombre).join(", ")}`}>
-                {a.evidencias.map((e) => <img src={url(e.icono)} alt="" width="18" height="18" title={e.nombre} />)}
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
+
+<Layout
+  title="Ánimas"
+  description="Las 21 ánimas de Noche de Ánimas: su leyenda, su origen y las fuentes que la inspiran."
+  section="animas"
+  wiki
+>
+  <div class="container-wiki">
+    <AnimasBanner />
+    <AnimasEvidence />
+    <AnimasGallery />
   </div>
-</Wiki>
+</Layout>

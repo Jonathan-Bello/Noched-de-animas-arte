@@ -1,0 +1,33 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import { eventos } from "@lib/archive";
+
+const dateFormat = new Intl.DateTimeFormat("es-MX", { dateStyle: "long", timeZone: "UTC" });
+---
+
+<WikiSection id="historial" title="Historial del archivo">
+  <ol>
+    {eventos.map((event) => (
+      <li
+        id={event.id}
+        class="border-linea grid gap-x-5 gap-y-2.5 border-b py-4 sm:grid-cols-[minmax(9rem,1fr)_3fr]"
+      >
+        <div class="meta">
+          {event.fecha ? (
+            <time datetime={event.fecha}>{dateFormat.format(new Date(event.fecha))}</time>
+          ) : (
+            "Fecha sin documentar"
+          )}
+          <span class="text-oro block capitalize">{event.tipo}</span>
+        </div>
+        <div>
+          <h3>{event.titulo}</h3>
+          <p>{event.alcance}</p>
+          <p class="meta">
+            {event.version} · <a href={event.evidencia.href}>{event.evidencia.titulo}</a>
+          </p>
+        </div>
+      </li>
+    ))}
+  </ol>
+</WikiSection>

@@ -1,0 +1,21 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import type { Rol } from "@lib/characters";
+import { url } from "@utils/url";
+
+interface Props {
+  role: Rol;
+}
+
+const { role } = Astro.props;
+---
+
+<WikiSection id="ilustracion" title="Ilustración">
+  <p>
+    {role.escena} La ilustración está aprobada sin marco; la carta terminada se arma con el
+    encabezado y el emblema de su familia.
+  </p>
+  <p>
+    <a href={url(role.ilustracion)}>Abrir la ilustración completa</a>
+  </p>
+</WikiSection>

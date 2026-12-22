@@ -1,0 +1,15 @@
+---
+// Título de sección con su explicación al lado (encima en móvil).
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<div class="mb-7 grid items-end gap-x-12 gap-y-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
+  <h2 class="mb-0">{title}</h2>
+  <p class="text-tenue">
+    <slot />
+  </p>
+</div>

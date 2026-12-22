@@ -1,0 +1,31 @@
+---
+import CardIcon from "@components/icons/CardIcon.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import examples from "@data/iconExamples.json";
+
+type BandItem = string | { icon: string; struck?: boolean };
+---
+
+<WikiSection id="ejemplos" title="Cartas armadas solo con íconos">
+  <p>
+    Así queda la banda de cada carta sin una línea de texto. Ninguna pasa de cinco íconos. Debajo,
+    lo que debe entender quien la lee.
+  </p>
+  <ul class="mt-4 grid grid-cols-[repeat(auto-fill,minmax(min(100%,17rem),1fr))] gap-3">
+    {examples.map(({ name, band, reading }) => (
+      <li class="panel p-4">
+        <h3 class="text-base">{name}</h3>
+        <p class="bg-noche-profunda flex flex-wrap items-center gap-2 rounded-lg p-3 text-lg font-bold">
+          {(band as BandItem[]).map((item) =>
+            typeof item === "string" ? (
+              <span>{item}</span>
+            ) : (
+              <CardIcon id={item.icon} struck={item.struck} class="size-7" />
+            ),
+          )}
+        </p>
+        <p class="meta mt-2">{reading}</p>
+      </li>
+    ))}
+  </ul>
+</WikiSection>

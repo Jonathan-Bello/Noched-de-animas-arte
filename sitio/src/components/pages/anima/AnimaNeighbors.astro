@@ -1,0 +1,20 @@
+---
+import type { Anima } from "@lib/animas";
+import { url } from "@utils/url";
+
+interface Props {
+  previous: Anima;
+  next: Anima;
+}
+
+const { previous, next } = Astro.props;
+---
+
+<nav class="border-linea flex justify-between gap-4 border-t py-8" aria-label="Otras ánimas">
+  <a href={url(`animas/${previous.id}.html`)} rel="prev">
+    ← {previous.nombre}
+  </a>
+  <a href={url(`animas/${next.id}.html`)} rel="next" class="text-right">
+    {next.nombre} →
+  </a>
+</nav>

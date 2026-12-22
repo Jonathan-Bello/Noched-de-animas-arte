@@ -1,0 +1,43 @@
+{
+  "region": "Ciudad de México y hospitales de todo el país",
+  "raiz": "Leyenda urbana del siglo XX",
+  "entrada": "Me arregló la sábana. Nadie la había llamado.",
+  "origen": [
+    "Una versión popular la llama Eulalia y sitúa la historia en el antiguo Hospital de San Pablo, asociado al Hospital Juárez de México. El desengaño con un médico y el descuido de sus pacientes forman parte de esa narración.",
+    "Su fantasma, de uniforme impecable, atiende a los enfermos en momentos críticos y desaparece cuando intentan darle las gracias."
+  ],
+  "fuentes": [
+    {
+      "titulo": "La leyenda de la Planchada, la enfermera a quien le rompieron el corazón",
+      "autor": "México Desconocido",
+      "tipo": "divulgación",
+      "url": "https://www.mexicodesconocido.com.mx/la-leyenda-de-la-planchada-la-enfermera-a-quien-le-rompieron-el-corazon.html"
+    },
+    {
+      "titulo": "La Planchada, enfermera fantasma de los hospitales mexicanos",
+      "autor": "Eduardo Luna Ordaz",
+      "medio": "Revista de Literaturas Populares",
+      "anio": "2006",
+      "tipo": "Recopilación de tradición oral",
+      "url": "https://ru.atheneadigital.filos.unam.mx/jspui/handle/FFYL_UNAM/6812"
+    }
+  ],
+  "aspecto": "Enfermera de uniforme almidonado y cofia.",
+  "variantes": [
+    {
+      "titulo": "El relato del Hospital Juárez",
+      "texto": "La versión de Eulalia explica la ronda como un deber que la enfermera sigue cumpliendo después de morir. El uniforme perfectamente planchado permite reconocer a la visitante sin necesidad de que diga su nombre.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Otros hospitales mexicanos",
+      "texto": "La recopilación de Luna Ordaz documenta la circulación de la enfermera visitante en distintos hospitales de la Ciudad de México y del país. El encuentro con el personal o con pacientes puede contarse sin la misma historia de amor.",
+      "fuentes": [2]
+    }
+  ],
+  "juego": {
+    "identidad": "El uniforme y la ronda permiten reconocer a la enfermera sin explicaciones. La carta transforma una visita que también se cuenta como benévola en una presencia que sigue su recorrido aun cuando las puertas están cerradas.",
+    "espanto": "Ronda nocturna hace inútil Esconderse. La enfermera revisa sucesivamente los lugares donde alguien podría ocultarse. La cacería convierte ese recorrido en una regla de la casona."
+  },
+  "relacionadas": ["llorona", "aparecido"]
+}

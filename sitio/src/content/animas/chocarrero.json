@@ -1,0 +1,45 @@
+{
+  "region": "Tradición léxica mexicana y motivo doméstico compartido",
+  "raiz": "Término documentado y personaje compuesto para el juego",
+  "entrada": "Alguien se reía cada vez que caía una taza.",
+  "origen": [
+    "En el español de México, «chocarrero» alude al carácter burlón. La expresión «espíritu chocarrero» figura también en un vocabulario mixteco publicado por la Secretaría de Cultura.",
+    "La casona reúne ese nombre y el motivo del espíritu que mueve objetos en un personaje propio. El registro de la expresión documenta su uso, sin establecer una biografía, un lugar de nacimiento o una versión única de la leyenda."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Chocarrero",
+      "autor": "El Colegio de México",
+      "medio": "Diccionario del español de México",
+      "anio": "",
+      "tipo": "Referencia lingüística",
+      "url": "https://dem.colmex.mx/ver/chocarrero"
+    },
+    {
+      "titulo": "Participa y aprende dialecto mixteco",
+      "autor": "Centro de Información y Documentación Alberto Beltrán",
+      "medio": "Secretaría de Cultura",
+      "anio": "",
+      "tipo": "Registro impreso de vocabulario",
+      "url": "https://cid-albertobeltran.cultura.gob.mx/wp-content/uploads/2026/01/Participa-aprende-dialecto-mixteco-.pdf#page=66"
+    }
+  ],
+  "aspecto": "Un fantasma femenino blanco y burlón que lanza platos y sillas.",
+  "variantes": [
+    {
+      "titulo": "El término en México",
+      "texto": "El Diccionario del español de México permite rastrear la idea de la burla en la palabra. La aparición del nombre en un vocabulario mixteco indica un uso publicado de la locución, con un alcance documental distinto al de una leyenda narrada.",
+      "fuentes": [1, 2]
+    },
+    {
+      "titulo": "Un espíritu doméstico para la casona",
+      "texto": "Para el juego, el motivo doméstico se ubica entre muebles y trastes de una cocina. Esta ubicación y la acción del tornado son decisiones de la baraja. Las travesuras del Chaneque sirven de contraste temático desde otro entorno.",
+      "fuentes": [1, 2]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad se construye alrededor de una presencia que altera lo cotidiano. La cocina y su utilería hacen legible esa intervención en un espacio doméstico.",
+    "espanto": "Tornado de objetos hace que una mano grande cueste más cordura antes de la cacería. La regla convierte la acumulación de objetos y el desorden de la ilustración en una desventaja para quien carga más."
+  },
+  "relacionadas": ["chaneque", "cucuy"]
+}

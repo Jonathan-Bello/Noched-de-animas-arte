@@ -1,0 +1,50 @@
+---
+import WikiHeader from "@components/ui/WikiHeader.astro";
+import { estadoFrente, imagenCarta, type Anima } from "@lib/animas";
+import { url } from "@utils/url";
+
+interface Props {
+  anima: Anima;
+}
+
+const { anima } = Astro.props;
+const image = url(imagenCarta(anima.identidad));
+const facts = [
+  { term: "Región", description: anima.lore.region },
+  { term: "Raíz", description: anima.lore.raiz },
+];
+---
+
+<WikiHeader
+  parent={{ label: "Ánimas", href: url("animas.html") }}
+  eyebrow={String(anima.numero).padStart(2, "0")}
+  title={anima.nombre}
+  intro={anima.lore.entrada}
+>
+  <dl class="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+    {facts.map(({ term, description }) => (
+      <div>
+        <dt class="eyebrow">{term}</dt>
+        <dd>{description}</dd>
+      </div>
+    ))}
+  </dl>
+  <figure slot="media" class="w-full max-w-80 justify-self-center">
+    <a href={image}>
+      <img
+        src={image}
+        alt={`Carta de identidad de ${anima.nombre}`}
+        width="580"
+        height="880"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        transition:name={`anima-${anima.id}`}
+        class="shadow-carta w-full rounded-[10px]"
+      />
+    </a>
+    <figcaption class="mt-2.5 text-center">
+      Identidad · Edición 03 · {estadoFrente(anima.identidad)}
+    </figcaption>
+  </figure>
+</WikiHeader>

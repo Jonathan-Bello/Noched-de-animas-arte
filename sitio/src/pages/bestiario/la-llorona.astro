@@ -1,15 +1,7 @@
 ---
-// La ficha de prueba de La Llorona pasó a animas/llorona.html. Se conserva la ruta para no romper enlaces.
-import { url } from "../../lib/url";
-const destino = url("animas/llorona.html");
+import Redirect from "@layouts/Redirect.astro";
 ---
-<!doctype html>
-<html lang="es-MX">
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="refresh" content={`0; url=${destino}`} />
-    <link rel="canonical" href={destino} />
-    <title>La Llorona · Noche de Ánimas</title>
-  </head>
-  <body><p><a href={destino}>La Llorona</a></p></body>
-</html>
+
+<Redirect title="La Llorona" to="animas/llorona.html">
+  La ficha de La Llorona está en la sección de ánimas.
+</Redirect>

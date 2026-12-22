@@ -1,0 +1,20 @@
+---
+import EvidenceTag from "@components/ui/EvidenceTag.astro";
+import SectionIntro from "@components/ui/SectionIntro.astro";
+import WikiSection from "@components/ui/WikiSection.astro";
+import { EVIDENCIAS } from "@lib/catalog";
+---
+
+<WikiSection id="evidencias">
+  <SectionIntro title="Siete evidencias">
+    Cada ánima deja tres de las siete evidencias. Ninguna combinación se repite, y cada par de
+    evidencias aparece en exactamente tres ánimas: por eso se puede deducir quién es.
+  </SectionIntro>
+  <ul class="flex flex-wrap gap-2">
+    {EVIDENCIAS.map((name) => (
+      <li>
+        <EvidenceTag name={name} size="md" />
+      </li>
+    ))}
+  </ul>
+</WikiSection>

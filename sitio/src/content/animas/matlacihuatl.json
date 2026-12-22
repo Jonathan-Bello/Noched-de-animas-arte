@@ -1,0 +1,43 @@
+{
+  "region": "Veracruz, Oaxaca y centro de México",
+  "raiz": "Mesoamericana (náhuatl: «mujer de la red»)",
+  "entrada": "Junto al río, su cabello parecía una red.",
+  "origen": [
+    "Se presenta como una mujer hermosa de cabello largo, a veces con el rostro de alguien conocido. Al acercarse se transforma: rostro de calavera, patas de animal o cuernos.",
+    "Acecha cerros, ríos y pozos; seduce a borrachos, infieles y caminantes nocturnos y les roba el alma, que los lleva a la locura o la muerte. En Oaxaca se le llama Matlacihua."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Orígenes y función social de la Matlazihua y la Matki",
+      "autor": "Donají Cuéllar Escamilla",
+      "medio": "El Pez y la Flecha 3 (7), Universidad Veracruzana",
+      "anio": "2023",
+      "tipo": "académica",
+      "url": "https://elpezylaflecha.uv.mx/index.php/elpezylaflecha/article/download/119/103/223"
+    },
+    {
+      "titulo": "La Matlacihua, una leyenda viva",
+      "autor": "La Razón",
+      "tipo": "periodística",
+      "url": "https://www.razon.com.mx/cultura/la-matlacihua-una-leyenda-viva/"
+    }
+  ],
+  "aspecto": "Mujer de cabello larguísimo trenzado como red.",
+  "variantes": [
+    {
+      "titulo": "Matlazihua en Oaxaca",
+      "texto": "El estudio de la Universidad Veracruzana contrasta versiones oaxaqueñas en las que la aparición atrae a caminantes. A medida que cambia la comunidad, cambian el aspecto de la mujer y el lugar del encuentro.",
+      "fuentes": [1]
+    },
+    {
+      "titulo": "Matki en Veracruz",
+      "texto": "El mismo estudio compara la Matki y explica la importancia del encanto donde habita. Es un personaje relacionado por la estructura del encuentro, y la comparación permite mantener su contexto propio.",
+      "fuentes": [1]
+    }
+  ],
+  "juego": {
+    "identidad": "La identidad muestra un señuelo y reserva el peligro para cuando el caminante ya se ha acercado. Las rocas y el entorno ayudan a ubicar la aparición.",
+    "espanto": "La red convierte la atracción en una cacería que alcanza al grupo. El Rosario queda inutilizado para dar peso al motivo de quedar atrapado por el engaño."
+  },
+  "relacionadas": ["xtabay", "cihuateteo"]
+}

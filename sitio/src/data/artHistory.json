@@ -1,0 +1,361 @@
+{
+  "redesigns": [
+    ["e05", "Luces parpadeantes"],
+    ["e06", "Marcas en el espejo"],
+    ["id20", "La Mulata de Córdoba"],
+    ["o01", "Radio"],
+    ["o02", "Tablilla espiritista"],
+    ["o03", "Mano del mono"],
+    ["o05", "Espejo de plata"]
+  ],
+  "deliveries": [
+    {
+      "title": "Expansion Roles Arte v03",
+      "pieces": [
+        {
+          "name": "curandero",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "detective",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "devota",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "guardaespaldas",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "improvisador",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "sensitivo",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "tecnico",
+          "status": "Identidad histórica aprobada"
+        },
+        {
+          "name": "vigia",
+          "status": "Identidad histórica aprobada"
+        }
+      ]
+    },
+    {
+      "title": "Expansion Testigos v01",
+      "pieces": [
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        }
+      ]
+    },
+    {
+      "title": "Expansion Testigos v02",
+      "pieces": [
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "amalia curandera",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "fermin detective",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "ines sensitiva",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "mateo padre",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "rafael tecnico",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "Estudio de personaje",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "tomas detective",
+          "status": "Entrega histórica"
+        }
+      ]
+    },
+    {
+      "title": "sources",
+      "pieces": [
+        {
+          "name": "e05",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "e06",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "id20",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "o01",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "o02",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "o03",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "o05",
+          "status": "Entrega histórica"
+        }
+      ]
+    },
+    {
+      "title": "Noche de Animas Espiritu v10",
+      "pieces": [
+        {
+          "name": "manifestar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "manifestar alternativa",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "velar",
+          "status": "Entrega histórica"
+        }
+      ]
+    },
+    {
+      "title": "Noche de Animas Roles v04",
+      "pieces": [
+        {
+          "name": "curandero",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "detective",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "devota",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "guardaespaldas",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "improvisador",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "manifestar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso espiritu",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso roles",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso roles gris",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "sensitivo",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "tecnico",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "velar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "vigia",
+          "status": "Entrega histórica"
+        }
+      ]
+    },
+    {
+      "title": "Noche de Animas Roles v05",
+      "pieces": [
+        {
+          "name": "curandero",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "detective",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "devota",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "guardaespaldas",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "improvisador",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "manifestar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso espiritu",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso roles",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso roles gris",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "sensitivo",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "tecnico",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "velar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "vigia",
+          "status": "Entrega histórica"
+        }
+      ]
+    },
+    {
+      "title": "Noche de Animas Roles v09",
+      "pieces": [
+        {
+          "name": "curandero",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "detective",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "devota",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "devota muerto",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "guardaespaldas",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "improvisador",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "manifestar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso espiritu",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso roles",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "reverso roles gris",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "sensitivo",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "tecnico",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "tecnico asistente fantasma",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "tecnico muerto",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "velar",
+          "status": "Entrega histórica"
+        },
+        {
+          "name": "vigia",
+          "status": "Entrega histórica"
+        }
+      ]
+    }
+  ]
+}

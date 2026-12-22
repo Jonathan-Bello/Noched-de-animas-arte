@@ -1,0 +1,19 @@
+---
+import WikiSection from "@components/ui/WikiSection.astro";
+import { kit } from "@lib/tools";
+import { url } from "@utils/url";
+---
+
+<WikiSection id="arte-conceptual" title="Referencias de diseño">
+  <p>
+    Cada ficha usa el frente de la edición 03. Abre la carta para verla a tamaño completo. Los
+    detalles del termómetro, la lámpara UV, la grabadora y el detector EMF salen directamente de la
+    ilustración del <a href="#kit">Kit de campo</a>, elegida en{" "}
+    <a href={url(kit.frente.archivo)}>Dictado Casona 06</a>.
+  </p>
+  <p>
+    Compara las formas y los controles que deben repetirse al volver a ilustrar un aparato. Cada
+    ficha indica qué rasgo aporta el objeto real. Las propuestas básicas de cámara, espejo y sensor
+    de gases están pendientes de aprobación.
+  </p>
+</WikiSection>

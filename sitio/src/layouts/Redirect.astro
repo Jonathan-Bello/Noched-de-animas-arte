@@ -1,0 +1,31 @@
+---
+// Conserva una dirección antigua y lleva a la nueva, con todo y ancla.
+import { url } from "@utils/url";
+
+interface Props {
+  title: string;
+  to: string;
+}
+
+const { title, to } = Astro.props;
+const destination = url(to);
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <script is:inline define:vars={{ destination }}>
+      location.replace(destination + location.hash);
+    </script>
+    <meta http-equiv="refresh" content={`1; url=${destination}`} />
+    <link rel="canonical" href={new URL(destination, Astro.site)} />
+    <title>{title} | Noche de Ánimas</title>
+  </head>
+  <body>
+    <p>
+      <slot /> <a href={destination}>Ir a la página</a>
+    </p>
+  </body>
+</html>
