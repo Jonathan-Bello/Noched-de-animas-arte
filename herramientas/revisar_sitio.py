@@ -7,7 +7,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / "sitio/dist"
 LFS_HOST = "media.githubusercontent.com"
 
 
@@ -32,7 +32,7 @@ class Page(HTMLParser):
             self.links.extend((tag, url) for url in urls)
 
 
-def inspect(root):
+def inspect(root, base=""):
     pages = {}
     for path in sorted(root.rglob("*.html")):
         if any(part.startswith(".") or part in {"node_modules", "objetos"} for part in path.relative_to(root).parts):
@@ -50,7 +50,11 @@ def inspect(root):
                 errors.append(f"{name}: carga LFS automática: {link}")
             if url.scheme or url.netloc:
                 continue
-            target = (path.parent / unquote(url.path)).resolve() if url.path else path
+            route = unquote(url.path)
+            if base and (route == base or route.startswith(base + "/")):
+                target = (root / route[len(base):].lstrip("/")).resolve()
+            else:
+                target = (path.parent / route).resolve() if route else path
             if target.is_dir():
                 target /= "index.html"
             if not target.is_relative_to(root) or not target.is_file():
@@ -67,8 +71,9 @@ def inspect(root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--raiz", type=Path, default=ROOT)
+    parser.add_argument("--base", default="", help="base de las direcciones absolutas, como /Noched-de-animas-arte")
     args = parser.parse_args()
-    pages, errors = inspect(args.raiz.resolve())
+    pages, errors = inspect(args.raiz.resolve(), args.base.rstrip("/"))
     for error in errors:
         print(error, file=sys.stderr)
     print(f"{len(pages)} páginas, {len(errors)} incidencias.")
