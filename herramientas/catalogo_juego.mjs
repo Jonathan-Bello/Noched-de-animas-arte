@@ -95,8 +95,3 @@ for (const [m, t] of MAZOS) {
 md += "## Reversos\n\n| Id | Para | Id arte | Arte |\n|---|---|---|---|\n" + REVERSOS.map((r) => `| \`${r.id}\` | ${r.nombre} | ${r.id_arte ? "`" + r.id_arte + "`" : "—"} | ${E[r.estado_arte]} |`).join("\n") + "\n";
 writeFileSync(join(R, "fabrica/CARTAS_DEL_JUEGO.md"), md);
 console.log(`${cartas.length} caras, ${total} cartas físicas`, cuenta);
-
-// Mantener las vistas estáticas sincronizadas con la misma edición del catálogo.
-for (const script of ["galeria_roles.py", "tablero_produccion.py"]) {
-  execFileSync("python3", [join(R, "herramientas", script)], { stdio: "inherit" });
-}
