@@ -1,2 +1,2 @@
-Copia de app/ del repo del juego, commit 30ceb63cb02e59349f787d103eecfc3ff34d04d6.
+Copia de app/ del repo del juego, commit 69aa0b131a3bf94facb532ca085101f5296fecd8.
 No editar aquí: usar herramientas/sincronizar_juego.py.
