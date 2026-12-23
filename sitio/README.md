@@ -70,23 +70,24 @@ Desarrollado por Jonathan Alexis Bello López.
 
 ## Dónde se cambia cada cosa
 
-| Quiero cambiar…                                    | Archivo                                                        |
-| -------------------------------------------------- | -------------------------------------------------------------- |
-| El menú o los enlaces del pie                      | `src/data/navigation.ts`                                       |
-| Colores, tipografías y clases comunes              | `src/styles/global.css`                                        |
-| El encabezado o el pie                             | `src/layouts/Header.astro`, `src/layouts/Footer.astro`         |
-| SEO, fuentes y estructura general                  | `src/layouts/Layout.astro`                                     |
-| Una sección de una página                          | `src/components/pages/<página>/<Página><Bloque>.astro`         |
-| El orden de las secciones                          | `src/pages/<página>.astro`                                     |
-| La explicación de la partida y los modos           | `src/data/game.ts`                                             |
-| El lore y las fuentes de un ánima                  | `src/content/animas/<id>.json`                                 |
-| Las novedades del Historial de arte                | `src/data/artNews.ts`                                          |
-| Paletas, medidas y ejemplos del sistema de diseño  | `src/data/designSystem.ts`                                     |
-| Los pasos de Cómo colaborar                        | `src/data/contribute.ts`                                       |
-| Contacto, crédito y titular                        | `src/data/site.json` (con `null` se muestra «Por definir»)     |
-| Qué necesita una pieza pendiente                   | `src/data/production.json` (`"abierta": true` activa el botón) |
-| Qué hace una carta, sus copias o su estado de arte | El catálogo del juego, con `herramientas/catalogo_juego.mjs`   |
-| El arte de una edición                             | `web/ediciones/03.json`, siguiendo el proceso de `AGENTS.md`   |
+| Quiero cambiar…                                    | Archivo                                                               |
+| -------------------------------------------------- | --------------------------------------------------------------------- |
+| El menú o los enlaces del pie                      | `src/data/navigation.ts`                                              |
+| Colores, tipografías y clases comunes              | `src/styles/global.css`                                               |
+| El encabezado o el pie                             | `src/layouts/Header.astro`, `src/layouts/Footer.astro`                |
+| SEO, fuentes y estructura general                  | `src/layouts/Layout.astro`                                            |
+| Una sección de una página                          | `src/components/pages/<página>/<Página><Bloque>.astro`                |
+| El orden de las secciones                          | `src/pages/<página>.astro`                                            |
+| La explicación de la partida y los modos           | `src/data/game.ts`                                                    |
+| El lore y las fuentes de un ánima                  | `src/content/animas/<id>.json`                                        |
+| Las novedades del Historial de arte                | `src/data/artNews.ts`                                                 |
+| Paletas, medidas y ejemplos del sistema de diseño  | `src/data/designSystem.ts`                                            |
+| Los pasos de Cómo colaborar                        | `src/data/contribute.ts`                                              |
+| Contacto, crédito y titular                        | `src/data/site.json` (con `null` se muestra «Por definir»)            |
+| Qué necesita una pieza pendiente                   | `src/data/production.json` (`"abierta": true` activa el botón)        |
+| Qué hace una carta, sus copias o su estado de arte | El catálogo del juego, con `herramientas/catalogo_juego.mjs`          |
+| La mesa jugable, la libreta o el reglamento        | `app/` del repo del juego y luego `herramientas/sincronizar_juego.py` |
+| El arte de una edición                             | `web/ediciones/03.json`, siguiendo el proceso de `AGENTS.md`          |
 
 Cada página de `src/pages/` importa las secciones de su carpeta: abre la página, busca el componente y ahí está el código.
 
@@ -126,6 +127,7 @@ src/
 - El sitio nunca carga archivos de Git LFS. `preparar.mjs` descarta cualquier puntero.
 - De `fabrica/` solo se publica un extracto de `catalogo_juego.json`, sin los textos de identidades y Espantos.
 - La interactividad son Web Components con `data-*`. Si un componente lee la URL, debe esperar a `astro:page-load`: al conectarse, `ClientRouter` aún no la ha cambiado.
+- `web/juego/` es una copia de la mesa del repo del juego y no se edita ahí. `web/mesa/` conserva arte y el reglamento v5 que usan las ediciones y los lotes de revisión.
 - El archivo 3D lee `catalogo/archivo-3d.json`, que separa conceptos, hojas históricas y modelos. No incorporar fotografías personales ni el GDD privado.
 
 ## Publicar

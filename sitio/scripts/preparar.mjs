@@ -37,6 +37,8 @@ const COPIAR = [
   ),
 ];
 
+const REGLAMENTO_V5 = join(REPO, "web/mesa/reglamento.html");
+
 const esPunteroLFS = (f) => {
   const st = statSync(f);
   if (st.size > 300) return false;
@@ -54,6 +56,8 @@ for (const rel of COPIAR) {
   cpSync(origen, join(PUBLIC, rel), {
     recursive: true,
     filter: (f) => {
+      // El reglamento v5 es fuente de los paquetes de las ediciones 02 y 03, no una página.
+      if (f === REGLAMENTO_V5) return false;
       if (statSync(f).isFile() && esPunteroLFS(f)) {
         saltados++;
         return false;
