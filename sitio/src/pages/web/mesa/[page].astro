@@ -1,0 +1,13 @@
+---
+// La mesa se mudó a web/juego/ al pasar al reglamento v7; estas direcciones ya estaban publicadas.
+import Redirect from "@layouts/Redirect.astro";
+
+export const getStaticPaths = () =>
+  ["index", "libreta", "reglamento"].map((page) => ({ params: { page } }));
+
+const { page } = Astro.params;
+---
+
+<Redirect title="El juego" to={`web/juego/${page}.html`}>
+  La mesa de juego cambió de dirección.
+</Redirect>

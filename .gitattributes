@@ -20,3 +20,6 @@ web/ediciones/[0-9][0-9]/frentes/*.webp -filter -diff -merge -text
 
 # Imagen para redes del sitio: se publica sin descargar LFS.
 sitio/public/og-default.jpg -filter -diff -merge -text
+
+# Mesa jugable que publica el sitio, copiada del repo del juego.
+web/juego/** -filter -diff -merge -text
