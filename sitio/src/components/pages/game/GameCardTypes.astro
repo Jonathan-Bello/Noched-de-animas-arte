@@ -2,7 +2,7 @@
 import CardFigure from "@components/cards/CardFigure.astro";
 import { cartas, imagenDe, imagenReverso, reversos, TIPOS } from "@lib/catalog";
 
-const types = TIPOS.map((type) => {
+const types = TIPOS.filter(({ id }) => cartas.some((card) => card.tipo === id)).map((type) => {
   const example = cartas.find((card) => card.tipo === type.id && imagenDe(card));
   return { ...type, example, back: reversos.find((back) => back.id === example?.reverso) };
 });

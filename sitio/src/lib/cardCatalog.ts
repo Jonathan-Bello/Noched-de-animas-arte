@@ -1,5 +1,5 @@
 // Fichas del buscador de cartas: frentes y reversos de las ediciones 02 y 03.
-import { TIPOS } from "./catalog";
+import { retiradas, TIPOS } from "./catalog";
 import {
   esReedicion,
   estadosEdicion,
@@ -19,6 +19,7 @@ export interface FichaCarta {
   tipo: string;
   estado?: EstadoEdicion;
   reedicion: boolean;
+  retirada: boolean;
   imagen: string;
   imagenReverso?: string;
   revision?: { nota: string; opciones?: { archivo: string; lote: string; opcion: string }[] };
@@ -39,6 +40,8 @@ export const edicionesConsultables = [
   { clave: "02", titulo: segunda.titulo, datos: segunda },
 ];
 
+const idsRetirados = new Set(retiradas.map(({ id }) => id));
+
 export const fichas: FichaCarta[] = edicionesConsultables.flatMap(({ clave, datos }) => {
   const reversos = new Map(
     datos.reversos.map(({ id, nombre, arte }) => [
@@ -57,6 +60,7 @@ export const fichas: FichaCarta[] = edicionesConsultables.flatMap(({ clave, dato
       tipo: carta.tipo,
       estado: carta.estado,
       reedicion: clave === oficial && esReedicion(carta),
+      retirada: idsRetirados.has(carta.id),
       imagen: recursoEdicion(clave, "frentes", carta.id, carta.frente.archivo),
       imagenReverso: reverso?.imagen,
       revision: carta.revision,
@@ -84,6 +88,7 @@ export const fichas: FichaCarta[] = edicionesConsultables.flatMap(({ clave, dato
       nombre: `Reverso · ${nombre}`,
       tipo: "reverso",
       reedicion: false,
+      retirada: idsRetirados.has(id),
       imagen,
       datos: [{ nombre: "Id del reverso", valor: id }],
     })),

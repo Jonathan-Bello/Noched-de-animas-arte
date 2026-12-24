@@ -35,7 +35,14 @@ const optionName = (option: string) =>
         Ver historial de esta carta
       </a>
     )}
-    {card.estado && !revision && <p class="meta mt-2">{estadosEdicion[card.estado]}</p>}
+    {card.retirada && (
+      <p class="mt-2">
+        Retirada del juego: desde las reglas v6 la sustituye la Bolsa del espíritu.
+      </p>
+    )}
+    {card.estado && !revision && !card.retirada && (
+      <p class="meta mt-2">{estadosEdicion[card.estado]}</p>
+    )}
     {revision && (
       <div class="meta mt-2">
         <p>{revision.nota}</p>

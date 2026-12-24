@@ -1,25 +1,12 @@
 ---
-import CardFigure from "@components/cards/CardFigure.astro";
 import SectionIntro from "@components/ui/SectionIntro.astro";
 import WikiSection from "@components/ui/WikiSection.astro";
-import { imagenDe } from "@lib/catalog";
-import { espiritus } from "@lib/characters";
 ---
 
 <WikiSection id="espiritus">
   <SectionIntro title="Espíritus">
     Cuando un investigador muere sigue jugando como espíritu: la misma figura en azul y verde
-    traslúcidos, con sus objetos propios.
+    traslúcidos, con sus objetos propios. En su turno saca dos fichas de la Bolsa del espíritu, que
+    pueden ayudar a los vivos o acercar el Alba.
   </SectionIntro>
-  <ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,22rem),1fr))] gap-5">
-    {espiritus.map((card) => (
-      <li class="flex items-start gap-4">
-        <CardFigure src={imagenDe(card)} alt={card.nombre} width={160} />
-        <div>
-          <h3>{card.nombre}</h3>
-          <p class="meta">{card.uso}</p>
-        </div>
-      </li>
-    ))}
-  </ul>
 </WikiSection>

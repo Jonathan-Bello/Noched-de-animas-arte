@@ -4,6 +4,7 @@ import PageHeader from "@components/ui/PageHeader.astro";
 import CardHistoryEditions from "@components/pages/cardHistory/CardHistoryEditions.astro";
 import CardHistoryVariants from "@components/pages/cardHistory/CardHistoryVariants.astro";
 import { cartasConHistorial, historialCarta } from "@lib/cardHistory";
+import { retiradas } from "@lib/catalog";
 import { url } from "@utils/url";
 
 export function getStaticPaths() {
@@ -12,6 +13,7 @@ export function getStaticPaths() {
 
 const { name } = Astro.props;
 const { primera, ediciones, variantes } = historialCarta(Astro.params.id);
+const retirada = retiradas.find((card) => card.id === Astro.params.id);
 ---
 
 <Layout
@@ -20,6 +22,12 @@ const { primera, ediciones, variantes } = historialCarta(Astro.params.id);
   section="cartas"
 >
   <PageHeader title={name} intro="Historial de ilustración">
+    {retirada && (
+      <p class="mt-4">
+        <strong>Carta retirada.</strong>{" "}
+        {`${retirada.retirada_desde}: la sustituye la ${retirada.sustituida_por}. Aquí se conserva su arte.`}
+      </p>
+    )}
     <p class="mt-4">
       <a href={url("cartas.html")}>Volver a Cartas</a>
     </p>

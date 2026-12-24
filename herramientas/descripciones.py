@@ -34,7 +34,7 @@ FAMILIAS = [
 ]
 ESTADO = {"conservar": "✅ Conservar", "rehacer": "🔁 Rehacer", "rol aprobado": "🟡 Ilustración aprobada · falta carta",
           "falta": "⬜ Falta", "documentación": "📄 Documentación",
-          "en espera": "⏸ En espera de reglas", "por decidir": "❔ Por decidir"}
+          "en espera": "⏸ En espera de reglas", "por decidir": "❔ Por decidir", "retirada": "🚫 Retirada"}
 
 salida, faltan = [], []
 for c in cat["cartas"]:
@@ -88,7 +88,7 @@ readme = ["# Descripciones del catálogo · segunda tirada", "",
           "| Familia | Cartas | Estado |", "|---|---|---|", *indice, "",
           "## Correcciones detectadas al revisar el arte",
           "- **Penitencia** (`es_anima`): se conserva la ilustración con cadenas; solo cambia el título «Cadenas» por «Penitencia» (confirmado).",
-          "- **Velar y Manifestar** muestran a los roles (Curandero y Detective); se rehacen con investigadores (confirmado).",
+          "- **Velar y Manifestar:** retiradas del juego desde las reglas v6; ya no se rehacen.",
           "- **Esconderse** muestra a un joven que no coincide con ningún investigador; pasa a ser Tomás.",
           "- **El Detective (Fermín)** cambia su vestuario a naranja para no confundirse con Tomás (confirmado). Su ilustración aprobada se recolorea.",
           "- **Cartas de reglas (R01–R05) y de consulta (Q1–Q5):** en espera. Se rehacen después de cerrar las reglas; las ideas quedan guardadas.",

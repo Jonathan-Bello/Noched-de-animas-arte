@@ -102,8 +102,7 @@ Dibujar primero la frase de la ficha en dos o tres valores. En herramientas el i
 
 ## Espíritus
 
-- **Velar** — Un espíritu aliado posa una mano traslúcida sobre el hombro de un investigador vivo. El abrigo y el fondo se ven a través de sus dedos.
-- **Manifestar** — Un compañero espectral levanta una carta del mazo para señalar una herramienta que los vivos habían pasado por alto. Enfocar la mano y la carta.
+Velar y Manifestar se retiraron del juego desde las reglas v6. No se ilustran más escenas para ellas.
 
 ## Frentes de reglas
 

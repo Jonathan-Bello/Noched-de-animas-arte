@@ -16,13 +16,15 @@ const artLabel =
     ? "Frente oficial · Tanda 03"
     : `Arte de la edición ${card.edicion}`) + (card.reedicion ? " · Reedición" : "");
 
-const pending = card.revision
-  ? "Retoque pendiente"
-  : card.estado === "provisional_conservado"
-    ? "Provisional"
-    : card.estado === "frente_por_confirmar"
-      ? "Versión por confirmar"
-      : undefined;
+const pending = card.retirada
+  ? "Retirada del juego"
+  : card.revision
+    ? "Retoque pendiente"
+    : card.estado === "provisional_conservado"
+      ? "Provisional"
+      : card.estado === "frente_por_confirmar"
+        ? "Versión por confirmar"
+        : undefined;
 ---
 
 <li

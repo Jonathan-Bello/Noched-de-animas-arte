@@ -11,7 +11,7 @@ Una descripción por carta para mantener el mazo homogéneo. Generado con `herra
 - Equipo atemporal: casete, botones físicos, pantallas sencillas; sin celulares.
 - Las cartas *Conservar* no se regeneran: son la referencia de acabado.
 
-**Total:** 🔁 Rehacer 59, ✅ Conservar 32, ⬜ Falta 2, 🟡 Ilustración aprobada · falta carta 8, ⏸ En espera de reglas 10
+**Total:** 🔁 Rehacer 57, 🚫 Retirada 2, ✅ Conservar 32, ⬜ Falta 2, 🟡 Ilustración aprobada · falta carta 8, ⏸ En espera de reglas 10
 
 | Familia | Cartas | Estado |
 |---|---|---|
@@ -24,12 +24,12 @@ Una descripción por carta para mantener el mazo homogéneo. Generado con `herra
 | [Espantos](espantos.md) | 21 | ✅ Conservar 8, 🔁 Rehacer 13 |
 | [Evidencias](evidencias.md) | 7 | ✅ Conservar 1, 🔁 Rehacer 6 |
 | [Roles (Los testigos de la casona)](roles.md) | 8 | 🟡 Ilustración aprobada · falta carta 8 |
-| [Cartas de espíritu](espiritus.md) | 2 | 🔁 Rehacer 2 |
+| [Cartas de espíritu](espiritus.md) | 2 | 🚫 Retirada 2 |
 | [Consulta, reglas y componentes](consulta-y-reglas.md) | 11 | ⏸ En espera de reglas 10, ⬜ Falta 1 |
 
 ## Correcciones detectadas al revisar el arte
 - **Penitencia** (`es_anima`): se conserva la ilustración con cadenas; solo cambia el título «Cadenas» por «Penitencia» (confirmado).
-- **Velar y Manifestar** muestran a los roles (Curandero y Detective); se rehacen con investigadores (confirmado).
+- **Velar y Manifestar:** retiradas del juego desde las reglas v6; ya no se rehacen.
 - **Esconderse** muestra a un joven que no coincide con ningún investigador; pasa a ser Tomás.
 - **El Detective (Fermín)** cambia su vestuario a naranja para no confundirse con Tomás (confirmado). Su ilustración aprobada se recolorea.
 - **Cartas de reglas (R01–R05) y de consulta (Q1–Q5):** en espera. Se rehacen después de cerrar las reglas; las ideas quedan guardadas.

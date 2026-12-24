@@ -293,7 +293,7 @@ function hombro(s, q, n) {
     s.hombroPts = (s.hombroPts ?? 0) + toma;
     if (m.hombroRoba)
         robarInv(s, g, m.hombroRoba);
-    usoRol(s, "guardaespaldas");
+    // La telemetría del rol la cuenta marca() con el evento de abajo; contarla aquí la duplicaba.
     log(s, `${g.nombre}, el guardaespaldas, da un paso al frente y carga con ${toma} de la cordura que iba a perder ${q.nombre}.`, "rol");
     marca(s, { k: "rol", de: g.asiento, rol: "guardaespaldas", a: q.asiento, n: -toma });
     return n - toma;
@@ -781,8 +781,13 @@ export function aplicar(s, a, opciones = {}) {
     }
     catch (e) {
         const decActual = s.hombroDec;
-        if (copia)
+        if (copia) {
+            // Object.assign no quita lo que la acción añadió (p. ej. famTurno), y al repetirla se saltaría su efecto.
+            for (const k of Object.keys(s))
+                if (!(k in copia))
+                    delete s[k];
             Object.assign(s, copia);
+        }
         if (e instanceof HombroPregunta) {
             // Se vuelve al estado previo a la acción y se pregunta al guardián; al responder se repite la acción con sus respuestas.
             const enRepeticion = copia.pendiente?.tipo === "hombro";

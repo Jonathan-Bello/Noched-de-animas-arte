@@ -40,12 +40,20 @@ export interface Reverso {
   id_arte: string | null;
   estado_arte: EstadoArte;
 }
+/** Carta que salió del juego; solo conserva su historial. */
+export interface CartaRetirada {
+  id: string;
+  nombre: string;
+  retirada_desde: string;
+  sustituida_por: string;
+}
 interface Catalogo {
   generado: string;
   juego: { commit: string };
   totales: { caras_distintas: number; cartas_fisicas: number };
   cartas: CartaJuego[];
   reversos: Reverso[];
+  retiradas: CartaRetirada[];
 }
 
 const catalogo = leer<Catalogo>("fabrica/catalogo_juego.json");
@@ -54,6 +62,7 @@ const leyendas = leyendasJson.por_id_arte as Record<string, string>;
 /** Cartas del juego, con el estado de los roles según sus ilustraciones aprobadas. */
 export const cartas: CartaJuego[] = catalogo.cartas;
 export const reversos = catalogo.reversos;
+export const retiradas = catalogo.retiradas;
 export const totales = {
   ...catalogo.totales,
   cartas_impresas: cartas
@@ -83,7 +92,6 @@ export const imagenDe = (c: CartaJuego, grande = false): string | null => {
   if (c.id_arte) return miniatura(c.id_arte, grande);
   if (c.ilustracion_aprobada)
     return grande ? c.ilustracion_aprobada : (c.vista ?? c.ilustracion_aprobada);
-  if (c.id === "rol_manifestar") return "web/miniaturas/personajes/manifestar_original.webp";
   return null;
 };
 
@@ -93,12 +101,9 @@ export const cartaPorId = (id: string): CartaJuego => {
   return carta;
 };
 
-/** Miniatura de un reverso; los de rol y espíritu todavía no están en el canon. */
+/** Miniatura de un reverso; el de rol todavía no está en el canon. */
 export const imagenReverso = ({ id, id_arte }: Reverso) =>
-  miniatura(id_arte) ??
-  (["rol_reverso", "espiritu_reverso"].includes(id)
-    ? `web/miniaturas/personajes/${id}.webp`
-    : null);
+  miniatura(id_arte) ?? (id === "rol_reverso" ? `web/miniaturas/personajes/${id}.webp` : null);
 
 export const leyendaDe = (c: CartaJuego) => (c.id_arte ? leyendas[c.id_arte] : undefined);
 
@@ -149,7 +154,12 @@ export const TIPOS: { id: string; nombre: string; que: string }[] = [
     nombre: "Roles",
     que: "Expansión Los testigos de la casona: una habilidad por investigador.",
   },
-  { id: "espiritu", nombre: "Espíritus", que: "Lo que puede hacer un investigador que ya murió." },
+  // Sin cartas vigentes; las ediciones 02 y 03 todavía las incluyen.
+  {
+    id: "espiritu",
+    nombre: "Espíritus",
+    que: "Cartas retiradas: las sustituye la Bolsa del espíritu.",
+  },
   {
     id: "rasgo",
     nombre: "Rasgos del ánima",

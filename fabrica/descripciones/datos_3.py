@@ -94,14 +94,14 @@ C["rol_guardaespaldas"] = dict(e="rol aprobado", p="El Guardaespaldas · Jorge",
   pr=ROL,
   alt="El Guardaespaldas recibe el golpe de espaldas a la aparición, con la gabardina abierta como escudo.")
 
-C["rol_velar"] = dict(e="rehacer",
-  r="Carta de espíritu: ese vivo pierde 1 menos de cordura hasta el siguiente turno del espíritu. Rehacer (confirmado por Jonathan).",
+C["rol_velar"] = dict(e="retirada",
+  r="Carta de espíritu: ese vivo pierde 1 menos de cordura hasta el siguiente turno del espíritu. Retirada del juego desde las reglas v6 (la sustituye la Bolsa del espíritu). No se ilustra.",
   a="Un espíritu traslúcido verde con lentes se interpone entre un joven caído y una sombra guinda. El espíritu tiene la cara del Curandero (rol).",
   l="La mano traslúcida que protege.",
   pr="Sustituir al espíritu por uno de los cinco investigadores (los roles solo aparecen en su carta). Un espíritu aliado posa una mano traslúcida sobre el hombro de un investigador vivo; el abrigo y el fondo se ven a través de sus dedos.",
   alt="El espíritu de Rafael, traslúcido, sostiene el farol de Inés para que no se apague.")
-C["rol_manifestar"] = dict(e="rehacer",
-  r="Carta de espíritu: roba 1 carta y, si es herramienta, la usa (5 o 6). Rehacer (confirmado por Jonathan).",
+C["rol_manifestar"] = dict(e="retirada",
+  r="Carta de espíritu: roba 1 carta y, si es herramienta, la usa (5 o 6). Retirada del juego desde las reglas v6 (la sustituye la Bolsa del espíritu). No se ilustra.",
   a="El Curandero (rol) mira asustado a un espíritu traslúcido con sombrero y poncho (el Detective, rol) que enciende un aparato de radio. La ilustración original de Manifestar está aprobada como arte sin marco.",
   l="El espíritu que usa una herramienta.",
   pr="Sustituir a los roles por investigadores. Un compañero espectral levanta una carta del mazo para señalar una herramienta que los vivos habían pasado por alto. Enfocar la mano y la carta.",

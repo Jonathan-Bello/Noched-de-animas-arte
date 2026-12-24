@@ -4,6 +4,8 @@ Claude coordina; Jonathan decide. Cada fase termina con algo que se puede usar.
 
 ## Dónde estamos (21-nov-2026)
 
+> Este recuento es de esa fecha. Velar, Manifestar y el reverso de espíritus se retiraron del juego; las cifras vigentes están en `CARTAS_DEL_JUEGO.md`.
+
 El juego tiene **111 caras distintas y 169 cartas físicas** (165 cartas y 4 tarjetas de cordura). Ver `CARTAS_DEL_JUEGO.md`.
 
 | Estado del arte | Caras | Cuáles |
@@ -75,6 +77,8 @@ En cada cambio, GitHub comprueba sin descargar imágenes (para no gastar el lím
 - que lo que está en el canon tiene una aprobación registrada.
 
 ## Decisiones que necesito de ti
+
+> **24-dic-2026:** Velar, Manifestar y el reverso de espíritus ya no necesitan decisión ni arte. Retiradas del juego desde las reglas v6: las sustituye la Bolsa del espíritu (15 fichas). Confirmado por Jonathan el 24 de diciembre de 2026.
 
 1. **Roles, Velar, Manifestar y sus reversos:** aprobar o pedir cambios (fase 1).
 2. **Concepto del Pentagrama:** ¿te sirve la propuesta de la ficha?

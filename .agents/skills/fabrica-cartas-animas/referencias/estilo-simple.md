@@ -24,7 +24,7 @@ Desde la Tanda 03, las cartas de punto de estilo son **las favoritas de Jonathan
 | Identidades | Charro Negro, Aparecido, Demonio, El Espíritu Chocarrero |
 | Espantos | Trato con el diablo, Hacha nocturna, Desde la penumbra |
 | Roles | El curandero, El guardaespaldas, El sensitivo, La devota |
-| Cartas de espíritu | Velar, Manifestar |
+| Cartas de espíritu (retiradas del juego; solo referencia de estilo) | Velar, Manifestar |
 
 Muchas tienen arcos o papel picado colgado (17 de 32: varias herramientas, acciones del ánima, Charro Negro, Trato con el diablo, Desde la penumbra, Marcas en el espejo, los roles y los espíritus): el campo `no_copiar` lo señala, y de ellas se toma el acabado, no el escenario. Velar y Manifestar quedan provisionales: pueden sustituirse con las cartas nuevas del saco. Lo que sigue sobre papel, grano y capas sigue vigente.
 
