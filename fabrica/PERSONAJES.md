@@ -27,7 +27,7 @@ Retratos de referencia en `web/mesa/arte/inv_<nombre>.webp` (vivo) e `inv_<nombr
 
 **Correcciones pendientes para la segunda tirada:**
 - **Esconderse:** el joven sin bigote ni sombrero pasa a ser Tomás.
-- **Velar y Manifestar:** hoy muestran a los roles (Curandero y Detective). Se cambian por investigadores.
+- **Velar y Manifestar:** retiradas del juego desde las reglas v6; ya no se corrigen.
 
 ## Los ocho roles (Los testigos de la casona)
 

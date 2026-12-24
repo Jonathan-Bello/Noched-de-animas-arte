@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generado": "2026-12-13",
+  "generado": "2026-12-24",
   "juego": {
     "repositorio": "Jonathan-Bello/NOCHE-DE-ANIMAS",
-    "commit": "52245aa93ac90f7a8f8b6ba7279b623297e548fb"
+    "commit": "69aa0b131a3bf94facb532ca085101f5296fecd8"
   },
   "nota": "Catálogo de lo que existe en el juego. El arte aprobado se registra en el canon y en el registro de ilustraciones de roles; este archivo solo lo relaciona con el juego.",
   "totales": {
-    "caras_distintas": 117,
-    "cartas_fisicas": 174
+    "caras_distintas": 115,
+    "cartas_fisicas": 166
   },
   "cartas": [
     {
@@ -1477,32 +1477,6 @@
       "vista": "web/miniaturas/roles-aprobados/guardaespaldas-vista.webp"
     },
     {
-      "expansion": "testigos",
-      "id": "rol_velar",
-      "nombre": "Velar",
-      "tipo": "espiritu",
-      "mazo": "espiritus",
-      "cantidad": 4,
-      "reverso": "espiritu_reverso",
-      "uso": "Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado.",
-      "id_arte": null,
-      "estado_arte": "candidato",
-      "nota": "Valorar Velar actual o la alternativa v10 (PENDIENTES.md)."
-    },
-    {
-      "expansion": "testigos",
-      "id": "rol_manifestar",
-      "nombre": "Manifestar",
-      "tipo": "espiritu",
-      "mazo": "espiritus",
-      "cantidad": 4,
-      "reverso": "espiritu_reverso",
-      "uso": "Carta de espíritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta.",
-      "id_arte": null,
-      "estado_arte": "aprobado_sin_marco",
-      "nota": "Arte original aprobado (extras_aprobados.manifestar_original); falta registrar la carta terminada."
-    },
-    {
       "expansion": "rasgos",
       "id": "rasgo_rencorosa",
       "nombre": "Rencorosa",
@@ -1806,12 +1780,6 @@
       "estado_arte": "candidato"
     },
     {
-      "id": "espiritu_reverso",
-      "nombre": "Espíritus",
-      "id_arte": null,
-      "estado_arte": "candidato"
-    },
-    {
       "id": "Q1B",
       "nombre": "Consulta 1 (reverso)",
       "id_arte": "Q1B",
@@ -1870,6 +1838,26 @@
       "nombre": "Reglas 5 (reverso)",
       "id_arte": "R05",
       "estado_arte": "aprobado"
+    }
+  ],
+  "retiradas": [
+    {
+      "id": "rol_velar",
+      "nombre": "Velar",
+      "retirada_desde": "Reglas v6",
+      "sustituida_por": "Bolsa del espíritu (15 fichas)"
+    },
+    {
+      "id": "rol_manifestar",
+      "nombre": "Manifestar",
+      "retirada_desde": "Reglas v6",
+      "sustituida_por": "Bolsa del espíritu (15 fichas)"
+    },
+    {
+      "id": "espiritu_reverso",
+      "nombre": "Reverso de espíritus",
+      "retirada_desde": "Reglas v6",
+      "sustituida_por": "Bolsa del espíritu (15 fichas)"
     }
   ]
 }

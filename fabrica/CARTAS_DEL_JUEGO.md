@@ -1,15 +1,14 @@
 # Cartas del juego
 
-Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `52245aa`). No editar a mano.
+Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `69aa0b1`). No editar a mano.
 
-**117 caras distintas · 174 cartas físicas.**
+**115 caras distintas · 166 cartas físicas.**
 
 | Estado del arte | Caras |
 |---|---|
 | ✅ Aprobado | 97 |
 | ⬜ Falta | 10 |
-| 🟡 Arte aprobado, falta carta | 9 |
-| 🟡 Candidato | 1 |
+| 🟡 Arte aprobado, falta carta | 8 |
 
 ## Mazo de investigadores
 
@@ -137,13 +136,6 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `52245aa`)
 | `rol_sensitivo` | — | El sensitivo *(testigos)* | 1 | `rol_reverso` | La primera vez que el ánima revele una habilidad, sabes si es la verdadera o la falsa. Es una pista: no cuenta para acusar. | 🟡 Arte aprobado, falta carta |
 | `rol_guardaespaldas` | — | El guardaespaldas *(testigos)* | 1 | `rol_reverso` | Hombro: 3 veces por partida, cuando el ánima va a quitarle cordura a otro investigador, puedes cubrirlo. Absorbes hasta 3 puntos, pagas lo mismo (máximo 2), robas 1 carta y te quedas con al menos 1 de cordura. | 🟡 Arte aprobado, falta carta |
 
-## Cartas de espíritu
-
-| Id juego | Id arte | Carta | Copias | Reverso | Qué hace | Arte |
-|---|---|---|---|---|---|---|
-| `rol_velar` | — | Velar *(testigos)* | 4 | `espiritu_reverso` | Carta de espíritu. Ponla frente a un vivo: hasta tu siguiente turno, pierde 1 menos de cordura cada vez que el ánima lo dañe. En Sálvese quien pueda, marca a tu aliado. | 🟡 Candidato |
-| `rol_manifestar` | — | Manifestar *(testigos)* | 4 | `espiritu_reverso` | Carta de espíritu. En tu turno, roba 1 carta: si es una herramienta, detecta con 5 o 6. Cualquier otra carta se descarta. | 🟡 Arte aprobado, falta carta |
-
 ## Rasgos del ánima (v7)
 
 | Id juego | Id arte | Carta | Copias | Reverso | Qué hace | Arte |
@@ -189,7 +181,6 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `52245aa`)
 | `back05` | Evidencias | `back05` | ✅ Aprobado |
 | `rol_reverso` | Roles | — | 🟡 Candidato |
 | `rol_reverso_gris` | Rol usado (alternativo) | — | 🟡 Candidato |
-| `espiritu_reverso` | Espíritus | — | 🟡 Candidato |
 | `Q1B` | Consulta 1 (reverso) | `Q1B` | ✅ Aprobado |
 | `Q2B` | Consulta 2 (reverso) | `Q2B` | ✅ Aprobado |
 | `Q3B` | Consulta 3 (reverso) | `Q3B` | ✅ Aprobado |
@@ -200,3 +191,13 @@ Generado con `herramientas/catalogo_juego.mjs` desde el juego (commit `52245aa`)
 | `R03B` | Reglas 3 (reverso) | `R03` | ✅ Aprobado |
 | `R04B` | Reglas 4 (reverso) | `R04` | ✅ Aprobado |
 | `R05B` | Reglas 5 (reverso) | `R05` | ✅ Aprobado |
+
+## Cartas retiradas
+
+Ya no se usan ni necesitan arte. Sus ilustraciones se conservan en el historial.
+
+| Id | Carta | Desde | La sustituye |
+|---|---|---|---|
+| `rol_velar` | Velar | Reglas v6 | Bolsa del espíritu (15 fichas) |
+| `rol_manifestar` | Manifestar | Reglas v6 | Bolsa del espíritu (15 fichas) |
+| `espiritu_reverso` | Reverso de espíritus | Reglas v6 | Bolsa del espíritu (15 fichas) |

@@ -48,7 +48,7 @@ D.ANIMAS.forEach((a, i) => {
     bloqueos: Object.keys(a.espanto.bloqueos ?? {}), uso: ESPANTO_EFECTO[a.id], ...arte(porId[`s${n}`]) });
 });
 EV.forEach((e, i) => add({ id: `ev${i}`, nombre: e, tipo: "evidencia", mazo: "evidencias", cantidad: 1, reverso: "back05", uso: `La busca: ${D.HERRAMIENTAS[i]}. El ánima la entrega cuando se confirma.`, ...arte(porId[`e0${i + 1}`]) }));
-// Testigos de la casona: roles y espíritus
+// Testigos de la casona: roles
 const ARCHIVO_ROL = { curandera: "curandero", sensitiva: "sensitivo", padre: "devota" };
 for (const [k, v] of Object.entries(D.ROLES)) {
   const id = `rol_${ARCHIVO_ROL[k] ?? k}`;
@@ -57,8 +57,6 @@ for (const [k, v] of Object.entries(D.ROLES)) {
   add({ id, id_motor: k, nombre: v.nombre, tipo: "rol", mazo: "roles", cantidad: 1, reverso: "rol_reverso", expansion: "testigos", uso: v.texto,
     id_arte: null, estado_arte: ilustracion.estado_arte, ilustracion_aprobada: ilustracion.ilustracion, vista: ilustracion.vista });
 }
-for (const k of ["rol_velar", "rol_manifestar"]) add({ id: k, nombre: k === "rol_velar" ? "Velar" : "Manifestar", tipo: "espiritu", mazo: "espiritus", cantidad: 4, reverso: "espiritu_reverso", expansion: "testigos", uso: TEXTO[k],
-  id_arte: null, estado_arte: k === "rol_manifestar" ? "aprobado_sin_marco" : "candidato", nota: k === "rol_manifestar" ? "Arte original aprobado (extras_aprobados.manifestar_original); falta registrar la carta terminada." : "Valorar Velar actual o la alternativa v10 (PENDIENTES.md)." });
 // Rasgos del ánima (v7): solo con 3 o 4 investigadores; el ánima toma uno al azar y no dice su nombre.
 if (D.RASGOS_CARTAS) for (const [k, v] of Object.entries(D.RASGOS_CARTAS)) add({ id: `rasgo_${k}`, nombre: v.nombre, tipo: "rasgo", mazo: "rasgos", cantidad: 1, reverso: "rasgo_reverso", expansion: "rasgos", familia_rasgo: v.familia, uso: v.texto,
   id_arte: null, estado_arte: "falta", nota: "Ilustración pendiente: encargo en fabrica/fichas/rasgos_v7.md" });
@@ -70,19 +68,27 @@ add({ id: "cordura", nombre: "Tarjeta de cordura", tipo: "componente", mazo: "co
 
 const REVERSOS = [
   ["back01", "Investigadores", "back01"], ["back02", "Ánima", "back02"], ["back03", "Identidades", "back03"], ["back04", "Espantos", "back04"], ["back05", "Evidencias", "back05"],
-  ["rol_reverso", "Roles", null], ["rol_reverso_gris", "Rol usado (alternativo)", null], ["espiritu_reverso", "Espíritus", null],
+  ["rol_reverso", "Roles", null], ["rol_reverso_gris", "Rol usado (alternativo)", null],
   ...[1, 2, 3, 4, 5].map((i) => [`Q${i}B`, `Consulta ${i} (reverso)`, `Q${i}B`]), ...[1, 2, 3, 4, 5].map((i) => [`R0${i}B`, `Reglas ${i} (reverso)`, `R0${i}`]),
 ].map(([id, nombre, ida]) => ({ id, nombre, id_arte: ida, estado_arte: ida ? "aprobado" : "candidato" }));
+
+// Cartas que salieron del juego: no cuentan en los totales y no necesitan arte. Su historial se conserva.
+const SUSTITUIDA = { retirada_desde: "Reglas v6", sustituida_por: "Bolsa del espíritu (15 fichas)" };
+const RETIRADAS = [
+  { id: "rol_velar", nombre: "Velar", ...SUSTITUIDA },
+  { id: "rol_manifestar", nombre: "Manifestar", ...SUSTITUIDA },
+  { id: "espiritu_reverso", nombre: "Reverso de espíritus", ...SUSTITUIDA },
+];
 
 const total = cartas.reduce((n, c) => n + c.cantidad, 0);
 const out = { schema_version: 1, generado: new Date().toISOString().slice(0, 10), juego: { repositorio: "Jonathan-Bello/NOCHE-DE-ANIMAS", commit: commitJuego },
   nota: "Catálogo de lo que existe en el juego. El arte aprobado se registra en el canon y en el registro de ilustraciones de roles; este archivo solo lo relaciona con el juego.",
-  totales: { caras_distintas: cartas.length, cartas_fisicas: total }, cartas, reversos: REVERSOS };
+  totales: { caras_distintas: cartas.length, cartas_fisicas: total }, cartas, reversos: REVERSOS, retiradas: RETIRADAS };
 writeFileSync(join(R, "fabrica/catalogo_juego.json"), JSON.stringify(out, null, 2) + "\n");
 
 // Tabla legible
 const E = { aprobado: "✅ Aprobado", aprobado_sin_marco: "🟡 Arte aprobado, falta carta", candidato: "🟡 Candidato", requiere_correccion: "🔴 Rehacer", falta: "⬜ Falta" };
-const MAZOS = [["investigadores", "Mazo de investigadores"], ["anima", "Mazo del ánima"], ["identidades", "Identidades de las ánimas"], ["espantos", "Espantos"], ["evidencias", "Cartas de evidencia"], ["roles", "Roles (Los testigos de la casona)"], ["espiritus", "Cartas de espíritu"], ["rasgos", "Rasgos del ánima (v7)"], ["consulta", "Consulta y reglas"], ["componentes", "Componentes"]];
+const MAZOS = [["investigadores", "Mazo de investigadores"], ["anima", "Mazo del ánima"], ["identidades", "Identidades de las ánimas"], ["espantos", "Espantos"], ["evidencias", "Cartas de evidencia"], ["roles", "Roles (Los testigos de la casona)"], ["rasgos", "Rasgos del ánima (v7)"], ["consulta", "Consulta y reglas"], ["componentes", "Componentes"]];
 let md = `# Cartas del juego\n\nGenerado con \`herramientas/catalogo_juego.mjs\` desde el juego (commit \`${commitJuego.slice(0, 7)}\`). No editar a mano.\n\n**${cartas.length} caras distintas · ${total} cartas físicas.**\n\n`;
 const cuenta = {}; for (const c of cartas) cuenta[c.estado_arte] = (cuenta[c.estado_arte] ?? 0) + 1;
 md += "| Estado del arte | Caras |\n|---|---|\n" + Object.entries(cuenta).map(([k, v]) => `| ${E[k]} | ${v} |`).join("\n") + "\n\n";
@@ -93,5 +99,6 @@ for (const [m, t] of MAZOS) {
   md += "\n";
 }
 md += "## Reversos\n\n| Id | Para | Id arte | Arte |\n|---|---|---|---|\n" + REVERSOS.map((r) => `| \`${r.id}\` | ${r.nombre} | ${r.id_arte ? "`" + r.id_arte + "`" : "—"} | ${E[r.estado_arte]} |`).join("\n") + "\n";
+md += "\n## Cartas retiradas\n\nYa no se usan ni necesitan arte. Sus ilustraciones se conservan en el historial.\n\n| Id | Carta | Desde | La sustituye |\n|---|---|---|---|\n" + RETIRADAS.map((c) => `| \`${c.id}\` | ${c.nombre} | ${c.retirada_desde} | ${c.sustituida_por} |`).join("\n") + "\n";
 writeFileSync(join(R, "fabrica/CARTAS_DEL_JUEGO.md"), md);
 console.log(`${cartas.length} caras, ${total} cartas físicas`, cuenta);

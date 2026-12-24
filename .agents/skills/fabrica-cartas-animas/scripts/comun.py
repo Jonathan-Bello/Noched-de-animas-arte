@@ -43,6 +43,7 @@ ACCION = {
     "rol aprobado": ("montaje", "No se genera arte: la ilustración ya está aprobada; solo requiere montaje cuando el autor lo pida."),
     "en espera": ("pendiente", "Pendiente de reglas: no se genera hasta que el autor cierre las reglas."),
     "documentación": ("pendiente", "Es documentación: no se genera."),
+    "retirada": ("pendiente", "Retirada del juego: no se genera."),
     "por decidir": ("preguntar", "Preguntar al autor antes de generar."),
 }
 

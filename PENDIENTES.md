@@ -5,7 +5,7 @@ Registrados el 20 de noviembre de 2026 por petición expresa del usuario.
 - [ ] **Pentagrama:** crear su arte. Falta definir su escena y uso concreto antes de generarlo; no asumir que una estrella decorativa es la carta final.
 - [ ] Componer los ocho frentes de rol con marco y leyenda, y comprobarlos con la plantilla de imprenta.
 - [x] Aprobados los siete roles presentados distintos de El Vigía. El ajuste vigente de El Técnico es overol morado oscuro y cuello sin pañuelo.
-- [ ] Valorar Velar con Alex espectro y Manifestar alternativa con Detective espíritu (v10). Manifestar original sí se indicó que estaba bien.
+- [x] Velar y Manifestar: retiradas del juego desde las reglas v6: las sustituye la Bolsa del espíritu (15 fichas). Confirmado por Jonathan el 24 de diciembre de 2026. Su arte queda en el historial; ya no hay que elegirlo.
 - [x] La Devota queda incluida en la aprobación del elenco presentado.
 
 Estos pendientes no autorizan regenerar automáticamente las cartas durante la importación del repositorio.

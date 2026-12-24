@@ -150,7 +150,6 @@ export const roles: Rol[] = tabla("Rol").map(([n, persona, emblema, rasgos, vest
   };
 });
 
-export const espiritus = cartas.filter((c) => c.tipo === "espiritu");
 export const emblemaImagen = (e: Emblema) => `web/mesa/iconos/familia_${e}.webp`;
 export const EMBLEMA_TEXTO: Record<Emblema, string> = {
   mano: "Mano",
